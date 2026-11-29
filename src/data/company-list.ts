@@ -75,6 +75,7 @@ export const COMPANIES: { slug: string; name: string; salary: string; tag: strin
   { slug: "ricoh", name: "リコー", salary: "約906万円（有価証券報告書）", tag: "事務機器" },
   { slug: "konica-minolta", name: "コニカミノルタ", salary: "約844万円（有価証券報告書）", tag: "精密機器" },
   { slug: "renesas", name: "ルネサスエレクトロニクス", salary: "約749万円（有価証券報告書・12月期）", tag: "半導体" },
+  { slug: "sumco", name: "SUMCO", salary: "約641万円（有価証券報告書・12月期）", tag: "半導体" },
   { slug: "disco", name: "ディスコ", salary: "約1,879万円（有価証券報告書）", tag: "半導体装置" },
   { slug: "lasertec", name: "レーザーテック", salary: "約1,881万円（有価証券報告書）", tag: "半導体装置" },
   { slug: "advantest", name: "アドバンテスト", salary: "約1,097万円（有価証券報告書）", tag: "半導体装置" },
