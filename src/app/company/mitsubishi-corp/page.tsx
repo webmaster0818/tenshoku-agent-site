@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "三菱商事の平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月12日提出、EDINETで2026年10月27日確認）によると、平均年間給与は21,125,472円（約2,112万円・提出会社単体）です。2,090万円（2024年3月期）→2,033万円（2025年3月期）→2,112万円（2026年3月期）と推移しています。（2025年3月期以前はIR BANK掲載値・2026年9月5日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月12日提出、EDINETで2026年10月27日確認）によると、平均年間給与は21,125,472円（約2,112万円・提出会社単体）です。2,090万円（2024年3月期）→2,033万円（2025年3月期）→2,112万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年11月29日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "三菱商事は中途採用を行っていますか？",
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YB25.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月12日提出、EDINETで2026年10月27日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年9月5日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、平均年間給与は超過勤務手当及び賞与を含みます。従業員数は5,328名で、顧問・嘱託、他社からの出向者、海外店現地社員を含め、他社への出向者1,644名を除いた就業人員数は4,456名です。平均勤続年数は原本で17年7ヶ月と記載されています。対前事業年度増減率は3.9%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YB25.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月12日提出、EDINETで2026年10月27日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VYM1.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">2024年度の有価証券報告書</a>（2025年6月18日提出・PDF 12ページ・20,333,662円・5,361名・42.4歳・17年10ヶ月）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TL6G.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">2023年度の有価証券報告書</a>（2024年6月21日提出・PDF 14ページ・20,909,825円・5,421名・42.7歳・18年3ヶ月）の「提出会社の従業員の状況」の原本（EDINETで2026年11月29日確認）に基づく提出会社単体の平均です。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、平均年間給与は超過勤務手当及び賞与を含みます。従業員数は5,328名で、顧問・嘱託、他社からの出向者、海外店現地社員を含め、他社への出向者1,644名を除いた就業人員数は4,456名です。平均勤続年数は原本で17年7ヶ月と記載されています。対前事業年度増減率は3.9%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">三菱商事の中途採用の状況</h2>

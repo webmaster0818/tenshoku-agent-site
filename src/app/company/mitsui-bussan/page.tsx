@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "三井物産の平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月12日提出、EDINETで2026年10月27日確認）によると、平均年間給与は20,589千円（約2,058万円・提出会社単体）です。1,899万円（2024年3月期）→1,996万円（2025年3月期）→2,058万円（2026年3月期）と推移しています。（2025年3月期以前はIR BANK掲載値・2026年9月5日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月12日提出、EDINETで2026年10月27日確認）によると、平均年間給与は20,589千円（約2,058万円・提出会社単体）です。1,899万円（2024年3月期）→1,996万円（2025年3月期）→2,058万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年11月29日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "三井物産は中途採用を行っていますか？",
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YAVT.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月12日提出、EDINETで2026年10月27日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年9月5日確認）に基づく提出会社単体の平均です。原本の平均年間給与は千円単位（20,589千円）です。有価証券報告書の注記により、平均年間給与は賞与及び超過勤務手当を含みます。従業員数（5,333名）は出向者1,127名を含み、嘱託552名及び海外事務所現地職員112名を含みません。対前事業年度増減率は3.1%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YAVT.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月12日提出、EDINETで2026年10月27日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VYNR.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第106期の有価証券報告書</a>（2025年6月17日提出・PDF 17ページ・19,964千円・5,388名・42.2歳・17.7年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TND7.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第105期の有価証券報告書</a>（2024年6月19日提出・PDF 16ページ・18,999千円・5,419名・42.3歳・17.9年）の「提出会社の従業員の状況」の原本（EDINETで2026年11月29日確認）に基づく提出会社単体の平均です。万円表示は万円未満を切り捨てています。原本の平均年間給与は千円単位（20,589千円）です。有価証券報告書の注記により、平均年間給与は賞与及び超過勤務手当を含みます。従業員数（5,333名）は出向者1,127名を含み、嘱託552名及び海外事務所現地職員112名を含みません。対前事業年度増減率は3.1%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">三井物産の中途採用の状況</h2>

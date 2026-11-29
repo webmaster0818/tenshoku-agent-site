@@ -156,9 +156,7 @@ export default function SonyCareer() {
           <p className="text-xs text-text-muted mt-4">
             出典：2026年3月期の値は
             <a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YE2C.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">ソニーグループ株式会社 有価証券報告書（2025年度）</a>
-            （2026年6月18日提出。平均年間給与11,550,986円、EDINETで2026年10月18日確認）、2025年3月期以前の推移は
-            <a href="https://irbank.net/6758/salary" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">IR BANK 従業員データ</a>
-            （2026年10月14日確認）によります。
+            （2026年6月18日提出。平均年間給与11,550,986円、EDINETで2026年10月18日確認）、2025年3月期以前は各期の有価証券報告書の「従業員の状況（提出会社の状況）」の原本によります（EDINETで2026年11月29日確認）。2025年3月期：<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W19Q.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">2024年度</a>（2025年6月20日提出・PDF 14ページ・11,183,744円・平均勤続15.8年）、2024年3月期：<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TS7P.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">2023年度</a>（2024年6月25日提出・PDF 13ページ・11,132,231円・15.8年）、2023年3月期：<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100QZT6.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">2022年度</a>（2023年6月20日提出・PDF 13ページ・11,018,955円・16.4年）、2022年3月期：<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100OJ0K.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">2021年度</a>（2022年6月28日提出・PDF 13ページ・10,845,882円・16.7年）。各期とも平均年間給与は賞与及び基準外賃金を含みます。原本の注記により、2023年3月期・2024年3月期の従業員数の減少はグループ会社間の機能移管によるものです。万円表示は万円未満を切り捨てています。
           </p>
         </div>
 
