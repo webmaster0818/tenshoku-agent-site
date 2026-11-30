@@ -243,6 +243,7 @@ export default function Page() {
           <li><Link href="/knowledge/gaishi-agent/" className={link}>外資系企業に強い転職エージェント</Link></li>
           <li><Link href="/knowledge/ishi-yametai/" className={link}>医者を辞めたいときの選択肢</Link></li>
           <li><Link href="/review/eba-freelance/" className={link}>EBAフリーランス</Link></li>
+          <li><Link href="/review/webfree/" className={link}>ウェブフリの評判・料金（Web未経験者向けの有料フリーランス育成スクール）</Link></li>
         </ul>
 
         <h2>出典</h2>
