@@ -19,7 +19,7 @@
   <url><loc>https://tenshoku-agent-lab.com/company/cyberagent/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tenshoku-agent-lab.com/company/google/</loc><lastmod>2026-04-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tenshoku-agent-lab.com/company/mercari/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://tenshoku-agent-lab.com/company/nintendo/</loc><lastmod>2026-10-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tenshoku-agent-lab.com/company/nintendo/</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tenshoku-agent-lab.com/company/sony/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tenshoku-agent-lab.com/company/toyota/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tenshoku-agent-lab.com/compare/agent-vs-site/</loc><lastmod>2026-04-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -172,7 +172,7 @@
   </url>
   <url>
     <loc>https://tenshoku-agent-lab.com/company/kddi/</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://tenshoku-agent-lab.com/company/line-yahoo/</loc>
@@ -200,7 +200,7 @@
   </url>
   <url>
     <loc>https://tenshoku-agent-lab.com/company/hitachi/</loc>
-    <lastmod>2026-08-21</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://tenshoku-agent-lab.com/company/panasonic/</loc>
@@ -212,7 +212,7 @@
   </url>
   <url>
     <loc>https://tenshoku-agent-lab.com/company/softbank/</loc>
-    <lastmod>2026-08-21</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://tenshoku-agent-lab.com/company/rakuten/</loc>
@@ -485,7 +485,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tenshoku-agent-lab.com/company/olympus/</loc><lastmod>2026-10-28</lastmod>
+    <loc>https://tenshoku-agent-lab.com/company/olympus/</loc><lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -535,7 +535,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tenshoku-agent-lab.com/company/ihi/</loc><lastmod>2026-10-29</lastmod>
+    <loc>https://tenshoku-agent-lab.com/company/ihi/</loc><lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -608,7 +608,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tenshoku-agent-lab.com/company/ms-ad/</loc><lastmod>2026-11-03</lastmod>
+    <loc>https://tenshoku-agent-lab.com/company/ms-ad/</loc><lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -618,7 +618,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tenshoku-agent-lab.com/company/mufg/</loc><lastmod>2026-11-03</lastmod>
+    <loc>https://tenshoku-agent-lab.com/company/mufg/</loc><lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -638,7 +638,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tenshoku-agent-lab.com/company/takeda/</loc><lastmod>2026-10-28</lastmod>
+    <loc>https://tenshoku-agent-lab.com/company/takeda/</loc><lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -823,7 +823,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tenshoku-agent-lab.com/company/taisei/</loc>
+    <loc>https://tenshoku-agent-lab.com/company/taisei/</loc><lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

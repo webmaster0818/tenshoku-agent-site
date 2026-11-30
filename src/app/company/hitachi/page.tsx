@@ -22,7 +22,7 @@ const faqData = [
   },
   {
     q: "日立製作所の年収は上がっていますか？",
-    a: "有価証券報告書ベースの推移は935万円（2024年3月期）→961万円（2025年3月期）→995万円（2026年3月期）です（2026年3月期は有価証券報告書の原本、2025年3月期以前はIR BANK掲載値・2026年8月21日確認）。3年連続で上昇しており(935→961→995万円)、ジョブ型・グローバル化の進展と並行して上昇しています。平均年間給与には賞与等の変動要素が含まれ、中途入社時の提示額はポジション・等級により個別に決まります。",
+    a: "有価証券報告書ベースの推移は935万円（2024年3月期）→961万円（2025年3月期）→995万円（2026年3月期）です（いずれも各期の有価証券報告書の原本で確認。2025年3月期・2024年3月期はEDINETで2026年11月30日確認）。3年連続で上昇しており(935→961→995万円)、ジョブ型・グローバル化の進展と並行して上昇しています。平均年間給与には賞与等の変動要素が含まれ、中途入社時の提示額はポジション・等級により個別に決まります。",
   },
   {
     q: "日立製作所は中途採用を行っていますか？",
@@ -126,7 +126,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YGBO.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月22日提出、EDINETで2026年10月21日確認）、それ以前の推移はIR BANK掲載値（2026年8月21日確認）に基づく提出会社単体・全従業員の平均です。有価証券報告書の注記により、平均年間給与は賞与及び基準外賃金を含みます。対前事業年度増減率は+3.5%と記載されています。職種・等級・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YGBO.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月22日提出、EDINETで2026年10月21日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W56G.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第156期の有価証券報告書</a>（2025年6月25日提出・PDF 15ページ・9,613,890円・25,892人・42.6歳・18.7年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TP5S.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第155期の有価証券報告書</a>（2024年6月21日提出・PDF 16ページ・9,359,857円・28,111人・42.9歳・19.1年）の「提出会社の状況」の原本（EDINETで2026年11月30日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、平均年間給与は賞与及び基準外賃金を含みます。対前事業年度増減率は+3.5%と記載されています。職種・等級・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">日立製作所で求められる人材</h2>
