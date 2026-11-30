@@ -24,7 +24,7 @@ const faqData = [
   },
   {
     q: "本当に未経験でも求人を紹介してもらえますか？",
-    a: "Re:WORKは「未経験からの転職専門エージェント」を掲げており、未経験応募OKの求人を多数掲載しています。公式トップページの紹介可能求人数は14,012件以上、「Re:WORKとは」ページの公開求人数は14,607件（2026年10月時点）で、そのうち約6割が未経験歓迎の求人と記載されています（2026年11月12日確認。紹介可能求人数の表記は8月22日に39,652件以上、10月14日に16,432件以上、10月26日に21,247件以上で、変動します）。接客業からIT業界、工場勤務から一般事務など、異業種への挑戦をサポートすると記載されています。",
+    a: "Re:WORKは「未経験からの転職専門エージェント」を掲げており、未経験応募OKの求人を多数掲載しています。公式トップページの紹介可能求人数は16,432件以上、「Re:WORKとは」ページの公開求人数は14,607件（2026年10月時点）で、そのうち約6割が未経験歓迎の求人と記載されています（2026年12月1日確認。紹介可能求人数の表記は8月22日に39,652件以上、10月14日に16,432件以上、10月26日に21,247件以上、11月12日に14,012件以上で、変動します）。接客業からIT業界、工場勤務から一般事務など、異業種への挑戦をサポートすると記載されています。",
   },
   {
     q: "運営会社はどんな会社ですか？",
@@ -55,6 +55,10 @@ const faqData = [
     a: "公式の「Re:WORKとは」ページのよくある質問に、未経験の方や空白期間がある方も利用でき、過去の経験よりもこれからの働き方を重視して相談に乗ると記載されています（2026年11月12日確認）。",
   },
   {
+    q: "地方に住んでいても利用できますか？",
+    a: "利用できます。公式の「Re:WORKとは」ページのよくある質問に「オンライン面談で全国どこからでも相談できます」と記載されています。公式サイトの求人検索には「U・Iターン歓迎」の条件もあります（2026年12月1日確認）。ただし、地域ごとの求人数は公式サイトに記載がありません。希望する地域の求人があるかは、面談で具体的に確認することをおすすめします。",
+  },
+  {
     q: "「ReWorks（リワークス）」や「Re就活」と同じサービスですか？",
     a: "別のサービスです。Re:WORKエージェントは株式会社Nexlyが運営する転職エージェントです。ReWorksは株式会社アイドマ・ホールディングスが運営するフルリモート正社員の求人サイト、Re就活は株式会社学情が運営する20代向けの転職サイトです（2026年11月12日確認）。口コミを調べる際は運営会社名で見分けてください。",
   },
@@ -72,7 +76,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "Re:WORK(リワーク)エージェントの口コミ・評判は？未経験転職専門の実態を公式データで解説【2026年11月】",
-  dateModified: "2026-11-12",
+  dateModified: "2026-12-01",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/rework/" },
@@ -112,7 +116,7 @@ export default function ReworkReview() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
             Re:WORK(リワーク)エージェントの口コミ・評判は？未経験転職専門の実態を公式データで解説【2026年11月】
           </h1>
-          <p className="text-xs text-text-muted mb-3">最終更新: 2026年11月12日（公式サイトの求人数表記・第三者の口コミの有無を同日に再確認。運営者情報・利用規約・厚生労働省「人材サービス総合サイト」は2026年10月26日確認）</p>
+          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月1日（公式サイトの求人数表記・面談方法と、名前の似た3サービスの運営会社を同日に確認。第三者の口コミの有無は2026年11月12日に再確認。運営者情報・利用規約・厚生労働省「人材サービス総合サイト」は2026年10月26日確認）</p>
           <p className="text-text-secondary leading-relaxed">
             Re:WORK（リワーク）エージェントは、株式会社Nexlyが運営する「未経験からの転職専門」を掲げる転職エージェントです。
             「経験ゼロから、可能性∞へ。」をキャッチコピーに、接客業からIT業界へ、工場勤務から一般事務へといった
@@ -130,7 +134,7 @@ export default function ReworkReview() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
-              <span><strong>未経験からの転職に特化した専門エージェントです</strong>。紹介可能求人数14,012件以上（2026年11月12日の公式トップページ表記）で、公開求人14,607件のうち約6割が未経験歓迎と公式に記載されています。</span>
+              <span><strong>未経験からの転職に特化した専門エージェントです</strong>。紹介可能求人数16,432件以上（2026年12月1日の公式トップページ表記）で、公開求人14,607件のうち約6割が未経験歓迎と公式に記載されています。</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
@@ -163,7 +167,7 @@ export default function ReworkReview() {
           ))}
         </div>
 
-        <h2>Re:WORKエージェントの基本データ【2026年11月12日確認】</h2>
+        <h2>Re:WORKエージェントの基本データ【2026年12月1日確認】</h2>
         <div className="overflow-x-auto mb-6">
           <table className="w-full text-sm border-collapse">
             <tbody>
@@ -173,7 +177,7 @@ export default function ReworkReview() {
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">代表者</th><td className="px-3 py-2 border-b">大林 諒</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">創業・設立</th><td className="px-3 py-2 border-b">創業2021年11月6日／設立2024年5月27日（資本金500万円）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">有料職業紹介事業許可番号</th><td className="px-3 py-2 border-b">28-ユ-301343（許可年月日 2024年9月1日）</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">紹介可能求人数</th><td className="px-3 py-2 border-b">紹介可能求人数14,012件以上（公式トップページ表記、2026年11月12日確認）／公開求人14,607件・うち約6割が未経験歓迎（「Re:WORKとは」ページ、2026年10月時点）。表記の推移は下の表のとおり</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">紹介可能求人数</th><td className="px-3 py-2 border-b">紹介可能求人数16,432件以上（公式トップページ表記、2026年12月1日確認）／公開求人14,607件・うち約6割が未経験歓迎（「Re:WORKとは」ページ、2026年10月時点）。表記の推移は下の表のとおり</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">面談方法</th><td className="px-3 py-2 border-b">オンライン（全国どこからでも参加可能）。申し込み後、担当アドバイザーから登録の電話番号またはメールに連絡</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">問い合わせ</th><td className="px-3 py-2 border-b">公式サイトの問い合わせフォーム／電話 080-3845-2052（運営者情報ページ表記）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">サポート内容</th><td className="px-3 py-2 border-b">キャリア相談／求人紹介／業界分析／応募書類の添削／オンライン模擬面接（希望者）／適職診断</td></tr>
@@ -182,7 +186,7 @@ export default function ReworkReview() {
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-text-muted mb-8">出典：<a href="https://rework.nexly.co.jp/" rel="nofollow noopener" target="_blank" className="underline">Re:WORKエージェント公式サイト</a>、<a href="https://rework.nexly.co.jp/service/" rel="nofollow noopener" target="_blank" className="underline">「Re:WORKとは」ページ</a>、<a href="https://rework.nexly.co.jp/about/" rel="nofollow noopener" target="_blank" className="underline">運営者情報ページ</a>、2026年10月26日確認（求人数は2026年11月12日に再確認）。紹介可能求人数と公開求人数は公式サイト内でページごとに異なる値が掲載されており、紹介可能求人数の集計時点は記載がありません。当サイトでは口コミ・数値の創作は行っていません。</p>
+        <p className="text-xs text-text-muted mb-8">出典：<a href="https://rework.nexly.co.jp/" rel="nofollow noopener" target="_blank" className="underline">Re:WORKエージェント公式サイト</a>、<a href="https://rework.nexly.co.jp/service/" rel="nofollow noopener" target="_blank" className="underline">「Re:WORKとは」ページ</a>、<a href="https://rework.nexly.co.jp/about/" rel="nofollow noopener" target="_blank" className="underline">運営者情報ページ</a>、2026年10月26日確認（求人数・面談方法・運営者情報ページの所在地・代表者・設立・資本金・許可番号・電話番号は2026年12月1日に再確認。許可年月日は厚生労働省「人材サービス総合サイト」の2026年10月26日確認の値）。紹介可能求人数と公開求人数は公式サイト内でページごとに異なる値が掲載されており、紹介可能求人数の集計時点は記載がありません。当サイトでは口コミ・数値の創作は行っていません。</p>
 
         <h3 className="font-bold text-navy mb-2">紹介可能求人数の表記の推移（当サイトの定点確認）</h3>
         <div className="overflow-x-auto mb-3">
@@ -198,6 +202,7 @@ export default function ReworkReview() {
               <tr><td className="px-3 py-2 border-b">2026年10月14日</td><td className="text-right px-3 py-2 border-b">16,432件以上</td></tr>
               <tr><td className="px-3 py-2 border-b">2026年10月26日</td><td className="text-right px-3 py-2 border-b">21,247件以上</td></tr>
               <tr><td className="px-3 py-2 border-b">2026年11月12日</td><td className="text-right px-3 py-2 border-b">14,012件以上</td></tr>
+              <tr><td className="px-3 py-2 border-b">2026年12月1日</td><td className="text-right px-3 py-2 border-b">16,432件以上</td></tr>
             </tbody>
           </table>
         </div>
@@ -226,7 +231,7 @@ export default function ReworkReview() {
             <ul className="space-y-1 text-sm text-text-secondary list-disc pl-4">
               <li>運営会社は2024年5月設立と新しく、<strong>第三者の口コミはまだ少ない状況です</strong></li>
               <li>未経験転職は平均10〜15社への応募を想定していると公式に記載されています。<strong>応募数が多くなる</strong>前提で計画することをおすすめします</li>
-              <li>紹介可能求人数の表記は8月の39,652件以上から10月14日は16,432件以上、10月26日は21,247件以上、11月12日は14,012件以上と変動しており、集計時点の記載はありません</li>
+              <li>紹介可能求人数の表記は8月の39,652件以上から10月14日は16,432件以上、10月26日は21,247件以上、11月12日は14,012件以上、12月1日は16,432件以上と変動しており、集計時点の記載はありません</li>
               <li>利用規約では、登録情報を提携する他の職業紹介事業者に提供するサービスも定められています。他社からの連絡が増える可能性があります</li>
               <li>体験記は自社サイト掲載で、収集方法の記載はありません</li>
             </ul>
@@ -240,7 +245,8 @@ export default function ReworkReview() {
         <h2>「Re:WORK」と名前が似ているサービスの見分け方</h2>
         <p className="text-sm text-text-secondary mb-3">
           「リワーク」「Re:WORK」「ReWorks」は表記が近く、口コミや評判を調べる際に別のサービスの情報が混ざりやすい名称です。
-          当サイトでは運営会社とサービスの種類で次のように区別しています（2026年11月12日確認）。
+          当サイトでは運営会社とサービスの種類で次のように区別しています（2026年11月12日確認。re:work・Reworker・Re:Work の3行は2026年12月1日に各公式サイトで確認）。
+          見分ける際は、運営会社名と有料職業紹介事業の許可番号を確認すると確実です。
         </p>
         <div className="overflow-x-auto mb-3">
           <table className="w-full text-sm border-collapse">
@@ -255,6 +261,9 @@ export default function ReworkReview() {
               <tr><td className="px-3 py-2 border-b font-bold">Re:WORK エージェント（本ページ）</td><td className="px-3 py-2 border-b">株式会社Nexly（兵庫県伊丹市）</td><td className="px-3 py-2 border-b">未経験からの転職を支援する転職エージェント（有料職業紹介・許可番号28-ユ-301343）。公式サイトは rework.nexly.co.jp</td></tr>
               <tr><td className="px-3 py-2 border-b">ReWorks（リワークス）</td><td className="px-3 py-2 border-b">株式会社アイドマ・ホールディングス</td><td className="px-3 py-2 border-b">フルリモート正社員の求人に特化した転職求人サイト</td></tr>
               <tr><td className="px-3 py-2 border-b">Re就活</td><td className="px-3 py-2 border-b">株式会社学情</td><td className="px-3 py-2 border-b">20代向けの転職サイト</td></tr>
+              <tr><td className="px-3 py-2 border-b">re:work（リワーク）</td><td className="px-3 py-2 border-b">株式会社ACCEL LINK（東京都渋谷区）</td><td className="px-3 py-2 border-b">育児と仕事の両立を支援する人材紹介サービス（有料職業紹介・許可番号13-ユ-317083）。公式サイトは re-work.net</td></tr>
+              <tr><td className="px-3 py-2 border-b">Reworker（リワーカー）</td><td className="px-3 py-2 border-b">Caster（サイトの著作権表記は「Caster Co.Ltd.」）</td><td className="px-3 py-2 border-b">リモートワークできる求人を集めた求人・転職メディア。公式サイトは reworker.jp</td></tr>
+              <tr><td className="px-3 py-2 border-b">Re:Work（公式LINEの転職サポート）</td><td className="px-3 py-2 border-b">サイトに運営会社名の記載なし（有料職業紹介の許可番号13-ユ-318412を表示）</td><td className="px-3 py-2 border-b">公式LINEで申し込むマンツーマンの転職サポート。公式サイトは rework.highlit.jp。許可番号がRe:WORKエージェント（28-ユ-301343）と異なるため別の事業者です</td></tr>
               <tr><td className="px-3 py-2 border-b">リワーク（復職支援プログラム）</td><td className="px-3 py-2 border-b">医療機関・地域障害者職業センターなど</td><td className="px-3 py-2 border-b">休職者の職場復帰を支援するプログラムの一般名称</td></tr>
             </tbody>
           </table>
@@ -263,7 +272,7 @@ export default function ReworkReview() {
           運営会社の株式会社Nexlyは、看護・介護・保育などノンデスクワーカー向けの職場口コミサイト「KOEBA（こえば）」にも「Powered by 株式会社Nexly」と表示しています。
           Re:WORKエージェントの公式サイトでは、転職ノウハウ・年代別転職・資格などのコラムが更新されており、2026年11月12日時点の最新記事は11月11日付でした。
         </p>
-        <p className="text-xs text-text-muted mb-8">出典：<a href="https://rework.nexly.co.jp/" rel="nofollow noopener" target="_blank" className="underline">Re:WORKエージェント公式サイト</a>、<a href="https://coeteco.jp/career/job_change/rework-s" rel="nofollow noopener" target="_blank" className="underline">コエテコキャリア「Re Works」掲載ページ</a>、<a href="https://www.neo-career.co.jp/humanresource/resyuukatsu/" rel="nofollow noopener" target="_blank" className="underline">Re就活の紹介ページ</a>、<a href="https://koeba.jp/" rel="nofollow noopener" target="_blank" className="underline">KOEBA</a>（いずれも2026年11月12日確認）。</p>
+        <p className="text-xs text-text-muted mb-8">出典：<a href="https://rework.nexly.co.jp/" rel="nofollow noopener" target="_blank" className="underline">Re:WORKエージェント公式サイト</a>、<a href="https://coeteco.jp/career/job_change/rework-s" rel="nofollow noopener" target="_blank" className="underline">コエテコキャリア「Re Works」掲載ページ</a>、<a href="https://www.neo-career.co.jp/humanresource/resyuukatsu/" rel="nofollow noopener" target="_blank" className="underline">Re就活の紹介ページ</a>、<a href="https://koeba.jp/" rel="nofollow noopener" target="_blank" className="underline">KOEBA</a>（いずれも2026年11月12日確認）、<a href="https://re-work.net/rule/" rel="nofollow noopener" target="_blank" className="underline">re:work 利用規約</a>・<a href="https://accel-link.jp/company/" rel="nofollow noopener" target="_blank" className="underline">株式会社ACCEL LINK 会社概要</a>・<a href="https://reworker.jp/about" rel="nofollow noopener" target="_blank" className="underline">Reworkerについて</a>・<a href="https://rework.highlit.jp/" rel="nofollow noopener" target="_blank" className="underline">Re:Work（LINE転職サポート）</a>（いずれも2026年12月1日確認）。</p>
 
         <h2>厚生労働省の登録情報と利用規約で確認できること</h2>
         <p className="text-sm text-text-secondary mb-3">
