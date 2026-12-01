@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "大塚商会の平均年収はいくらですか？",
-    a: "2025年12月期の有価証券報告書（2026年3月26日提出、EDINETで2026年10月22日確認）によると、平均年間給与は10,276,291円（約1,027万円・提出会社単体）です。937万円（2023年12月期）→992万円（2024年12月期）→1,027万円（2025年12月期）と推移しています（2024年12月期以前はIR BANK掲載値・2026年8月29日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2025年12月期の有価証券報告書（2026年3月26日提出、EDINETで2026年10月22日確認）によると、平均年間給与は10,276,291円（約1,027万円・提出会社単体）です。937万円（2023年12月期）→992万円（2024年12月期）→1,027万円（2025年12月期）と推移しています（2024年12月期・2023年12月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月1日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "大塚商会は中途採用を行っていますか？",
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2025年12月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XU0X.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年3月26日提出、EDINETで2026年10月22日確認）、2024年12月期以前の推移はIR BANK掲載値（2026年8月29日確認）に基づく提出会社単体・全従業員の平均です。有価証券報告書の注記により、従業員数は就業人員（当社から社外への出向者6名を除き、社外から当社への出向者15名を含む）で、平均年間給与は基準外賃金及び賞与を含みます。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2025年12月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XU0X.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年3月26日提出、EDINETで2026年10月22日確認）、2024年12月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VH1X.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第64期の有価証券報告書</a>（2025年3月27日提出・PDF 8ページ・9,926,819円・7,949名・41.4歳・17.2年）、2023年12月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100T4MW.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第63期の有価証券報告書</a>（2024年3月27日提出・PDF 8ページ・9,372,118円・7,713人・41.7歳・17.4年）の「提出会社の状況」の原本（EDINETで2026年12月1日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、従業員数は就業人員（当社から社外への出向者6名を除き、社外から当社への出向者15名を含む）で、平均年間給与は基準外賃金及び賞与を含みます。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">大塚商会の中途採用の状況</h2>

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "オービックビジネスコンサルタント（OBC）の平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月18日提出、EDINETで2026年10月24日確認）によると、平均年間給与は8,314,685円（約831万円・提出会社単体）です。766万円（2024年3月期）→814万円（2025年3月期）→831万円（2026年3月期）と推移しています（2025年3月期以前はIR BANK掲載値・2026年8月29日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月18日提出、EDINETで2026年10月24日確認）によると、平均年間給与は8,314,685円（約831万円・提出会社単体）です。766万円（2024年3月期）→814万円（2025年3月期）→831万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月1日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "オービックビジネスコンサルタント（OBC）は中途採用を行っていますか？",
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YD49.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月18日提出、EDINETで2026年10月24日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年8月29日確認）に基づく提出会社単体・全従業員の平均です。有価証券報告書の注記により、従業員数は1,065人（臨時雇用者205人は外数）で、平均年間給与は基準外賃金及び賞与を含みます。対前事業年度増減率は2.1%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YD49.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月18日提出、EDINETで2026年10月24日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VZRD.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第46期の有価証券報告書</a>（2025年6月19日提出・PDF 5ページ・8,144,452円・995人・35.1歳・11.8年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TQZG.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第45期の有価証券報告書</a>（2024年6月25日提出・PDF 5ページ・7,660,937円・941人・35.1歳・11.8年）の「提出会社の状況」の原本（EDINETで2026年12月1日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、従業員数は1,065人（臨時雇用者205人は外数）で、平均年間給与は基準外賃金及び賞与を含みます。対前事業年度増減率は2.1%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">OBCの中途採用の状況</h2>

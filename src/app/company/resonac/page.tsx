@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "レゾナック・ホールディングスの平均年収はいくらですか？",
-    a: "2025年12月期の有価証券報告書（2026年3月25日提出、EDINETで2026年10月18日確認）によると、平均年間給与は11,319,076円（約1,131万円・提出会社単体）です。1,026万円（2023年12月期）→1,025万円（2024年12月期）→1,131万円（2025年12月期）と推移しています（2024年12月期以前はIR BANK掲載値・2026年9月10日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2025年12月期の有価証券報告書（2026年3月25日提出、EDINETで2026年10月18日確認）によると、平均年間給与は11,319,076円（約1,131万円・提出会社単体）です。1,026万円（2023年12月期）→1,025万円（2024年12月期）→1,131万円（2025年12月期）と推移しています（2024年12月期・2023年12月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月1日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "レゾナック・ホールディングスは中途採用を行っていますか？",
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2025年12月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XTT8.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年3月25日提出、EDINETで2026年10月18日確認）、それ以前の推移はIR BANK掲載値（2026年9月10日確認）に基づく提出会社単体・全従業員の平均です。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2025年12月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XTT8.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年3月25日提出、EDINETで2026年10月18日確認）、2024年12月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VHA9.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第116期の有価証券報告書</a>（2025年3月26日提出・PDF 11ページ・10,259,833円・338名・46.1歳・16.4年）、2023年12月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100T4LL.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第115期の有価証券報告書</a>（2024年3月26日提出・PDF 9ページ・10,262,296円・348名・46.1歳・16.5年）の「提出会社の状況」の原本（EDINETで2026年12月1日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。2023年12月期の原本には、当社の全事業（グループ経営管理及び黒鉛電極事業を除く）を昭和電工マテリアルズ株式会社（現 株式会社レゾナック）に承継させる吸収分割により、従業員数が前事業年度末から2,974名減少したと注記されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">レゾナックHDの中途採用の状況</h2>

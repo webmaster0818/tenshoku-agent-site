@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "東レの平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月22日提出、EDINETで2026年10月22日確認）によると、平均年間給与は8,384千円（約838万円・提出会社単体）です。765万円（2024年3月期）→820万円（2025年3月期）→838万円（2026年3月期）と推移しています（2025年3月期以前はIR BANK掲載値・2026年9月10日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月22日提出、EDINETで2026年10月22日確認）によると、平均年間給与は8,384千円（約838万円・提出会社単体）です。765万円（2024年3月期）→820万円（2025年3月期）→838万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月1日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "東レは中途採用を行っていますか？",
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YFG9.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月22日提出、EDINETで2026年10月22日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年9月10日確認）に基づく提出会社単体・全従業員の平均です。有価証券報告書の注記により、従業員数は就業人員数（当社から社外への出向者を除き、社外から当社への出向者を含む）で、平均年間給与（税込）は基準外賃金及び賞与を含みます。対前事業年度増減率は2.2%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YFG9.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月22日提出、EDINETで2026年10月22日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W2HQ.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第144期の有価証券報告書</a>（2025年6月24日提出・PDF 10ページ・8,205千円・7,010人・40.8歳・17.4年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TPXK.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第143期の有価証券報告書</a>（2024年6月25日提出・PDF 10ページ・7,651千円・6,995人・40.7歳・17.4年）の「提出会社の状況」の原本（EDINETで2026年12月1日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、従業員数は就業人員数（当社から社外への出向者を除き、社外から当社への出向者を含む）で、平均年間給与（税込）は基準外賃金及び賞与を含みます。対前事業年度増減率は2.2%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">東レの中途採用の状況</h2>
