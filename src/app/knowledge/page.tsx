@@ -20,6 +20,7 @@ const guides = [
   { href: "/knowledge/multiple/", title: "複数利用・掛け持ちのコツ", desc: "メリット・デメリットとおすすめの組み合わせ" },
   { href: "/knowledge/useless/", title: "「使えない」と感じたら", desc: "担当変更・切り替えなどの対処法と上手な活用術" },
   { href: "/knowledge/agent-briefing/", title: "エージェントへの伝え方", desc: "仕事内容の具体化と条件の優先順位。紹介求人の精度が変わる3点" },
+  { href: "/knowledge/tekishoku-shindan/", title: "無料の適職診断おすすめ7選", desc: "登録不要は厚生労働省job tagの4つ。設問数・所要時間・結果で分かることを公式で比較" },
   { href: "/knowledge/job-history/", title: "転職回数と職歴の見られ方", desc: "何回から気にされるか。コンサルタント243人調査と採用側の本音" },
 ];
 
@@ -81,6 +82,7 @@ const dataGuides = [
   { href: "/knowledge/bonus-60man-tedori/", title: "ボーナス60万円の手取り", desc: "令和8年分の算出率の表で約43万〜49万円。前月の給与別の早見表と夏季賞与の産業別平均" },
   { href: "/knowledge/shokugyo-nenshu-ranking/", title: "職業別の年収ランキング", desc: "賃金構造基本統計調査の144職種を年収順に一覧。1位は航空機操縦士の約1,575.8万円" },
   { href: "/knowledge/20dai-nenshu-500man/", title: "20代で年収500万円の水準", desc: "25〜29歳の平均給与425万円との差と、25〜29歳の平均が500万円以上の10職種" },
+  { href: "/knowledge/20dai-nenshu-700man/", title: "20代で年収700万円の人の割合", desc: "就業構造基本調査から20代の正社員の約1.2%・25〜29歳は1.8%。企業規模別・男女別・職種別" },
   { href: "/knowledge/salary-45sai/", title: "45歳の平均年収", desc: "45〜49歳は約576万円。企業規模別（1,000人以上は約700万円）・学歴別・職種別" },
   { href: "/knowledge/annual-holidays-115/", title: "年間休日115日の水準", desc: "企業平均112.4日と労働者平均116.6日の間。2026年の内訳と所定労働時間別の年間労働時間" },
   { href: "/knowledge/tedori-gesshu-22man/", title: "手取り22万円の額面", desc: "必要な額面は月約27.6万円・年収約331.2万円。額面26.9万円と27万円で手取りが逆転" },
@@ -176,6 +178,7 @@ const dataGuides = [
   { href: "/knowledge/keisatsukan-tenshoku/", title: "警察官の転職", desc: "警察職の普通退職6,269人・25歳未満が23.5%（全職種8.1%）。退職後の守秘義務・再就職規制・雇用保険の扱い" },
   { href: "/knowledge/shigoto-muitenai/", title: "仕事が向いてないと感じて辞めたいとき", desc: "初職を「仕事が自分に合わない」で辞めた人は21.7%。年齢別の離職理由・無料の適職診断と相談" },
   { href: "/knowledge/hokkaido-heikin-nenshu/", title: "北海道の平均年収", desc: "令和7年 賃金構造基本統計調査から約466.6万円・47都道府県中30位。男女別・年齢別・産業別" },
+  { href: "/knowledge/aichi-heikin-nenshu/", title: "愛知県の平均年収", desc: "令和7年 賃金構造基本統計調査から約570.4万円・47都道府県中3位・賞与は全国2位。男女別・年齢別・産業別・製造業の業種別" },
 ];
 
 const compares = [
