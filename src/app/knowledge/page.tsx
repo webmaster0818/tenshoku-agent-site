@@ -97,6 +97,8 @@ const dataGuides = [
   { href: "/knowledge/teiji-kaereru-shigoto/", title: "定時で帰れる仕事", desc: "残業が月5時間以下の18職種と事務職11職種の残業時間（賃金構造基本統計調査）" },
   { href: "/knowledge/tedori-19man-yachin/", title: "手取り19万円の家賃の目安", desc: "1人世帯の平均家賃52,510円は手取りの約28%。都道府県別の家賃と家賃別の残り" },
   { href: "/knowledge/gesshu-80man-tedori/", title: "月収80万円の手取り", desc: "令和8年の税制で約58.4万円。厚生年金は頭打ち・平均月給が80万円を超える3職種" },
+  { href: "/knowledge/gesshu-65man-tedori/", title: "月収65万円の手取り", desc: "令和8年の税制で約48.5万円。厚生年金保険料が上限に届く月収63.5万円で手取りが逆転" },
+  { href: "/knowledge/gesshu-90man-tedori/", title: "月収90万円の手取り", desc: "令和8年の税制で約65.1万円。月収90.2万円から所得税23%・年収換算1,080万円を超える職種" },
   { href: "/knowledge/gesshu-32man-tedori/", title: "月収32万円の手取り", desc: "令和8年の税制で約25.4万円。標準報酬月額32万円の区分と学歴・年齢別の平均月給" },
   { href: "/knowledge/gesshu-19man-tedori/", title: "月給19万円の手取り", desc: "令和8年の税制で約15.5万円。高校卒・20代前半の平均月給と最低賃金との比較" },
   { href: "/knowledge/tedori-1600man/", title: "年収1600万円の手取り", desc: "令和8年の税制で約1,077.9万円。健康保険料の上限の直前・職種別の平均年収と比較" },
@@ -109,6 +111,7 @@ const dataGuides = [
   { href: "/knowledge/tedori-16man-hitorigurashi/", title: "手取り16万円の一人暮らし", desc: "家賃5万円未満の借家に住む1人世帯は全国46.8%・東京都19.2%。5都府県の家賃帯の分布と家賃別の残り" },
   { href: "/knowledge/biyoshi-yametai/", title: "美容師を辞めたいときに確認すること", desc: "理容・美容師の約半数が経験5年未満。経験年数別の給与・従業美容師数の推移・転職で使える公的制度" },
   { href: "/knowledge/marubeni-dai2-shinsotsu/", title: "丸紅に第二新卒で入れるか", desc: "就業経験があればキャリア採用・無ければ既卒でも新卒採用。掲載中の募集10件の必須経験年数" },
+  { href: "/knowledge/ntt-docomo-business-nenshu/", title: "NTTドコモビジネスの年収", desc: "平均年収は非公表（有価証券報告書の提出なし）。中途採用の募集5件の提示年収500万〜1,500万円・初任給・NTTグループ3社の平均給与" },
   { href: "/knowledge/7renkin-ihou/", title: "7連勤は違法か", desc: "労働基準法の休日（週1日・4週4日）と週40時間・36協定・割増賃金・連続6日の上限を条文で確認" },
   { href: "/knowledge/bonus-40man-tedori/", title: "ボーナス40万円の手取り", desc: "令和8年分の算出率の表で約28万〜33万円。2025年年末賞与の産業別平均と比較" },
   { href: "/knowledge/tedori-gesshu-26man/", title: "手取り26万円の額面", desc: "必要な額面は月約32.6万円・年収約391.2万円。額面32.9万円と33万円で手取りが逆転" },
@@ -184,6 +187,7 @@ const dataGuides = [
   { href: "/knowledge/shigoto-muitenai/", title: "仕事が向いてないと感じて辞めたいとき", desc: "初職を「仕事が自分に合わない」で辞めた人は21.7%。年齢別の離職理由・無料の適職診断と相談" },
   { href: "/knowledge/hokkaido-heikin-nenshu/", title: "北海道の平均年収", desc: "令和7年 賃金構造基本統計調査から約466.6万円・47都道府県中30位。男女別・年齢別・産業別" },
   { href: "/knowledge/aichi-heikin-nenshu/", title: "愛知県の平均年収", desc: "令和7年 賃金構造基本統計調査から約570.4万円・47都道府県中3位・賞与は全国2位。男女別・年齢別・産業別・製造業の業種別" },
+  { href: "/knowledge/gunma-heikin-nenshu/", title: "群馬県の平均年収", desc: "令和7年 賃金構造基本統計調査から約494.5万円・47都道府県中22位・北関東3県で最も低い水準。男女別・年齢別・産業別・製造業の業種別" },
 ];
 
 const compares = [

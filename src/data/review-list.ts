@@ -19,6 +19,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/en-tenshoku/", name: "エン転職", tag: "求人サイト・取材型" },
       { href: "/review/jac/", name: "JACリクルートメント", tag: "ハイクラス" },
       { href: "/review/assign/", name: "ASSIGN(アサイン)", tag: "若手ハイエンド" },
+      { href: "/review/ambi/", name: "AMBI(アンビ)", tag: "若手ハイキャリア・スカウト" },
       { href: "/review/libz/", name: "LIBZ(リブズ)", tag: "逆求人型" },
     ],
   },
