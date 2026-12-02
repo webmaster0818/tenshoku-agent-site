@@ -20,6 +20,7 @@ const guides = [
   { href: "/knowledge/multiple/", title: "複数利用・掛け持ちのコツ", desc: "メリット・デメリットとおすすめの組み合わせ" },
   { href: "/knowledge/useless/", title: "「使えない」と感じたら", desc: "担当変更・切り替えなどの対処法と上手な活用術" },
   { href: "/knowledge/agent-briefing/", title: "エージェントへの伝え方", desc: "仕事内容の具体化と条件の優先順位。紹介求人の精度が変わる3点" },
+  { href: "/knowledge/agent-urajijo/", title: "転職エージェントの裏事情", desc: "手数料収入は年9,835億円・1件あたり約103万円。求職者を守る5つのルールを法令と厚生労働省の集計で確認" },
   { href: "/knowledge/tekishoku-shindan/", title: "無料の適職診断おすすめ7選", desc: "登録不要は厚生労働省job tagの4つ。設問数・所要時間・結果で分かることを公式で比較" },
   { href: "/knowledge/job-history/", title: "転職回数と職歴の見られ方", desc: "何回から気にされるか。コンサルタント243人調査と採用側の本音" },
 ];
@@ -104,6 +105,10 @@ const dataGuides = [
   { href: "/knowledge/tedori-430man/", title: "年収430万円の手取り", desc: "令和8年の税制で約340.1万円。所得税が5%の区分に収まる理由と年齢別の平均給与との比較" },
   { href: "/knowledge/tedori-gesshu-38man/", title: "手取り38万円の額面", desc: "必要な額面は月約49.0万円・年収約588万円。所定内給与が月49万円以上の11職種" },
   { href: "/knowledge/tedori-14man-hitorigurashi/", title: "手取り14万円の一人暮らし", desc: "単身の会社員（34歳以下）の平均消費支出179,225円と費目別に比較。最低賃金との比較も" },
+  { href: "/knowledge/tedori-13man-hitorigurashi/", title: "手取り13万円の一人暮らし", desc: "住居費を除いた平均支出144,736円だけで手取りを超える。外食・交際費など増減しやすい9費目と最低賃金" },
+  { href: "/knowledge/tedori-16man-hitorigurashi/", title: "手取り16万円の一人暮らし", desc: "家賃5万円未満の借家に住む1人世帯は全国46.8%・東京都19.2%。5都府県の家賃帯の分布と家賃別の残り" },
+  { href: "/knowledge/biyoshi-yametai/", title: "美容師を辞めたいときに確認すること", desc: "理容・美容師の約半数が経験5年未満。経験年数別の給与・従業美容師数の推移・転職で使える公的制度" },
+  { href: "/knowledge/marubeni-dai2-shinsotsu/", title: "丸紅に第二新卒で入れるか", desc: "就業経験があればキャリア採用・無ければ既卒でも新卒採用。掲載中の募集10件の必須経験年数" },
   { href: "/knowledge/7renkin-ihou/", title: "7連勤は違法か", desc: "労働基準法の休日（週1日・4週4日）と週40時間・36協定・割増賃金・連続6日の上限を条文で確認" },
   { href: "/knowledge/bonus-40man-tedori/", title: "ボーナス40万円の手取り", desc: "令和8年分の算出率の表で約28万〜33万円。2025年年末賞与の産業別平均と比較" },
   { href: "/knowledge/tedori-gesshu-26man/", title: "手取り26万円の額面", desc: "必要な額面は月約32.6万円・年収約391.2万円。額面32.9万円と33万円で手取りが逆転" },
