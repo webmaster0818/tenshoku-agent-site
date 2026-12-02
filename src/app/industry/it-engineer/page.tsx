@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
+import FelmatCta from "@/components/FelmatCta";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/industry/it-engineer/" },
@@ -95,6 +96,7 @@ export default function ItEngineerPage() {
             </div>
           ))}
         </div>
+        <FelmatCta slug="tsuginoshigoto" heading="未経験・経験の浅い方のITエンジニア転職の相談先（ツギノシゴト）" note="対象となる経験・年齢や求人の内容は、リンク先の公式サイトでご確認ください。" />
 
         {/* IT業界の転職市場 */}
         <h2>IT業界の転職市場</h2>

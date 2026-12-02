@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
+import FelmatCta from "@/components/FelmatCta";
 
 export const metadata: Metadata = {
   title: "公認会計士の転職【2026年】組織内会計士の78%が監査法人から転職・年齢別の年収（賃金構造基本統計調査）",
@@ -255,6 +256,7 @@ export default function Page() {
           <Link href="/review/zeicari/" className="text-teal font-bold hover:underline">ゼイキャリ</Link>
           の各ページで整理しています。役員・管理職クラスの求人は<Link href="/type/high-class/" className="text-teal font-bold hover:underline">ハイクラス向けの転職エージェント</Link>、コンサルティングファームへの転職は<Link href="/industry/consulting/" className="text-teal font-bold hover:underline">コンサル業界の転職エージェント</Link>も参考にしてください。
         </p>
+        <FelmatCta slug="rex" heading="公認会計士・税理士・経理・財務分野に特化した人材サービス（レックスアドバイザーズ）" note="求人の内容や対応エリアは、リンク先の公式サイトでご確認ください。" />
 
         <h2>よくある質問</h2>
         <div className="mb-10">

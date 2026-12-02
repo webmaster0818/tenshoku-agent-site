@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
-import { FelmatTextLink } from "@/components/FelmatCta";
+import FelmatCta, { FelmatTextLink } from "@/components/FelmatCta";
 import A8Cta from "@/components/A8Cta";
 
 export const metadata: Metadata = {
@@ -128,6 +128,7 @@ export default function ConsultingPage() {
           <li><strong>投資銀行・PEファンド・VCなどの出身者を自分で選んで相談したい</strong> → エージェントの経歴・支援事例・動画を見て相談をリクエストできる<Link href="/review/carinar/" className="text-teal hover:underline">CARINAR（キャリナー）</Link>（2026年11月27日確認）</li>
         </ul>
         <A8Cta slug="myvision" heading="MyVision公式サイトで無料転職相談を予約する" note="コンサル業界のキャリア相談は無料です。" />
+        <FelmatCta slug="yamato-hc" heading="M&amp;A・PEファンド・VC・事業再生・投資銀行・コンサルへの転職相談（ヤマトヒューマンキャピタル）" note="CARINARの運営会社です。支援内容は、リンク先の公式サイトでご確認ください。" />
 
         {/* コンサル業界の転職事情 */}
         <h2>コンサル業界の転職事情</h2>

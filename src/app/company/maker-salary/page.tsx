@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
+import FelmatCta from "@/components/FelmatCta";
 import { salaryMan } from "@/data/verified-salary";
 
 export const metadata: Metadata = {
@@ -248,6 +249,7 @@ export default function MakerSalaryRanking() {
             </div>
           ))}
         </div>
+        <FelmatCta slug="taiz" heading="メーカー専門の転職エージェント（タイズ）" note="求人の内容や対応エリアは、リンク先の公式サイトでご確認ください。" />
 
         <h2>よくある質問</h2>
         <div className="mb-8">

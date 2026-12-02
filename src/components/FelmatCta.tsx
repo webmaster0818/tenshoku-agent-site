@@ -27,6 +27,15 @@ const FELMAT_TAGS: Record<string, string> = {
   // 2026-12-02 追加（支給テキストリンクそのまま）
   assign:
     '<a href="https://t.felmat.net/fmcl?ak=S5816L.1.198234M.J1389963" target="_blank" rel="nofollow noopener">20代ハイエンド層向け転職エージェント【アサイン】</a><img src="https://t.felmat.net/fmimp/S5816L.198234M.J1389963" width="1" height="1" alt="" style="border:none;" />',
+  // 2026-12-02 追加（saburo-2・支給テキストリンクそのまま）
+  rex:
+    '<a href="https://t.felmat.net/fmcl?ak=C11430I.1.N1617429.J1389963" target="_blank" rel="nofollow noopener">レックスアドバイザーズ_経験職種LP_非公開求人</a><img src="https://t.felmat.net/fmimp/C11430I.N1617429.J1389963" width="1" height="1" alt="" style="border:none;" />',
+  "yamato-hc":
+    '<a href="https://t.felmat.net/fmcl?ak=Z10570I.1.N148683A.J1389963" target="_blank" rel="nofollow noopener">経営×ファイナンス領域に特化した転職エージェント「ヤマトヒューマンキャピタル」面談促進プロモーション</a><img src="https://t.felmat.net/fmimp/Z10570I.N148683A.J1389963" width="1" height="1" alt="" style="border:none;" />',
+  tsuginoshigoto:
+    '<a href="https://t.felmat.net/fmcl?ak=X97674.1.61412369.J1389963" target="_blank" rel="nofollow noopener">未経験・微経験のITエンジニア転職なら【ツギノシゴト】 </a><img src="https://t.felmat.net/fmimp/X97674.61412369.J1389963" width="1" height="1" alt="" style="border:none;" />',
+  taiz:
+    '<a href="https://t.felmat.net/fmcl?ak=Z35795.1.S68996O.J1389963" target="_blank" rel="nofollow noopener">関西メーカー専門の求人サイト「タイズ」エントリー獲得プロモーション</a><img src="https://t.felmat.net/fmimp/Z35795.S68996O.J1389963" width="1" height="1" alt="" style="border:none;" />',
   "be-marketer-career":
     '<a href="https://t.felmat.net/fmcl?ak=N12194M.1.A168684U.J1389963" target="_blank" rel="nofollow noopener"><img src="https://t.felmat.net/fmimg/N12194M.A168684U.J1389963" width="300" height="300" alt="" border="0" /></a>',
 };
