@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     "q": "東京精密の平均年収はいくらですか？",
-    "a": "有価証券報告書によると平均年間給与は8,276,412円（約827万円・万円未満切り捨て・2026年3月期・提出会社単体）です。前事業年度比+5.7%で、賞与・基準外賃金を含みます。IR BANK集計の推移で見ると過去12年で最高の水準です。単体1,428名の全従業員平均のため、職種・年代・役職により実際のレンジは異なります。"
+    "a": "有価証券報告書によると平均年間給与は8,276,412円（約827万円・万円未満切り捨て・2026年3月期・提出会社単体）です。前事業年度比+5.7%で、賞与・基準外賃金を含みます。有価証券報告書の原本で確認した2022年3月期以降の5期では最も高い水準です。単体1,428名の全従業員平均のため、職種・年代・役職により実際のレンジは異なります。"
   },
   {
     "q": "東京精密は中途採用を行っていますか？",
@@ -81,7 +81,7 @@ export default function CompanyCareer() {
         <p className="text-xs text-text-muted mb-6">東京精密 公式サイトのスクリーンショット(2026年9月16日取得)。最新の情報は公式サイトをご確認ください。</p>
         <div className="bg-warm-gray rounded-2xl p-6 sm:p-8 mb-8">
           <p className="text-text-secondary leading-relaxed">
-            東京精密（証券コード7729）は、プローバやウェーハダイシングなど半導体の計測・加工装置と精密測定機器を手がける「ACCRETECH」ブランドのメーカーです。2026年3月期の平均年間給与は前事業年度比+5.7%と伸び、IR BANK集計の推移で過去12年の最高水準となりました。
+            東京精密（証券コード7729）は、プローバやウェーハダイシングなど半導体の計測・加工装置と精密測定機器を手がける「ACCRETECH」ブランドのメーカーです。2026年3月期の平均年間給与は前事業年度比+5.7%と伸び、2022年3月期以降の5期で最も高い水準となりました（各期の有価証券報告書の原本で確認）。
             本記事では、有価証券報告書などの公開一次データをもとに、平均年収・中途採用の状況・選考の考え方を客観的に整理します。
           </p>
         </div>
@@ -103,7 +103,7 @@ export default function CompanyCareer() {
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は8,276,412円・約827万円（2026年3月期・有価証券報告書、EDINETで2026年10月24日確認）。提出会社単体1,428名の全従業員平均で、前事業年度比+5.7%です。賞与・基準外賃金を含みます。</li>
-            <li>IR BANK集計の推移では2025年3月期782万円→2026年3月期827万円と伸び、過去12年で最高の水準となっています。</li>
+            <li>有価証券報告書の原本では2025年3月期782万円→2026年3月期827万円と伸び、2022年3月期以降の5期で最も高い水準となっています。</li>
             <li>公式採用サイトでキャリア採用を実施しています（2026年8月3日確認）。組立・調整／品質保証／生産管理／フィールドエンジニア等の職種が掲載されています。</li>
             <li>平均年齢は38.5歳、平均勤続年数は9.5年です。単体従業員は前期比+136名（採用増と国内子会社からの事業譲受による）と拡大しています。</li>
           </ul>
@@ -133,7 +133,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YEOP.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月19日提出、EDINETで2026年10月24日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。2025年3月期以前の推移はIR BANK掲載値です。有価証券報告書の注記により、従業員数（1,428名、臨時従業員861名は外数）は就業人員数で、平均年間給与は賞与及び基準外賃金を含みます。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YEOP.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月19日提出、EDINETで2026年10月24日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。推移のうち2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W0K6.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第102期の有価証券報告書</a>（2025年6月20日提出・PDF 9ページ・7,828,240円・1,292名・38.9歳・10.1年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TQC3.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第101期の有価証券報告書</a>（2024年6月24日提出・PDF 10ページ・8,018,157円・1,200名・39.2歳・10.2年）、2023年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R3VK.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第100期の有価証券報告書</a>（2023年6月27日提出・PDF 10ページ・7,984,646円・1,054名・39.6歳・11.1年）、2022年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100OB0T.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第99期の有価証券報告書</a>（2022年6月21日提出・PDF 10ページ・7,496,101円・992名・39.8歳・11.1年）の「提出会社の状況」の原本（EDINETで2026年12月2日確認）に基づきます。有価証券報告書の注記により、従業員数（1,428名、臨時従業員861名は外数）は就業人員数で、平均年間給与は賞与及び基準外賃金を含みます。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">東京精密の中途採用の状況</h2>
@@ -190,7 +190,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>8,276,412円（2026年3月期）は提出会社単体・全従業員1,428名の平均です。職種（開発・製造・フィールド・管理）により実際の水準は異なります。</li>
             <li>賞与・基準外賃金を含む数値で、前事業年度比+5.7%です。業績等により変動する可能性があります。</li>
-            <li>IR BANK集計の推移では2022年3月期749万円→2023年3月期798万円→2024年3月期801万円→2025年3月期782万円→2026年3月期827万円と推移しており、2026年3月期は過去12年で最高値です。</li>
+            <li>各期の有価証券報告書の原本では2022年3月期749万円→2023年3月期798万円→2024年3月期801万円→2025年3月期782万円→2026年3月期827万円と推移しており、2026年3月期はこの5期で最も高い値です。</li>
             <li>公式キャリア採用の募集要項では、給与は年齢・前給・能力を基準に決定すると案内されており、中途入社時の提示額は個別に確認する必要があります。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-3">正確な想定年収は、転職エージェントを通じてポジションごとのレンジを確認することをおすすめします。</p>

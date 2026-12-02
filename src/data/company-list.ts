@@ -27,7 +27,7 @@ export const COMPANIES: { slug: string; name: string; salary: string; tag: strin
   { slug: "sharp", name: "シャープ", salary: "約782万円（有価証券報告書）", tag: "電機" },
   { slug: "softbank", name: "ソフトバンク", salary: "約871万円（有価証券報告書）", tag: "通信", scope: "休職者・休業者を除く" },
   { slug: "rakuten", name: "楽天グループ", salary: `${salaryMan("rakuten")}（有価証券報告書・12月期）`, tag: "IT" },
-  { slug: "tis", name: "TIS", salary: "約829万円（有価証券報告書）", tag: "SIer" },
+  { slug: "tis", name: "TIS", salary: "約828万円（有価証券報告書）", tag: "SIer" },
   { slug: "nssol", name: "日鉄ソリューションズ", salary: "約936万円（有価証券報告書）", tag: "SIer" },
   { slug: "hoya", name: "HOYA", salary: "約970万円（有価証券報告書）", tag: "精密機器" },
   { slug: "daifuku", name: "ダイフク", salary: "約917万円（有価証券報告書）", tag: "マテハン" },

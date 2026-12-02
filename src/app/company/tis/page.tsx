@@ -6,7 +6,7 @@ import FelmatCta, { FelmatTextLink } from "@/components/FelmatCta";
 export const metadata: Metadata = {
   title: "TISへの転職は難しい？中途採用・平均年収・選考を解説【2026年】",
   description:
-    "TIS（証券コード3626）への転職を有価証券報告書などの一次データで解説します。平均年間給与は約829万円（2026年3月期・有価証券報告書／単体）。直近の年収推移・中途採用の状況・選考の考え方までまとめました。",
+    "TIS（証券コード3626）への転職を有価証券報告書などの一次データで解説します。平均年間給与は約828万円（2026年3月期・有価証券報告書／単体）。直近の年収推移・中途採用の状況・選考の考え方までまとめました。",
   alternates: { canonical: "/company/tis/" },
   openGraph: {
     images: ["/opengraph-image.jpg"],
@@ -18,11 +18,11 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "TISの平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月22日提出、EDINETで2026年10月22日確認）によると、平均年間給与は8,289千円（約829万円・提出会社単体）です。従業員6,066名の全従業員平均であり、職種・等級・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月22日提出、EDINETで2026年10月22日確認）によると、平均年間給与は8,289千円（約828万円・提出会社単体）です。従業員6,066名の全従業員平均であり、職種・等級・役職により実際の年収は異なります。",
   },
   {
     q: "TISの年収は上がっていますか？",
-    a: "有価証券報告書ベースの推移は803万円（2024年3月期）→829万円（2026年3月期）です（2026年3月期は有価証券報告書の原本、それ以前はIR BANK掲載値・2026年8月21日確認）。上昇傾向にあり(803→829万円)、背景には決済・金融SIの安定需要があります。平均年間給与には賞与等の変動要素が含まれ、中途入社時の提示額はポジション・等級により個別に決まります。",
+    a: "各期の有価証券報告書の原本で確認した推移は803万円（2024年3月期）→806万円（2025年3月期）→828万円（2026年3月期）です（EDINETで2026年12月2日確認・万円未満切り捨て）。上昇傾向にあり（803→828万円）、背景には決済・金融SIの安定需要があります。平均年間給与には賞与等の変動要素が含まれ、中途入社時の提示額はポジション・等級により個別に決まります。",
   },
   {
     q: "TISは中途採用を行っていますか？",
@@ -95,9 +95,9 @@ export default function CompanyCareer() {
         <h2 id="s1">TIS転職の要点</h2>
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li>平均年間給与は約829万円（8,289千円、2026年3月期・有価証券報告書、EDINETで2026年10月22日確認）。提出会社単体6,066名の全従業員平均です。</li>
-            <li>推移は803万円（2024年3月期）→829万円（2026年3月期）です（有価証券報告書ベース）。</li>
-            <li>上昇傾向にあり(803→829万円)、背景には決済・金融SIの安定需要があります。</li>
+            <li>平均年間給与は約828万円（8,289千円、2026年3月期・有価証券報告書、EDINETで2026年10月22日確認）。提出会社単体6,066名の全従業員平均です。</li>
+            <li>推移は803万円（2024年3月期）→806万円（2025年3月期）→828万円（2026年3月期）です（各期の有価証券報告書の原本）。</li>
+            <li>上昇傾向にあり（803→828万円）、背景には決済・金融SIの安定需要があります。</li>
             <li>採用情報は公式サイトの採用ページに集約されています(tis.co.jp経由・2026年8月21日確認)。キャリア採用は職種別に通年で募集されています。</li>
             <li>平均年齢は40歳8カ月、平均勤続年数は14年5カ月です（同・提出会社単体）。数値は全従業員の平均であり、提示額はポジション・等級により個別に決まります。</li>
           </ul>
@@ -112,8 +112,8 @@ export default function CompanyCareer() {
                 { label: "証券コード", value: "3626" },
                 { label: "本社", value: "東京都新宿区西新宿8-17-1 住友不動産新宿グランドタワー" },
                 { label: "事業内容", value: "クレジットカード・決済系に強い独立系大手SIer（2026年7月1日に株式会社インテックを吸収合併）" },
-                { label: "平均年間給与", value: "約829万円（8,289千円、2026年3月期・有価証券報告書／提出会社単体）" },
-                { label: "直近の推移", value: "803万円（2024年3月期）→829万円（2026年3月期）" },
+                { label: "平均年間給与", value: "約828万円（8,289千円、2026年3月期・有価証券報告書／提出会社単体）" },
+                { label: "直近の推移", value: "803万円（2024年3月期）→806万円（2025年3月期）→828万円（2026年3月期）" },
                 { label: "平均年齢", value: "40歳8カ月（同・提出会社単体）" },
                 { label: "従業員数", value: "6,066名（提出会社単体）" },
               ].map((row) => (
@@ -126,7 +126,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YH5C.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月22日提出、EDINETで2026年10月22日確認）、それ以前の推移はIR BANK掲載値（2026年8月21日確認）に基づく提出会社単体・全従業員の平均です。有価証券報告書の注記により、従業員数は就業人員数で、平均年間給与は賞与及び基準外賃金を含みます。平均年齢は40歳8カ月、平均勤続年数は14年5カ月、対前事業年度増減率は2.75%と記載されています。これらは株式会社インテックとの合併（2026年7月1日）より前の、TIS株式会社単体の数値です。商号変更は2026年9月29日提出の<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Z3U3.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">訂正報告書</a>（EDINETで2026年10月23日確認）の会社名で確認しています。職種・等級・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YH5C.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月22日提出、EDINETで2026年10月22日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W24K.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第17期の有価証券報告書</a>（2025年6月23日提出・PDF 10ページ・8,067千円・5,970人・40歳7カ月・14年6カ月）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TU5W.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第16期の有価証券報告書</a>（2024年6月26日提出・PDF 10ページ・8,032千円・5,834人・40歳6カ月・14年6カ月）の「提出会社の状況」の原本（EDINETで2026年12月2日確認）に基づく提出会社単体・全従業員の平均です。原本の平均年間給与は千円単位で、万円表示は万円未満を切り捨てています。有価証券報告書の注記により、従業員数は就業人員数で、平均年間給与は賞与及び基準外賃金を含みます。平均年齢は40歳8カ月、平均勤続年数は14年5カ月、対前事業年度増減率は2.75%と記載されています。これらは株式会社インテックとの合併（2026年7月1日）より前の、TIS株式会社単体の数値です。商号変更は2026年9月29日提出の<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Z3U3.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">訂正報告書</a>（EDINETで2026年10月23日確認）の会社名で確認しています。職種・等級・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">TISで求められる人材</h2>
