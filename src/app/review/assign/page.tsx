@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import FelmatCta from "@/components/FelmatCta";
 import Breadcrumb from "@/components/Breadcrumb";
 import AgentHero from "@/components/AgentHero";
 
@@ -262,6 +263,7 @@ export default function AssignReview() {
         </p>
 
         {/* CTA */}
+        <FelmatCta slug="assign" heading="アサイン公式サイトで無料相談を申し込む" />
         {/* ※アフィリエイト提携承認後に計測リンクへ差し替え予定。現在は公式サイトへの通常リンク */}
         <div className="bg-navy rounded-2xl p-6 sm:p-8 text-center">
           <h2 className="text-xl font-extrabold text-white mb-3 border-none pb-0 mt-0">
