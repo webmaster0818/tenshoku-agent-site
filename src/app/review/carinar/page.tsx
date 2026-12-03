@@ -356,6 +356,7 @@ export default function CarinarReview() {
               <li>コンサル・M&amp;A・FASの求人を1社のエージェントでまとめて相談したい人 →<Link href="/review/remedy/" className="text-teal underline">リメディ</Link>や<Link href="/review/newma/" className="text-teal underline">NewMA</Link>も比較対象になります</li>
               <li>コンサル未経験で業界研究から始めたい人 →<Link href="/review/myvision/" className="text-teal underline">MyVision</Link>が候補です</li>
               <li>外資系・管理職の求人も幅広く見たい人 →<Link href="/review/jac/" className="text-teal underline">JACリクルートメント</Link>が候補です</li>
+              <li>運営会社の転職支援サービスも比べたい人 →<Link href="/review/yamato-hc/" className="text-teal underline">ヤマトヒューマンキャピタル</Link>の支援内容と就職実績をご確認ください</li>
             </ul>
           </div>
         </div>

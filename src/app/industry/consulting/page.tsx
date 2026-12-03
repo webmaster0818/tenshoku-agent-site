@@ -126,6 +126,7 @@ export default function ConsultingPage() {
           <li><strong>M&amp;A仲介・FAS・PEファンドなども視野に入れる</strong> → コンサルとM&amp;A領域を扱う<FelmatTextLink slug="newma" text="NewMA(PR)" /></li>
           <li><strong>コンサル・M&amp;A・FASに加えてファンド領域も比較したい</strong> → 厚生労働省に登録された令和7年度の就職者数が285人の<Link href="/review/remedy/" className="text-teal hover:underline">リメディ</Link>（2026年11月25日確認）</li>
           <li><strong>投資銀行・PEファンド・VCなどの出身者を自分で選んで相談したい</strong> → エージェントの経歴・支援事例・動画を見て相談をリクエストできる<Link href="/review/carinar/" className="text-teal hover:underline">CARINAR（キャリナー）</Link>（2026年11月27日確認）</li>
+          <li><strong>M&amp;A・PEファンド・事業再生・投資銀行への転職を運営会社に直接相談したい</strong> → CARINARの運営会社である<Link href="/review/yamato-hc/" className="text-teal hover:underline">ヤマトヒューマンキャピタル</Link>（2026年12月3日確認）</li>
         </ul>
         <A8Cta slug="myvision" heading="MyVision公式サイトで無料転職相談を予約する" note="コンサル業界のキャリア相談は無料です。" />
         <FelmatCta slug="yamato-hc" heading="M&amp;A・PEファンド・VC・事業再生・投資銀行・コンサルへの転職相談（ヤマトヒューマンキャピタル）" note="CARINARの運営会社です。支援内容は、リンク先の公式サイトでご確認ください。" />

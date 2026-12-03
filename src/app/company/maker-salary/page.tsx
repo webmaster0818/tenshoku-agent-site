@@ -239,6 +239,7 @@ export default function MakerSalaryRanking() {
             { name: "レバテックキャリア", href: "/review/levtech/", desc: "ITエンジニアに特化したエージェントです。メーカーの車載ソフト・組込・DX系の技術職を検討する方に適しています。" },
             { name: "ユニゾンキャリア", href: "/review/unison-career/", desc: "IT特化の転職エージェントです。メーカーを含め、IT職での転職を考える方の比較候補となります。" },
             { name: "転職AGENT Navi", href: "/review/agent-navi/", desc: "20代の既卒・第二新卒が主な対象です。メーカーへの初めての転職で、どのエージェントに登録すべきかから相談したい方に適しています。" },
+            { name: "タイズ", href: "/review/ties/", desc: "関西のメーカーへの転職を中心に支援するエージェントです。関西で技術職・事務職のメーカー求人を探す方の比較候補となります。" },
           ].map((agent) => (
             <div key={agent.name} className="card-hover p-5">
               <div className="flex items-center justify-between mb-2">
