@@ -117,6 +117,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/watashi-next/", name: "わたしNEXT", tag: "女性退職代行" },
       { href: "/review/otoko-taishoku/", name: "男の退職代行", tag: "男性退職代行" },
       { href: "/review/webfree/", name: "ウェブフリ", tag: "有料スクール・フリーランス育成" },
+      { href: "/review/techcamp/", name: "テックキャンプ", tag: "有料スクール・給付金対象" },
     ],
   },
 ];
