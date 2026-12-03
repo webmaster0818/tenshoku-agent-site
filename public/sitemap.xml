@@ -599,7 +599,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tenshoku-agent-lab.com/company/nomura/</loc><lastmod>2026-11-03</lastmod>
+    <loc>https://tenshoku-agent-lab.com/company/nomura/</loc><lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -760,6 +760,7 @@
   </url>
   <url>
     <loc>https://tenshoku-agent-lab.com/company/jr-west/</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -770,6 +771,7 @@
   </url>
   <url>
     <loc>https://tenshoku-agent-lab.com/company/mitsubishi-chemical/</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -805,6 +807,7 @@
   </url>
   <url>
     <loc>https://tenshoku-agent-lab.com/company/tosoh/</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -925,7 +928,7 @@
   <url><loc>https://tenshoku-agent-lab.com/company/shosen-mitsui/</loc><lastmod>2026-10-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tenshoku-agent-lab.com/company/nippon-yusen/</loc><lastmod>2026-10-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tenshoku-agent-lab.com/company/kawasaki-kisen/</loc><lastmod>2026-10-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://tenshoku-agent-lab.com/company/iino-kaiun/</loc><lastmod>2026-09-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tenshoku-agent-lab.com/company/iino-kaiun/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tenshoku-agent-lab.com/company/nsunited/</loc><lastmod>2026-09-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tenshoku-agent-lab.com/company/kaiun-salary/</loc><lastmod>2026-10-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tenshoku-agent-lab.com/company/jinzai-salary/</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>

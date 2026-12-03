@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "野村ホールディングスの平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月22日提出、EDINETで2026年11月3日確認）によると、平均年間給与は14,208,790円（約1,420万円・提出会社単体）です。1,408万円（2024年3月期）→1,376万円（2025年3月期）→1,420万円（2026年3月期）と推移しています。（2025年3月期以前はIR BANK掲載値・2026年9月6日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月22日提出、EDINETで2026年11月3日確認）によると、平均年間給与は14,208,790円（約1,420万円・提出会社単体）です。1,408万円（2024年3月期）→1,376万円（2025年3月期）→1,420万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月3日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "野村ホールディングスは中途採用を行っていますか？",
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YC5C.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月22日提出、EDINETで2026年11月3日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年9月6日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、従業員数（204人）は就業人員で、提出会社には上記のほか野村證券株式会社等との兼務者が690人います。平均年間給与は賞与および基準外賃金を含みます。対前事業年度増減率は3.3%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YC5C.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月22日提出、EDINETで2026年11月3日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VXTD.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第121期の有価証券報告書</a>（2025年6月23日提出・PDF 11ページ・13,761,056円・177人・43歳9月・4年5月）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TTEY.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第120期の有価証券報告書</a>（2024年6月26日提出・PDF 11ページ・14,089,399円・185人・45歳0月・4年8月）の「提出会社の状況」の原本（EDINETで2026年12月3日確認）に基づく提出会社単体の平均です。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、従業員数（204人）は就業人員で、提出会社には上記のほか野村證券株式会社等との兼務者が690人います。平均年間給与は賞与および基準外賃金を含みます。対前事業年度増減率は3.3%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">野村HDの中途採用の状況</h2>

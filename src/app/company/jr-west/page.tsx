@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "JR西日本(西日本旅客鉄道)の平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月16日提出、EDINETで2026年10月18日確認）によると、平均年間給与は7,276,931円（約727万円・提出会社単体）です。665万円（2024年3月期）→684万円（2025年3月期）→727万円（2026年3月期）と推移しています（2025年3月期以前はIR BANK掲載値・2026年9月10日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月16日提出、EDINETで2026年10月18日確認）によると、平均年間給与は7,276,931円（約727万円・提出会社単体）です。665万円（2024年3月期）→684万円（2025年3月期）→727万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月3日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "JR西日本(西日本旅客鉄道)は中途採用を行っていますか？",
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCFK.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月16日提出、EDINETで2026年10月18日確認）、それ以前の推移はIR BANK掲載値（2026年9月10日確認）に基づく提出会社単体・全従業員の平均です。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCFK.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月16日提出、EDINETで2026年10月18日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VYFN.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第38期の有価証券報告書</a>（2025年6月16日提出・PDF 18ページ・6,841,776円・21,665人・37.3歳・13.5年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TOS4.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第37期の有価証券報告書</a>（2024年6月20日提出・PDF 18ページ・6,650,824円・21,314人・37.7歳・14.3年）の「提出会社の状況」の原本（EDINETで2026年12月3日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">JR西日本の中途採用の状況</h2>
