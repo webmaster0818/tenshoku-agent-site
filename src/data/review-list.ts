@@ -46,6 +46,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/hiraku-agent/", name: "Hiraku agent", tag: "ゲーム経験者" },
       { href: "/review/digireka/", name: "デジレカ", tag: "マーケ職特化" },
       { href: "/review/be-marketer-career/", name: "Be Marketer Career", tag: "マーケター専門" },
+      { href: "/review/massmedian/", name: "マスメディアン", tag: "広告・Web・マスコミ" },
     ],
   },
   {
