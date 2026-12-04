@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "ホンダ(本田技研工業)の平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月18日提出、EDINETで2026年10月29日確認）によると、平均年間給与は9,326千円（約932万円・提出会社単体）です。831万円（2024年3月期）→895万円（2025年3月期）→932万円（2026年3月期）と推移しています。（2025年3月期以前はIR BANK掲載値・2026年9月3日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月18日提出、EDINETで2026年10月29日確認）によると、平均年間給与は9,326千円（約932万円・提出会社単体）です。831万円（2024年3月期）→895万円（2025年3月期）→932万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月4日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "ホンダ(本田技研工業)は中途採用を行っていますか？",
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDD9.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月18日提出、EDINETで2026年10月29日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年9月3日確認）に基づく提出会社単体の平均です。原本の平均年間給与は千円単位（9,326千円）です。有価証券報告書の注記により、従業員数（32,547名）は就業人員で、臨時従業員（平均2,865名）は含みません。平均年間給与は賞与および基準外賃金を含みます。対前事業年度増減率は4.1%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDD9.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月18日提出、EDINETで2026年10月29日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VYOD.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第101期の有価証券報告書</a>（2025年6月18日提出・PDF 11ページ・8,955千円・32,088名・44.5歳・21.3年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TNE0.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第100期の有価証券報告書</a>（2024年6月19日提出・PDF 11ページ・8,311千円・32,443名・44.7歳・21.9年）の「提出会社の状況」の原本（EDINETで2026年12月4日確認）に基づく提出会社単体の平均です。万円表示は万円未満を切り捨てています。原本の平均年間給与は千円単位（9,326千円）です。有価証券報告書の注記により、従業員数（32,547名）は就業人員で、臨時従業員（平均2,865名）は含みません。平均年間給与は賞与および基準外賃金を含みます。対前事業年度増減率は4.1%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">ホンダの中途採用の状況</h2>

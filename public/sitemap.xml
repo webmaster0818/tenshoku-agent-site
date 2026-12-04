@@ -145,7 +145,7 @@
   <url><loc>https://tenshoku-agent-lab.com/company/murata/</loc><lastmod>2026-07-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://tenshoku-agent-lab.com/company/disco/</loc><lastmod>2026-08-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tenshoku-agent-lab.com/company/lasertec/</loc><lastmod>2026-08-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://tenshoku-agent-lab.com/company/advantest/</loc><lastmod>2026-08-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tenshoku-agent-lab.com/company/advantest/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tenshoku-agent-lab.com/company/bandai-namco/</loc><lastmod>2026-08-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tenshoku-agent-lab.com/company/rohm/</loc><lastmod>2026-08-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tenshoku-agent-lab.com/company/yamaha-motor/</loc><lastmod>2026-08-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -164,7 +164,7 @@
   <url><loc>https://tenshoku-agent-lab.com/company/thk/</loc><lastmod>2026-08-12</lastmod></url>
   <url>
     <loc>https://tenshoku-agent-lab.com/company/fujitsu/</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://tenshoku-agent-lab.com/company/ntt/</loc>
@@ -500,27 +500,27 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tenshoku-agent-lab.com/company/honda/</loc><lastmod>2026-10-29</lastmod>
+    <loc>https://tenshoku-agent-lab.com/company/honda/</loc><lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tenshoku-agent-lab.com/company/nissan/</loc><lastmod>2026-10-29</lastmod>
+    <loc>https://tenshoku-agent-lab.com/company/nissan/</loc><lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tenshoku-agent-lab.com/company/suzuki/</loc><lastmod>2026-10-29</lastmod>
+    <loc>https://tenshoku-agent-lab.com/company/suzuki/</loc><lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tenshoku-agent-lab.com/company/mazda/</loc><lastmod>2026-10-29</lastmod>
+    <loc>https://tenshoku-agent-lab.com/company/mazda/</loc><lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://tenshoku-agent-lab.com/company/subaru/</loc><lastmod>2026-10-29</lastmod>
+    <loc>https://tenshoku-agent-lab.com/company/subaru/</loc><lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -843,6 +843,7 @@
   </url>
   <url>
     <loc>https://tenshoku-agent-lab.com/company/haseko/</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -899,7 +900,7 @@
   </url>
   <url>
     <loc>https://tenshoku-agent-lab.com/company/kyuden/</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

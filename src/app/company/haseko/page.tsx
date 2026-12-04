@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "長谷工コーポレーションの平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月25日提出、EDINETで2026年10月21日確認）によると、平均年間給与は10,399,403円（約1,039万円・提出会社単体）です。963万円（2024年3月期）→1,057万円（2025年3月期）→1,039万円（2026年3月期）と推移しています（2025年3月期以前はIR BANK掲載値・2026年9月12日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月25日提出、EDINETで2026年10月21日確認）によると、平均年間給与は10,399,403円（約1,039万円・提出会社単体）です。963万円（2024年3月期）→1,057万円（2025年3月期）→1,039万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月4日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "長谷工コーポレーションは中途採用を行っていますか？",
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YJVQ.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月25日提出、EDINETで2026年10月21日確認）、それ以前の推移はIR BANK掲載値（2026年9月12日確認）に基づく提出会社単体・全従業員の平均です。有価証券報告書の注記により、従業員数は就業人員（当社から社外への出向者を除き、社外から当社への出向者を含む）で、平均年間給与は賞与及び基準外賃金を含みます。対前事業年度増減率は△1.7%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YJVQ.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月25日提出、EDINETで2026年10月21日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W5AH.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第108期の有価証券報告書</a>（2025年6月26日提出・PDF 10ページ・10,578,846円・2,556人・40.3歳・15.6年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TQ78.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第107期の有価証券報告書</a>（2024年6月27日提出・PDF 10ページ・9,634,304円・2,447人・40.8歳・16.8年）の「提出会社の状況」の原本（EDINETで2026年12月4日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、従業員数は就業人員（当社から社外への出向者を除き、社外から当社への出向者を含む）で、平均年間給与は賞与及び基準外賃金を含みます。対前事業年度増減率は△1.7%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">長谷工の中途採用の状況</h2>

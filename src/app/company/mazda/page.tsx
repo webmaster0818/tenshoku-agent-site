@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "マツダの平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月23日提出、EDINETで2026年10月29日確認）によると、平均年間給与は7,112千円（約711万円・提出会社単体）です。689万円（2024年3月期）→714万円（2025年3月期）→711万円（2026年3月期）と推移しています。（2025年3月期以前はIR BANK掲載値・2026年9月3日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月23日提出、EDINETで2026年10月29日確認）によると、平均年間給与は7,112千円（約711万円・提出会社単体）です。689万円（2024年3月期）→714万円（2025年3月期）→711万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月4日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "マツダは中途採用を行っていますか？",
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDZ1.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月23日提出、EDINETで2026年10月29日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年9月3日確認）に基づく提出会社単体の平均です。原本の平均年間給与は千円単位（7,112千円）です。有価証券報告書の注記により、従業員数（22,857人）は他社への出向者を除き、他社からの出向者を含む就業人員数です。平均年間給与は賞与及び基準外賃金を含みます。対前事業年度増減率は△0.5%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDZ1.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月23日提出、EDINETで2026年10月29日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VZ6C.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第159期の有価証券報告書</a>（2025年6月24日提出・PDF 9ページ・7,145千円・23,391人・42.5歳・17.4年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TN27.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第158期の有価証券報告書</a>（2024年6月26日提出・PDF 9ページ・6,894千円・23,124人・42.4歳・17.6年）の「提出会社の状況」の原本（EDINETで2026年12月4日確認）に基づく提出会社単体の平均です。万円表示は万円未満を切り捨てています。原本の平均年間給与は千円単位（7,112千円）です。有価証券報告書の注記により、従業員数（22,857人）は他社への出向者を除き、他社からの出向者を含む就業人員数です。平均年間給与は賞与及び基準外賃金を含みます。対前事業年度増減率は△0.5%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">マツダの中途採用の状況</h2>

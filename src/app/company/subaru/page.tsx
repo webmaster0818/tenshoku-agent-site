@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "SUBARUの平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月22日提出、EDINETで2026年10月29日確認）によると、平均年間給与は7,643,520円（約764万円・提出会社単体）です。691万円（2024年3月期）→730万円（2025年3月期）→764万円（2026年3月期）と推移しています。（2025年3月期以前はIR BANK掲載値・2026年9月3日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月22日提出、EDINETで2026年10月29日確認）によると、平均年間給与は7,643,520円（約764万円・提出会社単体）です。691万円（2024年3月期）→730万円（2025年3月期）→764万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月4日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "SUBARUは中途採用を行っていますか？",
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YFKZ.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月22日提出、EDINETで2026年10月29日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年9月3日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、従業員数（17,948人）は就業人員で、臨時雇用者（年間平均6,411人）と執行役員30名は含みません。平均年間給与は基準外賃金および賞与を含みます。男女別の平均年間給与は男性7,771,794円（16,458人）、女性6,226,646円（1,490人）と記載されています。対前事業年度増減率は4.6%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YFKZ.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月22日提出、EDINETで2026年10月29日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W1AE.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第94期の有価証券報告書</a>（2025年6月23日提出・PDF 10ページ・合計7,307,644円・17,885人・39.8歳・15.9年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TO9E.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第93期の有価証券報告書</a>（2024年6月20日提出・PDF 11ページ・合計6,911,657円・17,347人・39.6歳・16.1年）の「提出会社の状況」の原本（EDINETで2026年12月4日確認）に基づく提出会社単体の平均です。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、従業員数（17,948人）は就業人員で、臨時雇用者（年間平均6,411人）と執行役員30名は含みません。平均年間給与は基準外賃金および賞与を含みます。男女別の平均年間給与は男性7,771,794円（16,458人）、女性6,226,646円（1,490人）と記載されています。対前事業年度増減率は4.6%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">SUBARUの中途採用の状況</h2>

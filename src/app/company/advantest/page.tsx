@@ -132,7 +132,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YKTA.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月26日提出、EDINETで2026年10月23日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。2025年3月期以前の推移はIR BANK掲載値です。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YKTA.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月26日提出、EDINETで2026年10月23日確認）に基づく提出会社単体・全従業員の平均です。2025年3月期以前の推移は、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W4E8.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第83期の有価証券報告書</a>（2025年6月25日提出・PDF 7ページ・10,491,797円・1,988人・45.83歳・20.15年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TTJ3.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第82期の有価証券報告書</a>（2024年6月26日提出・PDF 9ページ・10,053,648円・2,011人・46.05歳・20.44年）、2023年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R218.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第81期の有価証券報告書</a>（2023年6月23日提出・PDF 9ページ・10,100,010円・1,988人・46.07歳・20.74年）、2022年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100OCWZ.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第80期の有価証券報告書</a>（2022年6月22日提出・PDF 9ページ・10,192,826円・1,986人・46.11歳・20.95年）の「提出会社の状況」の原本（EDINETで2026年12月4日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">アドバンテストの中途採用の状況</h2>
@@ -188,7 +188,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>約1,097万円（2026年3月期）は提出会社単体・全従業員2,033名の平均です。有価証券報告書の注記のとおり、税込み支給額で基準外給与及び賞与を含みます。</li>
             <li>単体は連結7,241名の約3割弱にあたる国内中核部分であり、グループ全体の水準を示す数値ではありません。</li>
-            <li>IR BANK集計では、2022年3月期1,019万円→2023年3月期1,010万円→2024年3月期1,005万円→2025年3月期1,049万円→2026年3月期1,097万円と推移しています。</li>
+            <li>各期の有価証券報告書では、2022年3月期1,019万円→2023年3月期1,010万円→2024年3月期1,005万円→2025年3月期1,049万円→2026年3月期1,097万円と推移しています。</li>
             <li>中途入社時の提示額はポジション・経験により異なるため、転職エージェント経由での確認が有効です。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-3">正確な想定年収は、転職エージェントを通じてポジションごとのレンジをご確認いただくことをおすすめします。</p>

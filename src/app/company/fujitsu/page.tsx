@@ -22,7 +22,7 @@ const faqData = [
   },
   {
     q: "富士通の年収は上がっているのですか？",
-    a: "有価証券報告書ベースの推移では、2024年3月期965万円→2025年3月期929万円→2026年3月期1,012万円です（2026年3月期は有価証券報告書の原本、2025年3月期以前はIR BANK掲載値・2026年8月19日確認）。直近期に大きく増加していますが、平均年間給与には賞与等の変動要素が含まれます。中途入社時の提示額はジョブディスクリプションと等級により個別に決まります。",
+    a: "有価証券報告書ベースの推移では、2024年3月期965万円→2025年3月期929万円→2026年3月期1,012万円です（いずれも各期の有価証券報告書の原本・2025年3月期以前はEDINETで2026年12月4日確認）。直近期に大きく増加していますが、平均年間給与には賞与等の変動要素が含まれます。中途入社時の提示額はジョブディスクリプションと等級により個別に決まります。",
   },
   {
     q: "富士通は中途採用を行っていますか？",
@@ -130,7 +130,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YM3K.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月26日提出、EDINETで2026年10月20日確認）、それ以前の推移はIR BANK掲載値（2026年8月19日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、平均年間給与は税込額で時間外勤務手当等と賞与その他の臨時給与を含み、社外から当社への出向者を除いて算出されています。対前事業年度増減率は9.0%と記載されています。職務・等級・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YM3K.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月26日提出、EDINETで2026年10月20日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W1DS.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第125期の有価証券報告書</a>（2025年6月20日提出・PDF 10ページ・9,291,084円・34,850名・43.1歳・18.2年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TQ5C.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第124期の有価証券報告書</a>（2024年6月24日提出・PDF 11ページ・9,654,460円・35,924名・43.6歳・18.8年）の「提出会社の状況」の原本（EDINETで2026年12月4日確認）に基づく提出会社単体の平均です。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、平均年間給与は税込額で時間外勤務手当等と賞与その他の臨時給与を含み、社外から当社への出向者を除いて算出されています。対前事業年度増減率は9.0%と記載されています。職務・等級・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">富士通の中途採用の状況</h2>
