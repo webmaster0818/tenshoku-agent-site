@@ -31,6 +31,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/geekly/", name: "ギークリー", tag: "IT・Web・ゲーム" },
       { href: "/review/techclips/", name: "TechClipsエージェント", tag: "SIer/SES脱出" },
       { href: "/review/pit-career/", name: "PIT(ピット)", tag: "若手エンジニア" },
+      { href: "/review/tsuginoshigoto/", name: "ツギノシゴト【エンジニア】", tag: "未経験・初学者エンジニア" },
       { href: "/review/pro-jin/", name: "@PRO人", tag: "IT厳選提案型" },
       { href: "/review/sap-tenshoku/", name: "SAPテンショク", tag: "SAP特化" },
       { href: "/review/security-pro/", name: "セキュリティプロ・フリーランス", tag: "セキュリティ案件" },

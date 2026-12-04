@@ -97,6 +97,7 @@ export default function ItEngineerPage() {
           ))}
         </div>
         <FelmatCta slug="tsuginoshigoto" heading="未経験・経験の浅い方のITエンジニア転職の相談先（ツギノシゴト）" note="対象となる経験・年齢や求人の内容は、リンク先の公式サイトでご確認ください。" />
+        <p className="text-sm text-text-secondary -mt-2 mb-6">運営会社の許可番号・厚生労働省に登録された就職者数・口コミの傾向は<Link href="/review/tsuginoshigoto/" className="text-teal underline">ツギノシゴトの評判・口コミ</Link>で確認できます。</p>
 
         {/* IT業界の転職市場 */}
         <h2>IT業界の転職市場</h2>
