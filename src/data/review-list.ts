@@ -37,6 +37,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/security-pro/", name: "セキュリティプロ・フリーランス", tag: "セキュリティ案件" },
       { href: "/review/eba-freelance/", name: "EBAフリーランス", tag: "高単価案件" },
       { href: "/review/levtech-freelance/", name: "レバテックフリーランス", tag: "ITフリーランス案件" },
+      { href: "/review/itpropartners/", name: "ITプロパートナーズ", tag: "週2〜3日・リモート案件" },
     ],
   },
   {
