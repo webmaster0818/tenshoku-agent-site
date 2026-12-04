@@ -37,6 +37,7 @@ export const COMPANIES: { slug: string; name: string; salary: string; tag: strin
   { slug: "nesic", name: "NECネッツエスアイ", salary: "854万円（採用サイト・2026年3月31日）", tag: "IT・通信工事" },
   { slug: "kioxia", name: "キオクシア", salary: "約941万円（有価証券報告書・最大人員会社のキオクシア㈱）", tag: "半導体" },
   { slug: "openhouse", name: "オープンハウスグループ", salary: "約914万円（有価証券報告書・持株会社単体）", tag: "不動産" },
+  { slug: "yz", name: "株式会社YZ（イズ）", salary: "非公表（非上場・2026年12月4日時点で公開中の募集なし）", tag: "IT・SaaS" },
   { slug: "obic", name: "オービック", salary: "約1,129万円（有価証券報告書）", tag: "SIer" },
   { slug: "nri", name: "野村総合研究所（NRI）", salary: "約1,332万円（有価証券報告書）", tag: "ITコンサル" },
   { slug: "baycurrent", name: "ベイカレント", salary: "約1,331万円（有価証券報告書）", tag: "コンサル" },

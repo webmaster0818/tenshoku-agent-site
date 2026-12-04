@@ -36,6 +36,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/sap-tenshoku/", name: "SAPテンショク", tag: "SAP特化" },
       { href: "/review/security-pro/", name: "セキュリティプロ・フリーランス", tag: "セキュリティ案件" },
       { href: "/review/eba-freelance/", name: "EBAフリーランス", tag: "高単価案件" },
+      { href: "/review/levtech-freelance/", name: "レバテックフリーランス", tag: "ITフリーランス案件" },
     ],
   },
   {
