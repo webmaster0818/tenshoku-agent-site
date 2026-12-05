@@ -203,6 +203,11 @@ const dataGuides = [
   { href: "/knowledge/hokkaido-heikin-nenshu/", title: "北海道の平均年収", desc: "令和7年 賃金構造基本統計調査から約466.6万円・47都道府県中30位。男女別・年齢別・産業別" },
   { href: "/knowledge/aichi-heikin-nenshu/", title: "愛知県の平均年収", desc: "令和7年 賃金構造基本統計調査から約570.4万円・47都道府県中3位・賞与は全国2位。男女別・年齢別・産業別・製造業の業種別" },
   { href: "/knowledge/gunma-heikin-nenshu/", title: "群馬県の平均年収", desc: "令和7年 賃金構造基本統計調査から約494.5万円・47都道府県中22位・北関東3県で最も低い水準。男女別・年齢別・産業別・製造業の業種別" },
+  { href: "/knowledge/tedori-550man/", title: "年収550万円の手取り", desc: "令和8年の税制で約428.5万円。年収546万円で社会保険料の区分が上がり、550万円は545.9万円より手取りが少ない" },
+  { href: "/knowledge/gesshu-25man-tedori/", title: "月給25万円の手取り", desc: "令和8年の税制で約20.0万円。月給24.9万円より手取りが少ない理由と学歴別の初任給の手取り" },
+  { href: "/knowledge/gesshu-75man-tedori/", title: "月収75万円の手取り", desc: "令和8年の税制で約55.1万円。月収70.9万円で基礎控除が下がる・賞与込みで年収900万円以上の職種" },
+  { href: "/knowledge/annual-holidays-130/", title: "年間休日130日の水準", desc: "厚労省調査で130日以上の企業は2.0%。2026年の土日祝121日＋9日・企業規模別の割合と年間労働時間" },
+  { href: "/knowledge/yamagata-heikin-nenshu/", title: "山形県の平均年収", desc: "令和7年 賃金構造基本統計調査から約423.8万円・47都道府県中44位・有効求人倍率は東北6県で最高。男女別・年齢別・産業別" },
 ];
 
 const compares = [
