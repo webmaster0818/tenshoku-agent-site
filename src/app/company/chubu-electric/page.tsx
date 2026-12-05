@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "中部電力の平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月24日提出、EDINETで2026年10月26日確認）によると、平均年間給与は9,452,983円（約945万円・提出会社単体）です。854万円（2024年3月期）→898万円（2025年3月期）→945万円（2026年3月期）と推移しています（2025年3月期以前はIR BANK掲載値・2026年9月14日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月24日提出、EDINETで2026年10月26日確認）によると、平均年間給与は9,452,983円（約945万円・提出会社単体）です。854万円（2024年3月期）→898万円（2025年3月期）→945万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月5日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "中部電力は中途採用を行っていますか？",
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDH0.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月24日提出、EDINETで2026年10月26日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年9月14日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、従業員数（3,367人）は就業人員数（他社への出向者・休職者等を除き、他社からの出向者等を含む。シニア社員等を含み、執行役員を含まない）で、平均年齢・平均勤続年数には他社からの出向者等を含みません。平均年間給与は賞与及び基準外賃金を含みます。対前事業年度増減率は5.2%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDH0.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月24日提出、EDINETで2026年10月26日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VZ3E.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第101期の有価証券報告書</a>（2025年6月25日提出・PDF 10ページ・8,988,818円・3,289人・42.8歳・19.5年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100T3LA.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第100期の有価証券報告書</a>（2024年6月27日提出・PDF 10ページ・8,544,013円・3,180人・43.4歳・20.6年）の「提出会社の状況」の原本（EDINETで2026年12月5日確認）に基づく提出会社単体の平均です。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、従業員数（3,367人）は就業人員数（他社への出向者・休職者等を除き、他社からの出向者等を含む。シニア社員等を含み、執行役員を含まない）で、平均年齢・平均勤続年数には他社からの出向者等を含みません。平均年間給与は賞与及び基準外賃金を含みます。対前事業年度増減率は5.2%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">中部電力の中途採用の状況</h2>

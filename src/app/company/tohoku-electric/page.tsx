@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "東北電力の平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月23日提出、EDINETで2026年10月21日確認）によると、平均年間給与は8,725,434円（約872万円・提出会社単体）です。779万円（2024年3月期）→832万円（2025年3月期）→872万円（2026年3月期）と推移しています（2025年3月期以前はIR BANK掲載値・2026年9月14日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月23日提出、EDINETで2026年10月21日確認）によると、平均年間給与は8,725,434円（約872万円・提出会社単体）です。779万円（2024年3月期）→832万円（2025年3月期）→872万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月5日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "東北電力は中途採用を行っていますか？",
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YEK2.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月23日提出、EDINETで2026年10月21日確認）、それ以前の推移はIR BANK掲載値（2026年9月14日確認）に基づく提出会社単体・全従業員の平均です。有価証券報告書の注記により、平均年間給与（税込）は賞与及び基準外賃金を含みます。対前事業年度増減率は4.8%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YEK2.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月23日提出、EDINETで2026年10月21日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W1ER.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第101期の有価証券報告書</a>（2025年6月24日提出・PDF 9ページ・8,326,785円・4,661人・44.0歳・20.0年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TOO5.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第100期の有価証券報告書</a>（2024年6月26日提出・PDF 9ページ・7,795,789円・4,763人・43.8歳・20.3年）の「提出会社の状況」の原本（EDINETで2026年12月5日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、平均年間給与（税込）は賞与及び基準外賃金を含みます。対前事業年度増減率は4.8%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">東北電力の中途採用の状況</h2>

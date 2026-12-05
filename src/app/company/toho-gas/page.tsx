@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "東邦ガスの平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月23日提出、EDINETで2026年10月19日確認）によると、平均年間給与は7,332,353円（約733万円・提出会社単体）です。590万円（2024年3月期）→676万円（2025年3月期）→733万円（2026年3月期）と推移しています（2025年3月期以前はIR BANK掲載値・2026年9月14日確認）。管理職を除く提出会社従業員の平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月23日提出、EDINETで2026年10月19日確認）によると、平均年間給与は7,332,353円（約733万円・提出会社単体）です。590万円（2024年3月期）→676万円（2025年3月期）→733万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月5日確認）。管理職を除く提出会社従業員の平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "東邦ガスは中途採用を行っていますか？",
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YGFW.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月23日提出、EDINETで2026年10月19日確認）、それ以前の推移はIR BANK掲載値（2026年9月14日確認）に基づく提出会社単体の平均です（管理職を除き、2026年3月期からは再雇用者も除いています）。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YGFW.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月23日提出、EDINETで2026年10月19日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W1IJ.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第154期の有価証券報告書</a>（2025年6月24日提出・PDF 10ページ・6,767,453円・934人・41.4歳・15.2年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TTYV.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第153期の有価証券報告書</a>（2024年6月26日提出・PDF 9ページ・5,901,527円・1,139人・41.6歳・15.9年）の「提出会社の状況」の原本（EDINETで2026年12月5日確認）に基づく提出会社単体の平均です（管理職を除き、2026年3月期からは再雇用者も除いています）。万円表示は万円未満を切り捨てています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">東邦ガスの中途採用の状況</h2>

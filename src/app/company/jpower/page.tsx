@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "電源開発(J-POWER)の平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月24日提出、EDINETで2026年10月18日確認）によると、平均年間給与は11,883,541円（約1,188万円・提出会社）で、対前事業年度増減率は6.4%です。1,045万円（2024年3月期）→1,117万円（2025年3月期）→1,188万円（2026年3月期）と推移しています（2025年3月期以前はIR BANK掲載値・2026年9月14日確認）。提出会社の就業人員1,994人（出向人員等1,160人を含みません）の平均で、基準外賃金と賞与を含みます。職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月24日提出、EDINETで2026年10月18日確認）によると、平均年間給与は11,883,541円（約1,188万円・提出会社）で、対前事業年度増減率は6.4%です。1,045万円（2024年3月期）→1,117万円（2025年3月期）→1,188万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月5日確認）。提出会社の就業人員1,994人（出向人員等1,160人を含みません）の平均で、基準外賃金と賞与を含みます。職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "電源開発(J-POWER)は中途採用を行っていますか？",
@@ -128,7 +128,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YISC.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月24日提出、EDINETで2026年10月18日確認・10月29日再確認）、それ以前の推移はIR BANK掲載値（2026年9月14日確認）に基づく提出会社の平均です。有価証券報告書の注記により、従業員数は就業人員で出向人員等1,160人を含まず、平均年間給与は基準外賃金及び賞与を含みます。また、人財に関する指標として、経験者採用者の役付社員数は2024年度実績で150名（当社単体。目標は2030年までに2021年度の110名の1.5倍以上）と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YISC.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月24日提出、EDINETで2026年10月18日確認・10月29日再確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W4NR.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第73期の有価証券報告書</a>（2025年6月25日提出・PDF 11ページ・11,170,431円・1,899人・41.4歳・18.6年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TWUQ.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第72期の有価証券報告書</a>（2024年6月27日提出・PDF 14ページ・10,459,535円・1,862人・41.7歳・19.1年）の「提出会社の状況」の原本（EDINETで2026年12月5日確認）に基づく提出会社の平均です。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、従業員数は就業人員で出向人員等1,160人を含まず、平均年間給与は基準外賃金及び賞与を含みます。また、人財に関する指標として、経験者採用者の役付社員数は2024年度実績で150名（当社単体。目標は2030年までに2021年度の110名の1.5倍以上）と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">J-POWERの中途採用の状況</h2>
