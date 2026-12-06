@@ -7,12 +7,12 @@ import AgentClients from "@/components/AgentClients";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/review/doda/" },
-  title: "doda（デューダ）の評判・口コミは？「やばい」と言われる理由とメリット・デメリット",
+  title: "doda（デューダ）とは？評判・口コミと「やばい」と言われる理由、求人数・運営会社",
   description:
     "doda（デューダ）の評判・口コミを調査し、「dodaはやばい」「電話がしつこい」と言われる理由と実態、エージェント／転職サイト／スカウト一体型の強み、メリット・デメリット、向いている人をまとめました。登録は無料です。",
   openGraph: {
     images: ["/opengraph-image.jpg"],
-    title: "doda（デューダ）の評判・口コミは？「やばい」と言われる理由とメリット・デメリット",
+    title: "doda（デューダ）とは？評判・口コミと「やばい」と言われる理由、求人数・運営会社",
     description:
       "dodaの評判・口コミ、エージェントの実態、メリット・デメリット、向いている人を実データで解説します。",
   },
@@ -86,7 +86,7 @@ export default function DodaReview() {
           <div className="flex items-center gap-3 mb-3">
             <span className="rank-badge rank-badge--2">2</span>
             <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight">
-              doda（デューダ）の評判・口コミは？「やばい」と言われる理由とメリット・デメリット
+              doda（デューダ）とは？評判・口コミと「やばい」と言われる理由、求人数・運営会社
             </h1>
           </div>
           <p className="text-text-secondary leading-relaxed">
