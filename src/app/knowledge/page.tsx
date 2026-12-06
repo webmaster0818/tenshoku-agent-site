@@ -90,6 +90,7 @@ const dataGuides = [
   { href: "/knowledge/tedori-gesshu-22man/", title: "手取り22万円の額面", desc: "必要な額面は月約27.6万円・年収約331.2万円。額面26.9万円と27万円で手取りが逆転" },
   { href: "/knowledge/gesshu-60man-tedori/", title: "月収60万円の手取り", desc: "令和8年の税制で約45.4万円。基礎控除・所得税率・標準報酬月額の3つの境目" },
   { href: "/knowledge/gesshu-45man-tedori/", title: "月収45万円の手取り", desc: "令和8年の税制で約35.3万円。月収45.5万円に上がると手取りが減る境目" },
+  { href: "/knowledge/gesshu-48man-tedori/", title: "月収48万円の手取り", desc: "令和8年の税制で約37.5万円。あと5,000円の昇給（月収48.5万円）で手取りが減る境目" },
   { href: "/knowledge/gesshu-33man-tedori/", title: "月収33万円の手取り", desc: "令和8年の税制で約26.1万円。月収32.9万円より少なくなる標準報酬月額の境目" },
   { href: "/knowledge/tedori-gesshu-32man/", title: "手取り32万円の額面", desc: "必要な額面は月約40.7万円・年収約488.4万円。額面39.4万円と39.5万円で手取りが逆転" },
   { href: "/knowledge/tedori-gesshu-33man/", title: "手取り33万円の額面", desc: "必要な額面は月約41.9万円・年収約502.8万円。学歴・年齢別の平均月給と比較" },
@@ -124,6 +125,7 @@ const dataGuides = [
   { href: "/knowledge/houmon-eigyo-kotsu/", title: "訪問営業のコツ", desc: "特定商取引法で最初に伝える3項目・再勧誘の禁止・書面とクーリング・オフ。訪問販売の相談7.8万件" },
   { href: "/knowledge/mikeiken-eigyo-yametoke/", title: "未経験で営業はやめとけ？", desc: "営業職の有効求人倍率は2.17倍で職業計1.20倍を上回る。営業5職種の年収と残業時間を職種別に比較" },
   { href: "/knowledge/career-consultant-yakunitatanai/", title: "キャリアコンサルタントは役に立たない？", desc: "相談者の89.4%が「役に立った」。社内の相談役がキャリアコンサルタントなのは11.7%（能力開発基本調査）" },
+  { href: "/knowledge/yakuzaishi-tenshoku-site-erabikata/", title: "薬剤師の転職サイトの選び方（「選ぶな」と言われるサイトの見分け方）", desc: "許可番号・6か月以内の離職・お祝い金・2年間の転職勧奨禁止・適正事業者認定（薬剤師を含む9社）の5項目" },
   { href: "/knowledge/it-kigyo-miwakekata/", title: "入ってはいけないIT企業の見分け方", desc: "情報通信業の残業・離職率・労災の統計と、偽装請負・多重下請を確認する方法" },
   { href: "/knowledge/mensetsu-tsuyomi-yowami/", title: "面接の強み・弱みの答え方", desc: "回答の組み立て例と、企業が転職者を採用した理由（令和7年 転職者実態調査）" },
   { href: "/knowledge/bengoshi-agent/", title: "弁護士の転職エージェント", desc: "5社の弁護士求人の公開件数・対象・許可番号を公式サイトで確認。企業内弁護士は2026年に3,756人" },
@@ -140,6 +142,7 @@ const dataGuides = [
   { href: "/knowledge/gesshu-27man-tedori/", title: "月給27万円の手取り", desc: "令和8年の税制で約21.5万円。月給26.9万円より少なくなる理由と産業別の平均月給" },
   { href: "/knowledge/tedori-1800man/", title: "年収1800万円の手取り", desc: "令和8年の税制で約1,187.9万円。健康保険料の上限と所得税率40%になる年収の目安" },
   { href: "/knowledge/tedori-240man/", title: "年収240万円の手取り", desc: "令和8年の税制で約195.2万円。年収234万円・252万円で手取りが逆転する境目" },
+  { href: "/knowledge/tedori-250man/", title: "年収250万円の手取り", desc: "令和8年の税制で約204.2万円・月約17.0万円。年収252万円（月給21万円）に上がると手取りが年1万円以上減る境目" },
   { href: "/knowledge/tedori-380man/", title: "年収380万円の手取り", desc: "令和8年の税制で約302.2万円。年収372万円・396万円の標準報酬月額の境目" },
   { href: "/knowledge/tedori-420man/", title: "年収420万円の手取り", desc: "令和8年の税制で約331.4万円。月給35万円の境目で年収418.8万円より手取りが少ない" },
   { href: "/knowledge/tedori-480man/", title: "年収480万円の手取り", desc: "令和8年の税制で約376.7万円。基礎控除68万円→104万円で所得税が年2万円減る" },
@@ -216,6 +219,7 @@ const dataGuides = [
   { href: "/knowledge/annual-holidays-130/", title: "年間休日130日の水準", desc: "厚労省調査で130日以上の企業は2.0%。2026年の土日祝121日＋9日・企業規模別の割合と年間労働時間" },
   { href: "/knowledge/yamagata-heikin-nenshu/", title: "山形県の平均年収", desc: "令和7年 賃金構造基本統計調査から約423.8万円・47都道府県中44位・有効求人倍率は東北6県で最高。男女別・年齢別・産業別" },
   { href: "/knowledge/nagano-heikin-nenshu/", title: "長野県の平均年収", desc: "令和7年 賃金構造基本統計調査から約491.7万円・47都道府県中23位。隣接8県との比較・製造業の業種別・男女別・年齢別" },
+  { href: "/knowledge/niigata-heikin-nenshu/", title: "新潟県の平均年収", desc: "令和7年 賃金構造基本統計調査から約462.7万円・47都道府県中31位。隣接5県・北陸4県との比較・製造業の業種別・男女別・年齢別" },
 ];
 
 const compares = [
