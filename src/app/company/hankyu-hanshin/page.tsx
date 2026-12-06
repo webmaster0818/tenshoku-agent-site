@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "阪急阪神ホールディングスの平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月17日提出、EDINETで2026年10月20日確認）によると、平均年間給与は9,198,043円（約919万円・提出会社単体）です。870万円（2024年3月期）→900万円（2025年3月期）→919万円（2026年3月期）と推移しています（2025年3月期以前はIR BANK掲載値・2026年9月10日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月17日提出、EDINETで2026年10月20日確認）によると、平均年間給与は9,198,043円（約919万円・提出会社単体）です。870万円（2024年3月期）→900万円（2025年3月期）→919万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月6日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "阪急阪神ホールディングスは中途採用を行っていますか？",
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCBL.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月17日提出、EDINETで2026年10月20日確認）、それ以前の推移はIR BANK掲載値（2026年9月10日確認）に基づく提出会社単体・全従業員の平均です。提出会社は純粋持株会社で、2026年3月期の従業員数は241人です。同じ有価証券報告書には、従業員数が最も多い子会社として阪急電鉄（3,118人、平均年間給与7,943,736円）の数値も記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCBL.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月17日提出、EDINETで2026年10月20日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VXO3.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第187期の有価証券報告書</a>（2025年6月16日提出・PDF 11ページ・9,000,236円・229人・42.9歳・18.3年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TMC4.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第186期の有価証券報告書</a>（2024年6月17日提出・PDF 11ページ・8,709,153円・231人・43.3歳・19.1年）の「提出会社の状況」の原本（EDINETで2026年12月6日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。提出会社は純粋持株会社で、2026年3月期の従業員数は241人です。同じ有価証券報告書には、従業員数が最も多い子会社として阪急電鉄（3,118人、平均年間給与7,943,736円）の数値も記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">阪急阪神HDの中途採用の状況</h2>
