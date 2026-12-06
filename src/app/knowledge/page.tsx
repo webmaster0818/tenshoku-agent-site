@@ -113,6 +113,8 @@ const dataGuides = [
   { href: "/knowledge/tedori-16man-hitorigurashi/", title: "手取り16万円の一人暮らし", desc: "家賃5万円未満の借家に住む1人世帯は全国46.8%・東京都19.2%。5都府県の家賃帯の分布と家賃別の残り" },
   { href: "/knowledge/biyoshi-yametai/", title: "美容師を辞めたいときに確認すること", desc: "理容・美容師の約半数が経験5年未満。経験年数別の給与・従業美容師数の推移・転職で使える公的制度" },
   { href: "/knowledge/hakuhodo-dai2-shinsotsu/", title: "博報堂に第二新卒で入れるか", desc: "新卒採用は「就業経験のないこと」が条件。キャリア採用の必須経験と中途採用比率35%" },
+  { href: "/knowledge/bizreach-dai2-shinsotsu/", title: "ビズリーチは第二新卒でも使えるか", desc: "登録は「どなたでも可能」・登録後に非公開基準の審査あり。求人の5割以上が年収1,000万円以上・料金と併用の考え方" },
+  { href: "/knowledge/telework-demerit/", title: "テレワークのデメリット", desc: "働く人の56.0%が「同僚とのコミュニケーション」・導入しない企業の79.0%が「適した仕事がない」。転職時の確認項目" },
   { href: "/knowledge/sony-dai2-shinsotsu/", title: "ソニーに第二新卒で入れるか", desc: "新卒採用は卒業後3年未満なら職歴ありでも応募可。経験者採用は「第二新卒応募可」・3社の応募資格を比較" },
   { href: "/knowledge/fujitsu-dai2-shinsotsu/", title: "富士通に第二新卒で入れるか", desc: "新卒採用は既卒も「職歴の有無は問いません」。キャリア採用は応募制限なし・求人の必須経験と給与の下限" },
   { href: "/knowledge/marubeni-dai2-shinsotsu/", title: "丸紅に第二新卒で入れるか", desc: "就業経験があればキャリア採用・無ければ既卒でも新卒採用。掲載中の募集10件の必須経験年数" },
@@ -213,6 +215,7 @@ const dataGuides = [
   { href: "/knowledge/gesshu-75man-tedori/", title: "月収75万円の手取り", desc: "令和8年の税制で約55.1万円。月収70.9万円で基礎控除が下がる・賞与込みで年収900万円以上の職種" },
   { href: "/knowledge/annual-holidays-130/", title: "年間休日130日の水準", desc: "厚労省調査で130日以上の企業は2.0%。2026年の土日祝121日＋9日・企業規模別の割合と年間労働時間" },
   { href: "/knowledge/yamagata-heikin-nenshu/", title: "山形県の平均年収", desc: "令和7年 賃金構造基本統計調査から約423.8万円・47都道府県中44位・有効求人倍率は東北6県で最高。男女別・年齢別・産業別" },
+  { href: "/knowledge/nagano-heikin-nenshu/", title: "長野県の平均年収", desc: "令和7年 賃金構造基本統計調査から約491.7万円・47都道府県中23位。隣接8県との比較・製造業の業種別・男女別・年齢別" },
 ];
 
 const compares = [
