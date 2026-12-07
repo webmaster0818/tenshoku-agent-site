@@ -213,6 +213,7 @@ export const COMPANIES: { slug: string; name: string; salary: string; tag: strin
   { slug: "kyuden", name: "九州電力", salary: "約842万円（有価証券報告書）", tag: "電力・ガス" },
   { slug: "tokyo-gas", name: "東京ガス", salary: "約784万円（有価証券報告書）", tag: "電力・ガス", scope: "管理職を除く" },
   { slug: "toho-gas", name: "東邦ガス", salary: "約733万円（有価証券報告書）", tag: "電力・ガス", scope: "管理職を除く" },
+  { slug: "toppan", name: "TOPPAN", salary: "約780万円（親会社の有価証券報告書・事業会社TOPPAN株式会社）", tag: "印刷・情報", scope: "就業人員7,896人の平均（持株会社は約868万円）" },
 ];
 
 export const COMPANY_COUNT = COMPANIES.length;
