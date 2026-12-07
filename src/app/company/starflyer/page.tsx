@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "スターフライヤーの平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月25日提出、EDINETで2026年10月18日確認）によると、平均年間給与は6,967千円（約696万円・提出会社単体）です。619万円（2024年3月期）→631万円（2025年3月期）→696万円（2026年3月期）と推移しています（2025年3月期以前はIR BANK掲載値・2026年9月22日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月25日提出、EDINETで2026年10月18日確認）によると、平均年間給与は6,967千円（約696万円・提出会社単体）です。619万円（2024年3月期）→631万円（2025年3月期）→696万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月7日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "スターフライヤーは中途採用を行っていますか？",
@@ -110,7 +110,7 @@ export default function CompanyCareer() {
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約696万円です（6,967千円、2026年3月期・有価証券報告書、EDINETで2026年10月18日確認）。提出会社単体の全従業員の平均値です。</li>
-            <li>619万円（2024年3月期）→631万円（2025年3月期）→696万円（2026年3月期）と推移しています。2023年3月期の500万円から3年で196万円増加しており、4社の中で最も伸び率が大きくなっています。</li>
+            <li>619万円（2024年3月期）→631万円（2025年3月期）→696万円（2026年3月期）と推移しています。2024年3月期から2年で77万円（約12%）増加しており、当サイトが収録する空運4社の中で最も伸び率が大きくなっています。なお、2023年3月期以前の有価証券報告書（<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R61M.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第21期</a>）は平均年間給与を百万円単位（5百万円）で記載しているため、千円単位の2024年3月期以降と同じ精度では比較できません。</li>
             <li>中途採用は公式の「中途採用情報」に7職種が掲載されています（2026年10月27日確認）。総合職は各1名程度で、いずれも実務経験を必須としています。</li>
             <li>平均年齢は38.7歳、平均勤続年数は8.6年です。航空は旅客需要と燃油費の影響を受けやすく、コロナ禍で大きく落ち込んだ後に回復した経緯があります。単年の平均額だけでなく、推移もあわせて確認することをおすすめします。</li>
           </ul>
@@ -139,7 +139,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YJFT.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月25日提出、EDINETで2026年10月18日確認）、それ以前の推移はIR BANK掲載値（2026年9月22日確認）に基づく提出会社単体・全従業員の平均です。航空会社は総合職・客室乗務員・整備士など職種によって働き方も処遇体系も異なり、提出会社に在籍する従業員の構成は会社ごとに違います。職種・年代・役職により実際の年収は異なるため、比較には幅がある点にご留意ください。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YJFT.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月25日提出、EDINETで2026年10月18日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W8W7.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第23期の有価証券報告書</a>（2025年6月30日提出・PDF 9ページ・6,319千円・741名・39.0歳・9.0年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TWWL.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第22期の有価証券報告書</a>（2024年6月28日提出・PDF 8ページ・6,194千円・702名・39.0歳・8.3年）の「提出会社の状況」の原本（EDINETで2026年12月7日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。航空会社は総合職・客室乗務員・整備士など職種によって働き方も処遇体系も異なり、提出会社に在籍する従業員の構成は会社ごとに違います。職種・年代・役職により実際の年収は異なるため、比較には幅がある点にご留意ください。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">スターフライヤーの中途採用の状況</h2>
