@@ -109,6 +109,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/oishiru-career/", name: "オイシルキャリア", tag: "スーパー・生鮮" },
       { href: "/review/zeicari/", name: "ゼイキャリ", tag: "税理士ハイクラス" },
       { href: "/review/yamato-hc/", name: "ヤマトヒューマンキャピタル", tag: "M&A・ファンド" },
+      { href: "/review/kotora/", name: "コトラ", tag: "金融・コンサル・ハイクラス" },
       { href: "/review/ties/", name: "タイズ", tag: "関西メーカー" },
       { href: "/review/susucari/", name: "サスキャリ", tag: "ESG・サステナ" },
       { href: "/review/security-work/", name: "セキュリティーワーク", tag: "警備員" },
