@@ -357,6 +357,7 @@ export default function HomePage() {
           <Link href="/area/fukuoka/" className="text-teal underline mx-2">福岡</Link>
           <span className="mx-2 text-black/20">|</span>
           <Link href="/type/freelance/" className="text-teal underline mx-2">フリーランス</Link>
+          <Link href="/type/freeter/" className="text-teal underline mx-2">フリーター</Link>
         </div>
       </section>
 
