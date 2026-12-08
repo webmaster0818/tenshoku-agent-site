@@ -18,6 +18,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/miidas/", name: "ミイダス", tag: "オファー型・診断" },
       { href: "/review/workport/", name: "ワークポート", tag: "全職種・全国拠点" },
       { href: "/review/en-tenshoku/", name: "エン転職", tag: "求人サイト・取材型" },
+      { href: "/review/rikunabi-next/", name: "リクナビNEXT", tag: "求人サイト・Indeed Japan提供" },
       { href: "/review/en-agent/", name: "エン エージェント", tag: "30-40代・経験を活かす転職" },
       { href: "/review/jac/", name: "JACリクルートメント", tag: "ハイクラス" },
       { href: "/review/assign/", name: "ASSIGN(アサイン)", tag: "若手ハイエンド" },
