@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "NSユナイテッド海運の平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月23日提出、EDINETで2026年10月20日確認）によると、平均年間給与は11,966,894円（約1,196万円・提出会社単体）です。1,143万円（2024年3月期）→1,102万円（2025年3月期）→1,196万円（2026年3月期）と推移しています（2025年3月期以前はIR BANK掲載値・2026年9月22日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月23日提出、EDINETで2026年10月20日確認）によると、平均年間給与は11,966,894円（約1,196万円・提出会社単体）です。1,143万円（2024年3月期）→1,102万円（2025年3月期）→1,196万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月8日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "NSユナイテッド海運は中途採用を行っていますか？",
@@ -127,7 +127,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCN8.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月23日提出、EDINETで2026年10月20日確認）、それ以前の推移はIR BANK掲載値（2026年9月22日確認）に基づく提出会社単体・全従業員の平均です。海運会社は陸上勤務職と海上職で働き方も処遇体系も異なり、提出会社に在籍する従業員の構成は会社ごとに違います。職種・年代・役職により実際の年収は異なるため、比較には幅がある点にご留意ください。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCN8.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月23日提出、EDINETで2026年10月20日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W1FW.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">2024年度の有価証券報告書</a>（2025年6月20日提出・PDF 11ページ・11,020,063円・247人・40.1歳・14.7年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TPU4.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">2023年度の有価証券報告書</a>（2024年6月26日提出・PDF 11ページ・11,432,364円・234人・40.2歳・13.8年）の「提出会社の状況」の原本（EDINETで2026年12月8日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。海運会社は陸上勤務職と海上職で働き方も処遇体系も異なり、提出会社に在籍する従業員の構成は会社ごとに違います。職種・年代・役職により実際の年収は異なるため、比較には幅がある点にご留意ください。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">NSユナイテッド海運の中途採用の状況</h2>
@@ -145,7 +145,7 @@ export default function CompanyCareer() {
         <div className="grid sm:grid-cols-2 gap-4 mb-8">
           {[
             { title: "平均年収1,196万円の水準", desc: "当サイト収録企業の中でも海運各社は最上位帯にあり、NSユナイテッド海運は海運5社中5位です。" },
-            { title: "市況連動の振れ幅", desc: "1,143→1,102→1,196万円と年ごとに動きます。賞与比率が高い業界であることの表れです。" },
+            { title: "市況連動の振れ幅", desc: "1,143→1,102→1,196万円と年ごとに動いています。有価証券報告書の平均年間給与は賞与を含む値のため、業績に応じた賞与の増減も反映されます。" },
             { title: "グローバルな事業基盤", desc: "航路・顧客とも海外が中心で、英語を使う実務や海外勤務の機会があります。" },
             { title: "専門性の高い実務", desc: "営業(オペレーション)・船舶管理・財務・法務など、職種ごとの専門実務経験が評価されます。" }
           ].map((point) => (

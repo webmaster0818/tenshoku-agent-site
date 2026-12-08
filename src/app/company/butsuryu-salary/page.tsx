@@ -23,7 +23,7 @@ const ranking = [
   { rank: 5, slug: "sg-holdings", name: "SGホールディングス", salary: "約786万円", term: "2026年3月期", note: "佐川急便を中核とする持株会社です。平均勤続9.9年と短めです。", field: "持株会社(宅配)" },
   { rank: 6, slug: "sankyu", name: "山九", salary: "約730万円", term: "2026年3月期", note: "プラント機工と物流を一体で運営しています。最新期は+89万円と、8社で最大の上げ幅です。", field: "プラント・物流" },
   { rank: 7, slug: "seino-hd", name: "セイノーホールディングス", salary: "約711万円", term: "2026年3月期", note: "西濃運輸(カンガルー便)の持株会社です。660万円まで下げた後、3期連続で回復しています。", field: "持株会社(特別積合せ)" },
-  { rank: 8, slug: "kamigumi", name: "上組", salary: "約703万円", term: "2026年3月期", note: "港湾運送の専業大手です。直近3期とも上昇しています。", field: "港湾運送" },
+  { rank: 8, slug: "kamigumi", name: "上組", salary: "約703万円", term: "2026年3月期", note: "港湾運送の専業大手です。2025年3月期・2026年3月期と2期続けて上昇しています(637→661→703万円)。", field: "港湾運送" },
 ];
 
 const faqData = [

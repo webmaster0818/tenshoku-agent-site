@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "三菱倉庫の平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月24日提出、EDINETで2026年10月23日確認）によると、平均年間給与は9,430,883円（約943万円・提出会社単体）です。938万円（2024年3月期）→912万円（2025年3月期）→943万円（2026年3月期）と推移しています（2025年3月期以前はIR BANK掲載値・2026年10月15日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月24日提出、EDINETで2026年10月23日確認）によると、平均年間給与は9,430,883円（約943万円・提出会社単体）です。938万円（2024年3月期）→912万円（2025年3月期）→943万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月8日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "三菱倉庫は中途採用を行っていますか？",
@@ -148,7 +148,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YA7K.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月24日提出、EDINETで2026年10月23日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年10月15日確認）に基づく提出会社単体・全従業員の平均です。有価証券報告書には従業員数1,026名（ほかに臨時従業員数839名）、対前事業年度増減率3.3%と記載されています。物流会社は総合職・ドライバー職・現業職など職種によって働き方も処遇体系も異なり、提出会社(とくに持株会社)に在籍する従業員の構成は会社ごとに大きく違います。職種・年代・役職により実際の年収は異なるため、比較には幅がある点にご留意ください。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YA7K.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月24日提出、EDINETで2026年10月23日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W207.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第222期の有価証券報告書</a>（2025年6月25日提出・PDF 10ページ・9,127,324円・1,009名・40.7歳・16.0年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TRBR.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第221期の有価証券報告書</a>（2024年6月27日提出・PDF 10ページ・9,383,885円・976名・40.5歳・15.9年）の「提出会社の状況」の原本（EDINETで2026年12月8日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。有価証券報告書には従業員数1,026名（ほかに臨時従業員数839名）、対前事業年度増減率3.3%と記載されています。物流会社は総合職・ドライバー職・現業職など職種によって働き方も処遇体系も異なり、提出会社(とくに持株会社)に在籍する従業員の構成は会社ごとに大きく違います。職種・年代・役職により実際の年収は異なるため、比較には幅がある点にご留意ください。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">三菱倉庫の中途採用の募集要項（基本給・職務・応募資格）</h2>
