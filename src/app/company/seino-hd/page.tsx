@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "セイノーホールディングスの平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月24日提出、EDINETで2026年10月19日確認）によると、平均年間給与は7,118千円（約711万円・提出会社単体）です。671万円（2024年3月期）→691万円（2025年3月期）→711万円（2026年3月期）と推移しています（2025年3月期以前はIR BANK掲載値・2026年9月22日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月24日提出、EDINETで2026年10月19日確認）によると、平均年間給与は7,118千円（約711万円・提出会社単体）です。671万円（2024年3月期）→691万円（2025年3月期）→711万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月9日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "セイノーホールディングスは中途採用を行っていますか？",
@@ -100,7 +100,7 @@ export default function CompanyCareer() {
             <li>平均年間給与は約711万円（7,118千円、2026年3月期・有価証券報告書、EDINETで2026年10月19日確認）。提出会社単体の全従業員の平均値です。</li>
             <li>671万円（2024年3月期）→691万円（2025年3月期）→711万円（2026年3月期）と推移しています。2022年3月期の720万円から一度660万円まで下がり、そこから3期連続で回復しています。</li>
             <li>キャリア採用の情報は公式採用ページで確認できます（2026年9月22日確認）。</li>
-            <li>平均年齢は43.6歳、平均勤続年数は17.4年です。物流は燃料費・人件費・取扱量の影響を受けやすく、2024年問題以降の運賃改定や賃上げが数字に表れ始めています。単年の平均額だけでなく、推移もあわせて確認することをおすすめします。</li>
+            <li>平均年齢は43.6歳、平均勤続年数は17.4年です。平均年間給与は賞与を含む値で、提出会社に在籍する従業員の構成によっても変わります。単年の平均額だけでなく、推移もあわせて確認することをおすすめします。</li>
           </ul>
         </div>
 
@@ -127,7 +127,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YI52.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月24日提出、EDINETで2026年10月19日確認）、それ以前の推移はIR BANK掲載値（2026年9月22日確認）に基づく提出会社単体・全従業員の平均です。物流会社は総合職・ドライバー職・現業職など職種によって働き方も処遇体系も異なり、提出会社(とくに持株会社)に在籍する従業員の構成は会社ごとに大きく違います。職種・年代・役職により実際の年収は異なるため、比較には幅がある点にご留意ください。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YI52.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月24日提出、EDINETで2026年10月19日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W4TE.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第104期の有価証券報告書</a>（2025年6月25日提出・PDF 15ページ・6,916千円・261名・43.7歳・17.8年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TWCC.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第103期の有価証券報告書</a>（2024年6月27日提出・PDF 15ページ・6,710千円・251名）、2023年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R7O7.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第102期の有価証券報告書</a>（2023年6月29日提出・PDF 15ページ・6,609千円・160名）、2022年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100OKLK.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第101期の有価証券報告書</a>（2022年6月29日提出・PDF 15ページ・7,204千円・111名）の「提出会社の状況」の原本（EDINETで2026年12月9日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。提出会社の従業員数は111名（2022年3月期）から254名（2026年3月期）に増えており、推移は在籍者の構成の変化を含む点にご留意ください。物流会社は総合職・ドライバー職・現業職など職種によって働き方も処遇体系も異なり、提出会社(とくに持株会社)に在籍する従業員の構成は会社ごとに大きく違います。職種・年代・役職により実際の年収は異なるため、比較には幅がある点にご留意ください。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">セイノーホールディングスの中途採用の状況</h2>
@@ -144,7 +144,7 @@ export default function CompanyCareer() {
         <div className="grid sm:grid-cols-2 gap-4 mb-8">
           {[
             { title: "平均年収711万円の水準", desc: "当サイトに収録している陸運・物流8社の中で、セイノーホールディングスは7位です。" },
-            { title: "直近3期の推移", desc: "671→691→711万円と年ごとに変動しています。運賃改定や賃上げの動きが数字に表れています。" },
+            { title: "直近3期の推移", desc: "671→691→711万円と推移しています。2023年3月期の660万円から3期続けて上昇しています。" },
             { title: "グローバルな事業基盤", desc: "国際輸送や海外拠点を持つ会社では、英語を使う実務や海外勤務の機会があります。" },
             { title: "専門性の高い実務", desc: "営業・倉庫運営・国際輸送・IT・財務など、職種ごとの専門実務経験が評価されます。" }
           ].map((point) => (
