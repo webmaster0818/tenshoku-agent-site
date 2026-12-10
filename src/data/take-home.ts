@@ -110,10 +110,11 @@ export type TakeHome = {
   rate: number;
 };
 
-export function calcTakeHome(annual: number, over40 = false): TakeHome {
+// healthRate：健康保険料率（省略時は協会けんぽ東京支部）。都道府県別の比較に使う
+export function calcTakeHome(annual: number, over40 = false, healthRate: number = RATES.health): TakeHome {
   const monthly = annual / 12;
   const grade = standardMonthly(monthly);
-  const hRate = RATES.health / 2 + RATES.childSupport / 2 + (over40 ? RATES.care / 2 : 0);
+  const hRate = healthRate / 2 + RATES.childSupport / 2 + (over40 ? RATES.care / 2 : 0);
   const health = Math.round(grade * hRate) * 12;
   const pension = Math.round(Math.min(grade, RATES.pensionCap) * (RATES.pension / 2)) * 12;
   const employment = Math.round(monthly * RATES.employment) * 12;
