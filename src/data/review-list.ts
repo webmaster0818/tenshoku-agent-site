@@ -126,6 +126,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/yamedoki/", name: "退職代行ヤメドキ", tag: "後払い対応" },
       { href: "/review/watashi-next/", name: "わたしNEXT", tag: "女性退職代行" },
       { href: "/review/otoko-taishoku/", name: "男の退職代行", tag: "男性退職代行" },
+      { href: "/review/taishoku-jobs/", name: "退職代行Jobs", tag: "労働組合連携" },
       { href: "/review/webfree/", name: "ウェブフリ", tag: "有料スクール・フリーランス育成" },
       { href: "/review/techcamp/", name: "テックキャンプ", tag: "有料スクール・給付金対象" },
     ],
