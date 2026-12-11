@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "サイボウズの平均年収はいくらですか？",
-    a: "2025年12月期の有価証券報告書（2026年3月27日提出、EDINETで2026年10月26日確認）によると、平均年間給与は7,188,078円（約718万円・提出会社単体）です。663万円（2023年12月期）→687万円（2024年12月期）→718万円（2025年12月期）と推移しています（2024年12月期以前はIR BANK掲載値・2026年8月29日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2025年12月期の有価証券報告書（2026年3月27日提出、EDINETで2026年10月26日確認）によると、平均年間給与は7,188,078円（約718万円・提出会社単体）です。663万円（2023年12月期）→687万円（2024年12月期）→718万円（2025年12月期）と推移しています（2024年12月期・2023年12月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月11日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "サイボウズは中途採用を行っていますか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "サイボウズへの転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-08-29",
+  dateModified: "2026-12-11",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/cybozu/" },
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2025年12月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUKS.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年3月27日提出、EDINETで2026年10月26日確認）、2024年12月期以前の推移はIR BANK掲載値（2026年8月29日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、従業員数（1,080人、臨時雇用者107人は外書）は就業人員で、平均年間給与は賞与、基準外賃金及び持株会奨励金を含みます。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2025年12月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUKS.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年3月27日提出、EDINETで2026年10月26日確認）、2024年12月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VHOF.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第28期の有価証券報告書</a>（2025年3月28日提出・PDF 7ページ・6,879,178円・1,030人・35.8歳・6.2年）、2023年12月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100T5RW.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第27期の有価証券報告書</a>（2024年3月29日提出・PDF 6ページ・6,636,491円・1,003人・35.3歳・5.7年）の「提出会社の状況」の原本（EDINETで2026年12月11日確認）に基づく提出会社単体の平均です。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、従業員数（1,080人、臨時雇用者107人は外書）は就業人員で、平均年間給与は賞与、基準外賃金及び持株会奨励金を含みます。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">サイボウズの中途採用の状況</h2>

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "アズビルの平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月19日提出、EDINETで2026年10月22日確認）によると、平均年間給与は9,182,109円（約918万円・提出会社単体）です。761万円（2024年3月期）→833万円→918万円と直近2年で計157万円上昇しています（2025年3月期以前はIR BANK掲載値・2026年8月16日確認）。従業員5,143名（提出会社）の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月19日提出、EDINETで2026年10月22日確認）によると、平均年間給与は9,182,109円（約918万円・提出会社単体）です。761万円（2024年3月期）→833万円→918万円と直近2年で計157万円上昇しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月11日確認）。従業員5,143名（提出会社）の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "アズビルは中途採用を行っていますか？",
@@ -46,7 +46,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "アズビルへの転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-08-16",
+  dateModified: "2026-12-11",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/azbil/" },
@@ -135,7 +135,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YEE5.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月19日提出、EDINETで2026年10月22日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年8月16日確認）に基づく提出会社単体・全従業員の平均です。有価証券報告書の注記により、平均年間給与は賞与及び基準外賃金を含みます。対前事業年度増減率は10.1%で、定例の賃金改定や業績連動による賞与増に加え、2025年度に実施した人事制度改定に伴う報酬水準の見直し及び手当の新設等の影響を含むと記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YEE5.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月19日提出、EDINETで2026年10月22日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W1MM.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第103期の有価証券報告書</a>（2025年6月23日提出・PDF 9ページ・8,337,376円・5,052人・45.7歳・19.7年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TQOR.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第102期の有価証券報告書</a>（2024年6月25日提出・PDF 8ページ・7,618,824円・5,163人・45.9歳・20.0年）の「提出会社の状況」の原本（EDINETで2026年12月11日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、平均年間給与は賞与及び基準外賃金を含みます。対前事業年度増減率は10.1%で、注記には「定例の賃金改定や業務連動による賞与増に加え、2025年度に実施した人事制度改定に伴う報酬水準の見直し及び手当の新設等の影響を含んでおります」と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">アズビルの中途採用の状況</h2>

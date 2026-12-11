@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "アンリツの平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月23日提出、EDINETで2026年10月23日確認）によると、平均年間給与は7,838千円（約783万円・万円未満切り捨て・提出会社単体）です。744万円（2024年3月期）→730万円（2025年3月期）→783万円（2026年3月期）と推移しています（2025年3月期以前はIR BANK掲載値・2026年8月29日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月23日提出、EDINETで2026年10月23日確認）によると、平均年間給与は7,838千円（約783万円・万円未満切り捨て・提出会社単体）です。744万円（2024年3月期）→730万円（2025年3月期）→783万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月11日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "アンリツは中途採用を行っていますか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "アンリツへの転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-08-29",
+  dateModified: "2026-12-11",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/anritsu/" },
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YH5E.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月23日提出、EDINETで2026年10月23日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年8月29日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、従業員数（1,734人）は就業人員で、平均年間給与は税込額で基準外賃金等諸手当及び賞与を含みます。対前事業年度増減率は7.3%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YH5E.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月23日提出、EDINETで2026年10月23日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W3T4.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第99期の有価証券報告書</a>（2025年6月25日提出・PDF 10ページ・7,304千円・1,713人・45.8歳・21.0年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TR4W.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第98期の有価証券報告書</a>（2024年6月25日提出・PDF 10ページ・7,442千円・1,732人・45.1歳・20.3年）の「提出会社の状況」の原本（EDINETで2026年12月11日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、従業員数（1,734人）は就業人員で、平均年間給与は税込額で基準外賃金等諸手当及び賞与を含みます。対前事業年度増減率は7.3%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">アンリツの中途採用の状況</h2>
