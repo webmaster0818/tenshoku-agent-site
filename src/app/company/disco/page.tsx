@@ -22,7 +22,7 @@ const faqData = [
   },
   {
     "q": "ディスコの年収はなぜ高いのですか？",
-    "a": "有価証券報告書で確認できる範囲では、平均年間給与は賞与及び基準外賃金を含む数値であり、同社は独自の社内管理会計「個人Will会計」を運用し、有価証券報告書に「個人Will会計上の収支は自身の賞与に反映されます」と記載されています。つまり賞与が個人の成果に連動する仕組みで、業績や個人の成果により支給水準は変動し得ます。直近5年の平均年収はIR BANK集計で1,140万円（2022年3月期）から1,879万円（2026年3月期）へ推移しています。"
+    "a": "有価証券報告書で確認できる範囲では、平均年間給与は賞与及び基準外賃金を含む数値であり、同社は独自の社内管理会計「個人Will会計」を運用し、有価証券報告書に「個人Will会計上の収支は自身の賞与に反映されます」と記載されています。つまり賞与が個人の成果に連動する仕組みで、業績や個人の成果により支給水準は変動し得ます。直近5年の平均年間給与は、各期の有価証券報告書の原本で1,140万円（2022年3月期）から1,879万円（2026年3月期）へ推移しています（EDINETで2026年12月12日確認）。"
   },
   {
     "q": "ディスコは中途採用を行っていますか？",
@@ -46,7 +46,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "ディスコへの転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-08-01",
+  dateModified: "2026-12-12",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/disco/" },
@@ -132,7 +132,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YC6I.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月16日提出、EDINETで2026年10月23日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。2025年3月期以前の推移はIR BANK掲載値です。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YC6I.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月16日提出、EDINETで2026年10月23日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。2025年3月期以前の推移は、2025年3月期が<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W0JY.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第86期の有価証券報告書</a>（2025年6月24日提出・PDF 7ページ・16,718,921円・3,486名・37.3歳・10.7年）、2024年3月期が<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TNLG.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第85期</a>（2024年6月21日提出・PDF 7ページ・15,071,169円・3,272名・37.0歳・10.6年）、2023年3月期が<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R389.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第84期</a>（2023年6月29日提出・PDF 7ページ・13,296,215円・3,093名・37.6歳・11.1年）、2022年3月期が<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100OJ7R.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第83期</a>（2022年6月29日提出・PDF 7ページ・11,409,726円・2,954名・37.7歳・11.3年）の「提出会社の状況」の原本（EDINETで2026年12月12日確認）によります。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">ディスコの中途採用の状況</h2>
@@ -189,7 +189,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>18,795,641円（2026年3月期）は提出会社単体・全従業員3,687名の平均です。職種・役職・個人により実際の水準は異なります。</li>
             <li>有価証券報告書の注記のとおり、賞与及び基準外賃金を含む数値です。賞与には「個人Will会計上の収支」が反映されると有価証券報告書に記載があり、業績や個人の成果により変動する可能性があります。</li>
-            <li>IR BANK集計の推移では2022年3月期1,140万円→2023年3月期1,329万円→2024年3月期1,507万円→2025年3月期1,671万円→2026年3月期1,879万円と推移しています。</li>
+            <li>各期の有価証券報告書の原本では2022年3月期1,140万円→2023年3月期1,329万円→2024年3月期1,507万円→2025年3月期1,671万円→2026年3月期1,879万円と推移しています。</li>
             <li>中途入社時の提示額はポジション・経験により異なるため、公式の年収分布図や転職エージェント経由での確認が有効です。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-3">正確な想定年収は、転職エージェントを通じてポジションごとのレンジを確認することをおすすめします。</p>

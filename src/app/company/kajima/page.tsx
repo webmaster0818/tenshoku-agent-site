@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "鹿島建設の平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月24日提出、EDINETで2026年10月26日確認）によると、平均年間給与は12,454,406円（約1,245万円・提出会社単体）です。1,177万円（2024年3月期）→1,184万円（2025年3月期）→1,245万円（2026年3月期）と推移しています（2025年3月期以前はIR BANK掲載値・2026年9月12日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月24日提出、EDINETで2026年10月26日確認）によると、平均年間給与は12,454,406円（約1,245万円・提出会社単体）です。1,177万円（2024年3月期）→1,184万円（2025年3月期）→1,245万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月12日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "鹿島建設は中途採用を行っていますか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "鹿島建設への転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-09-06",
+  dateModified: "2026-12-12",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/kajima/" },
@@ -94,7 +94,7 @@ export default function CompanyCareer() {
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約1,245万円（12,454,406円、2026年3月期・有価証券報告書、EDINETで2026年10月26日確認）。提出会社単体の全従業員の平均値です。</li>
-            <li>1,177万円（2024年3月期）→1,184万円（2025年3月期）→1,245万円（2026年3月期）と推移しています（3年連続で上昇し、当サイト収録のゼネコン9社で最高）。</li>
+            <li>1,177万円（2024年3月期）→1,184万円（2025年3月期）→1,245万円（2026年3月期）と推移しています（3期連続で上昇しています。2026年3月期の平均年間給与は、当サイトが収録するゼネコン9社の中で最も高い値です。各社の2026年3月期の有価証券報告書の原本で2026年12月12日確認）。</li>
             <li>キャリア採用の情報は公式採用情報ページで確認できます（2026年9月12日確認）。</li>
             <li>全従業員平均であり、施工管理・設計・本社部門などで水準は異なります。現場配属の場合は勤務地が全国・海外に及ぶ点もご確認ください。</li>
           </ul>
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YGGI.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月24日提出、EDINETで2026年10月26日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年9月12日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、従業員数（8,959人、臨時従業員2,478人は外数）は就業人員数で執行役員を含まず、出向・留学者等を含めた在籍者数は9,334人です。平均年間給与は賞与及び基準外賃金を含みます。対前事業年度増減率は5.1%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YGGI.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月24日提出、EDINETで2026年10月26日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W14C.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第128期の有価証券報告書</a>（2025年6月25日提出・PDF 11ページ・11,847,369円・8,854人・41.9歳・16.4年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TP3I.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第127期の有価証券報告書</a>（2024年6月26日提出・PDF 10ページ・11,771,990円・8,219人・43.7歳・17.9年）の「提出会社の状況」の原本（EDINETで2026年12月12日確認）に基づく提出会社単体の平均です。2023年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R2GR.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第126期の有価証券報告書</a>（2023年6月29日提出・PDF 10ページ）で11,635,162円で、2024年3月期から3期連続で前期を上回っています。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、従業員数（8,959人、臨時従業員2,478人は外数）は就業人員数で執行役員を含まず、出向・留学者等を含めた在籍者数は9,334人です。平均年間給与は賞与及び基準外賃金を含みます。対前事業年度増減率は5.1%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">鹿島の中途採用の状況</h2>
@@ -140,10 +140,10 @@ export default function CompanyCareer() {
         <h2 id="s4">鹿島で求められる人材</h2>
         <div className="grid sm:grid-cols-2 gap-4 mb-8">
           {[
-            { title: "収録9社トップの1,245万円", desc: "2026年3月期の平均年間給与は当サイト収録の建設9社で最高です。" },
+            { title: "収録9社トップの1,245万円", desc: "2026年3月期の平均年間給与は、当サイトが収録する建設9社の中で最も高い値です（2位の大林組は12,393,648円。各社の有価証券報告書の原本で2026年12月12日確認）。" },
             { title: "スーパーゼネコンの大型案件", desc: "超高層・大規模土木など国内最大級のプロジェクトに携われる立場です。" },
             { title: "海外開発事業の存在感", desc: "北米を中心とする海外事業・不動産開発を収益の柱の一つとしています。" },
-            { title: "平均41.2歳・勤続15.7年", desc: "高年収ながら年齢構成はスーパーゼネコンの中で比較的若めです。" }
+            { title: "平均41.2歳・勤続15.7年", desc: "平均年齢41.2歳は、当サイトが収録する上場のスーパーゼネコン4社（鹿島建設・大林組42.0歳・大成建設42.3歳・清水建設43.7歳）の中で最も低い値です（2026年3月期の有価証券報告書の原本で2026年12月12日確認）。" }
           ].map((point) => (
             <div key={point.title} className="card-hover p-5">
               <h3 className="font-bold text-navy mb-2">{point.title}</h3>

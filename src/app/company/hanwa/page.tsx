@@ -46,7 +46,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "阪和興業の年収・中途採用【2026年10月】平均年収997万円・求人31件・選考の流れと難易度",
-  dateModified: "2026-10-17",
+  dateModified: "2026-12-12",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/hanwa/" },
@@ -115,7 +115,7 @@ export default function CompanyCareer() {
             <li>平均年間給与は9,976千円（約997万円）です（2026年3月期・有価証券報告書、2026年10月17日確認）。提出会社単体の正社員の平均値です。</li>
             <li>849万円（2024年3月期）→925万円（2025年3月期）→997万円（2026年3月期）と推移しており、2年で計148万円上昇して1,000万円に迫る水準です。</li>
             <li>中途採用の求人は公式の求人一覧に31件掲載されています（2026年10月17日確認）。選考は書類選考・適性検査・面接3回で、内定まで概ね1カ月程度です。</li>
-            <li>平均37.4歳・勤続11.3年と収録9社で最も若い構成です。平均年収は年齢構成の影響を受ける点にご注意ください。</li>
+            <li>平均37.4歳・勤続11.3年は、当サイトが収録する商社9社の中で平均年齢・平均勤続年数とも最も低い値です（各社の2026年3月期の有価証券報告書の原本で2026年12月12日確認）。平均年収は年齢構成の影響を受ける点にご注意ください。</li>
           </ul>
         </div>
 
@@ -144,7 +144,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YED6.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月19日提出、公式IRライブラリーで2026年10月17日、EDINETで2026年10月27日確認）、それ以前の推移はIR BANK掲載値（2026年9月15日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、従業員数（1,820名、臨時従業員229名は外書）は関係会社等への出向者を除いた正社員の人数で、取締役を兼任していない執行役員・契約社員・臨時社員・受入出向社員を含みません。平均年間給与は賞与及び基準外賃金を含み、海外駐在員1名と休職者・休業者を計算基礎から除いています。本社・設立・従業員数・営業品目は公式「会社概要」によります。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YED6.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月19日提出、公式IRライブラリーで2026年10月17日、EDINETで2026年10月27日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W5R7.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第78期の有価証券報告書</a>（2025年6月27日提出・PDF 11ページ・9,255千円・1,745名・37.4歳・11.5年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TOKY.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第77期の有価証券報告書</a>（2024年6月27日提出・PDF 11ページ・8,494千円・1,656名・37.8歳・12.0年）の「提出会社の状況」の原本（EDINETで2026年12月12日確認）に基づく提出会社単体の平均です。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、従業員数（1,820名、臨時従業員229名は外書）は関係会社等への出向者を除いた正社員の人数で、取締役を兼任していない執行役員・契約社員・臨時社員・受入出向社員を含みません。平均年間給与は賞与及び基準外賃金を含み、海外駐在員1名と休職者・休業者を計算基礎から除いています。本社・設立・従業員数・営業品目は公式「会社概要」によります。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">阪和興業の中途採用・求人（公式の募集要項）</h2>
@@ -202,7 +202,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>約997万円（2026年3月期）は提出会社単体の正社員の平均であり、職種・年代・役職により実際の水準は異なります。有価証券報告書では、正社員は総合職と一般職の二つの職掌に区分されていると説明されています。</li>
             <li>平均年間給与には賞与及び基準外賃金が含まれます。</li>
-            <li>平均37.4歳・勤続11.3年と収録9社で最も若い構成です。平均年収は年齢構成の影響を受ける点にご注意ください。</li>
+            <li>平均37.4歳・勤続11.3年は、当サイトが収録する商社9社の中で平均年齢・平均勤続年数とも最も低い値です（各社の2026年3月期の有価証券報告書の原本で2026年12月12日確認）。平均年収は年齢構成の影響を受ける点にご注意ください。</li>
             <li>中途入社時の処遇（基本給・賞与）は経験・能力を考慮して当社規程により決定され、具体的な金額は採用内定通知書で伝えられます（公式「よくあるご質問」）。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-3">正確な想定年収は、転職エージェントを通じてポジションごとのレンジを確認することをおすすめします。</p>

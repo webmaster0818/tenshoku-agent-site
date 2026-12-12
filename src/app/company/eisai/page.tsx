@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "エーザイの平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月12日提出、EDINETで2026年10月28日確認）によると、平均年間給与は11,233,821円（約1,123万円・提出会社単体）です。1,053万円（2024年3月期）→1,055万円（2025年3月期）→1,123万円（2026年3月期）と推移しています。（2025年3月期以前はIR BANK掲載値・2026年9月6日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月12日提出、EDINETで2026年10月28日確認）によると、平均年間給与は11,233,821円（約1,123万円・提出会社単体）です。1,053万円（2024年3月期）→1,055万円（2025年3月期）→1,123万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月12日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "エーザイは中途採用を行っていますか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "エーザイへの転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-09-06",
+  dateModified: "2026-12-12",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/eisai/" },
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YB05.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月12日提出、EDINETで2026年10月28日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年9月6日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、従業員数（2,979名）は社外への出向者を除き、社外からの出向者を含めた就業人員数です。平均年間給与は基準内賃金、基準外賃金および賞与を含みます。対前事業年度増減率は6.4%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YB05.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月12日提出、EDINETで2026年10月28日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VXIO.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第113期の有価証券報告書</a>（2025年6月13日提出・PDF 10ページ・10,556,563円・2,998名・44.6歳・18.5年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TM93.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第112期の有価証券報告書</a>（2024年6月14日提出・PDF 10ページ・10,538,622円・2,984名・44.2歳・18.5年）の「提出会社の状況」の原本（EDINETで2026年12月12日確認）に基づく提出会社単体の平均です。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、従業員数（2,979名）は社外への出向者を除き、社外からの出向者を含めた就業人員数です。平均年間給与は基準内賃金、基準外賃金および賞与を含みます。対前事業年度増減率は6.4%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">エーザイの中途採用の状況</h2>
@@ -142,7 +142,7 @@ export default function CompanyCareer() {
           {[
             { title: "認知症・神経領域の専門性", desc: "レカネマブのグローバル展開に伴い、神経領域の開発・メディカル人材の需要が高まっています。" },
             { title: "がん領域の開発経験", desc: "もう一つの柱であるオンコロジーの臨床開発経験が活きます。" },
-            { title: "長期就業型の社風", desc: "平均勤続18.5年は、当サイトが収録する製薬8社の中で最長クラスの定着率です。" },
+            { title: "長期就業型の社風", desc: "平均勤続18.5年は、当サイトが収録する製薬8社の中で第一三共（19.9年）に次いで長い水準です（各社の最新の有価証券報告書の原本で2026年12月12日確認）。" },
             { title: "グローバル薬事・市販後", desc: "米欧アジアでの承認・市販後対応の実務が評価されます。" }
           ].map((point) => (
             <div key={point.title} className="card-hover p-5">

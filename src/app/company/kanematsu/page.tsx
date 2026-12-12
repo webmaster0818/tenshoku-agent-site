@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "兼松の平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月22日提出、EDINETで2026年10月27日確認）によると、平均年間給与は12,015,894円（約1,201万円・提出会社単体）です。1,009万円（2024年3月期）→1,143万円（2025年3月期）→1,201万円（2026年3月期）と推移しています。（2025年3月期以前はIR BANK掲載値・2026年9月5日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月22日提出、EDINETで2026年10月27日確認）によると、平均年間給与は12,015,894円（約1,201万円・提出会社単体）です。1,009万円（2024年3月期）→1,143万円（2025年3月期）→1,201万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月12日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "兼松は中途採用を行っていますか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "兼松への転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-09-05",
+  dateModified: "2026-12-12",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/kanematsu/" },
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YGCZ.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月22日提出、EDINETで2026年10月27日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年9月5日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、平均年間給与は賞与及び時間外勤務手当等を含みます。従業員数は861人（臨時従業員41人は外数）で、他社からの出向者を含め他社への出向者139人を除いた就業人員数は738人です。対前事業年度増減率は5.1%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YGCZ.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月22日提出、EDINETで2026年10月27日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W7BP.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第131期の有価証券報告書</a>（2025年6月26日提出・PDF 11ページ・11,434,189円・821人・38.2歳・12.7年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TWIJ.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第130期の有価証券報告書</a>（2024年6月28日提出・PDF 11ページ・10,095,099円・812人・38.4歳・13.2年）の「提出会社の状況」の原本（EDINETで2026年12月12日確認）に基づく提出会社単体の平均です。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、平均年間給与は賞与及び時間外勤務手当等を含みます。従業員数は861人（臨時従業員41人は外数）で、他社からの出向者を含め他社への出向者139人を除いた就業人員数は738人です。対前事業年度増減率は5.1%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">兼松の中途採用の状況</h2>
@@ -140,9 +140,9 @@ export default function CompanyCareer() {
         <h2 id="s4">兼松で求められる人材</h2>
         <div className="grid sm:grid-cols-2 gap-4 mb-8">
           {[
-            { title: "半導体・電子部品トレードの知見", desc: "電子・デバイス事業が最大の収益柱で、半導体業界の商流を知る人材が最も評価されます。" },
+            { title: "半導体・電子部品トレードの知見", desc: "2026年3月期の有価証券報告書によると、電子・デバイスセグメントの営業活動に係る利益は161億29百万円で、5つの報告セグメントの中で最も大きい値です。同セグメントはモバイル、電子機器・電子材料、半導体部品・製造装置などの事業で構成されています（EDINETで2026年12月12日確認）。" },
             { title: "食料・食品流通の経験", desc: "食肉・食品原料の輸入で長い歴史があり、食品業界の実務が活きます。" },
-            { title: "若い組織での成長", desc: "平均年齢37.7歳と総合商社系で最も若いクラスの構成です。" },
+            { title: "若い組織での成長", desc: "平均年齢37.7歳は、当サイトが収録する商社9社の中で阪和興業（37.4歳）に次いで低い値です（各社の2026年3月期の有価証券報告書の原本で2026年12月12日確認）。" },
             { title: "専門商社ならではの現場裁量", desc: "大手より少数精鋭のため、早い段階から取引の主担当を持てる環境です。" }
           ].map((point) => (
             <div key={point.title} className="card-hover p-5">
