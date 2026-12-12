@@ -67,7 +67,7 @@ export function residentBasicDeduction(totalIncome: number): number {
   return 0;
 }
 
-function incomeTaxRaw(t: number): number {
+export function incomeTaxRaw(t: number): number {
   const br: [number, number, number][] = [
     [1950000, 0.05, 0],
     [3300000, 0.1, 97500],
