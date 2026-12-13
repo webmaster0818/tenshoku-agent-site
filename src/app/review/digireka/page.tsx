@@ -21,7 +21,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "デジレカの口コミ・評判は？マーケティング職特化の転職エージェントを解説【2026年11月】",
-  dateModified: "2026-11-30",
+  dateModified: "2026-12-14",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/digireka/" },
@@ -44,6 +44,10 @@ const faqData = [
   {
     q: "面談はオンラインでできますか？",
     a: "できます。公式サイトのQ&Aでは、対面のほか、電話や各種オンライン会議ツール（Zoom、Google Meetなど）での面談が可能と案内されています（2026年11月30日確認）。相談者の都合に合わせて面談方法やツールを提案するとしています。",
+  },
+  {
+    q: "地方に住んでいても利用できますか？地方の求人はありますか？",
+    a: "面談は電話やオンライン会議ツールでも受けられると公式サイトのQ&Aで案内されているため、居住地にかかわらず相談はできます。一方で、紹介できる求人の勤務地の範囲（地方の求人の有無や件数）は公式サイトに記載がありません（2026年12月14日確認）。地方勤務を希望する場合は、面談の際に希望エリアの求人があるかを確認し、地域の求人も扱う総合型エージェントとの併用をおすすめします。",
   },
   {
     q: "デジレカに悪い口コミはありますか？",
@@ -109,7 +113,7 @@ export default function DigirekaReview() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
             デジレカの口コミ・評判は？マーケティング職特化の転職エージェントを解説【2026年11月】
           </h1>
-          <p className="text-xs text-text-muted mb-3">最終更新: 2026年11月30日（公式サイト・運営会社サイト・厚生労働省の許可情報を再確認。口コミの掲載状況は2026年11月14日の調査結果です）</p>
+          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月14日（公式サイトで面談方法と勤務地の記載を確認しFAQを追加。公式サイト・運営会社サイト・厚生労働省の許可情報の再確認は2026年11月30日、口コミの掲載状況は2026年11月14日の調査結果です）</p>
           <p className="text-text-secondary leading-relaxed">
             デジレカは、株式会社マルニが運営するマーケティング領域特化型の転職エージェントです。
             マーケティング領域の職種を対象に、マーケティング経験者（かつ現役）のスタッフがキャリア相談から入社後フォローまで伴走するのが特徴です。
@@ -412,6 +416,7 @@ export default function DigirekaReview() {
               <li>幅広い業界・職種の求人を横断的に比較したい人 →総合型エージェントの併用をおすすめします</li>
               <li>20〜30代でマーケ以外も含めた成長企業・ハイエンド志向の人 →<Link href="/review/assign/" className="text-teal underline">ASSIGN（アサイン）</Link>も選択肢になります</li>
               <li>同じマーケティング職特化のエージェントと比べたい人 →2026年10月に開始した<Link href="/review/be-marketer-career/" className="text-teal underline">Be Marketer Career</Link>も比較対象になります（運営会社・許可番号を2026年11月27日に確認）</li>
+              <li>マーケティング職の求人件数で比べたい人 →<Link href="/review/massmedian/" className="text-teal underline">マスメディアン</Link>などマーケティング職の求人を扱う5社の公開件数と許可番号を、<Link href="/knowledge/web-marketing-agent/" className="text-teal underline">Webマーケティングの転職エージェント比較</Link>で各社公式サイトの表示をもとに整理しています（デジレカは求人件数の公表がないため件数比較の対象外です）</li>
             </ul>
           </div>
         </div>
