@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "コニカミノルタの平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月12日提出、EDINETで2026年10月19日確認）によると、平均年間給与は8,441,281円（約844万円・提出会社単体）で、対前事業年度増減率は2.7%です。799万円（2024年3月期）→821万円→844万円と3年連続で上昇しています（2025年3月期以前はIR BANK掲載値・2026年8月16日確認）。提出会社の就業人員3,888名の平均で、賞与及び基準外賃金を含みます（有価証券報告書の注記。2026年10月31日に原本を再確認）。職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月12日提出、EDINETで2026年10月19日確認）によると、平均年間給与は8,441,281円（約844万円・提出会社単体）で、対前事業年度増減率は2.7%です。799万円（2024年3月期）→821万円→844万円と3年連続で上昇しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認。2023年3月期は7,443,714円・EDINETで2026年12月13日確認）。提出会社の就業人員3,888名の平均で、賞与及び基準外賃金を含みます（有価証券報告書の注記。2026年10月31日に原本を再確認）。職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "コニカミノルタは中途採用を行っていますか？",
@@ -46,7 +46,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "コニカミノルタへの転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-10-31",
+  dateModified: "2026-12-13",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/konica-minolta/" },
@@ -135,7 +135,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YB93.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月12日提出、EDINETで2026年10月19日確認・10月31日再確認）、それ以前の推移はIR BANK掲載値（2026年8月16日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、従業員数は就業人員数で、平均年間給与は賞与及び基準外賃金を含みます。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YB93.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月12日提出、EDINETで2026年10月19日確認・10月31日再確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VX9B.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第121期の有価証券報告書</a>（2025年6月13日提出・PDF 13ページ・8,211,911円・3,922名・46.3歳・20.8年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TMYQ.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第120期の有価証券報告書</a>（2024年6月19日提出・PDF 13ページ・7,990,466円・4,269名・46.5歳・21.3年）の「提出会社の状況」の原本（EDINETで2026年12月13日確認）に基づく提出会社単体の平均です。2023年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100QZSF.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第119期の有価証券報告書</a>（2023年6月21日提出・PDF 13ページ）で7,443,714円で、2024年3月期から3期連続で前期を上回っています。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、従業員数は就業人員数で、平均年間給与は賞与及び基準外賃金を含みます。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">コニカミノルタの中途採用の状況</h2>

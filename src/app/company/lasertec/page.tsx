@@ -46,7 +46,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "レーザーテックへの転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-10-17",
+  dateModified: "2026-12-13",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/lasertec/" },
@@ -132,7 +132,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※数値は有価証券報告書（提出会社）に基づく単体・全従業員の平均です。出典は<a href="https://www.lasertec.co.jp/ir/data/securities.html" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">レーザーテック公式「有価証券報告書等」</a>掲載の2026年6月期 有価証券報告書です（2026年10月17日確認）。EDINETの<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Z32V.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年9月24日提出）でも同じ値であることを確認しています（2026年10月23日）。2025年6月期以前の推移はIR BANK掲載値です。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※数値は有価証券報告書（提出会社）に基づく単体・全従業員の平均です。出典は<a href="https://www.lasertec.co.jp/ir/data/securities.html" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">レーザーテック公式「有価証券報告書等」</a>掲載の2026年6月期 有価証券報告書です（2026年10月17日確認）。EDINETの<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Z32V.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年9月24日提出）でも同じ値であることを確認しています（2026年10月23日）。2025年6月期以前の推移は、2025年6月期が<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100WQ7F.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第63期の有価証券報告書</a>（2025年9月25日提出・PDF 7ページ・16,808,225円・516名・40.1歳・8.3年）、2024年6月期が<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100UFKD.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第62期</a>（2024年9月27日提出・PDF 7ページ・16,384,248円・479名・39.9歳・8.3年）、2023年6月期が<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100RWZQ.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第61期</a>（2023年9月28日提出・PDF 7ページ・15,812,877円・425名・40.3歳・8.6年）、2022年6月期が<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100P96S.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第60期</a>（2022年9月29日提出・PDF 6ページ・14,482,519円・374名・40.9歳・9.2年）、2021年6月期が<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100MI7Y.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第59期</a>（2021年9月29日提出・PDF 6ページ・13,790,501円・328名・41.5歳・9.8年）の「提出会社の状況」の原本（EDINETで2026年12月13日確認）によります。万円表示は万円未満を切り捨てています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">レーザーテックの中途採用の状況</h2>
@@ -189,7 +189,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>約1,881万円（2026年6月期）は提出会社単体・全従業員534名の平均です。有価証券報告書の注記のとおり、賞与及び時間外手当等の基準外賃金を含みます。</li>
             <li>6月末決算のため、この数値は2026年6月30日現在のものです。次の確定値は2027年6月期の有価証券報告書で公表されます。</li>
-            <li>IR BANK集計の推移では2021年6月期1,379万円→2022年6月期1,448万円→2023年6月期1,581万円→2024年6月期1,638万円→2025年6月期1,680万円と推移しており、2026年6月期は有価証券報告書で1,881万円です。</li>
+            <li>各期の有価証券報告書の原本では2021年6月期1,379万円→2022年6月期1,448万円→2023年6月期1,581万円→2024年6月期1,638万円→2025年6月期1,680万円と推移しており、2026年6月期は有価証券報告書で1,881万円です。</li>
             <li>中途入社時の提示額はポジション・経験により異なるため、転職エージェント経由での確認が有効です。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-3">正確な想定年収は、転職エージェントを通じてポジションごとのレンジを確認することをおすすめします。</p>

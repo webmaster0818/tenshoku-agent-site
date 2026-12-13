@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "コマツ（小松製作所）の平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月18日提出、EDINETで2026年10月29日確認）によると、平均年間給与は9,024,576円（約902万円・提出会社単体）です。830万円（2024年3月期）→859万円（2025年3月期）→902万円（2026年3月期）と推移しています。（2025年3月期以前はIR BANK掲載値・2026年9月2日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月18日提出、EDINETで2026年10月29日確認）によると、平均年間給与は9,024,576円（約902万円・提出会社単体）です。830万円（2024年3月期）→859万円（2025年3月期）→902万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月13日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "コマツ（小松製作所）は中途採用を行っていますか？",
@@ -26,7 +26,7 @@ const faqData = [
   },
   {
     q: "コマツ（小松製作所）はどんな会社ですか？",
-    a: "建設・鉱山機械で世界トップクラスの総合建機メーカーです。スマートコンストラクション等の施工デジタル化も展開しています。本社は東京都港区（赤坂）にあります。",
+    a: "建設・鉱山機械などを世界全域で製造・販売するメーカーで、2026年3月期の有価証券報告書では海外売上げ比率が約9割と記載されています。スマートコンストラクション等の施工デジタル化も展開しています。本社は東京都港区（赤坂）にあります。",
   },
   {
     q: "コマツ（小松製作所）の平均勤続年数・平均年齢はどのくらいですか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "コマツ（小松製作所）への転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-09-02",
+  dateModified: "2026-12-13",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/komatsu/" },
@@ -72,7 +72,7 @@ export default function CompanyCareer() {
         <p className="text-xs text-text-muted mb-6">コマツ（小松製作所） 公式サイトのスクリーンショット(2026年9月16日取得)。最新の情報は公式サイトをご確認ください。</p>
         <div className="bg-warm-gray rounded-2xl p-6 sm:p-8 mb-8">
           <p className="text-text-secondary leading-relaxed">
-            コマツ（小松製作所）（証券コード6301）は、建設・鉱山機械で世界トップクラスの総合建機メーカーです。スマートコンストラクション等の施工デジタル化も展開しています。
+            コマツ（小松製作所）（証券コード6301）は、建設・鉱山機械などを世界全域で製造・販売するメーカーで、2026年3月期の有価証券報告書では海外売上げ比率が約9割と記載されています。スマートコンストラクション等の施工デジタル化も展開しています。
             本記事では、有価証券報告書などの公開一次データをもとに、平均年収・中途採用の状況・選考の考え方を客観的に整理します。
           </p>
         </div>
@@ -94,7 +94,7 @@ export default function CompanyCareer() {
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約902万円（9,024,576円、2026年3月期・有価証券報告書、EDINETで2026年10月29日確認）。提出会社単体の全従業員の平均値です。</li>
-            <li>830万円（2024年3月期）→859万円（2025年3月期）→902万円（2026年3月期）と推移しています（3年連続で上昇し900万円台に到達）。</li>
+            <li>830万円（2024年3月期）→859万円（2025年3月期）→902万円（2026年3月期）と推移しています（2023年3月期の7,809,998円から3期連続で上昇し、900万円台になりました）。</li>
             <li>キャリア採用は公式経験者採用ページで確認できます（2026年9月2日確認）。</li>
             <li>平均勤続17.1年の長期勤続型の構成での平均値です。</li>
           </ul>
@@ -108,7 +108,7 @@ export default function CompanyCareer() {
                 { label: "社名", value: "株式会社小松製作所（コマツ）" },
                 { label: "証券コード", value: "6301" },
                 { label: "本社", value: "東京都港区（赤坂）" },
-                { label: "事業内容", value: "建設・鉱山機械で世界トップクラスの総合建機メーカー。スマートコンストラクション等の施工デジタル化も展開" },
+                { label: "事業内容", value: "建設・鉱山機械などを世界全域で製造・販売（海外売上げ比率 約9割・2026年3月期 有価証券報告書）。スマートコンストラクション等の施工デジタル化も展開" },
                 { label: "平均年間給与", value: "約902万円（9,024,576円、2026年3月期・有価証券報告書／提出会社）" },
                 { label: "直近3年の推移", value: "830万円（2024年3月期）→859万円（2025年3月期）→902万円（2026年3月期）" },
                 { label: "平均年齢", value: "41.7歳（同・提出会社）" },
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YD25.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月18日提出、EDINETで2026年10月29日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年9月2日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、従業員数（12,435人）は就業人員で、臨時従業員（平均768人）は含みません。平均年間給与（税込）は基準外賃金及び賞与を含みます。対前事業年度増減率は5.0%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YD25.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月18日提出、EDINETで2026年10月29日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VXAI.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第156期の有価証券報告書</a>（2025年6月16日提出・PDF 11ページ・8,591,258円・12,344人・41.5歳・16.9年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TLVE.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第155期の有価証券報告書</a>（2024年6月18日提出・PDF 11ページ・8,308,017円・12,285人・41.2歳・16.7年）の「提出会社の状況」の原本（EDINETで2026年12月13日確認）に基づく提出会社単体の平均です。2023年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100QYNI.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第154期の有価証券報告書</a>（2023年6月20日提出・PDF 13ページ）で7,809,998円で、2024年3月期から3期連続で前期を上回っています。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、従業員数（12,435人）は就業人員で、臨時従業員（平均768人）は含みません。平均年間給与（税込）は基準外賃金及び賞与を含みます。対前事業年度増減率は5.0%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">コマツの中途採用の状況</h2>
