@@ -97,6 +97,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/randstad-challenged/", name: "ランスタッド(障がい者転職)", tag: "障がい者雇用" },
       { href: "/review/jobsoelu/", name: "ジョブソエル", tag: "医療・介護求人" },
       { href: "/review/levwell-kaigo/", name: "レバウェル介護", tag: "介護職" },
+      { href: "/review/kangoroo/", name: "看護roo!転職", tag: "看護師" },
       { href: "/review/doctor-net/", name: "ドクターネットエージェント", tag: "放射線科" },
     ],
   },

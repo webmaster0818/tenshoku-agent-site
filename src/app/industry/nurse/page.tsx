@@ -361,6 +361,9 @@ export default function NursePage() {
         <div className="mt-10 pt-8 border-t border-border">
           <h3 className="font-bold text-navy mb-4">関連ページ</h3>
           <div className="flex flex-col sm:flex-row flex-wrap gap-3">
+            <Link href="/review/kangoroo/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
+              看護roo!転職の評判（運営会社・規約・求人数の内訳）
+            </Link>
             <Link href="/knowledge/multiple/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               転職エージェントの複数利用
             </Link>
