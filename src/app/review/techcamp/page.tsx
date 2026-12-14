@@ -312,7 +312,7 @@ export default function Page() {
             <h3 className="font-bold text-navy mb-2">他のサービスが合う人</h3>
             <ul className="space-y-1 text-sm text-text-secondary list-disc pl-4">
               <li>受講料をかけずに未経験可の求人を探したい方 →<Link href="/type/inexperienced/" className="text-teal underline">未経験向けの転職エージェント</Link>・<Link href="/review/rework/" className="text-teal underline">Re:WORK</Link></li>
-              <li>すでに実務経験がある方 →<Link href="/review/levtech/" className="text-teal underline">レバテックキャリア</Link>・<Link href="/type/it-engineer/" className="text-teal underline">ITエンジニア向けの転職エージェント</Link></li>
+              <li>すでに実務経験がある方 →<Link href="/review/levtech/" className="text-teal underline">レバテックキャリア</Link>・<Link href="/review/kikkake-agent/" className="text-teal underline">キッカケエージェント</Link>・<Link href="/type/it-engineer/" className="text-teal underline">ITエンジニア向けの転職エージェント</Link></li>
               <li>IT特化のエージェントで未経験から相談したい方 →<Link href="/review/unison-career/" className="text-teal underline">ユニゾンキャリア</Link></li>
             </ul>
           </div>

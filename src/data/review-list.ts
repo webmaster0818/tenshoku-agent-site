@@ -32,6 +32,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
     title: "IT・エンジニア",
     items: [
       { href: "/review/unison-career/", name: "ユニゾンキャリア", tag: "IT・Web特化" },
+      { href: "/review/kikkake-agent/", name: "キッカケエージェント", tag: "IT経験者・厳選応募" },
       { href: "/review/levtech/", name: "レバテックキャリア", tag: "IT特化大手" },
       { href: "/review/geekly/", name: "ギークリー", tag: "IT・Web・ゲーム" },
       { href: "/review/meitec-next/", name: "メイテックネクスト", tag: "メーカー・技術職" },
@@ -133,6 +134,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/taishoku-jobs/", name: "退職代行Jobs", tag: "労働組合連携" },
       { href: "/review/webfree/", name: "ウェブフリ", tag: "有料スクール・フリーランス育成" },
       { href: "/review/techcamp/", name: "テックキャンプ", tag: "有料スクール・給付金対象" },
+      { href: "/review/samurai-engineer/", name: "侍エンジニア", tag: "有料スクール・マンツーマン" },
     ],
   },
 ];

@@ -327,7 +327,7 @@ export default function TsuginoshigotoReview() {
               <li>紹介実績の多い事業者の求人も比べたい人 →<Link href="/review/recruit-agent/" className="text-teal underline">リクルートエージェント</Link>や<Link href="/review/doda/" className="text-teal underline">doda</Link>が候補です</li>
               <li>既卒・フリーター・第二新卒としての就職を考えている人 →<Link href="/review/uzuz/" className="text-teal underline">UZUZ</Link>や<Link href="/review/mynavi-job20s/" className="text-teal underline">マイナビジョブ20&apos;s</Link>も比較対象になります</li>
               <li>IT・Web業界に絞って求人を比べたい人 →<Link href="/review/unison-career/" className="text-teal underline">ユニゾンキャリア</Link>や<Link href="/review/geekly/" className="text-teal underline">ギークリー</Link>が候補です</li>
-              <li>学習から始めたい人 →<Link href="/review/techcamp/" className="text-teal underline">テックキャンプ</Link>の料金と就職者数を確認できます</li>
+              <li>学習から始めたい人 →<Link href="/review/techcamp/" className="text-teal underline">テックキャンプ</Link>の料金と就職者数、<Link href="/review/samurai-engineer/" className="text-teal underline">侍エンジニア</Link>の料金と返金条件を確認できます</li>
             </ul>
           </div>
         </div>
