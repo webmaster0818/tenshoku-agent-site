@@ -22,7 +22,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: TITLE,
-  dateModified: "2026-11-27",
+  dateModified: "2026-12-14",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/carinar/" },
@@ -64,9 +64,37 @@ const faqData = [
   },
   {
     q: "CARINAR（キャリナー）の口コミ・評判はどうですか？",
-    a: "2026年11月27日時点で確認できた利用者の評価は、App Storeのアプリ評価（平均4.6・9件）と、運営会社ヤマトヒューマンキャピタルのGoogleマップの評価（4.6・143件）です。App Storeの本文付き投稿4件は、業界・企業の解説が情報収集に役立つ、動画が見やすいという内容で、エージェントへの相談結果に触れた投稿はありませんでした。Googleマップの投稿は運営会社の転職支援全体に対するもので、CARINAR経由の相談に限った評価ではありません。投稿数が少ないため、参考程度にとどめることをおすすめします。",
+    a: "2026年11月27日時点で確認できた利用者の評価は、App Storeのアプリ評価（平均4.6・9件。12月14日も同じ件数）と、運営会社ヤマトヒューマンキャピタルのGoogleマップの評価（4.6・143件）です。App Storeの本文付き投稿4件は、業界・企業の解説が情報収集に役立つ、動画が見やすいという内容で、エージェントへの相談結果に触れた投稿はありませんでした。Googleマップの投稿は運営会社の転職支援全体に対するもので、CARINAR経由の相談に限った評価ではありません。投稿数が少ないため、参考程度にとどめることをおすすめします。",
+  },
+  {
+    q: "CARINARに登録したプロフィールは誰が見られますか？",
+    a: "利用規約第14条では、個人ユーザーの個人情報は「本サービスを利用する全ての法人等ユーザー」（求人企業とヘッドハンター）に提供されると定めています。今の勤務先や関連会社に見られたくない場合は、公式サイトのよくある質問で案内されている、特定の企業を指定してプロフィールを表示させない機能を、会員登録後すぐに設定することをおすすめします（2026年12月14日確認）。",
+  },
+  {
+    q: "CARINARは退会できますか？使わないと登録が消えることはありますか？",
+    a: "利用規約第10条で、運営会社の定める退会手続により退会できると定めています。具体的な手順は、公式サイトのトップページと利用規約には記載されていません。また第9条では、運営会社からの連絡に一定期間返答がない場合や、最終の利用から一定期間利用がない場合に、事前の通知なく登録を抹消できると定めています。「一定期間」の長さは規約に書かれていません（2026年12月14日確認）。",
   },
 ];
+
+// 公式トップ「支援事例」6件（2026-12-14確認）。年収は公式の表記どおり（自社掲載）
+const cases = [
+  { before: "日系投資銀行", after: "バンクオブアメリカ アソシエイト", age: "27歳", pay: "1,200万円 → 2,800万円", agentCo: "タイグロンパートナーズ株式会社" },
+  { before: "中小人材紹介会社", after: "上場コンサル業界特化人材紹介会社 両面コンサルタント", age: "27歳", pay: "500万円 → 2,000万円", agentCo: "株式会社RtoR" },
+  { before: "プルデンシャル生命", after: "急成長M&A仲介 M&Aアドバイザー", age: "30歳", pay: "600万円 → 1,500万円", agentCo: "ヤマトヒューマンキャピタル株式会社（運営会社）" },
+  { before: "大手外資系コンサルファーム シニアマネージャー", after: "大手日系コンサルファーム シニアマネージャー", age: "39歳", pay: "1,900万円 → 2,700万円", agentCo: "株式会社FIKA Group" },
+  { before: "メーカー", after: "大手M&A仲介 M&Aアドバイザー", age: "記載なし", pay: "800万円 → 1,500万円（インセンティブ含む）", agentCo: "株式会社Encore Partners" },
+  { before: "株式会社ログラス", after: "Databricks Japan株式会社 アカウントエグゼクティブ（法人営業）", age: "30歳", pay: "880万円 → 1,470万円（OTE）", agentCo: "株式会社Opinio" },
+];
+
+// 公式トップに氏名と一言紹介が表示されたエージェント24名を、一言紹介の種類で当サイトが分類（2026-12-14確認）
+const agentGroups = [
+  { group: "コンサルティングファーム出身", count: 7, examples: "元デロイト トーマツ FA／元トヨタ・戦略コンサル／元Big4コンサル／元大手総合ファーム／元KPMGコンサルティング／元ベイカレント／元外資総合コンサル" },
+  { group: "証券・投資銀行・M&A仲介出身", count: 4, examples: "元ゴールドマン・サックス／元野村證券（2名）／元M&A総合研究所" },
+  { group: "人材会社出身", count: 4, examples: "元リクルート（2名）／リクルートMVP／元インテリジェンス" },
+  { group: "事業会社出身", count: 3, examples: "元電通／元キーエンス／元セールスフォース" },
+  { group: "前職ではなく実績・得意領域の表記", count: 6, examples: "支援実績No.1／FAS業界へ20名以上／不動産金融に強い／人材紹介歴25年／歴代売上1位／AI変革PJリーダー" },
+];
+const agentTotal = agentGroups.reduce((s, g) => s + g.count, 0);
 
 const faqJsonLd = {
   "@context": "https://schema.org",
@@ -110,7 +138,7 @@ export default function CarinarReview() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
             CARINAR（キャリナー）の評判・口コミは？特徴・料金・対応領域を公式情報で確認【2026年11月】
           </h1>
-          <p className="text-xs text-text-muted mb-3">最終更新: 2026年11月27日（公式サイト・利用規約・運営会社の会社概要・App Store・Googleマップ・厚生労働省「人材サービス総合サイト」・App Storeを11月27日に確認）</p>
+          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月14日（公式サイト・利用規約・App Storeを12月14日に再確認。運営会社の会社概要・Googleマップ・厚生労働省「人材サービス総合サイト」は11月27日に確認）</p>
           <p className="text-text-secondary leading-relaxed">
             CARINAR（キャリナー）は、ヤマトヒューマンキャピタル株式会社が運営する転職サービスです。
             相談したい転職エージェントを、アプリ上で経歴・支援事例・本人の動画を見て自分で選び、相談をリクエストする仕組みです。
@@ -234,7 +262,37 @@ export default function CarinarReview() {
 
         <h2>公式サイトに掲載されているエージェントの例</h2>
         <p className="text-sm text-text-secondary mb-3">
-          公式トップページには、次の4名が「トップ転職エージェント」として紹介されています。経歴と得意領域は、いずれも公式サイトの紹介文にもとづきます。
+          2026年12月14日時点の公式トップページには、{agentTotal}名のエージェントの氏名と一言紹介（前職や実績）が表示されています。
+          一言紹介の種類で当サイトが分類すると、次のとおりです。所属先の会社は、詳しく紹介されている一部の方を除いてトップページには書かれていません。
+        </p>
+        <div className="overflow-x-auto mb-3">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr className="bg-gray-50">
+                <th className="text-left px-3 py-2 border-b">一言紹介の種類（当サイトの分類）</th>
+                <th className="text-right px-3 py-2 border-b">人数</th>
+                <th className="text-left px-3 py-2 border-b">公式の表記</th>
+              </tr>
+            </thead>
+            <tbody>
+              {agentGroups.map((g) => (
+                <tr key={g.group}>
+                  <td className="px-3 py-2 border-b">{g.group}</td>
+                  <td className="text-right px-3 py-2 border-b">{g.count}名</td>
+                  <td className="px-3 py-2 border-b">{g.examples}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-text-secondary mb-3">
+          コンサルティングファームと金融（証券・投資銀行・M&amp;A仲介）の出身者が{agentTotal}名中11名で、公式が案内する対象領域（M&amp;A・投資銀行・PEファンド・コンサルなど）と一致しています。
+          事業会社の出身者は3名で、マーケティングや営業職などでの転職を考えている方は、アプリで希望領域のエージェントが在籍しているかを先に確認することをおすすめします。
+          表示される顔ぶれは変わる可能性があり、アプリには上記以外のエージェントが掲載されている場合もあります。
+        </p>
+        <p className="text-xs text-text-muted mb-4">出典：<a href={OFFICIAL_URL} className="underline">CARINAR公式トップページ</a>（2026年12月14日確認）。分類と集計は当サイトによるものです。</p>
+        <p className="text-sm text-text-secondary mb-3">
+          このうち次の4名は、公式トップページで「トップ転職エージェント」として経歴つきで紹介されています。経歴と得意領域は、いずれも公式サイトの紹介文にもとづきます。
         </p>
         <div className="overflow-x-auto mb-3">
           <table className="w-full text-sm border-collapse">
@@ -258,7 +316,65 @@ export default function CarinarReview() {
           この点からも、CARINARは運営会社の社員だけでなく、外部のエージェントに相談するための場であることが分かります。
           掲載内容は随時変わる可能性があるため、最新の在籍状況はアプリでご確認ください。
         </p>
-        <p className="text-xs text-text-muted mb-8">出典：<a href={OFFICIAL_URL} className="underline">CARINAR公式トップページ</a>（2026年11月27日確認）。</p>
+        <p className="text-xs text-text-muted mb-8">出典：<a href={OFFICIAL_URL} className="underline">CARINAR公式トップページ</a>（2026年11月27日確認。4名の掲載は12月14日にも確認）。</p>
+
+        <h2 id="cases">公式サイトに掲載されている支援事例6件（当サイト集計）</h2>
+        <p className="text-sm text-text-secondary mb-3">
+          2026年12月14日時点の公式トップページには、エージェントが支援した転職事例が6件掲載されています。転職前後の勤務先・年齢・年収と、支援したエージェントの所属会社を整理しました。
+        </p>
+        <div className="overflow-x-auto mb-3">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr className="bg-gray-50">
+                <th className="text-left px-3 py-2 border-b">転職前</th>
+                <th className="text-left px-3 py-2 border-b">転職後</th>
+                <th className="text-left px-3 py-2 border-b">年齢</th>
+                <th className="text-left px-3 py-2 border-b">年収（公式表記）</th>
+                <th className="text-left px-3 py-2 border-b">支援したエージェントの所属</th>
+              </tr>
+            </thead>
+            <tbody>
+              {cases.map((c, i) => (
+                <tr key={i}>
+                  <td className="px-3 py-2 border-b">{c.before}</td>
+                  <td className="px-3 py-2 border-b">{c.after}</td>
+                  <td className="px-3 py-2 border-b whitespace-nowrap">{c.age}</td>
+                  <td className="px-3 py-2 border-b">{c.pay}</td>
+                  <td className="px-3 py-2 border-b">{c.agentCo}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <ul className="space-y-1 text-sm text-text-secondary list-disc pl-5 mb-3">
+          <li><strong>支援したエージェントの所属：</strong>6件中5件は運営会社以外の人材紹介会社のエージェントで、運営会社ヤマトヒューマンキャピタルのエージェントは1件でした。CARINARが外部のエージェントに相談する場であることが、事例からも分かります。</li>
+          <li><strong>転職先の領域：</strong>投資銀行、M&amp;A仲介（2件）、コンサルティングファーム、人材紹介会社、外資系IT企業の営業で、公式が案内する対象領域に沿った事例です。</li>
+          <li><strong>年齢：</strong>記載のある5件は27〜39歳でした。</li>
+          <li><strong>読み方の注意：</strong>年収は公式サイトの表記どおりで、インセンティブやOTE（目標達成時の想定年収）を含むものがあります。公式が選んで掲載した事例のため、利用者全体の平均的な結果を示すものではありません。当サイトでは各事例の内容を確かめることはできていません。</li>
+        </ul>
+        <p className="text-xs text-text-muted mb-8">出典：<a href={OFFICIAL_URL} className="underline">CARINAR公式トップページ「支援事例」</a>（2026年12月14日確認）。集計は当サイトによるもので、エージェントの氏名は省略しています。</p>
+
+        <h2 id="terms">登録前に利用規約で確認しておきたい3点</h2>
+        <p className="text-sm text-text-secondary mb-3">
+          公式サイトのよくある質問には書かれていないものの、利用規約で定められている点を整理しました。
+        </p>
+        <div className="overflow-x-auto mb-3">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr className="bg-gray-50">
+                <th className="text-left px-3 py-2 border-b">項目</th>
+                <th className="text-left px-3 py-2 border-b">利用規約の定め</th>
+                <th className="text-left px-3 py-2 border-b">利用者が気をつけたいこと</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b whitespace-nowrap">個人情報の提供先（第14条）</td><td className="px-3 py-2 border-b">個人ユーザーの個人情報は、本サービスを利用する全ての法人等ユーザー（求人企業・ヘッドハンター）に提供される</td><td className="px-3 py-2 border-b">勤務先や取引先に見られたくない場合は、会員登録後すぐに企業を指定した非表示の設定を行う</td></tr>
+              <tr><td className="px-3 py-2 border-b whitespace-nowrap">登録の抹消（第9条）</td><td className="px-3 py-2 border-b">運営会社からの連絡に一定期間返答がない場合や、最終の利用から一定期間利用がない場合などは、事前の通知なく登録を抹消できる</td><td className="px-3 py-2 border-b">長く使わない予定でも、運営会社からの連絡には返答しておく。「一定期間」の長さは規約に記載がない</td></tr>
+              <tr><td className="px-3 py-2 border-b whitespace-nowrap">退会（第10条）</td><td className="px-3 py-2 border-b">運営会社の定める退会手続により退会できる</td><td className="px-3 py-2 border-b">具体的な手順は公式トップページと規約に記載がないため、アプリ内の案内か運営会社に確認する</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">出典：<a href="https://carinar.com/terms" className="underline">CARINAR利用規約</a>（2025年2月17日施行・2026年12月14日確認）。</p>
 
         <h2 id="placements">運営会社の就職実績（厚生労働省の登録情報）</h2>
         <p className="text-sm text-text-secondary mb-4">
@@ -317,7 +433,7 @@ export default function CarinarReview() {
             <tbody>
               <tr>
                 <td className="px-3 py-2 border-b">App Store「転職 キャリナー」（提供元 YAMATO HUMAN CAPITAL, Inc.）</td>
-                <td className="px-3 py-2 border-b">平均4.6・評価9件（本文付きの投稿4件：★5が1件・★4が2件・★3が1件、2026年4月8日〜5月20日）</td>
+                <td className="px-3 py-2 border-b">平均4.6・評価9件（12月14日も同じ件数。本文付きの投稿4件：★5が1件・★4が2件・★3が1件、2026年4月8日〜5月20日）</td>
                 <td className="px-3 py-2 border-b">「会社ごとの裏話」や業界の情勢、専門的な内容の解説が情報収集・勉強に役立つ（2件）、動画が止まらずに再生できる（1件）、見やすい（1件）。改善点として、メッセージがたまる一方で整理しにくいという指摘が1件ありました。転職サービスとしてはまだ利用していないと明記した投稿もあり、エージェントへの相談結果に触れた投稿はありませんでした。</td>
               </tr>
               <tr>

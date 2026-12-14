@@ -22,7 +22,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: TITLE,
-  dateModified: "2026-11-27",
+  dateModified: "2026-12-14",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/be-marketer-career/" },
@@ -64,8 +64,31 @@ const faqData = [
   },
   {
     q: "Be Marketer Careerの口コミ・評判はありますか？",
-    a: "2026年11月27日時点で、Be Marketer Careerの利用者による口コミは確認できませんでした。サービス開始が2026年10月6日と日が浅く、厚生労働省「人材サービス総合サイト」の就職者数もまだ登録されていません。同じ運営会社のスクール「Be Marketer」はITreviewに掲載されていますが、評価対象のレビューは0件で、転職支援の評価でもありません。現時点では、公式の求人例や許可番号などの確認できる情報と、面談での説明をもとに判断することをおすすめします。",
+    a: "2026年11月27日時点で、Be Marketer Careerの利用者による口コミは確認できませんでした。サービス開始が2026年10月6日と日が浅く、厚生労働省「人材サービス総合サイト」の就職者数もまだ登録されていません。同じ運営会社のスクール「Be Marketer」はITreviewに掲載されていますが、評価対象のレビューは0件で、転職支援の評価でもありません。現時点では、公式の求人例や許可番号などの確認できる情報と、面談での説明をもとに判断することをおすすめします。2026年12月14日に再検索した際も、転職支援の利用者による投稿は見つかりませんでした。公式サイトには「相談した方の声」が3件掲載されていますが、運営会社が掲載した事例で、第三者の口コミではありません。",
   },
+  {
+    q: "面談はどのような形式ですか？",
+    a: "公式サイトのよくある質問では、求人の紹介を受けるには経験と希望を伺う面談（60分・オンライン）が必要で、平日夜・土曜も可能と案内しています。会員登録後は、担当者から面談の案内が届きます。条件に合う求人がない場合は、その旨を伝えるとしています（2026年12月14日確認）。",
+  },
+  {
+    q: "地方在住やリモート勤務を希望していても利用できますか？",
+    a: "公式サイトのよくある質問では、首都圏近郊の求人が最も多いものの、日本全国の求人があり、地方での就職と地方から首都圏への就職の両方が可能と案内しています。リモート可の求人もありますが、すべての求人がリモート可ではないと記載されています。公式サイトに掲載されている求人例10件の勤務地は、すべて東京です（2026年12月14日確認）。",
+  },
+  {
+    q: "在職中の会社に知られずに利用できますか？",
+    a: "公式サイトのよくある質問では、本人の同意なくBe Marketer Careerを利用していることを開示することはなく、許可なく在籍中の企業を含む全ての求人企業へ経歴や個人情報を渡すことはないと案内しています（2026年12月14日確認）。",
+  },
+  {
+    q: "退会や求人の配信停止はできますか？",
+    a: "公式サイトのよくある質問では、いつでも退会・配信停止ができ、メールやチャットツールで連絡するよう案内しています。他の転職エージェントとの併用も問題ないとしています（2026年12月14日確認）。",
+  },
+];
+
+// 公式 /career「相談した方の声」3件（2026-12-14確認）
+const voices = [
+  { profile: "27歳・IT会社（情シス、採用支援）", result: "IT系事業会社 HRマーケティング・採用支援担当", point: "経験と興味を整理し、採用とマーケティングの両面から企業を支援する仕事を目指すようになった" },
+  { profile: "30歳・営業会社（テレアポ、インサイドセールス）", result: "人材系テック企業 マーケティング・営業担当", point: "営業経験と幅広い対応力を強みとして言語化してもらった" },
+  { profile: "30代・BtoB SaaSのマーケティング", result: "フリーランスマーケター（Be Marketer Worksで業務委託）", point: "職種を変えてきた経歴を整理し、業務委託の仕事につながった（転職ではなく業務委託の事例）" },
 ];
 
 const faqJsonLd = {
@@ -127,7 +150,7 @@ export default function BeMarketerCareerReview() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
             Be Marketer Career（ビーマーケターキャリア）の評判・口コミは？特徴・料金・対応職種を公式情報で確認【2026年11月】
           </h1>
-          <p className="text-xs text-text-muted mb-3">最終更新: 2026年11月27日（公式サイト・運営会社の会社概要と発表・厚生労働省「人材サービス総合サイト」を11月27日に確認）</p>
+          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月14日（公式サイトを12月14日に再確認。運営会社の会社概要と発表・厚生労働省「人材サービス総合サイト」は11月27日に確認）</p>
           <p className="text-text-secondary leading-relaxed">
             Be Marketer Career（ビーマーケターキャリア）は、東京都渋谷区のリフリード株式会社が運営するマーケティング職専門の転職エージェントです。
             2026年10月にサービスを開始しました。
@@ -283,8 +306,20 @@ export default function BeMarketerCareerReview() {
           公式サイトでは、利用者は在職中の方が大半で、登録から内定までの目安は1〜3か月としています。
           また、「合わない求人は紹介しない」「転職を急かさない」方針を掲げ、面談の結果「今は動かない方がいい」と伝えることもあると記載しています。
         </p>
+        <div className="overflow-x-auto mb-3">
+          <table className="w-full text-sm border-collapse">
+            <tbody>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">面談</th><td className="px-3 py-2 border-b">60分・オンライン。平日夜・土曜も可能。求人の紹介を受けるには面談が必要</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">勤務地</th><td className="px-3 py-2 border-b">首都圏近郊の求人が最も多いが、全国に求人があり、地方での就職・地方から首都圏への就職の両方が可能</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">リモート</th><td className="px-3 py-2 border-b">フルリモート可や週2日出社などの求人はあるが、すべての求人がリモート可ではない。出社条件は求人ごとに面談で伝える</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">在職中の利用</th><td className="px-3 py-2 border-b">本人の同意なく利用の事実を開示せず、許可なく在籍中の企業を含む求人企業へ経歴や個人情報を渡さない</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">併用・退会</th><td className="px-3 py-2 border-b">他の転職エージェントとの併用は可能。退会・配信停止はメールやチャットツールでいつでも連絡できる</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">担当アドバイザー</th><td className="px-3 py-2 border-b">氏名は非公開。公式サイトでは「マーケティング歴10年以上」「フリーランス・転職支援サービスで5,000名以上の職務経歴書の添削とカウンセリングを実施」などの経験を持つアドバイザーが担当すると案内</td></tr>
+            </tbody>
+          </table>
+        </div>
         <p className="text-xs text-text-muted mb-8">
-          出典：<a href={OFFICIAL_URL} className="underline">Be Marketer Career 公式サイト「ご登録から入社までの流れ」</a>（2026年11月27日確認）。上記は公式の案内であり、当サイトがサービスを利用して確かめた内容ではありません。
+          出典：<a href={OFFICIAL_URL} className="underline">Be Marketer Career 公式サイト「ご登録から入社までの流れ」「カウンセリングを担当するアドバイザー」「よくある質問」</a>（流れは2026年11月27日、表の内容は12月14日に確認）。上記は公式の案内であり、当サイトがサービスを利用して確かめた内容ではありません。
         </p>
 
         <h2>同じマーケティング職特化のデジレカとの比較</h2>
@@ -329,20 +364,49 @@ export default function BeMarketerCareerReview() {
               <tr><td className="px-3 py-2 border-b">Web検索（「Be Marketer Career 評判」「同 口コミ」）</td><td className="px-3 py-2 border-b">転職支援の利用者の投稿は見つからず。表示されるのは同じ運営会社のスクール「Be Marketer」に関する記事です。</td></tr>
               <tr><td className="px-3 py-2 border-b">ITreview「Be Marketer」（スクールの掲載ページ）</td><td className="px-3 py-2 border-b">評価対象のレビュー0件。スクールの掲載で、転職支援の評価ではありません。</td></tr>
               <tr><td className="px-3 py-2 border-b">厚生労働省「人材サービス総合サイト」（リフリード株式会社）</td><td className="px-3 py-2 border-b">就職者数・6か月以内の離職者数は令和2年度〜令和7年度まですべて「-」（許可が2026年10月1日のため）。</td></tr>
+              <tr><td className="px-3 py-2 border-b">Web検索の再確認（2026年12月14日）</td><td className="px-3 py-2 border-b">上位はサービスの解説記事と、スクール「Be Marketer」の記事で、転職支援の利用者による投稿は引き続き見つかりませんでした。</td></tr>
             </tbody>
           </table>
         </div>
+        <h3 className="font-bold text-navy mt-6 mb-2">公式サイトに掲載されている「相談した方の声」3件</h3>
+        <p className="text-sm text-text-secondary mb-3">
+          公式サイトには、相談した方の声が3件掲載されています。運営会社が掲載した事例で、第三者の口コミサイトの投稿ではありません。内容を当サイトで要約しました。
+        </p>
+        <div className="overflow-x-auto mb-3">
+          <table className="w-full text-sm border border-gray-200">
+            <thead>
+              <tr className="bg-gray-50">
+                <th className="text-left px-3 py-2 border-b">相談前（公式表記）</th>
+                <th className="text-left px-3 py-2 border-b">相談後（公式表記）</th>
+                <th className="text-left px-3 py-2 border-b">内容（当サイトの要約）</th>
+              </tr>
+            </thead>
+            <tbody>
+              {voices.map((v, i) => (
+                <tr key={i}>
+                  <td className="px-3 py-2 border-b">{v.profile}</td>
+                  <td className="px-3 py-2 border-b">{v.result}</td>
+                  <td className="px-3 py-2 border-b">{v.point}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-text-secondary mb-3">
+          3件とも、経歴の整理や強みの言語化を評価する内容です。3件目は転職ではなく、同じBe Marketerの業務委託サービス（Be Marketer Works）での事例です。
+          年収の変化や、紹介された求人の数に触れた声はありませんでした。
+        </p>
         <p className="text-sm text-text-secondary mb-2">
           スクール「Be Marketer」の受講者の声や運営会社の発表している数値は、転職支援の利用者の評価ではないため、当サイトでは口コミとして扱っていません。
           口コミが少ない段階では、次の点を初回面談で確認すると、他の転職エージェントと比べやすくなります。
         </p>
         <ul className="space-y-1 text-sm text-text-secondary list-disc pl-5 mb-3">
           <li>紹介できる求人のうち、事業会社と広告代理店・支援会社の割合（公式は全体で「ほぼ半々」と案内）</li>
-          <li>東京以外の勤務地やフルリモートの求人の有無（公式の求人例10件はすべて東京）</li>
+          <li>希望する地域・リモート条件の求人が何件あるか（公式は全国に求人があると案内していますが、公式の求人例10件はすべて東京です）</li>
           <li>担当者のマーケティング実務の経験と、スクール・副業支援との関係（転職支援だけを受けられるか）</li>
         </ul>
         <p className="text-xs text-text-muted mb-8">
-          出典：<a href="https://www.itreview.jp/products/be-marketer" rel="nofollow noopener" target="_blank" className="underline">ITreview「Be Marketer」</a>・<a href={MHLW_URL} rel="nofollow noopener" target="_blank" className="underline">厚生労働省「人材サービス総合サイト」</a>・<a href={OFFICIAL_URL} className="underline">Be Marketer Career 公式サイト</a>（いずれも2026年11月27日確認）。口コミが確認でき次第、本ページに追記します。
+          出典：<a href="https://www.itreview.jp/products/be-marketer" rel="nofollow noopener" target="_blank" className="underline">ITreview「Be Marketer」</a>・<a href={MHLW_URL} rel="nofollow noopener" target="_blank" className="underline">厚生労働省「人材サービス総合サイト」</a>（2026年11月27日確認）・<a href={OFFICIAL_URL} className="underline">Be Marketer Career 公式サイト「相談した方の声」</a>（2026年12月14日確認）。口コミが確認でき次第、本ページに追記します。
         </p>
 
         <h2>Be Marketer Careerが向いている人・他サービスと併用したい人</h2>
