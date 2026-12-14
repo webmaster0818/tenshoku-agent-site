@@ -133,6 +133,9 @@ export default function Page() {
             <Link href="/review/oshigoto-lab/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               お仕事ラボ(薬剤師)の詳細
             </Link>
+            <Link href="/review/pharma-staff/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
+              ファルマスタッフ(薬剤師)の詳細
+            </Link>
             <Link href="/review/shika-agent/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               歯科医師求人ナビの詳細
             </Link>

@@ -19,6 +19,7 @@ export const COMPANIES: { slug: string; name: string; salary: string; tag: strin
   { slug: "line-yahoo", name: "LINEヤフー", salary: "約902万円（有価証券報告書集計値）", tag: "IT" },
   { slug: "dena", name: "DeNA", salary: "約1,118万円（有価証券報告書）", tag: "IT" },
   { slug: "zozo", name: "ZOZO", salary: "約856万円（有価証券報告書）", tag: "EC" },
+  { slug: "gree", name: "グリーホールディングス", salary: "約723万円（親会社の有価証券報告書・最大人員会社WFS）", tag: "ゲーム・IT", scope: "株式会社WFSの就業人員666人の平均（持株会社は管理部門122名で約905万円）" },
   { slug: "mixi", name: "MIXI", salary: "約847万円（有価証券報告書）", tag: "IT・ゲーム" },
   { slug: "sakura-internet", name: "さくらインターネット", salary: "約741万円（有価証券報告書）", tag: "クラウド" },
   { slug: "nec", name: "NEC", salary: `${salaryMan("nec")}（有価証券報告書）`, tag: "IT・電機" },

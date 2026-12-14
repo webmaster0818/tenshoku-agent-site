@@ -258,6 +258,7 @@ export default function Page() {
         <h2>関連ページ</h2>
         <ul className="mb-10">
           <li><Link href="/review/oshigoto-lab/" className="text-teal font-bold hover:underline">お仕事ラボの評判（薬剤師特化）</Link></li>
+          <li><Link href="/review/pharma-staff/" className="text-teal font-bold hover:underline">ファルマスタッフの評判（厚労省公表の就職者数・求人数の内訳）</Link></li>
           <li><Link href="/review/nishima-pharma/" className="text-teal font-bold hover:underline">にしまファーマの特徴</Link></li>
           <li><Link href="/review/nikkei-tenshoku/" className="text-teal font-bold hover:underline">日経転職版の評判（スカウト型の転職サイト）</Link></li>
           <li><Link href="/knowledge/career-consultant-yakunitatanai/" className="text-teal font-bold hover:underline">キャリアコンサルタントは役に立たない？</Link></li>

@@ -313,6 +313,7 @@ export default function Page() {
         <ul className="mb-10">
           <li><Link href="/knowledge/shokugyo-nenshu-ranking/" className={link}>職業別の年収ランキング</Link></li>
           <li><Link href="/knowledge/nenshu-1000man-shokugyo/" className={link}>年収1000万円の職業</Link></li>
+          <li><Link href="/knowledge/houmu-agent/" className={link}>法務の転職エージェント（企業の法務担当者向け）</Link></li>
           <li><Link href="/type/high-class/" className={link}>ハイクラス向けの転職エージェント</Link></li>
           <li><Link href="/knowledge/marubeni-dai2-shinsotsu/" className={link}>丸紅に第二新卒で入れるか</Link></li>
           <li><Link href="/knowledge/agent-urajijo/" className={link}>転職エージェントの裏事情（手数料と規制）</Link></li>
