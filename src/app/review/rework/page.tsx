@@ -24,7 +24,7 @@ const faqData = [
   },
   {
     q: "本当に未経験でも求人を紹介してもらえますか？",
-    a: "Re:WORKは「未経験からの転職専門エージェント」を掲げており、未経験応募OKの求人を多数掲載しています。公式トップページの紹介可能求人数は16,432件以上、「Re:WORKとは」ページの公開求人数は14,607件（2026年10月時点）で、そのうち約6割が未経験歓迎の求人と記載されています（2026年12月1日確認。紹介可能求人数の表記は8月22日に39,652件以上、10月14日に16,432件以上、10月26日に21,247件以上、11月12日に14,012件以上で、変動します）。接客業からIT業界、工場勤務から一般事務など、異業種への挑戦をサポートすると記載されています。",
+    a: "Re:WORKは「未経験からの転職専門エージェント」を掲げており、未経験応募OKの求人を多数掲載しています。公式トップページの紹介可能求人数は13,732件以上、「Re:WORKとは」ページの公開求人数は14,607件（2026年10月時点）で、そのうち約6割が未経験歓迎の求人と記載されています（2026年12月15日確認。紹介可能求人数の表記は8月22日に39,652件以上、10月14日に16,432件以上、10月26日に21,247件以上、11月12日に14,012件以上、12月1日に16,432件以上で、変動します）。接客業からIT業界、工場勤務から一般事務など、異業種への挑戦をサポートすると記載されています。",
   },
   {
     q: "運営会社はどんな会社ですか？",
@@ -76,7 +76,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "Re:WORK(リワーク)エージェントの口コミ・評判は？未経験転職専門の実態を公式データで解説【2026年11月】",
-  dateModified: "2026-12-01",
+  dateModified: "2026-12-15",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/rework/" },
@@ -116,7 +116,7 @@ export default function ReworkReview() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
             Re:WORK(リワーク)エージェントの口コミ・評判は？未経験転職専門の実態を公式データで解説【2026年11月】
           </h1>
-          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月1日（公式サイトの求人数表記・面談方法と、名前の似た3サービスの運営会社を同日に確認。第三者の口コミの有無は2026年11月12日に再確認。運営者情報・利用規約・厚生労働省「人材サービス総合サイト」は2026年10月26日確認）</p>
+          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月15日（公式サイトの紹介可能求人数の表記を同日に確認。面談方法と名前の似た3サービスの運営会社は2026年12月1日に確認。第三者の口コミの有無は2026年11月12日に再確認。運営者情報・利用規約・厚生労働省「人材サービス総合サイト」は2026年10月26日確認）</p>
           <p className="text-text-secondary leading-relaxed">
             Re:WORK（リワーク）エージェントは、株式会社Nexlyが運営する「未経験からの転職専門」を掲げる転職エージェントです。
             「経験ゼロから、可能性∞へ。」をキャッチコピーに、接客業からIT業界へ、工場勤務から一般事務へといった
@@ -134,7 +134,7 @@ export default function ReworkReview() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
-              <span><strong>未経験からの転職に特化した専門エージェントです</strong>。紹介可能求人数16,432件以上（2026年12月1日の公式トップページ表記）で、公開求人14,607件のうち約6割が未経験歓迎と公式に記載されています。</span>
+              <span><strong>未経験からの転職に特化した専門エージェントです</strong>。紹介可能求人数13,732件以上（2026年12月15日の公式トップページ表記）で、公開求人14,607件のうち約6割が未経験歓迎と公式に記載されています。</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
@@ -167,7 +167,7 @@ export default function ReworkReview() {
           ))}
         </div>
 
-        <h2>Re:WORKエージェントの基本データ【2026年12月1日確認】</h2>
+        <h2>Re:WORKエージェントの基本データ【2026年12月15日確認】</h2>
         <div className="overflow-x-auto mb-6">
           <table className="w-full text-sm border-collapse">
             <tbody>
@@ -177,7 +177,7 @@ export default function ReworkReview() {
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">代表者</th><td className="px-3 py-2 border-b">大林 諒</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">創業・設立</th><td className="px-3 py-2 border-b">創業2021年11月6日／設立2024年5月27日（資本金500万円）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">有料職業紹介事業許可番号</th><td className="px-3 py-2 border-b">28-ユ-301343（許可年月日 2024年9月1日）</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">紹介可能求人数</th><td className="px-3 py-2 border-b">紹介可能求人数16,432件以上（公式トップページ表記、2026年12月1日確認）／公開求人14,607件・うち約6割が未経験歓迎（「Re:WORKとは」ページ、2026年10月時点）。表記の推移は下の表のとおり</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">紹介可能求人数</th><td className="px-3 py-2 border-b">紹介可能求人数13,732件以上（公式トップページ表記、2026年12月15日確認）／公開求人14,607件・うち約6割が未経験歓迎（「Re:WORKとは」ページ、2026年10月時点）。表記の推移は下の表のとおり</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">面談方法</th><td className="px-3 py-2 border-b">オンライン（全国どこからでも参加可能）。申し込み後、担当アドバイザーから登録の電話番号またはメールに連絡</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">問い合わせ</th><td className="px-3 py-2 border-b">公式サイトの問い合わせフォーム／電話 080-3845-2052（運営者情報ページ表記）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">サポート内容</th><td className="px-3 py-2 border-b">キャリア相談／求人紹介／業界分析／応募書類の添削／オンライン模擬面接（希望者）／適職診断</td></tr>
@@ -203,6 +203,7 @@ export default function ReworkReview() {
               <tr><td className="px-3 py-2 border-b">2026年10月26日</td><td className="text-right px-3 py-2 border-b">21,247件以上</td></tr>
               <tr><td className="px-3 py-2 border-b">2026年11月12日</td><td className="text-right px-3 py-2 border-b">14,012件以上</td></tr>
               <tr><td className="px-3 py-2 border-b">2026年12月1日</td><td className="text-right px-3 py-2 border-b">16,432件以上</td></tr>
+              <tr><td className="px-3 py-2 border-b">2026年12月15日</td><td className="text-right px-3 py-2 border-b">13,732件以上</td></tr>
             </tbody>
           </table>
         </div>
@@ -231,7 +232,7 @@ export default function ReworkReview() {
             <ul className="space-y-1 text-sm text-text-secondary list-disc pl-4">
               <li>運営会社は2024年5月設立と新しく、<strong>第三者の口コミはまだ少ない状況です</strong></li>
               <li>未経験転職は平均10〜15社への応募を想定していると公式に記載されています。<strong>応募数が多くなる</strong>前提で計画することをおすすめします</li>
-              <li>紹介可能求人数の表記は8月の39,652件以上から10月14日は16,432件以上、10月26日は21,247件以上、11月12日は14,012件以上、12月1日は16,432件以上と変動しており、集計時点の記載はありません</li>
+              <li>紹介可能求人数の表記は8月の39,652件以上から10月14日は16,432件以上、10月26日は21,247件以上、11月12日は14,012件以上、12月1日は16,432件以上、12月15日は13,732件以上と変動しており、集計時点の記載はありません</li>
               <li>利用規約では、登録情報を提携する他の職業紹介事業者に提供するサービスも定められています。他社からの連絡が増える可能性があります</li>
               <li>体験記は自社サイト掲載で、収集方法の記載はありません</li>
             </ul>

@@ -21,7 +21,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "NewMA(ニューマ)の口コミ・評判は？コンサル・M&A特化の転職エージェントを解説【2026年11月】",
-  dateModified: "2026-12-01",
+  dateModified: "2026-12-15",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/newma/" },
@@ -116,7 +116,7 @@ export default function NewmaReview() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
             NewMA(ニューマ)の口コミ・評判は？コンサル・M&amp;A特化の転職エージェントを解説【2026年11月】
           </h1>
-          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月1日（公式サイトの申込の流れ・問い合わせ先を同日に確認。公式サイトの最新求人・公開口コミ・ワンキャリア転職の掲載値は2026年11月12日に再確認。厚生労働省「人材サービス総合サイト」は2026年10月26日確認）</p>
+          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月15日（コンサル・M&amp;A特化の転職エージェント5社の比較表を追加し、各社公式サイトを同日に確認。公式サイトの申込の流れ・問い合わせ先は2026年12月1日に確認。公式サイトの最新求人・公開口コミ・ワンキャリア転職の掲載値は2026年11月12日に再確認。厚生労働省「人材サービス総合サイト」は2026年10月26日確認）</p>
           <p className="text-text-secondary leading-relaxed">
             NewMAは、NewMA株式会社が運営するコンサルティング・M&amp;A領域特化型の転職エージェントです。
             DX・戦略・AIコンサルタントに加え、M&amp;A仲介・FAS・経営企画・PEファンドといったハイエンド領域の求人を対象に、
@@ -357,6 +357,36 @@ export default function NewmaReview() {
             </div>
           ))}
         </div>
+
+        <h2>コンサル・M&amp;A特化の転職エージェントとの比較【2026年12月15日確認】</h2>
+        <p className="text-sm text-text-secondary leading-relaxed mb-3">
+          NewMAと同じくコンサル・M&amp;A・金融領域を扱う転職エージェント4社について、各社の公式サイトで確認できた運営会社・対象領域・数値を並べています。
+          数値は各社が自社サイトに掲げている表記をそのまま記載しており、集計方法は各社で異なるため、数値の大小で優劣を判断することはできません。
+        </p>
+        <div className="overflow-x-auto mb-3">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th className="bg-gray-50 text-left px-3 py-2 border-b whitespace-nowrap">サービス</th>
+                <th className="bg-gray-50 text-left px-3 py-2 border-b">運営会社（所在地）</th>
+                <th className="bg-gray-50 text-left px-3 py-2 border-b">公式サイトが掲げる対象領域</th>
+                <th className="bg-gray-50 text-left px-3 py-2 border-b">公式サイトに掲載されている数値</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b whitespace-nowrap">NewMA</td><td className="px-3 py-2 border-b">NewMA株式会社（大阪市中央区）</td><td className="px-3 py-2 border-b">コンサル（DX・戦略・AI・人事組織）、M&amp;A仲介、FAS、経営企画、PEファンド</td><td className="px-3 py-2 border-b">求人数の掲載なし（トップページに最新求人を掲載）</td></tr>
+              <tr><td className="px-3 py-2 border-b whitespace-nowrap"><Link href="/review/myvision/" className="text-teal underline">MyVision</Link></td><td className="px-3 py-2 border-b">株式会社MyVision（東京都港区）</td><td className="px-3 py-2 border-b">コンサルティングファームへの転職（未経験からのコンサル転職を含む）</td><td className="px-3 py-2 border-b">書類選考通過率83%、200社以上のコンサルファームとのつながり（いずれも同社の表記）</td></tr>
+              <tr><td className="px-3 py-2 border-b whitespace-nowrap"><Link href="/review/yamato-hc/" className="text-teal underline">ヤマトヒューマンキャピタル</Link></td><td className="px-3 py-2 border-b">ヤマトヒューマンキャピタル株式会社（東京都千代田区）</td><td className="px-3 py-2 border-b">M&amp;A、PEファンド、VC、投資銀行など</td><td className="px-3 py-2 border-b">求人数6,000件以上、転職から1年後の平均年収アップ率約186%（同社調べ）</td></tr>
+              <tr><td className="px-3 py-2 border-b whitespace-nowrap"><Link href="/review/kotora/" className="text-teal underline">コトラ</Link></td><td className="px-3 py-2 border-b">株式会社コトラ（東京都港区）</td><td className="px-3 py-2 border-b">金融、コンサル、経営層、IT/DXエンジニア、製造業</td><td className="px-3 py-2 border-b">掲載求人数38,186件（サイト上の最終更新日 2026年12月14日）</td></tr>
+              <tr><td className="px-3 py-2 border-b whitespace-nowrap">コンコードエグゼクティブグループ</td><td className="px-3 py-2 border-b">株式会社コンコードエグゼクティブグループ（東京都千代田区・許可番号13-ユ-303354）</td><td className="px-3 py-2 border-b">コンサル転職、コンサル出身者の転職（ポストコンサル）</td><td className="px-3 py-2 border-b">求人数の掲載なし。日本ヘッドハンター大賞 初代MVP受賞と記載</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-text-secondary leading-relaxed mb-2">
+          NewMAは大阪市に本社を置き、公式の求人例に大阪府の求人も含まれる点が、東京に本社を置く他の4社と異なります。一方で、求人数を公表していないため、紹介できる求人の量は面談で確認する必要があります。
+          コンサル転職を中心に比較する場合はMyVision、M&amp;A・ファンドを中心に比較する場合はヤマトヒューマンキャピタルが、それぞれ対象領域の近い比較先です。
+        </p>
+        <p className="text-xs text-text-muted mb-8">出典：<a href="https://newma.co.jp/" rel="nofollow noopener" target="_blank" className="underline">NewMA公式サイト</a>、<a href="https://www.my-vision.co.jp/" rel="nofollow noopener" target="_blank" className="underline">MyVision公式サイト</a>、<a href="https://yamatohc.co.jp/" rel="nofollow noopener" target="_blank" className="underline">ヤマトヒューマンキャピタル公式サイト</a>、<a href="https://www.kotora.jp/" rel="nofollow noopener" target="_blank" className="underline">コトラ公式サイト</a>、<a href="https://www.concord-career.com/company" rel="nofollow noopener" target="_blank" className="underline">コンコードエグゼクティブグループ会社概要</a>（いずれも2026年12月15日確認）。所在地のうちMyVision・コトラは当サイトの各社ページで確認した表記です。</p>
 
         <h2>NewMAが向いている人・向いていない人</h2>
         <div className="grid sm:grid-cols-2 gap-4 mb-4">
