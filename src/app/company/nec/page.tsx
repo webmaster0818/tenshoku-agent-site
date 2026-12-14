@@ -23,7 +23,7 @@ const faqData = [
   },
   {
     q: "NECの年収は上がっていますか？",
-    a: "有価証券報告書ベースの推移は880万円（2024年3月期）→963万円（2025年3月期）→993万円（2026年3月期）です（2025年3月期以前はIR BANK掲載値・2026年8月21日確認）。2年で113万円上昇しており(880→993万円)、処遇改革・ジョブ型への移行期に上昇傾向が続いています。平均年間給与には賞与等の変動要素が含まれ、中途入社時の提示額はポジション・等級により個別に決まります。",
+    a: "有価証券報告書ベースの推移は880万円（2024年3月期）→963万円（2025年3月期）→993万円（2026年3月期）です（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月14日確認）。2年で113万円上昇しており(880→993万円)、2023年3月期の8,428,687円から3期連続で上昇しています。有価証券報告書には2024年4月にジョブ型人材マネジメントを導入したと記載されていますが、平均年間給与の上昇の内訳は有価証券報告書からは特定できません。平均年間給与には賞与等の変動要素が含まれ、中途入社時の提示額はポジション・等級により個別に決まります。",
   },
   {
     q: "NECは中途採用を行っていますか？",
@@ -43,7 +43,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "NECへの転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-08-21",
+  dateModified: "2026-12-14",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/nec/" },
@@ -98,7 +98,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約993万円（9,939,349円、2026年3月期・有価証券報告書、EDINETで2026年10月24日確認）。提出会社単体21,934名の全従業員平均です。</li>
             <li>推移は880万円（2024年3月期）→963万円（2025年3月期）→993万円（2026年3月期）です（有価証券報告書ベース）。</li>
-            <li>2年で113万円上昇しており(880→993万円)、処遇改革・ジョブ型への移行期に上昇傾向が続いています。</li>
+            <li>2年で113万円上昇しており(880→993万円)、2023年3月期の8,428,687円から3期連続で上昇しています。2024年4月にジョブ型人材マネジメントを導入したと有価証券報告書（2026年3月期・PDF 24ページ）に記載されていますが、上昇の内訳は有価証券報告書からは特定できません。</li>
             <li>採用情報は公式サイトの採用ページ（jpn.nec.com/recruit/）に集約されており、キャリア採用はポジション単位で通年募集されています(2026年8月21日確認)。</li>
             <li>平均年齢は43.1歳です。数値は全従業員の平均であり、提示額はポジション・等級により個別に決まります。</li>
           </ul>
@@ -127,7 +127,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBFV.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月18日提出、EDINETで2026年10月24日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年8月21日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、2026年3月期から平均年間給与の算出方法が変更されています（他社との出向者を除いて算出し、当事業年度を評価対象期間とする賞与の費用計上額と株式報酬の費用計上額を含める方法）。変更後の方法による対前事業年度増減率は6.1%と記載されており、上記推移の963万円（2025年3月期）→993万円（2026年3月期）は算出基準が異なります。従業員数（21,934人）は就業人員数（他社への出向者を除き、他社からの出向者を含む）で、平均勤続年数は17.3年と記載されています。職種・等級・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBFV.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月18日提出、EDINETで2026年10月24日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VZ85.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第187期の有価証券報告書</a>（2025年6月19日提出・PDF 12ページ・9,631,033円・22,271人・42.6歳・16.6年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TNFD.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第186期の有価証券報告書</a>（2024年6月21日提出・PDF 12ページ・8,804,235円・22,210人・43.3歳・17.5年）の「提出会社の状況」の原本（EDINETで2026年12月14日確認）に基づく提出会社単体・全従業員の平均です。2023年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R0D0.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第185期の有価証券報告書</a>（2023年6月22日提出・PDF 12ページ）で8,428,687円です。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、2026年3月期から平均年間給与の算出方法が変更されています（他社との出向者を除いて算出し、当事業年度を評価対象期間とする賞与の費用計上額と株式報酬の費用計上額を含める方法）。変更後の方法による対前事業年度増減率は6.1%と記載されており、上記推移の963万円（2025年3月期）→993万円（2026年3月期）は算出基準が異なります。従業員数（21,934人）は就業人員数（他社への出向者を除き、他社からの出向者を含む）で、平均勤続年数は17.3年と記載されています。職種・等級・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">NECで求められる人材</h2>

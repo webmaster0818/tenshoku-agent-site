@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "三井化学の平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月22日提出、EDINETで2026年10月26日確認）によると、平均年間給与は8,717,118円（約871万円・提出会社単体）です。864万円（2024年3月期）→850万円（2025年3月期）→871万円（2026年3月期）と推移しています（2025年3月期以前はIR BANK掲載値・2026年9月10日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月22日提出、EDINETで2026年10月26日確認）によると、平均年間給与は8,717,118円（約871万円・提出会社単体）です。864万円（2024年3月期）→850万円（2025年3月期）→871万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月14日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "三井化学は中途採用を行っていますか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "三井化学への転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-09-06",
+  dateModified: "2026-12-14",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/mitsui-chemicals/" },
@@ -94,7 +94,7 @@ export default function CompanyCareer() {
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約871万円です（8,717,118円、2026年3月期・有価証券報告書、EDINETで2026年10月26日確認）。提出会社単体の全従業員の平均値です。</li>
-            <li>864万円（2024年3月期）→850万円（2025年3月期）→871万円（2026年3月期）と推移しています（860万円前後で安定しています）。</li>
+            <li>864万円（2024年3月期）→850万円（2025年3月期）→871万円（2026年3月期）と推移しています（2024年3月期以降は850万〜871万円の範囲です。2023年3月期は8,921,405円でした）。</li>
             <li>キャリア採用の情報は公式キャリア採用ページで確認できます（2026年9月10日確認）。</li>
             <li>全従業員平均であり、研究職・プラント・本社で水準は異なります。</li>
           </ul>
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YGUI.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月22日提出、EDINETで2026年10月26日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年9月10日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、従業員数（5,198名）は就業人員で、平均年間給与は賞与及び基準外賃金を含みます。平均年齢・平均勤続年数は原本で40歳0ヶ月・15年1ヶ月と記載されています。対前事業年度増減率は2.4%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YGUI.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月22日提出、EDINETで2026年10月26日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W2O4.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第28期の有価証券報告書</a>（2025年6月23日提出・PDF 10ページ・8,506,254円・5,259名・40歳0ヶ月・16年1ヶ月）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TSNO.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第27期の有価証券報告書</a>（2024年6月25日提出・PDF 11ページ・8,641,248円・5,199名・40歳2ヶ月・16年3ヶ月）の「提出会社の状況」の原本（EDINETで2026年12月14日確認）に基づく提出会社単体の平均です。2023年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R6GQ.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第26期の有価証券報告書</a>（2023年6月27日提出・PDF 11ページ）で8,921,405円です。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、従業員数（5,198名）は就業人員で、平均年間給与は賞与及び基準外賃金を含みます。平均年齢・平均勤続年数は原本で40歳0ヶ月・15年1ヶ月と記載されています。対前事業年度増減率は2.4%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">三井化学の中途採用の状況</h2>
@@ -140,9 +140,9 @@ export default function CompanyCareer() {
         <h2 id="s4">三井化学で求められる人材</h2>
         <div className="grid sm:grid-cols-2 gap-4 mb-8">
           {[
-            { title: "メガネレンズ材料の世界大手", desc: "視力矯正用レンズ材料で高シェアを持つヘルスケア素材の有力企業です。" },
+            { title: "メガネレンズ材料（ビジョンケア材料）", desc: "2026年3月期の有価証券報告書（PDF 43ページ）では、ビジョンケア材料を「世界トップシェア」と記載しています。" },
             { title: "モビリティ素材", desc: "自動車向け機能材料が柱で、自動車業界の知見も活きます。" },
-            { title: "平均40.0歳の若い構成", desc: "化学大手では比較的若い年齢構成です。" },
+            { title: "平均年齢40歳0ヶ月", desc: "2026年3月期の有価証券報告書による提出会社の平均年齢は40歳0ヶ月、平均勤続年数は15年1ヶ月です。" },
             { title: "研究・生産技術の採用", desc: "化学・化学工学系の専門職採用が中心です。" }
           ].map((point) => (
             <div key={point.title} className="card-hover p-5">

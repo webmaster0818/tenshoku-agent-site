@@ -22,7 +22,7 @@ const faqData = [
   },
   {
     q: "日鉄ソリューションズの年収は上がっていますか？",
-    a: "有価証券報告書ベースの推移は886万円（2024年3月期）→905万円（2025年3月期）→936万円（2026年3月期）です（2026年3月期は有価証券報告書の原本、2025年3月期以前はIR BANK掲載値・2026年8月21日確認）。3年連続で上昇しています(886→905→936万円)。SIerの中ではNRIに次ぐ高水準のグループに位置します。平均年間給与には賞与等の変動要素が含まれ、中途入社時の提示額はポジション・等級により個別に決まります。",
+    a: "有価証券報告書ベースの推移は886万円（2024年3月期）→905万円（2025年3月期）→936万円（2026年3月期）です（いずれも各期の有価証券報告書の原本で確認・EDINETで2026年12月14日確認）。2023年3月期の8,699,000円から3期連続で上昇しています。平均年間給与には賞与等の変動要素が含まれ、中途入社時の提示額はポジション・等級により個別に決まります。",
   },
   {
     q: "日鉄ソリューションズは中途採用を行っていますか？",
@@ -42,7 +42,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "日鉄ソリューションズへの転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-08-21",
+  dateModified: "2026-12-14",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/nssol/" },
@@ -76,7 +76,7 @@ export default function CompanyCareer() {
         <p className="text-xs text-text-muted mb-6">日鉄ソリューションズ 公式サイトのスクリーンショット(2026年9月16日取得)。最新の情報は公式サイトをご確認ください。</p>
         <div className="bg-warm-gray rounded-2xl p-6 sm:p-8 mb-8">
           <p className="text-text-secondary leading-relaxed">
-            日鉄ソリューションズ（NSSOL・証券コード2327）は、日本製鉄グループの大手SIerです。製鉄業で培った大規模システムの知見を製造業DX・金融に展開しており、平均年収は930万円台とSIerの中でも高水準です。
+            日鉄ソリューションズ（NSSOL・証券コード2327）は、日本製鉄グループの大手SIerです。製鉄業で培った大規模システムの知見を製造業DX・金融に展開しており、平均年間給与は約936万円（2026年3月期・提出会社単体）です。
             本記事では、有価証券報告書などの公開一次データをもとに、平均年収・中途採用の状況・選考の考え方を客観的に整理します。
           </p>
         </div>
@@ -97,7 +97,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約936万円（9,357,000円、2026年3月期・有価証券報告書、EDINETで2026年10月20日確認）。提出会社単体4,102名の全従業員平均です。</li>
             <li>推移は886万円（2024年3月期）→905万円（2025年3月期）→936万円（2026年3月期）と推移しています（有価証券報告書ベース）。</li>
-            <li>3年連続で上昇しています(886→905→936万円)。SIerの中ではNRIに次ぐ高水準のグループに位置します。</li>
+            <li>2023年3月期の8,699,000円から3期連続で上昇しています(869→886→905→936万円)。</li>
             <li>採用情報は公式サイトの採用ページ（nssol.nipponsteel.com）に集約されています。キャリア採用は職種別の通年募集です(2026年8月21日確認)。</li>
             <li>平均年齢は39.8歳です。数値は全従業員の平均であり、提示額はポジション・等級により個別に決まります。</li>
           </ul>
@@ -126,7 +126,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YAEV.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月15日提出、EDINETで2026年10月20日確認）、それ以前の推移はIR BANK掲載値（2026年8月21日確認）に基づく提出会社単体・全従業員の平均です。職種・等級・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YAEV.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月15日提出、EDINETで2026年10月20日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VY52.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第45期の有価証券報告書</a>（2025年6月17日提出・PDF 17ページ・9,056,000円・3,938名・39.9歳・12.6年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TO3M.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第44期の有価証券報告書</a>（2024年6月20日提出・PDF 16ページ・8,860,000円・3,758名・39.9歳・12.6年）の「提出会社の状況」の原本（EDINETで2026年12月14日確認）に基づく提出会社単体・全従業員の平均です。2023年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R04V.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第43期の有価証券報告書</a>（2023年6月22日提出・PDF 17ページ）で8,699,000円です。万円表示は万円未満を切り捨てています。職種・等級・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">日鉄ソリューションズで求められる人材</h2>

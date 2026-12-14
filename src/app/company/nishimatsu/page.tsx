@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "西松建設の平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月19日提出、EDINETで2026年10月26日確認）によると、平均年間給与は10,618千円（約1,061万円・提出会社単体）です。834万円（2024年3月期）→975万円（2025年3月期）→1,061万円（2026年3月期）と推移しています（2025年3月期以前はIR BANK掲載値・2026年9月12日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月19日提出、EDINETで2026年10月26日確認）によると、平均年間給与は10,618千円（約1,061万円・提出会社単体）です。834万円（2024年3月期）→975万円（2025年3月期）→1,061万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月14日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "西松建設は中途採用を行っていますか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "西松建設への転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-09-06",
+  dateModified: "2026-12-14",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/nishimatsu/" },
@@ -94,7 +94,7 @@ export default function CompanyCareer() {
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約1,061万円です（10,618千円、2026年3月期・有価証券報告書、EDINETで2026年10月26日確認）。提出会社単体の全従業員の平均値です。</li>
-            <li>834万円（2024年3月期）→975万円（2025年3月期）→1,061万円（2026年3月期）と推移しています（2年で計227万円の上昇で、収録9社で最大の伸びです）。</li>
+            <li>834万円（2024年3月期）→975万円（2025年3月期）→1,061万円（2026年3月期）と推移しています（2年で計227万円〈8,340千円→10,618千円〉の上昇です。2023年3月期は8,617千円で、2024年3月期は前期を下回っていました）。</li>
             <li>キャリア採用の情報は公式採用情報ページで確認できます（2026年9月12日確認）。</li>
             <li>全従業員平均であり、職種・配属による差があります。2年で+227万円の上昇は業績・処遇改善の反映と考えられますが、有価証券報告書の記載からは内訳を特定できないため、当サイトでは断定を控えます。</li>
           </ul>
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YEDU.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月19日提出、EDINETで2026年10月26日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年9月12日確認）に基づく提出会社単体の平均です。原本の平均年間給与は千円単位（10,618千円）です。有価証券報告書の注記により、従業員数（2,706名、臨時従業員330名は外数）は就業人員で、平均年間給与は賞与及び基準外賃金を含みます。対前事業年度増減率は8.9%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YEDU.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月19日提出、EDINETで2026年10月26日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W4Y9.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第88期の有価証券報告書</a>（2025年6月25日提出・PDF 9ページ・9,752千円・2,622名・44.0歳・19.2年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TRPW.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第87期の有価証券報告書</a>（2024年6月27日提出・PDF 8ページ・8,340千円・2,892名・44.7歳・18.1年）の「提出会社の状況」の原本（EDINETで2026年12月14日確認）に基づく提出会社単体の平均です。2023年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R536.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第86期の有価証券報告書</a>（2023年6月29日提出・PDF 8ページ）で8,617千円です。万円表示は万円未満を切り捨てています。原本の平均年間給与は千円単位（10,618千円）です。有価証券報告書の注記により、従業員数（2,706名、臨時従業員330名は外数）は就業人員で、平均年間給与は賞与及び基準外賃金を含みます。対前事業年度増減率は8.9%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">西松建設の中途採用の状況</h2>
@@ -140,9 +140,9 @@ export default function CompanyCareer() {
         <h2 id="s4">西松建設で求められる人材</h2>
         <div className="grid sm:grid-cols-2 gap-4 mb-8">
           {[
-            { title: "2年で+227万円、収録9社で最大の伸び", desc: "834万円→1,061万円と、収録9社で最も大きく給与水準が切り上がりました。" },
+            { title: "2年で+227万円の上昇", desc: "834万円（2024年3月期）→1,061万円（2026年3月期）と、2年で給与水準が切り上がりました（各期の有価証券報告書）。" },
             { title: "土木の伝統", desc: "ダム・トンネルなど大型土木で長い実績を持つ会社です。" },
-            { title: "勤続18.9年の高定着", desc: "収録9社で最長クラスの平均勤続年数です。" },
+            { title: "平均勤続年数18.9年", desc: "2026年3月期の有価証券報告書による提出会社の平均勤続年数は18.9年、平均年齢は43.8歳です。" },
             { title: "準大手の立ち位置", desc: "スーパーゼネコンに次ぐ規模で、1,000万円台の給与水準に到達しています。" }
           ].map((point) => (
             <div key={point.title} className="card-hover p-5">

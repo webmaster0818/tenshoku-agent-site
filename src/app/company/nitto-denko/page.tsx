@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "日東電工の平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月17日提出、EDINETで2026年10月26日確認）によると、平均年間給与は8,437千円（約843万円・提出会社単体）です。761万円（2024年3月期）→833万円（2025年3月期）→843万円（2026年3月期）と推移しています（2025年3月期以前はIR BANK掲載値・2026年9月10日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月17日提出、EDINETで2026年10月26日確認）によると、平均年間給与は8,437千円（約843万円・提出会社単体）です。761万円（2024年3月期）→833万円（2025年3月期）→843万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月14日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "日東電工は中途採用を行っていますか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "日東電工への転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-09-06",
+  dateModified: "2026-12-14",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/nitto-denko/" },
@@ -94,7 +94,7 @@ export default function CompanyCareer() {
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約843万円（8,437千円、2026年3月期・有価証券報告書、EDINETで2026年10月26日確認）。提出会社単体の全従業員の平均値です。</li>
-            <li>761万円（2024年3月期）→833万円（2025年3月期）→843万円（2026年3月期）と推移しています（2年連続で上昇）。</li>
+            <li>761万円（2024年3月期）→833万円（2025年3月期）→843万円（2026年3月期）と推移しています（2年連続で上昇。2023年3月期は8,226千円で、2024年3月期は前期を下回っていました）。</li>
             <li>キャリア採用の情報は公式採用情報ページで確認できます（2026年9月10日確認）。</li>
             <li>全従業員平均であり、職種による差があります。</li>
           </ul>
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCAR.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月17日提出、EDINETで2026年10月26日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年9月10日確認）に基づく提出会社単体の平均です。原本の平均年間給与は千円単位（8,437千円）です。有価証券報告書の注記により、従業員数（6,813名、臨時従業員280名は外数）は就業人員（当社から社外への出向者を除く）で、平均年間給与は賞与及び基準外賃金を含みます。対前事業年度増減率は1.2%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCAR.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月17日提出、EDINETで2026年10月26日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VYH3.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第160期の有価証券報告書</a>（2025年6月18日提出・PDF 11ページ・8,336千円・6,729名・40.9歳・12.7年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TOGO.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第159期の有価証券報告書</a>（2024年6月21日提出・PDF 10ページ・7,615千円・6,610名・40.8歳・12.6年）の「提出会社の状況」の原本（EDINETで2026年12月14日確認）に基づく提出会社単体の平均です。2023年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R248.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第158期の有価証券報告書</a>（2023年6月23日提出・PDF 9ページ）で8,226千円です。万円表示は万円未満を切り捨てています。原本の平均年間給与は千円単位（8,437千円）です。有価証券報告書の注記により、従業員数（6,813名、臨時従業員280名は外数）は就業人員（当社から社外への出向者を除く）で、平均年間給与は賞与及び基準外賃金を含みます。対前事業年度増減率は1.2%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">日東電工の中途採用の状況</h2>
@@ -140,9 +140,9 @@ export default function CompanyCareer() {
         <h2 id="s4">日東電工で求められる人材</h2>
         <div className="grid sm:grid-cols-2 gap-4 mb-8">
           {[
-            { title: "ニッチトップ戦略", desc: "光学フィルムなど「参入領域で世界シェア上位」を狙う経営で知られます。" },
-            { title: "核酸医薬への展開", desc: "材料メーカーでありながら核酸医薬の受託で存在感を持つ、独自の事業ポートフォリオです。" },
-            { title: "大阪本社のグローバル企業", desc: "海外売上比率が高く、関西拠点で世界と仕事ができます。" },
+            { title: "ニッチトップ戦略", desc: "2026年3月期の有価証券報告書（PDF 11ページ）では、成長市場のニッチな領域でシェアNo.1を狙う独自の差別化戦略と説明しています。" },
+            { title: "核酸医薬への展開", desc: "材料メーカーでありながら、ライフサイエンス分野で核酸医薬の受託製造を手がけています（2026年3月期の有価証券報告書）。" },
+            { title: "大阪本社のグローバル企業", desc: "海外売上収益比率は8割を超えると有価証券報告書（2026年3月期・PDF 31ページ）に記載されています。" },
             { title: "研究開発・プロセス技術", desc: "化学・材料・電子工学系の専門職採用が中心です。" }
           ].map((point) => (
             <div key={point.title} className="card-hover p-5">
