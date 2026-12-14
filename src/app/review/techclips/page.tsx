@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AgentHero from "@/components/AgentHero";
+import A8Cta from "@/components/A8Cta";
 import AgentClients from "@/components/AgentClients";
 
 export const metadata: Metadata = {
@@ -90,6 +91,8 @@ export default function Page() {
           <div className="card-hover p-5"><h3 className="font-bold text-navy mb-1 text-sm">年代別の転職ガイド</h3><p className="text-sm text-text-secondary leading-relaxed">20代・30代・40代それぞれの転職成功ガイドを用意しており、年代に応じた戦略を確認してから相談できます。</p></div>
         </div>
 
+        <A8Cta slug="techclips" heading="TechClipsエージェント公式サイトで無料相談する" note="ITエンジニア経験者向けの転職エージェントです。利用は無料です。" />
+
         <h2>TechClipsエージェントが向いている人・向いていない人</h2>
         <div className="grid sm:grid-cols-2 gap-4 mb-8">
           <div className="card-hover p-5">
@@ -121,6 +124,8 @@ export default function Page() {
 
         <h2>まとめ</h2>
         <p>TechClipsエージェントは、SIer/SESからのキャリアチェンジに強みを掲げるITエンジニア専門エージェントです。経験者向けの専門設計と年代別ガイドが特徴で、利用は無料です。IT特化型の転職エージェントを複数併用し、求人の幅を確保することをおすすめします。</p>
+
+        <A8Cta slug="techclips" heading="TechClipsエージェント公式サイトで無料相談する" note="ITエンジニア経験者向けの転職エージェントです。利用は無料です。" />
 
         <div className="mt-10 pt-8 border-t border-border">
           <h3 className="font-bold text-navy mb-4">関連ページ</h3>

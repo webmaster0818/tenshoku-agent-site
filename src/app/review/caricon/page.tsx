@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AgentHero from "@/components/AgentHero";
+import A8Cta from "@/components/A8Cta";
 
 export const metadata: Metadata = {
   title: "キャリコンの特徴と公式データ｜20代専門の転職エージェント紹介サービスを解説【2026年】",
@@ -89,6 +90,8 @@ export default function Page() {
           <div className="card-hover p-5"><h3 className="font-bold text-navy mb-1 text-sm">複数紹介による比較のしやすさ</h3><p className="text-sm text-text-secondary leading-relaxed">1社に絞らず複数のエージェントを紹介する形態のため、担当者との相性を比較して選べます。</p></div>
         </div>
 
+        <A8Cta slug="caricon" heading="キャリコン公式サイトで自分に合う転職エージェントを紹介してもらう" note="20代向けの転職エージェント紹介サービスです。利用は無料です。" />
+
         <h2>キャリコンが向いている人・向いていない人</h2>
         <div className="grid sm:grid-cols-2 gap-4 mb-8">
           <div className="card-hover p-5">
@@ -120,6 +123,8 @@ export default function Page() {
 
         <h2>まとめ</h2>
         <p>キャリコンは、20代向けに「合う転職エージェント」を複数紹介するマッチング型サービスです。エージェント選びの入口として使え、無料です。並行して当サイトの選び方ガイドやランキングで直接比較すると、より納得感のある選択ができます。</p>
+
+        <A8Cta slug="caricon" heading="キャリコン公式サイトで自分に合う転職エージェントを紹介してもらう" note="20代向けの転職エージェント紹介サービスです。利用は無料です。" />
 
         <div className="mt-10 pt-8 border-t border-border">
           <h3 className="font-bold text-navy mb-4">関連ページ</h3>

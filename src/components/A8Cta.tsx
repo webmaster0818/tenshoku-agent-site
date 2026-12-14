@@ -4,6 +4,10 @@
 const A8_TAGS: Record<string, string> = {
   myvision:
     '<a href="https://px.a8.net/svt/ejp?a8mat=4B84X2+E2309M+5B0Y+5ZU29" rel="nofollow">\n<img border="0" width="300" height="250" alt="" src="https://www20.a8.net/svt/bgt?aid=260720102850&wid=026&eno=01&mid=s00000024757001007000&mc=1"></a>\n<img border="0" width="1" height="1" src="https://www13.a8.net/0.gif?a8mat=4B84X2+E2309M+5B0Y+5ZU29" alt="">',
+  techclips:
+    '<a href="https://px.a8.net/svt/ejp?a8mat=4BIQI9+GB1YJE+3SWM+601S1" rel="nofollow"> <img border="0" width="300" height="250" alt="" src="https://www25.a8.net/svt/bgt?aid=261214641986&wid=026&eno=01&mid=s00000017743001008000&mc=1"></a> <img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BIQI9+GB1YJE+3SWM+601S1" alt="">',
+  caricon:
+    '<a href="https://px.a8.net/svt/ejp?a8mat=4BIQIA+G39EI+5PN2+5YZ75" rel="nofollow"> <img border="0" width="300" height="250" alt="" src="https://www24.a8.net/svt/bgt?aid=261214642027&wid=026&eno=01&mid=s00000026651001003000&mc=1"></a> <img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BIQIA+G39EI+5PN2+5YZ75" alt="">',
 };
 
 export default function A8Cta({ slug, heading, note }: { slug: string; heading?: string; note?: string }) {
