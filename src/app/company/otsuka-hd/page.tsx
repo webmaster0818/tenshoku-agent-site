@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "大塚ホールディングスの平均年収はいくらですか？",
-    a: "2025年12月期の有価証券報告書（2026年3月26日提出、EDINETで2026年10月28日確認）によると、平均年間給与は10,004,876円（約1,000万円・提出会社単体）です。1,045万円（2023年12月期）→1,063万円（2024年12月期）→1,000万円（2025年12月期）と推移しています。（2024年12月期以前はIR BANK掲載値・2026年9月6日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2025年12月期の有価証券報告書（2026年3月26日提出、EDINETで2026年10月28日確認）によると、平均年間給与は10,004,876円（約1,000万円・提出会社単体）です。1,045万円（2023年12月期）→1,063万円（2024年12月期）→1,000万円（2025年12月期）と推移しています（2024年12月期・2023年12月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月15日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "大塚ホールディングスは中途採用を行っていますか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "大塚ホールディングスへの転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-09-06",
+  dateModified: "2026-12-15",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/otsuka-hd/" },
@@ -94,7 +94,7 @@ export default function CompanyCareer() {
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約1,000万円（10,004,876円、2025年12月期・有価証券報告書、EDINETで2026年10月28日確認）。提出会社単体の全従業員の平均値です。</li>
-            <li>1,045万円（2023年12月期）→1,063万円（2024年12月期）→1,000万円（2025年12月期）と推移しています（いずれも1,000万円台）。</li>
+            <li>1,045万円（2023年12月期）→1,063万円（2024年12月期）→1,000万円（2025年12月期）と推移しています（いずれも1,000万円台です。2025年12月期は前期の10,634,077円から629,201円減少しています）。</li>
             <li>キャリア採用の情報は大塚グループの採用情報ページで確認できます（2026年9月6日確認）。</li>
             <li>提出会社は持株会社単体(本社機能中心・平均勤続3.3年)であり、大塚製薬など事業会社の平均とは別の数値です。</li>
           </ul>
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2025年12月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUA7.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年3月26日提出、EDINETで2026年10月28日確認）、2024年12月期以前の推移はIR BANK掲載値（2026年9月6日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、従業員数（224名、臨時従業員33名は外書）は就業人員で、全員が管理部門（全社共通）に所属しています。平均年間給与は賞与及び基準外賃金を含みます。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2025年12月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XUA7.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年3月26日提出、EDINETで2026年10月28日確認）、2024年12月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VJ30.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">2024年12月期の有価証券報告書</a>（2025年3月31日提出・PDF 20ページ・10,634,077円・183名（臨時従業員25名は外書）・44.4歳・3.2年）、2023年12月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100T6VU.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">2023年12月期の有価証券報告書</a>（2024年3月29日提出・PDF 20ページ・10,456,264円・151名（臨時従業員23名は外書）・44.1歳・4.5年）の「提出会社の状況」の原本（EDINETで2026年12月15日確認）に基づく提出会社単体の平均です。提出会社の従業員数は151名（2023年12月期）から224名（2025年12月期）に増えており、対象となる社員の構成が年度により異なります。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、従業員数（224名、臨時従業員33名は外書）は就業人員で、全員が管理部門（全社共通）に所属しています。平均年間給与は賞与及び基準外賃金を含みます。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">大塚HDの中途採用の状況</h2>

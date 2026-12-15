@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "五洋建設の平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月19日提出、EDINETで2026年10月18日確認）によると、平均年間給与は9,358,808円（約935万円・提出会社単体）です。889万円（2024年3月期）→925万円（2025年3月期）→935万円（2026年3月期）と推移しています（2025年3月期以前はIR BANK掲載値・2026年9月12日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月19日提出、EDINETで2026年10月18日確認）によると、平均年間給与は9,358,808円（約935万円・提出会社単体）です。889万円（2024年3月期）→925万円（2025年3月期）→935万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月15日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "五洋建設は中途採用を行っていますか？",
@@ -26,7 +26,7 @@ const faqData = [
   },
   {
     q: "五洋建設はどんな会社ですか？",
-    a: "港湾・海洋土木(マリコン)の国内最大手です。浚渫・埋立や洋上風力関連工事に強みがあります。本社は東京都にあります。",
+    a: "国内土木・国内建築・海外建設を主な事業とする建設会社です。有価証券報告書では、海洋土木工事に強みを持ち、洋上風力建設のフロントランナーとして再生可能エネルギーの供給拡大に貢献すると記載しています。本社は東京都にあります。",
   },
   {
     q: "五洋建設の平均勤続年数・平均年齢はどのくらいですか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "五洋建設への転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-09-06",
+  dateModified: "2026-12-15",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/penta-ocean/" },
@@ -72,7 +72,7 @@ export default function CompanyCareer() {
         <p className="text-xs text-text-muted mb-6">五洋建設 公式サイトのスクリーンショット(2026年9月16日取得)。最新の情報は公式サイトをご確認ください。</p>
         <div className="bg-warm-gray rounded-2xl p-6 sm:p-8 mb-8">
           <p className="text-text-secondary leading-relaxed">
-            五洋建設（証券コード1893）は、港湾・海洋土木(マリコン)の国内最大手です。浚渫・埋立や洋上風力関連工事に強みがあります。
+            五洋建設（証券コード1893）は、国内土木・国内建築・海外建設を主な事業とする建設会社です。有価証券報告書では、海洋土木工事に強みを持ち、洋上風力建設のフロントランナーを目指すと記載しています。
             本記事では、有価証券報告書などの公開一次データをもとに、平均年収・中途採用の状況・選考の考え方を客観的に整理します。
           </p>
         </div>
@@ -94,7 +94,7 @@ export default function CompanyCareer() {
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約935万円（9,358,808円、2026年3月期・有価証券報告書、EDINETで2026年10月18日確認）。提出会社単体の全従業員の平均値です。</li>
-            <li>889万円（2024年3月期）→925万円（2025年3月期）→935万円（2026年3月期）と推移しています（3年連続で上昇）。</li>
+            <li>889万円（2024年3月期）→925万円（2025年3月期）→935万円（2026年3月期）と推移しています（2023年3月期の8,849,880円から3期連続で前期を上回っています）。</li>
             <li>キャリア採用の情報は公式採用情報ページで確認できます（2026年9月12日確認）。</li>
             <li>全従業員平均であり、海上工事・陸上工事・本社部門などで水準は異なります。工事の性質上、現場勤務地の確認は特に重要です。</li>
           </ul>
@@ -108,7 +108,7 @@ export default function CompanyCareer() {
                 { label: "社名", value: "五洋建設株式会社" },
                 { label: "証券コード", value: "1893" },
                 { label: "本社", value: "東京都" },
-                { label: "事業内容", value: "港湾・海洋土木(マリコン)の国内最大手。浚渫・埋立や洋上風力関連工事に強み" },
+                { label: "事業内容", value: "国内土木・国内建築・海外建設。海洋土木工事に強みを持ち、洋上風力建設に注力（有価証券報告書の記載）" },
                 { label: "平均年間給与", value: "約935万円（9,358,808円、2026年3月期・有価証券報告書／提出会社）" },
                 { label: "直近3年の推移", value: "889万円（2024年3月期）→925万円（2025年3月期）→935万円（2026年3月期）" },
                 { label: "平均年齢", value: "41.3歳（同・提出会社）" },
@@ -123,7 +123,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YF3Y.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月19日提出、EDINETで2026年10月18日確認）、それ以前の推移はIR BANK掲載値（2026年9月12日確認）に基づく提出会社単体・全従業員の平均です。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YF3Y.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月19日提出、EDINETで2026年10月18日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W0M5.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">2024年度の有価証券報告書</a>（2025年6月20日提出・PDF 8ページ・9,253,158円・3,335人・41.5歳・16.9年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TRIE.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">2023年度の有価証券報告書</a>（2024年6月25日提出・PDF 8ページ・8,894,342円・3,274人・41.4歳・17.0年）の「提出会社の状況」の原本（EDINETで2026年12月15日確認）に基づく提出会社単体・全従業員の平均です。2023年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R58A.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">2022年度の有価証券報告書</a>（2023年6月27日提出・PDF 8ページ）で8,849,880円です。平均年間給与は賞与及び基準外賃金を含みます。従業員数は就業人員で、海外の現地採用の従業員と臨時従業員は外数です。万円表示は万円未満を切り捨てています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">五洋建設の中途採用の状況</h2>
@@ -140,10 +140,10 @@ export default function CompanyCareer() {
         <h2 id="s4">五洋建設で求められる人材</h2>
         <div className="grid sm:grid-cols-2 gap-4 mb-8">
           {[
-            { title: "マリコン国内最大手", desc: "港湾・海洋土木という専門領域のトップ企業で、代替の少ない技術キャリアを築けます。" },
+            { title: "海洋土木の技術", desc: "有価証券報告書では、海洋土木工事を「当社が強みを持つ」事業と記載しています（2026年3月期・PDF 25ページ）。" },
             { title: "洋上風力関連の追い風", desc: "海洋工事の知見が洋上風力の基礎・据付工事に直結する立ち位置です。" },
-            { title: "3年連続の上昇", desc: "889万円→935万円と着実に水準が上がっています。" },
-            { title: "海外工事の実績", desc: "海外の港湾・空港工事に長い実績があります。" }
+            { title: "3期連続の上昇", desc: "平均年間給与は2023年3月期の8,849,880円から2026年3月期の9,358,808円まで、3期連続で前期を上回っています（各期の有価証券報告書）。" },
+            { title: "海外建設事業", desc: "2019年4月に海外事業の本社機能をシンガポールに移転し、東南アジアなどに海外建設事業の子会社を置いています（有価証券報告書「沿革」「関係会社の状況」）。" }
           ].map((point) => (
             <div key={point.title} className="card-hover p-5">
               <h3 className="font-bold text-navy mb-2">{point.title}</h3>

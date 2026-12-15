@@ -64,7 +64,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "NTTデータの年収は平均923万円｜推移と持株会社化後の数値の見方【有価証券報告書】",
-  dateModified: "2026-11-14",
+  dateModified: "2026-12-15",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/nttdata/" },
@@ -94,7 +94,7 @@ export default function Page() {
             ただし、この数値は持株会社である株式会社NTTデータグループの社員1,592名の平均です。2023年7月の持株会社体制への移行以降、国内のシステム開発を担う株式会社NTTデータの社員は含まれていません。
           </p>
           <p className="text-xs text-text-muted mt-3">
-            数値は同社IRページに掲載された2025年3月期有価証券報告書（2025年6月20日提出）の原本で{CHECKED}に確認しました。2024年3月期以前の推移はIR BANKの掲載値（同日確認）です。
+            数値は同社IRページに掲載された2025年3月期有価証券報告書（2025年6月20日提出）の原本で{CHECKED}に確認しました。2024年3月期以前の推移も、各期の有価証券報告書の原本（EDINET）で2026年12月15日に確認しています。
           </p>
         </div>
 
@@ -151,11 +151,16 @@ export default function Page() {
         </div>
         <p className="text-xs text-text-muted mb-4">
           ※出典：
-          <a href="https://irbank.net/9613/salary" target="_blank" rel="noopener noreferrer" className="hover:underline">IR BANK NTTデータグループ（9613）の平均年収</a>
-          （有価証券報告書の掲載値・{CHECKED}確認）。2025年3月期は有価証券報告書の原本と一致することを確認しています。
+          各期の有価証券報告書「第1 企業の状況 5 従業員の状況 (2) 提出会社の状況」の原本（EDINETで2026年12月15日確認）。
+          2021年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100LKNX.pdf" target="_blank" rel="noopener noreferrer" className="hover:underline">2021年6月18日提出</a>（PDF 13ページ・8,416千円）、
+          2022年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100O9KP.pdf" target="_blank" rel="noopener noreferrer" className="hover:underline">2022年6月17日提出</a>（PDF 13ページ・8,521千円）、
+          2023年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100QYZA.pdf" target="_blank" rel="noopener noreferrer" className="hover:underline">2023年6月21日提出</a>（PDF 14ページ・8,670千円）、
+          2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TMH6.pdf" target="_blank" rel="noopener noreferrer" className="hover:underline">2024年6月19日提出</a>（PDF 12ページ・9,057千円）、
+          2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VWR9.pdf" target="_blank" rel="noopener noreferrer" className="hover:underline">2025年6月20日提出</a>（PDF 12ページ・9,234千円）です。万円表示は万円未満を切り捨てています。
+          2024年3月期の有価証券報告書には、2023年7月1日付で国内事業を株式会社NTTデータ（当時の商号は株式会社NTTデータ国内事業準備会社）に承継させたことにより、従業員数が前事業年度末より11,012名減少したと記載されています。
         </p>
         <p className="mb-8">
-          2021年3月期から2025年3月期までの4年間で、平均年間給与は82万円増えています。ただし、2024年3月期からは持株会社の社員だけの平均に変わっています。
+          2021年3月期（8,416千円）から2025年3月期（9,234千円）までの4年間で、平均年間給与は818千円（約82万円）増えています。ただし、2024年3月期からは持株会社の社員だけの平均に変わっています。
           2023年3月期までの約1.2万人の平均と、2024年3月期以降の約1,600〜1,700人の平均は対象が異なるため、単純な比較はできません。
           持株会社は人事制度の整備や経営幹部の選任・育成など、グループ全体の管理を担っています（有価証券報告書「人的資本」）。
         </p>

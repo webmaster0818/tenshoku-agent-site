@@ -22,7 +22,7 @@ const faqData = [
   },
   {
     q: "ルネサスの平均年収は下がっているのですか？",
-    a: "有価証券報告書ベースの推移では、2023年12月期889万円→2024年12月期809万円→2025年12月期749万円と直近3年は減少傾向です（2025年12月期は有価証券報告書の原本、2024年12月期以前はIR BANK掲載値・2026年8月16日確認）。平均年間給与には賞与等の変動要素が含まれ、事業環境により年度間の差が出やすい点にご留意ください。個別の中途入社時の提示額は、ポジション・経験により別途決まります。",
+    a: "有価証券報告書ベースの推移では、2023年12月期889万円→2024年12月期809万円→2025年12月期749万円と直近3年は減少傾向です（いずれも各期の有価証券報告書の原本で確認・2024年12月期と2023年12月期はEDINETで2026年12月15日確認）。2023年12月期の8,892,470円から2025年12月期の7,495,552円まで、2期続けて前期を下回っています。平均年間給与には賞与等の変動要素が含まれ、事業環境により年度間の差が出やすい点にご留意ください。個別の中途入社時の提示額は、ポジション・経験により別途決まります。",
   },
   {
     q: "ルネサスエレクトロニクスは中途採用を行っていますか？",
@@ -30,7 +30,7 @@ const faqData = [
   },
   {
     q: "ルネサスの平均勤続年数・平均年齢はどのくらいですか？",
-    a: "2025年12月期の有価証券報告書によると、平均勤続年数は23.4年、平均年齢は48.5歳（提出会社）です。半導体大手の中でも勤続が長く年齢構成が高めの母集団での平均給与である点は、数値を読む際の前提になります。",
+    a: "2025年12月期の有価証券報告書によると、平均勤続年数は23.4年、平均年齢は48.5歳（提出会社）です。平均勤続年数には日立製作所・三菱電機・日本電気およびこれらの関係会社からの勤続年数が通算されている（有価証券報告書の注記）ため、数値を読む際の前提としてご留意ください。",
   },
   {
     q: "ルネサスエレクトロニクスの本社はどこですか？",
@@ -42,7 +42,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "ルネサスエレクトロニクスへの転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-08-16",
+  dateModified: "2026-12-15",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/renesas/" },
@@ -132,7 +132,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2025年12月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XR06.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年3月19日提出、EDINETで2026年10月21日確認）、それ以前の推移はIR BANK掲載値（2026年8月16日確認）に基づく提出会社単体・全従業員の平均です。有価証券報告書の注記により、従業員数は就業人員（当社から社外への出向者を除き、社外から当社への出向者を含む）で、平均勤続年数は日立製作所・三菱電機・日本電気およびこれらの関係会社からの勤続年数を通算しています。平均年間給与は賞与および基準外賃金を含みます。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2025年12月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XR06.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年3月19日提出、EDINETで2026年10月21日確認）、2024年12月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VFR6.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">2024年12月期の有価証券報告書</a>（2025年3月26日提出・PDF 11ページ・8,099,472円・6,482名・48.5歳・23.4年）、2023年12月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100T3W0.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">2023年12月期の有価証券報告書</a>（2024年3月28日提出・PDF 11ページ・8,892,470円・6,296名・48.2歳・23.2年）の「提出会社の状況」の原本（EDINETで2026年12月15日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、従業員数は就業人員（当社から社外への出向者を除き、社外から当社への出向者を含む）で、平均勤続年数は日立製作所・三菱電機・日本電気およびこれらの関係会社からの勤続年数を通算しています。平均年間給与は賞与および基準外賃金を含みます。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">ルネサスエレクトロニクスの中途採用の状況</h2>

@@ -22,7 +22,7 @@ const faqData = [
   },
   {
     q: "パナソニックHDの年収は上がっていますか？",
-    a: "有価証券報告書ベースの推移は930万円（2024年3月期）→956万円（2025年3月期）→988万円（2026年3月期）です（2026年3月期は有価証券報告書の原本、それ以前はIR BANK掲載値・2026年8月21日確認）。3年連続で上昇していますが（930→956→988万円。2026年3月期は算出方法が変更されており、同じ条件での対前事業年度増減率は3.0%と記載されています）、持株会社単体の数値である点にご留意ください。平均年間給与には賞与等の変動要素が含まれ、中途入社時の提示額はポジション・等級により個別に決まります。",
+    a: "有価証券報告書ベースの推移は930万円（2024年3月期）→956万円（2025年3月期）→988万円（2026年3月期）です（いずれも各期の有価証券報告書の原本で確認・2024年3月期と2025年3月期はEDINETで2026年12月15日確認）。持株会社体制に移行した最初の期である2023年3月期の9,087,894円から3期連続で前期を上回っていますが（2026年3月期は算出方法が変更されており、同じ条件での対前事業年度増減率は3.0%と記載されています）、持株会社単体の数値である点にご留意ください。平均年間給与には賞与等の変動要素が含まれ、中途入社時の提示額はポジション・等級により個別に決まります。",
   },
   {
     q: "パナソニックHDは中途採用を行っていますか？",
@@ -42,7 +42,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "パナソニックHDへの転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-08-21",
+  dateModified: "2026-12-15",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/panasonic/" },
@@ -97,7 +97,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約988万円です（9,880,585円、2026年3月期・有価証券報告書、EDINETで2026年10月22日確認）。提出会社（持株会社単体）1,431名の全従業員平均です。</li>
             <li>推移は930万円（2024年3月期）→956万円（2025年3月期）→988万円（2026年3月期）です（有価証券報告書ベース）。</li>
-            <li>3年連続で上昇しています（930→956→988万円）。ただし、持株会社単体の数値です。</li>
+            <li>持株会社体制に移行した最初の期である2023年3月期（9,087,894円）から3期連続で前期を上回っています。ただし、持株会社単体の数値で、2026年3月期は算出方法が変更されています。</li>
             <li>採用情報はグループ採用サイト（recruit.jpn.panasonic.com）に集約されており、事業会社横断でポジションを検索して応募する方式です（2026年8月21日確認）。</li>
             <li>平均年齢は44.1歳です。数値は全従業員の平均であり、提示額はポジション・等級により個別に決まります。</li>
           </ul>
@@ -126,7 +126,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YETA.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月19日提出、EDINETで2026年10月22日確認）、それ以前の推移はIR BANK掲載値（2026年8月21日確認）に基づく提出会社持株会社単体・全従業員の平均です。有価証券報告書の注記により、平均年齢・平均勤続年数（18.6年）・平均年間給与は、当社から他社への出向者を含め、他社から当社への出向者を除いた人数で算出されています。平均年間給与は賞与及び基準外賃金を含み、2025年度（2026年3月期）から所得税法上課税対象となる給与等の金額により算出されています。対前事業年度増減率3.0%は2024年度を同じ条件で算出した値との比較と記載されているため、IR BANK掲載値による推移（956万円→988万円）は算出基準が異なる比較である点にご留意ください。職種・等級・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YETA.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月19日提出、EDINETで2026年10月22日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W0F3.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">2024年度の有価証券報告書</a>（2025年6月20日提出・PDF 12ページ・9,561,871円・1,478名・44.0歳・17.9年）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TQZC.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">2023年度の有価証券報告書</a>（2024年6月25日提出・PDF 12ページ・9,304,992円・1,421名・43.7歳・17.9年）の「提出会社の状況」の原本（EDINETで2026年12月15日確認）に基づく提出会社持株会社単体・全従業員の平均です。2023年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R44M.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">2022年度の有価証券報告書</a>（2023年6月27日提出・PDF 12ページ）で9,087,894円で、同報告書には2022年4月1日付の持株会社制への移行により従業員数が前事業年度末から53,741名減少したと記載されています。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、平均年齢・平均勤続年数（18.6年）・平均年間給与は、当社から他社への出向者を含め、他社から当社への出向者を除いた人数で算出されています。平均年間給与は賞与及び基準外賃金を含み、2025年度（2026年3月期）から所得税法上課税対象となる給与等の金額により算出されています。対前事業年度増減率3.0%は2024年度を同じ条件で算出した値との比較と記載されているため、2025年3月期の有価証券報告書の値からの推移（956万円→988万円）は算出基準が異なる比較である点にご留意ください。職種・等級・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">パナソニックHDで求められる人材</h2>

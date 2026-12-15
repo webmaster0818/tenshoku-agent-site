@@ -88,7 +88,7 @@ export default function InexperiencedPage() {
         <p className="mb-4">
           上記の総合型に加えて、未経験からの転職だけを専門に扱うエージェントもあります。
           <Link href="/review/rework/" className="text-teal underline">Re:WORKエージェント</Link>は「未経験からの転職専門」を掲げ、
-          未経験応募OKの求人を中心に、紹介可能求人数16,432件以上と公式に表記しています（2026年10月14日確認。8月22日は39,652件以上と表記）。
+          未経験応募OKの求人を中心に、紹介可能求人数13,732件以上と公式トップページに表記しています（2026年12月15日確認。8月22日は39,652件以上、10月14日は16,432件以上と表記されており、集計時点の記載はありません）。
           接客業からIT業界へ、工場勤務から一般事務へといった異業種チャレンジを専属アドバイザーが伴走すると公表しています（利用無料）。
         </p>
         <p className="text-sm mb-4">
@@ -117,7 +117,7 @@ export default function InexperiencedPage() {
               <tbody>
                 <tr className="border-b border-border"><td className="py-2 px-3 font-bold text-navy align-top">サービスの形</td><td className="py-2 px-3 align-top">未経験からの転職専門の転職エージェント（自社で求人を紹介）</td><td className="py-2 px-3 align-top">自分に合う転職エージェントの担当者を紹介するマッチングサービス（求人紹介は紹介先のエージェントが行う）</td></tr>
                 <tr className="border-b border-border"><td className="py-2 px-3 font-bold text-navy align-top">主な対象</td><td className="py-2 px-3 align-top">未経験からの異業種転職。全都道府県・20代〜50代の求人を「未経験歓迎」「フリーターOK」「第二新卒歓迎」などで検索可能</td><td className="py-2 px-3 align-top">20代の既卒・第二新卒・フリーター・ニート（「職歴の有無、年齢、学歴などで判断することは一切ございません」とも記載）</td></tr>
-                <tr className="border-b border-border"><td className="py-2 px-3 font-bold text-navy align-top">規模（公式表記）</td><td className="py-2 px-3 align-top">紹介可能求人数16,432件以上（8月22日の確認時は39,652件以上。集計時点の記載なし）</td><td className="py-2 px-3 align-top">様々な会社に所属する転職アドバイザー300名以上・求人10万件以上（2026年10月17日時点の公式表記）</td></tr>
+                <tr className="border-b border-border"><td className="py-2 px-3 font-bold text-navy align-top">規模（公式表記）</td><td className="py-2 px-3 align-top">紹介可能求人数13,732件以上（2026年12月15日確認。8月22日の確認時は39,652件以上。集計時点の記載なし）</td><td className="py-2 px-3 align-top">様々な会社に所属する転職アドバイザー300名以上・求人10万件以上（2026年10月17日時点の公式表記）</td></tr>
                 <tr className="border-b border-border"><td className="py-2 px-3 font-bold text-navy align-top">サポート内容</td><td className="py-2 px-3 align-top">キャリア相談／求人紹介／業界分析／応募書類の添削／オンライン模擬面接（希望者）／適職診断</td><td className="py-2 px-3 align-top">ナビ担当との面談で希望・相性を確認 → 合う担当者を紹介します。担当変更の相談可</td></tr>
                 <tr className="border-b border-border"><td className="py-2 px-3 font-bold text-navy align-top">最初の相談</td><td className="py-2 px-3 align-top">専属コンサルタントへの無料相談</td><td className="py-2 px-3 align-top">LINEで予約し、コンシェルジュとLINE通話（15分程度）</td></tr>
                 <tr className="border-b border-border"><td className="py-2 px-3 font-bold text-navy align-top">運営会社・許可番号</td><td className="py-2 px-3 align-top">株式会社Nexly（設立2024年5月）・28-ユ-301343</td><td className="py-2 px-3 align-top">circus株式会社（設立2017年7月）・13-ユ-317371</td></tr>
