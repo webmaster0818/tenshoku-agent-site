@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
+import A8Cta from "@/components/A8Cta";
 
 export const metadata: Metadata = {
   title: "セキュリティーワークの特徴と公式データ｜警備員専門の求人・転職サイトを解説【2026年】",
@@ -104,6 +105,8 @@ export default function Page() {
           <div className="card-hover p-5"><h3 className="font-bold text-navy mb-1 text-sm">電話相談と会員機能</h3><p className="text-sm text-text-secondary leading-relaxed">フリーダイヤルの無料相談に加え、気になるリスト・閲覧履歴などの会員機能で複数求人を比較しながら進められます。</p></div>
         </div>
 
+        <A8Cta slug="security-work" heading="セキュリティーワーク公式サイトで警備の求人を探す" note="警備員に特化した求人・転職サイトです。利用は無料です。" />
+
         <h2>セキュリティーワークが向いている人・向いていない人</h2>
         <div className="grid sm:grid-cols-2 gap-4 mb-8">
           <div className="card-hover p-5">
@@ -135,6 +138,8 @@ export default function Page() {
 
         <h2>まとめ</h2>
         <p>セキュリティーワークは、警備員に特化した全国対応の求人・転職サイトです。業務内容別・条件別の検索とシニアへの開かれた設計が特徴で、利用は無料です。警備業界内での転職・定年後の再就職の起点として使いやすいサービスです。</p>
+
+        <A8Cta slug="security-work" heading="セキュリティーワーク公式サイトで警備の求人を探す" note="警備員に特化した求人・転職サイトです。利用は無料です。" />
 
         <div className="mt-10 pt-8 border-t border-border">
           <h3 className="font-bold text-navy mb-4">関連ページ</h3>

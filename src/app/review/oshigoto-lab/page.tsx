@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
+import FelmatCta from "@/components/FelmatCta";
 import AgentHero from "@/components/AgentHero";
 
 export const metadata: Metadata = {
@@ -101,6 +102,8 @@ export default function Page() {
         </div>
         <p className="text-xs text-text-muted mb-8">出典：<a href="https://minhyo.jp/oshigoto-lab" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">みん評「お仕事ラボの口コミ・評判」</a>(2026年11月11日取得)。同ページに株式会社AXISが運営する薬剤師向けのサービスとして掲載されていることを確認しています。件数・評価は取得日時点の値です。評点別の件数と投稿時期は当サイトが全6件を数えたもので、口コミ本文は転載せず当サイトで傾向を要約しています。</p>
 
+        <FelmatCta slug="oshigoto-lab" heading="お仕事ラボ公式サイトで薬剤師の求人を探す" note="薬剤師専門の転職サービスです。利用は無料です。" />
+
         <h2>お仕事ラボが向いている人・向いていない人</h2>
         <div className="grid sm:grid-cols-2 gap-4 mb-8">
           <div className="card-hover p-5">
@@ -132,6 +135,8 @@ export default function Page() {
 
         <h2>まとめ</h2>
         <p>お仕事ラボは、正社員・パート・派遣を横断できる薬剤師専門の転職サービスです。1.2万件超の公開求人と許可番号の公開が確認でき、利用は無料です。薬剤師の転職では特化型を2社併用し、求人の重なりと担当者の質を比較することをおすすめします。</p>
+
+        <FelmatCta slug="oshigoto-lab" heading="お仕事ラボ公式サイトで薬剤師の求人を探す" note="薬剤師専門の転職サービスです。利用は無料です。" />
 
         <div className="mt-10 pt-8 border-t border-border">
           <h3 className="font-bold text-navy mb-4">関連ページ</h3>

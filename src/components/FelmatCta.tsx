@@ -38,6 +38,11 @@ const FELMAT_TAGS: Record<string, string> = {
     '<a href="https://t.felmat.net/fmcl?ak=Z35795.1.S68996O.J1389963" target="_blank" rel="nofollow noopener">関西メーカー専門の求人サイト「タイズ」エントリー獲得プロモーション</a><img src="https://t.felmat.net/fmimp/Z35795.S68996O.J1389963" width="1" height="1" alt="" style="border:none;" />',
   "be-marketer-career":
     '<a href="https://t.felmat.net/fmcl?ak=N12194M.1.A168684U.J1389963" target="_blank" rel="nofollow noopener"><img src="https://t.felmat.net/fmimg/N12194M.A168684U.J1389963" width="300" height="300" alt="" border="0" /></a>',
+  // 2026-12-15 追加（12/14申請分・支給バナーそのまま）
+  "oshigoto-lab":
+    '<a href="https://t.felmat.net/fmcl?ak=V9977R.1.A1437288.J1389963" target="_blank" rel="nofollow noopener"><img src="https://t.felmat.net/fmimg/V9977R.A1437288.J1389963" width="300" height="250" alt="" border="0" /></a>',
+  "daini-agent-neo":
+    '<a href="https://t.felmat.net/fmcl?ak=C106421.1.S1494087.J1389963" target="_blank" rel="nofollow noopener"><img src="https://t.felmat.net/fmimg/C106421.S1494087.J1389963" width="300" height="250" alt="" border="0" /></a>',
 };
 
 // テキストリンク用: バナーと同一のfmcl計測URL(URL文字列は変更しない)

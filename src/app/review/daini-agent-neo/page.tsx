@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
+import FelmatCta from "@/components/FelmatCta";
 import AgentHero from "@/components/AgentHero";
 
 export const metadata: Metadata = {
@@ -100,6 +101,8 @@ export default function Page() {
         </div>
         <p className="text-xs text-text-muted mb-8">出典：<a href="https://coeteco.jp/career/job_change/daini-agent-neo" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">コエテコキャリア「第二新卒エージェントneoの評判・口コミ」</a>(2026年11月11日取得)。同ページに運営会社が株式会社ネオキャリア、URLがdaini-agent.jpと記載されていることを確認しています。件数・評価は取得日時点の値で、口コミ本文は転載せず当サイトで傾向を要約しています。</p>
 
+        <FelmatCta slug="daini-agent-neo" heading="第二新卒エージェントneo公式サイトで就職・転職の相談をする" note="20代の就職・転職支援サービスです。利用は無料です。" />
+
         <h2>第二新卒エージェントneoが向いている人・向いていない人</h2>
         <div className="grid sm:grid-cols-2 gap-4 mb-8">
           <div className="card-hover p-5">
@@ -131,6 +134,8 @@ export default function Page() {
 
         <h2>まとめ</h2>
         <p>第二新卒エージェントneoは、学歴・就業状況を問わない幅広い受け入れを掲げる20代特化の就職・転職支援サービスです。高卒・中退・フリーターからの正社員就職の相談先として選択肢になり、利用は無料です。20代特化型のサービスを複数併用し、相性を比較することをおすすめします。</p>
+
+        <FelmatCta slug="daini-agent-neo" heading="第二新卒エージェントneo公式サイトで就職・転職の相談をする" note="20代の就職・転職支援サービスです。利用は無料です。" />
 
         <div className="mt-10 pt-8 border-t border-border">
           <h3 className="font-bold text-navy mb-4">関連ページ</h3>
