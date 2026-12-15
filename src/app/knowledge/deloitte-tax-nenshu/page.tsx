@@ -222,6 +222,7 @@ export default function Page() {
         <ul className="mb-10">
           <li><Link href="/knowledge/deloitte-consulting-gekimu/" className={link}>デロイト トーマツ コンサルティングは激務か</Link></li>
           <li><Link href="/knowledge/kpmg-consulting-nenshu/" className={link}>KPMGコンサルティングの年収</Link></li>
+          <li><Link href="/knowledge/deloitte-tenshoku/" className={link}>デロイトへの転職</Link></li>
           <li><Link href="/knowledge/kouninkaikeishi-tenshoku/" className={link}>公認会計士の転職</Link></li>
           <li><Link href="/knowledge/boki1-tenshoku/" className={link}>簿記1級は転職に有利か</Link></li>
           <li><Link href="/review/zeicari/" className={link}>ゼイキャリの特徴と公式データ</Link></li>

@@ -278,6 +278,7 @@ export default function Page() {
         <h2>関連ページ</h2>
         <ul className="mb-10">
           <li><Link href="/knowledge/salary-30sai/" className="text-teal font-bold hover:underline">30歳の平均年収</Link></li>
+          <li><Link href="/knowledge/nenshu-ageru-houhou/" className="text-teal font-bold hover:underline">年収を上げる方法</Link></li>
           <li><Link href="/knowledge/zangyo-average/" className="text-teal font-bold hover:underline">残業時間の平均</Link></li>
           <li><Link href="/knowledge/daisotsu-nenshu/" className="text-teal font-bold hover:underline">大卒の平均年収</Link></li>
           <li><Link href="/knowledge/tedori-450man/" className="text-teal font-bold hover:underline">年収450万円の手取り</Link></li>

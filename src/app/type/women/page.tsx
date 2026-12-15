@@ -229,6 +229,9 @@ export default function WomenPage() {
             <Link href="/type/second-new-grad/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               第二新卒向けエージェント
             </Link>
+            <Link href="/knowledge/josei-hatarakiyasui-ranking/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
+              女性が働きやすい会社ランキング
+            </Link>
             <Link href="/knowledge/how-to-choose/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               エージェントの選び方
             </Link>

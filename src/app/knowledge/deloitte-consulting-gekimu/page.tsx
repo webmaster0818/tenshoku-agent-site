@@ -255,6 +255,7 @@ export default function Page() {
         <h2>関連ページ</h2>
         <ul className="mb-10">
           <li><Link href="/industry/consulting/" className={link}>コンサル転職エージェントの比較</Link></li>
+          <li><Link href="/knowledge/deloitte-tenshoku/" className={link}>デロイトへの転職</Link></li>
           <li><Link href="/knowledge/dai2-shinsotsu-consul/" className={link}>第二新卒でコンサルに転職できるか</Link></li>
           <li><Link href="/knowledge/it-consul-yametoke/" className={link}>ITコンサルはやめとけと言われる理由</Link></li>
           <li><Link href="/review/axis-consulting/" className={link}>アクシスコンサルティングの評判</Link></li>

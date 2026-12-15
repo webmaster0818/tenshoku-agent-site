@@ -277,6 +277,7 @@ export default function Page() {
         <ul className="mb-10">
           <li><Link href="/company/jal/" className={link}>日本航空(JAL)への転職ガイド</Link></li>
           <li><Link href="/knowledge/ana-dai2-shinsotsu/" className={link}>ANAに第二新卒で入れるか</Link></li>
+          <li><Link href="/knowledge/jtb-dai2-shinsotsu/" className={link}>JTBに第二新卒で入れるか</Link></li>
           <li><Link href="/company/ana-hd/" className={link}>ANAホールディングスへの転職ガイド</Link></li>
           <li><Link href="/company/kuuun-salary/" className={link}>空運(航空) 年収ランキング</Link></li>
           <li><Link href="/knowledge/dai2-shinsotsu-ote/" className={link}>第二新卒で大手企業に転職できるか</Link></li>
