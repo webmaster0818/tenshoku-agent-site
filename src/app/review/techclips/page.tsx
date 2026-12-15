@@ -6,8 +6,8 @@ import A8Cta from "@/components/A8Cta";
 import AgentClients from "@/components/AgentClients";
 
 export const metadata: Metadata = {
-  title: "TechClipsエージェントの特徴と公式データ｜ITエンジニア専門の転職エージェントを解説【2026年】",
-  description: "TechClipsエージェント(notari株式会社運営)はITエンジニア専門の転職エージェントです。SIer/SESから自社サービス・ITコンサルタントへの転職実績を公式に掲げています。特徴・向いている人を公式情報にもとづいて解説します。利用は無料です。",
+  title: "TechClipsエージェントの利用者の声10件と公式データ｜年収の変化・求人・流れ【2026年】",
+  description: "ITエンジニア専門のTechClipsエージェントを公式情報で確認しました。利用者の声10件の年収増加額は中央値150万円で、転職先は8件がITコンサルタントです。公開求人677件、申し込みから入社までの流れ、利用規約の要点も掲載しています。",
   alternates: { canonical: "/review/techclips/" },
 };
 
@@ -18,11 +18,15 @@ const faqData = [
   },
   {
     "q": "どんな転職先が多いですか？",
-    "a": "公式サイトでは「SIer/SESから自社サービス、ITコンサルタントへの転職実績多数」と掲げられています(2026年8月22日確認)。紹介企業例は公式サイトで公開されています。"
+    "a": "公式サイトの「利用者の声」10件では、8件がITコンサルタントへの転職です(2026年12月15日確認)。公式サイトは、SIer/SESから事業会社、ITコンサルタントへの転職実績が多数あると案内しています。"
   },
   {
     "q": "地方在住でも利用できますか？",
-    "a": "求人の中心エリアや対応範囲は公式サイト・面談時にご確認ください。リモート面談の可否も申し込み時にご確認ください。"
+    "a": "公式サイトに掲載されている求人例は、東京・神奈川・埼玉・千葉のものです。地方の求人の有無とオンライン面談の可否は、申し込み後の電話ヒアリングでご確認ください。"
+  },
+  {
+    "q": "申し込んだあと、どのくらいで連絡が来ますか？",
+    "a": "公式サイトでは、おおよそ1営業日以内にキャリアコンサルタントから連絡があり、電話のヒアリングは15分程度と案内されています(2026年12月15日確認)。"
   }
 ];
 
@@ -52,7 +56,7 @@ export default function Page() {
       <article className="prose-custom max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <div className="bg-warm-gray rounded-2xl p-6 sm:p-8 mb-8">
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
-            TechClipsエージェントの特徴と公式データ｜ITエンジニア専門の転職エージェントを解説【2026年】
+            TechClipsエージェントの利用者の声10件と公式データ｜年収の変化・求人・流れ【2026年】
           </h1>
           <p className="text-text-secondary leading-relaxed">TechClipsエージェント(テッククリップスエージェント)は、notari株式会社が運営するITエンジニア専門の転職エージェントです。SIer/SESから自社サービス企業・ITコンサルタントへの転職実績を掲げ、20代〜40代まで年代別の転職ガイドを公式に用意しています。公式サイトで確認できる情報をもとに特徴を整理します。</p>
         </div>
@@ -69,12 +73,12 @@ export default function Page() {
           </ul>
         </div>
 
-        <h2>TechClipsエージェントの基本データ【2026年8月22日確認】</h2>
+        <h2>TechClipsエージェントの基本データ【2026年12月15日確認】</h2>
         <div className="overflow-x-auto mb-6">
           <table className="w-full text-sm border-collapse">
             <tbody>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">サービス名</th><td className="px-3 py-2 border-b">TechClipsエージェント(ITエンジニア専門の転職エージェント)</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">運営会社</th><td className="px-3 py-2 border-b">notari株式会社</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">運営会社</th><td className="px-3 py-2 border-b">notari株式会社（代表取締役 今城博史・東京都港区南青山3丁目8-40）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">特化領域</th><td className="px-3 py-2 border-b">ITエンジニアの転職(SIer/SESから自社サービス・ITコンサルタントへ等)</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">対象年代</th><td className="px-3 py-2 border-b">20代〜40代(公式サイトに年代別転職ガイドあり)</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">料金</th><td className="px-3 py-2 border-b">求職者は無料</td></tr>
@@ -82,9 +86,55 @@ export default function Page() {
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-text-muted mb-8">出典：TechClipsエージェント公式サイト(agent.tech-clips.com)、2026年8月22日確認。マッチング率等の表記は公式サイト掲載値です(注記条件は公式サイトをご参照ください)。当サイトでは口コミ・数値の創作は行っていません。</p>
+        <p className="text-xs text-text-muted mb-8">出典：TechClipsエージェント公式サイト(agent.tech-clips.com)・利用規約、2026年12月15日確認。</p>
 
-        <h2>TechClipsエージェントの特徴(公式公表ベース)</h2>
+        <h2>利用者の声10件にみる年収と職種の変化</h2>
+        <p>公式サイトの<a href="https://agent.tech-clips.com/voices/" target="_blank" rel="nofollow noopener noreferrer" className="text-teal underline">利用者の声</a>に掲載されている10件を、当サイトで集計しました。10件とも年収が上がっており、増加額は80万〜240万円、中央値は150万円です。転職先は8件がITコンサルタントで、自社サービス企業への転職は10件の中では確認できませんでした。</p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead><tr><th className="bg-gray-50 text-left px-3 py-2 border-b">年齢</th><th className="bg-gray-50 text-left px-3 py-2 border-b">転職前の職種</th><th className="bg-gray-50 text-left px-3 py-2 border-b">転職後の職種</th><th className="bg-gray-50 text-left px-3 py-2 border-b">年収の変化</th></tr></thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">29歳</td><td className="px-3 py-2 border-b">テストエンジニア</td><td className="px-3 py-2 border-b">テスト設計者</td><td className="px-3 py-2 border-b">300万円 → 380万円（+80万円）</td></tr>
+              <tr><td className="px-3 py-2 border-b">48歳</td><td className="px-3 py-2 border-b">エクスペリエンスデザイナー</td><td className="px-3 py-2 border-b">ITコンサルタント</td><td className="px-3 py-2 border-b">1,200万円 → 1,400万円（+200万円）</td></tr>
+              <tr><td className="px-3 py-2 border-b">47歳</td><td className="px-3 py-2 border-b">プロジェクトマネージャー</td><td className="px-3 py-2 border-b">ITコンサルタント</td><td className="px-3 py-2 border-b">650万円 → 800万円（+150万円）</td></tr>
+              <tr><td className="px-3 py-2 border-b">25歳</td><td className="px-3 py-2 border-b">データアナリスト</td><td className="px-3 py-2 border-b">CRMコンサルタント</td><td className="px-3 py-2 border-b">350万円 → 460万円（+110万円）</td></tr>
+              <tr><td className="px-3 py-2 border-b">40歳</td><td className="px-3 py-2 border-b">ITエンジニア</td><td className="px-3 py-2 border-b">ITコンサルタント</td><td className="px-3 py-2 border-b">800万円 → 950万円（+150万円）</td></tr>
+              <tr><td className="px-3 py-2 border-b">25歳</td><td className="px-3 py-2 border-b">ITエンジニア</td><td className="px-3 py-2 border-b">ITコンサルタント</td><td className="px-3 py-2 border-b">300万円 → 500万円（+200万円）</td></tr>
+              <tr><td className="px-3 py-2 border-b">49歳</td><td className="px-3 py-2 border-b">ITエンジニア</td><td className="px-3 py-2 border-b">ITコンサルタント</td><td className="px-3 py-2 border-b">800万円 → 1,000万円（+200万円）</td></tr>
+              <tr><td className="px-3 py-2 border-b">36歳</td><td className="px-3 py-2 border-b">ITエンジニア</td><td className="px-3 py-2 border-b">ITコンサルタント</td><td className="px-3 py-2 border-b">600万円 → 750万円（+150万円）</td></tr>
+              <tr><td className="px-3 py-2 border-b">29歳</td><td className="px-3 py-2 border-b">バックエンドエンジニア</td><td className="px-3 py-2 border-b">ITコンサルタント</td><td className="px-3 py-2 border-b">500万円 → 650万円（+150万円）</td></tr>
+              <tr><td className="px-3 py-2 border-b">37歳</td><td className="px-3 py-2 border-b">バックエンドエンジニア</td><td className="px-3 py-2 border-b">ITコンサルタント</td><td className="px-3 py-2 border-b">860万円 → 1,100万円（+240万円）</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">出典：TechClipsエージェント公式サイト「利用者の声」（2026年12月15日確認）。公式サイトが選んで掲載した事例のため、利用者全体の平均を示すものではありません。当サイトが確認した範囲では、件数と内容の両方がわかる第三者の口コミがなかったため、評点は掲載していません。</p>
+
+        <h2>公式サイトの実績表記と確認したい点</h2>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead><tr><th className="bg-gray-50 text-left px-3 py-2 border-b">項目</th><th className="bg-gray-50 text-left px-3 py-2 border-b">公式サイトの表記</th><th className="bg-gray-50 text-left px-3 py-2 border-b">当サイトの補足</th></tr></thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">公開求人</td><td className="px-3 py-2 border-b">677件（求人検索の件数）</td><td className="px-3 py-2 border-b">登録後に非公開求人も紹介すると案内されています。保有求人は「5,000件を超える」と記載されています。</td></tr>
+              <tr><td className="px-3 py-2 border-b">紹介できる企業</td><td className="px-3 py-2 border-b">1,000社以上</td><td className="px-3 py-2 border-b">求人例は東京・神奈川・埼玉・千葉のものが掲載されています。</td></tr>
+              <tr><td className="px-3 py-2 border-b">年収</td><td className="px-3 py-2 border-b">年収UP率95%、年収500万円以上の求人のみ</td><td className="px-3 py-2 border-b">利用者の声10件のうち2件は、転職後の年収が500万円未満です（380万円・460万円）。</td></tr>
+              <tr><td className="px-3 py-2 border-b">選考</td><td className="px-3 py-2 border-b">書類通過率80%超、書類通過後の内定率50%以上</td><td className="px-3 py-2 border-b">集計した期間と人数は記載されていません。</td></tr>
+              <tr><td className="px-3 py-2 border-b">入社後</td><td className="px-3 py-2 border-b">転職後1年以内の離職者ゼロ</td><td className="px-3 py-2 border-b">確認の方法と対象人数は記載されていません。</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">出典：<a href="https://agent.tech-clips.com/" target="_blank" rel="nofollow noopener noreferrer" className="text-teal underline">公式サイト</a>、<a href="https://agent.tech-clips.com/jobs/" target="_blank" rel="nofollow noopener noreferrer" className="text-teal underline">求人情報</a>、<a href="https://agent.tech-clips.com/services/aboutagent/" target="_blank" rel="nofollow noopener noreferrer" className="text-teal underline">TechClips Agentとは</a>、<a href="https://agent.tech-clips.com/services/flow/" target="_blank" rel="nofollow noopener noreferrer" className="text-teal underline">ご利用の流れ</a>（2026年12月15日確認）。</p>
+
+        <h2>申し込みから入社までの流れ</h2>
+        <ol className="list-decimal pl-5 space-y-2 text-sm text-text-secondary mb-4">
+          <li>申し込み後、おおよそ1営業日以内に連絡があり、電話で15分程度のヒアリングと面談の日程調整を行います。</li>
+          <li>履歴書・職務経歴書をもとに面談し、転職するかどうかも含めて整理します。</li>
+          <li>応募先の提案を受け、書類の添削と面接練習を行ってから応募します。</li>
+          <li>内定後は、条件の交渉や退職手続きの相談ができます。</li>
+        </ol>
+        <p>公式の<a href="https://agent.tech-clips.com/cases/" target="_blank" rel="nofollow noopener noreferrer" className="text-teal underline">転職事例</a>は2件公開されています。1件は面談2回と面接練習5回で、最初の面談から内定まで約半年です。もう1件は面談3回、約3か月で、4社に応募して書類を通過したのは1社でした。急いで転職先を決めたい場合は、初回の面談で希望の時期を伝えてください。</p>
+        <p className="text-xs text-text-muted mb-8"><a href="https://agent.tech-clips.com/terms/" target="_blank" rel="nofollow noopener noreferrer" className="text-teal underline">利用規約</a>では、企業へ推薦する前に応募の意思と個人情報の提供への同意を確認すること（第4条）、申し出によりいつでも利用を終了できること（第7条）が定められています。</p>
+
+        <h2>TechClipsエージェントの特徴</h2>
         <div className="space-y-4 mb-8">
           <div className="card-hover p-5"><h3 className="font-bold text-navy mb-1 text-sm">SIer/SESからの脱出に強い訴求</h3><p className="text-sm text-text-secondary leading-relaxed">「SIerからの脱出」を公式サイトの主要コンテンツに掲げ、自社サービス企業やITコンサルタントへのキャリアチェンジを支援しています。</p></div>
           <div className="card-hover p-5"><h3 className="font-bold text-navy mb-1 text-sm">エンジニア経験者向けの専門設計</h3><p className="text-sm text-text-secondary leading-relaxed">コンサルタント紹介・転職ノウハウ(履歴書/職務経歴書の書き方)・公開求人検索など、経験者の転職活動に必要な情報を公式サイトに集約しています。</p></div>

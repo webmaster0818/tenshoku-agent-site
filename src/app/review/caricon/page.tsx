@@ -5,8 +5,8 @@ import AgentHero from "@/components/AgentHero";
 import A8Cta from "@/components/A8Cta";
 
 export const metadata: Metadata = {
-  title: "キャリコンの特徴と公式データ｜20代専門の転職エージェント紹介サービスを解説【2026年】",
-  description: "キャリコン(Crown_Cat株式会社運営)は、20代の転職者に合った転職エージェントを複数紹介する無料のエージェント紹介サービスです。自分に合うエージェント選びを支援する珍しい形態で、その仕組み・使い方を公式情報にもとづいて解説します。",
+  title: "キャリコンとは？紹介される社数・面談・個人情報の扱いを公式情報で確認【2026年】",
+  description: "キャリコン(Crown Cat株式会社)は、20代に合う転職エージェントを1〜3社程度紹介する無料のサービスです。面談までの流れ、提携先への個人情報の共有、公式サイトの体験談の内容を、公式サイトと利用規約で確認してご説明します。",
   alternates: { canonical: "/review/caricon/" },
 };
 
@@ -17,11 +17,15 @@ const faqData = [
   },
   {
     "q": "キャリコン自体が求人を紹介してくれるのですか？",
-    "a": "キャリコンは求人ではなく、利用者に合った転職エージェントを複数紹介するサービスです(2026年8月22日確認)。実際の求人紹介・選考支援は紹介されたエージェントが行います。"
+    "a": "キャリコンは求人ではなく、利用者に合った転職エージェントを1〜3社程度紹介するサービスです(2026年12月15日確認)。実際の求人紹介・選考支援は紹介されたエージェントが行います。"
   },
   {
     "q": "紹介されたエージェントは断ってもいいですか？",
     "a": "紹介後にどのエージェントを使うかは自由です。面談してみて相性が合わなければ、他の紹介先や自分で選んだエージェントを使って問題ありません。"
+  },
+  {
+    "q": "地方に住んでいても利用できますか？",
+    "a": "利用できます。公式サイトでは、オンラインのカウンセリングに対応しており、全国どこからでも利用できると案内されています(2026年12月15日確認)。"
   }
 ];
 
@@ -51,9 +55,9 @@ export default function Page() {
       <article className="prose-custom max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <div className="bg-warm-gray rounded-2xl p-6 sm:p-8 mb-8">
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
-            キャリコンの特徴と公式データ｜20代専門の転職エージェント紹介サービスを解説【2026年】
+            キャリコンとは？紹介される社数・面談・個人情報の扱いを公式情報で確認【2026年】
           </h1>
-          <p className="text-text-secondary leading-relaxed">キャリコンは、Crown_Cat株式会社が運営する20代専門の「転職エージェント紹介サービス」です。求人を直接紹介するのではなく、20代の転職者一人ひとりに合った転職エージェントを無料で複数紹介するという、エージェント選びを支援する形態のサービスです。公式情報をもとに仕組みを整理します。</p>
+          <p className="text-text-secondary leading-relaxed">キャリコンは、Crown Cat株式会社が運営する20代専門の「転職エージェント紹介サービス」です。求人を直接紹介するのではなく、20代の転職者一人ひとりに合った転職エージェントを無料で複数紹介するという、エージェント選びを支援する形態のサービスです。公式情報をもとに仕組みを整理します。</p>
         </div>
 
         <AgentHero slug="caricon" />
@@ -68,12 +72,12 @@ export default function Page() {
           </ul>
         </div>
 
-        <h2>キャリコンの基本データ【2026年8月22日確認】</h2>
+        <h2>キャリコンの基本データ【2026年12月15日確認】</h2>
         <div className="overflow-x-auto mb-6">
           <table className="w-full text-sm border-collapse">
             <tbody>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">サービス名</th><td className="px-3 py-2 border-b">キャリコン(20代専門の転職エージェント紹介サービス)</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">運営会社</th><td className="px-3 py-2 border-b">Crown_Cat株式会社</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">運営会社</th><td className="px-3 py-2 border-b">Crown Cat株式会社（代表 井川達也・2015年7月22日設立・東京都渋谷区恵比寿4-11-2）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">対象</th><td className="px-3 py-2 border-b">20代の転職希望者</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">形態</th><td className="px-3 py-2 border-b">転職エージェント紹介(求人紹介ではなく、合うエージェントを複数マッチング)</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">料金</th><td className="px-3 py-2 border-b">無料</td></tr>
@@ -81,9 +85,47 @@ export default function Page() {
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-text-muted mb-8">出典：キャリコン公式サイト(careecon.online)、2026年8月22日確認。当サイトでは口コミ・数値の創作は行っていません。</p>
+        <p className="text-xs text-text-muted mb-8">出典：キャリコン公式サイト(careecon.online)、2026年12月15日確認。</p>
 
-        <h2>キャリコンの特徴(公式の公表情報より)</h2>
+        <h2>申し込む前に確認したい公式情報</h2>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead><tr><th className="bg-gray-50 text-left px-3 py-2 border-b">項目</th><th className="bg-gray-50 text-left px-3 py-2 border-b">公式サイトの記載</th></tr></thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">紹介される社数</td><td className="px-3 py-2 border-b">1〜3社程度（提携先は20社以上）</td></tr>
+              <tr><td className="px-3 py-2 border-b">面談までの期間</td><td className="px-3 py-2 border-b">申し込み後24時間以内に連絡があり、日程を調整</td></tr>
+              <tr><td className="px-3 py-2 border-b">面談の方法</td><td className="px-3 py-2 border-b">オンラインに対応し、全国から利用可能。平日夜間や週末も対応</td></tr>
+              <tr><td className="px-3 py-2 border-b">対象年齢</td><td className="px-3 py-2 border-b">20代専門。申し込みフォームで選べる年齢は20〜30歳</td></tr>
+              <tr><td className="px-3 py-2 border-b">実績の表記</td><td className="px-3 py-2 border-b">転職支援実績1,500名以上、平均満足度4.8／5.0（調査方法と回答数の記載は確認できませんでした）</td></tr>
+              <tr><td className="px-3 py-2 border-b">費用</td><td className="px-3 py-2 border-b">カウンセリングからエージェントの紹介まで無料。利用規約には、一部の特別なサービスは有料となる場合があると記載</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">出典：<a href="https://careecon.online/" target="_blank" rel="nofollow noopener noreferrer" className="text-teal underline">キャリコン公式サイト</a>・<a href="https://careecon.online/user-terms-of-service" target="_blank" rel="nofollow noopener noreferrer" className="text-teal underline">利用規約</a>（2026年12月15日確認）。</p>
+
+        <h2>個人情報はどこまで共有されるか</h2>
+        <p>キャリコンは、利用者を転職エージェントへ紹介する仕組みのため、情報の共有先を先に確認しておくと安心です。利用規約では、利用者が同意した場合に、履歴書・職務経歴書・面談情報・面談の録画情報を提携先と共有することがあると定めています。</p>
+        <ul className="list-disc pl-5 space-y-2 text-sm text-text-secondary mb-8">
+          <li>面談を録画するか、録画を提携先に渡すかを、初回の面談で確認してください。</li>
+          <li>すでに登録している転職エージェントがある場合は、重複を避けるため社名を伝えてください。</li>
+          <li>紹介先の社名を聞いてから、書類を渡すかどうかを決める方法もあります。</li>
+        </ul>
+
+        <h2>公式サイトに掲載されている体験談</h2>
+        <p>公式サイトには、24〜29歳の4名の体験談と、3名のインタビューが掲載されています。インタビューの内容は次のとおりです。</p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead><tr><th className="bg-gray-50 text-left px-3 py-2 border-b">転職前</th><th className="bg-gray-50 text-left px-3 py-2 border-b">転職後</th><th className="bg-gray-50 text-left px-3 py-2 border-b">公式サイトに記載の年収</th></tr></thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">アパレル販売職</td><td className="px-3 py-2 border-b">Webマーケター（26歳）</td><td className="px-3 py-2 border-b">600万円</td></tr>
+              <tr><td className="px-3 py-2 border-b">中小企業の営業職</td><td className="px-3 py-2 border-b">コンサルタント（28歳）</td><td className="px-3 py-2 border-b">550万円（200万円アップ）</td></tr>
+              <tr><td className="px-3 py-2 border-b">文系事務職</td><td className="px-3 py-2 border-b">ITエンジニア（25歳）</td><td className="px-3 py-2 border-b">500万円</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">公式サイトが選んで掲載した事例です。当サイトが確認した範囲では、キャリコンの利用者による第三者サイトへの投稿は見つかりませんでした（2026年12月15日時点）。名称の似た「キャリカミ」は別の会社のサービスです。</p>
+
+        <h2>キャリコンの特徴</h2>
         <div className="space-y-4 mb-8">
           <div className="card-hover p-5"><h3 className="font-bold text-navy mb-1 text-sm">「エージェント選び」を支援する珍しい形態</h3><p className="text-sm text-text-secondary leading-relaxed">転職エージェントは数が多く相性の差も大きいため、選ぶ段階から支援するという切り口のサービスです。20代の状況(経歴・希望)に合わせて複数のエージェントを紹介します。</p></div>
           <div className="card-hover p-5"><h3 className="font-bold text-navy mb-1 text-sm">20代に絞った専門対応</h3><p className="text-sm text-text-secondary leading-relaxed">対象を20代に絞ることで、第二新卒・未経験・キャリアアップなど20代特有の転職パターンに沿った紹介が期待できる設計です。</p></div>
