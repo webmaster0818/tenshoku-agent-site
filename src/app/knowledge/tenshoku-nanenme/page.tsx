@@ -212,6 +212,7 @@ export default function Page() {
 
         <h2>関連ページ</h2>
         <ul className="mb-10">
+          <li><Link href="/knowledge/shakaijin-2nenme-tenshoku/" className={link}>社会人2年目の転職</Link></li>
           <li><Link href="/knowledge/dai2-shinsotsu-itsumade/" className={link}>第二新卒はいつまで</Link></li>
           <li><Link href="/knowledge/shigoto-yamedoki/" className={link}>仕事の辞めどき</Link></li>
           <li><Link href="/knowledge/tenshoku-tekisei-kensa/" className={link}>転職の適性検査の種類と対策</Link></li>

@@ -488,7 +488,7 @@ export default function Page() {
           <li>平均値は一部の高い賃金に引き上げられるため、多くの人の実感より高めに出ることがあります。</li>
           <li>埼玉県の年齢計の月給（きまって支給する現金給与額）は約35.7万円です。この月給に近い額の手取りは<Link href="/knowledge/gesshu-36man-tedori/" className="text-teal underline">月収36万円の手取り</Link>のページで確認できます。転職で賃金が上がった人の割合は<Link href="/knowledge/tenshoku-nenshu-agaru/" className="text-teal underline">転職で年収は上がるのか</Link>にまとめています。</li>
           <li>年収の目安は額面です。手取りの目安は<Link href="/knowledge/tedori-500man/" className="text-teal underline">年収500万円の手取り</Link>・<Link href="/knowledge/tedori-550man/" className="text-teal underline">年収550万円の手取り</Link>のページで確認できます。</li>
-          <li>近隣の県の水準は<Link href="/knowledge/gunma-heikin-nenshu/" className="text-teal underline">群馬県の平均年収</Link>・<Link href="/knowledge/nagano-heikin-nenshu/" className="text-teal underline">長野県の平均年収</Link>のページでも同じ方法で算出しています。</li>
+          <li>近隣の県の水準は<Link href="/knowledge/chiba-heikin-nenshu/" className="text-teal underline">千葉県の平均年収</Link>・<Link href="/knowledge/gunma-heikin-nenshu/" className="text-teal underline">群馬県の平均年収</Link>・<Link href="/knowledge/nagano-heikin-nenshu/" className="text-teal underline">長野県の平均年収</Link>のページでも同じ方法で算出しています。</li>
         </ul>
 
         <h2>埼玉県の平均年収 よくある質問</h2>

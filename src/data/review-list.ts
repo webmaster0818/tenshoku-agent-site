@@ -45,6 +45,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/eba-freelance/", name: "EBAフリーランス", tag: "高単価案件" },
       { href: "/review/levtech-freelance/", name: "レバテックフリーランス", tag: "ITフリーランス案件" },
       { href: "/review/itpropartners/", name: "ITプロパートナーズ", tag: "週2〜3日・リモート案件" },
+      { href: "/review/pe-bank/", name: "PE-BANK", tag: "ITフリーランス案件・手数料公開" },
     ],
   },
   {
