@@ -107,7 +107,7 @@ export default function Page() {
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-text-muted mb-8">出典：TechClipsエージェント公式サイト「利用者の声」（2026年12月15日確認）。公式サイトが選んで掲載した事例のため、利用者全体の平均を示すものではありません。当サイトが確認した範囲では、件数と内容の両方がわかる第三者の口コミがなかったため、評点は掲載していません。</p>
+        <p className="text-xs text-text-muted mb-8">出典：TechClipsエージェント公式サイト「利用者の声」（2026年12月15日確認）。公式サイトが選んで掲載した事例のため、利用者全体の平均を示すものではありません。第三者の口コミは、<a href="https://jobs.qiita.com/tech-clips/" target="_blank" rel="noopener nofollow" className="underline">Qiita Job Changeの記事</a>に8件掲載されています（2026年12月16日確認）。評価する声4件は希望のヒアリング、書類添削・面接対策、求人の探しやすさについて、不満の声4件は求人の少なさ、実務経験がないと使いにくいこと、対応の遅さについての内容です。件数が少ないため、当サイトでは評点を掲載していません。</p>
 
         <h2>公式サイトの実績表記と確認したい点</h2>
         <div className="overflow-x-auto mb-4">
