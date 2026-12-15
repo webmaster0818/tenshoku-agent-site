@@ -21,7 +21,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "転職エージェントナビ（転職AGENT Navi）の評判・口コミ｜悪い評判・仕組み・比較記事の読み方【2026年11月】",
-  dateModified: "2026-11-28",
+  dateModified: "2026-12-15",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/agent-navi/" },
@@ -70,6 +70,10 @@ const faqData = [
     a: "公式FAQでは、10万件以上の求人から「ご希望の職種・地域でご紹介が可能」と案内しています。エントリーフォームの希望勤務地は、東京23区・首都圏・大阪・名古屋・札幌・福岡・広島・仙台・静岡・その他から選べます（2026年10月22日確認）。最初の面談はLINE通話のため、居住地にかかわらず相談できます。地方の求人数は紹介先のエージェントによって差があるため、面談で希望地域の求人の有無を確認することをおすすめします。",
   },
   {
+    q: "面談は何回ありますか？",
+    a: "公式FAQ（2026年12月15日確認）では、面談は2回と案内されています。1回目は転職エージェントナビの担当者が15分程度で現在の状況や希望を確認し、2回目に紹介された転職エージェントと転職活動の進め方を相談します。求人の紹介は2回目の面談以降になるため、すぐに求人を見たい方は総合型の転職エージェントとの併用をご検討ください。",
+  },
+  {
     q: "利用の流れを教えてください。",
     a: "公式案内では、①エントリー・LINEで面談予約②ナビ担当と面談(15分程度)③紹介されたエージェントと面談④転職支援スタート(職務経歴書・面接対策・応募)⑤内定、という流れです。困りごとがあれば転職エージェントナビが間に入ってサポートすると案内されています。",
   },
@@ -113,7 +117,7 @@ export default function AgentNaviReview() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
             転職エージェントナビ（転職AGENT Navi）の評判・口コミ｜悪い評判・仕組み・比較記事の読み方【2026年11月】
           </h1>
-          <p className="text-xs text-text-muted mb-2">最終更新: 2026年11月28日（公式の掲載メディア一覧と比較記事の関係・No.1表記の調査期間の記載・公式LPの数値を再確認）／2026年11月11日（運営会社が公表するマッチングの仕組み・同名の別サービスとの見分け方・従業員数を追加）</p>
+          <p className="text-xs text-text-muted mb-2">最終更新: 2026年12月15日（公式LPに掲載された年収の変化・Googleマップ口コミ5件の内容・紹介される担当者のタイプ例・面談の回数を追加し、No.1表記の調査期間を現在の公式表記に更新）／2026年11月28日（公式の掲載メディア一覧と比較記事の関係・No.1表記の調査期間の記載・公式LPの数値を再確認）／2026年11月11日（運営会社が公表するマッチングの仕組み・同名の別サービスとの見分け方・従業員数を追加）</p>
           <p className="text-text-secondary leading-relaxed">
             転職AGENT Navi（転職エージェントナビ）は、circus株式会社が運営する「求職者と転職エージェントのマッチングサービス」です。
             自分で複数のエージェントに登録して比較する代わりに、面談を通じて300名以上のアドバイザーから相性の良い担当者を紹介してもらう仕組みで、
@@ -222,9 +226,9 @@ export default function AgentNaviReview() {
           <h3 className="font-bold text-navy mb-2 text-sm">比較記事の口コミを読むときの注意（2026年11月28日確認）</h3>
           <ul className="space-y-1 text-sm text-text-secondary list-disc pl-4">
             <li>転職エージェントナビの公式サイトには「メディア掲載情報」のページがあり、外部サイトへのリンクが38件（24ドメイン）並んでいます。掲載先には、転職エージェントの比較・口コミ記事を載せているサイトも含まれます。比較記事の評価を読む際は、公式の掲載一覧に載っている媒体かどうかも参考にしてください。</li>
-            <li>公式LPの「No.1」表記の注記は、調査期間が「2024年11月29日～2024年1月7日」と記載されており、終了日が開始日より前になっています（誤記と考えられます）。同じ注記には「n数：100」「本ブランドの利用有無は聴取しておりません」とあり、利用者の満足度ではなくブランドのイメージを聞いた調査です。</li>
+            <li>公式LPの「No.1」表記は、2024年11月29日〜2025年1月7日に行われたWebアンケートの結果です（2026年12月15日確認）。注記には「n数：100」「本ブランドの利用有無は聴取しておりません」とあり、利用者の満足度ではなくブランドのイメージを聞いた調査です。</li>
           </ul>
-          <p className="text-xs text-text-muted mt-2">出典：<a href="https://service.circus-group.jp/circus/agentnavi/media/" rel="nofollow noopener" target="_blank" className="text-teal underline">転職エージェントナビ「メディア掲載情報」</a>・<a href="https://service.circus-group.jp/circus/agentnavi/" rel="nofollow noopener" target="_blank" className="text-teal underline">公式LP</a>（2026年11月28日確認。リンク件数は当サイトがページ内の外部リンクを数えた値です）。</p>
+          <p className="text-xs text-text-muted mt-2">出典：<a href="https://service.circus-group.jp/circus/agentnavi/media/" rel="nofollow noopener" target="_blank" className="text-teal underline">転職エージェントナビ「メディア掲載情報」</a>・<a href="https://service.circus-group.jp/circus/agentnavi/" rel="nofollow noopener" target="_blank" className="text-teal underline">公式LP</a>（2026年11月28日確認。No.1表記の注記は12月15日確認。リンク件数は当サイトがページ内の外部リンクを数えた値です）。</p>
         </div>
         <p className="text-sm text-text-secondary mb-2">
           <strong>当サイトの見方：</strong>
@@ -238,20 +242,40 @@ export default function AgentNaviReview() {
           </p>
         </div>
         <div className="glass-card p-5 mb-4">
-          <h3 className="font-bold text-navy mb-2 text-sm">公式LPに掲載されている利用者の声3件（当サイトで整理・2026年10月22日確認）</h3>
+          <h3 className="font-bold text-navy mb-2 text-sm">公式LPに掲載されている利用者の声3件（当サイトで整理・2026年12月15日確認）</h3>
           <div className="overflow-x-auto">
             <table className="w-full text-sm border-collapse">
               <thead>
                 <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">年齢</th><th className="bg-gray-50 text-left px-3 py-2 border-b">転職前</th><th className="bg-gray-50 text-left px-3 py-2 border-b">結果</th><th className="bg-gray-50 text-left px-3 py-2 border-b">ナビについて触れている点</th></tr>
               </thead>
               <tbody>
-                <tr><td className="px-3 py-2 border-b">28歳</td><td className="px-3 py-2 border-b">未経験業界への応募で書類選考に通らなかった</td><td className="px-3 py-2 border-b">約2か月で3社内定</td><td className="px-3 py-2 border-b">最初に時間をかけて話を聞き、合う担当エージェントを選んでくれた</td></tr>
-                <tr><td className="px-3 py-2 border-b">25歳</td><td className="px-3 py-2 border-b">客室乗務員</td><td className="px-3 py-2 border-b">人事職で2社内定</td><td className="px-3 py-2 border-b">将来像が不明確と伝え、キャリアコーチング型のエージェントを紹介された</td></tr>
-                <tr><td className="px-3 py-2 border-b">24歳</td><td className="px-3 py-2 border-b">地方銀行の個人営業</td><td className="px-3 py-2 border-b">大手人材会社のキャリアアドバイザー（年収アップ）</td><td className="px-3 py-2 border-b">紹介されたエージェントとの面談で、志望の方向性を整理できた</td></tr>
+                <tr><td className="px-3 py-2 border-b">28歳</td><td className="px-3 py-2 border-b">保育士・年収320万円</td><td className="px-3 py-2 border-b">ソフトウェアエンジニア・年収380万円（+60万円）。3社内定</td><td className="px-3 py-2 border-b">最初に時間をかけて話を聞き、合う担当エージェントを選んでくれた</td></tr>
+                <tr><td className="px-3 py-2 border-b">25歳</td><td className="px-3 py-2 border-b">客室乗務員・年収360万円</td><td className="px-3 py-2 border-b">人事・年収430万円（+70万円）。2社内定</td><td className="px-3 py-2 border-b">将来像が不明確と伝え、キャリアコーチング型のエージェントを紹介された</td></tr>
+                <tr><td className="px-3 py-2 border-b">24歳</td><td className="px-3 py-2 border-b">地方銀行の個人営業・年収320万円</td><td className="px-3 py-2 border-b">大手人材会社のキャリアアドバイザー・年収420万円（+100万円）</td><td className="px-3 py-2 border-b">紹介されたエージェントとの面談で、志望の方向性を整理できた</td></tr>
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-text-muted mt-2">3件とも20代で、内定の決め手は「紹介された先の担当者」の支援として書かれています。運営会社が選んで掲載した声のため、良い面に偏る点を割り引いてご覧ください。</p>
+          <p className="text-xs text-text-muted mt-2">3件とも20代の異業種・異職種への転職で、年収の増加額は60万円・70万円・100万円です。内定の決め手は「紹介された先の担当者」の支援として書かれています。運営会社が選んで掲載した声のため、良い面に偏る点を割り引いてご覧ください。</p>
+        </div>
+        <div className="glass-card p-5 mb-4">
+          <h3 className="font-bold text-navy mb-2 text-sm">公式LPが引用しているGoogleマップの口コミ5件の内容（2026年12月15日確認）</h3>
+          <p className="text-sm text-text-secondary leading-relaxed mb-3">
+            公式LPには、Googleマップの口コミ5件（★5が4件・★4が1件）が引用されています。「当社が選んで掲載（投稿者の同意済み）」と注記されており、口コミ全体の傾向を示すものではありません。当サイトで内容をテーマ別に数えると次のとおりです（重複あり、本文の転載ではなく要約です）。
+          </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">触れられている点</th><th className="bg-gray-50 text-left px-3 py-2 border-b">件数</th></tr>
+            </thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">自分に合うエージェントのタイプを整理してもらえた・サービスの存在を初めて知った</td><td className="px-3 py-2 border-b">3件</td></tr>
+              <tr><td className="px-3 py-2 border-b">LINEで予約・やり取りができて使いやすい</td><td className="px-3 py-2 border-b">3件</td></tr>
+              <tr><td className="px-3 py-2 border-b">求人を無理に勧められない・転職を急かされない</td><td className="px-3 py-2 border-b">2件</td></tr>
+              <tr><td className="px-3 py-2 border-b">紹介された担当者の支援で転職先が決まった</td><td className="px-3 py-2 border-b">2件</td></tr>
+            </tbody>
+          </table>
+        </div>
+          <p className="text-xs text-text-muted">5件のうち3件は転職を検討している段階での感想で、転職の結果に触れているのは2件です。否定的な口コミは公式LPには掲載されていないため、良い面に偏る点を踏まえてご覧ください。</p>
         </div>
         <div className="rounded-xl border border-border p-4 mb-4 text-sm text-text-secondary">
           <strong>登録後の連絡について：</strong>比較記事（サクフリ）には「メールや電話が多い」という利用者の声が掲載されています。公式LPの「個人情報の取扱いについて」では、本人の承諾・申込みにもとづいて、サービスを利用する他の契約者（紹介先の転職エージェント等）へ個人情報を提供すると定めており、ナビと紹介先の双方から連絡が来る仕組みです。同じ定めで、本人は利用停止・削除・第三者提供の停止を求めることができるとしています（2026年10月22日確認）。
@@ -286,6 +310,27 @@ export default function AgentNaviReview() {
           circus株式会社の転職AGENT Naviは、一括登録サイトではなく、LINEの面談を経て担当者を1人ずつ紹介する仕組みです。口コミや評判を読むときは、記事に書かれている運営会社名と仕組みが一致しているかを確認してください。
         </div>
 
+        <h2>どんなタイプの担当者を紹介してもらえるか（公式LPの例）</h2>
+        <p className="text-sm text-text-secondary mb-4">
+          公式LPには、紹介できるエージェントの例と、転職が実現した企業の例が掲載されています（2026年12月15日確認）。面談で希望を伝えるときの参考になります。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">分類</th><th className="bg-gray-50 text-left px-3 py-2 border-b">公式LPの記載</th></tr>
+            </thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">経歴・専門で選ぶ</td><td className="px-3 py-2 border-b">体育会系出身／エンジニア出身／コンサル業界専門／営業職に特化</td></tr>
+              <tr><td className="px-3 py-2 border-b">支援の進め方で選ぶ</td><td className="px-3 py-2 border-b">キャリアコーチング式でやりたいことを見つける／キャリアプランから提案する</td></tr>
+              <tr><td className="px-3 py-2 border-b">接し方で選ぶ</td><td className="px-3 py-2 border-b">とにかく優しく褒めてモチベーションを管理する／厳しくはっきり伝える</td></tr>
+              <tr><td className="px-3 py-2 border-b">転職が実現した企業の例</td><td className="px-3 py-2 border-b">マネーフォワード・リクルート・ビズリーチ・SmartHR・識学・Schoo・エス・エム・エス・リブセンスなど10社のロゴ（件数・時期・職種の記載はありません）</td></tr>
+              <tr><td className="px-3 py-2 border-b">支援の規模（公称）</td><td className="px-3 py-2 border-b">紹介可能エージェント300名以上・年間転職支援数4,000名以上</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">
+          出典：転職AGENT Navi公式LP、2026年12月15日確認。例として挙げられたタイプの担当者を必ず紹介してもらえることを示すものではありません。
+        </p>
         <h2>評判を踏まえた転職AGENT Naviの上手な使い方</h2>
         <ol className="list-decimal pl-6 space-y-2 text-sm text-text-secondary mb-3">
           <li><strong>最初の面談で「希望業界」と「担当者に求めること」を具体的に伝える</strong>：公式LPは、性格・考え方・希望業界に強いかどうかで相性を見極めてマッチングすると説明しています。伝えた内容がそのまま紹介の材料になります。</li>

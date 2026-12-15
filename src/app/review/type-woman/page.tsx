@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/review/type-woman/" },
   title: "type女性の転職エージェントの評判・口コミは？やばい？都道府県別の求人数と注意点を公式データで検証【2026年11月】",
   description:
-    "type女性の転職エージェント（タイプ女性）の口コミ・評判を、出典を明記した傾向と公式データで検証します。求人総数38,524件（11/28時点）・13都道府県の求人数（当サイト集計）、運営会社・許可番号、利用の流れ、やばい？等のFAQまで解説します。",
+    "type女性の転職エージェント（タイプ女性）の口コミ・評判を、出典を明記した傾向と公式データで検証します。求人総数38,682件（12/15時点）・13都道府県と12職種の求人数（当サイト集計）、運営会社・許可番号、利用の流れ、やばい？等のFAQまで解説します。",
   openGraph: {
     images: ["/opengraph-image.jpg"],
     title: "type女性の転職エージェントの評判・口コミは？やばい？都道府県別の求人数と注意点を公式データで検証【2026年11月】",
@@ -22,7 +22,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "type女性の転職エージェントの評判・口コミは？やばい？都道府県別の求人数と注意点を公式データで検証【2026年11月】",
-  dateModified: "2026-11-28",
+  dateModified: "2026-12-15",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/type-woman/" },
@@ -63,8 +63,16 @@ const faqData = [
     a: "公式サイトが公表している数値で、年収アップを希望した利用者のうち約79%が年収アップを実現したというものです(対象期間: 2021年10月〜2025年3月・公称)。全利用者の79%ではない点、集計条件の詳細は公式の注記に従う点に注意し、参考値として捉えてください。",
   },
   {
+    q: "type女性の転職エージェントに事務職の求人は多いですか？",
+    a: "公式の求人検索では、事務・オフィスワークの求人は公開312件・非公開592件の合計904件でした（2026年12月15日、当サイト確認）。求人総数38,682件の約2%にあたり、ITエンジニア（19,166件）や企画・マーケティング（8,869件）、営業（6,859件）と比べると少なめです。事務職を希望する場合は、総合型の転職エージェントとの併用をおすすめします。",
+  },
+  {
+    q: "登録後はいつ連絡が来ますか？転職を決めていなくても相談できますか？",
+    a: "公式サイトでは、登録から1週間以内に電話またはメールで連絡すると案内しています。また、転職するか悩んでいる段階や情報収集が目的の相談も可能で、転職を無理に進めることはないと説明しています（いずれも2026年12月15日確認）。",
+  },
+  {
     q: "面談は対面が必要ですか？",
-    a: "電話面談またはオンライン面談によるキャリアカウンセリングに対応しており、平日（一部土曜日）10:00〜19:00開始で日時を選べると公式サイトで案内されています（2026年11月28日確認）。仕事や育児で来社が難しい場合も相談しやすい体制です。最新の面談方法は申し込み時に公式サイトでご確認ください。",
+    a: "電話面談またはオンライン面談によるキャリアカウンセリングに対応しており、平日（一部土曜日）の10:00から日時を選べます。最終の開始時刻は公式サイト内で19:00と19:30の記載があり、所要時間は30〜60分と案内されています（2026年12月15日確認）。仕事や育児で来社が難しい場合も相談しやすい体制です。最新の面談方法は申し込み時に公式サイトでご確認ください。",
   },
 ];
 
@@ -106,7 +114,7 @@ export default function TypeWomanReview() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
             type女性の転職エージェントの評判・口コミは？やばい？都道府県別の求人数と注意点を公式データで検証【2026年11月】
           </h1>
-          <p className="text-xs text-text-muted mb-2">最終更新: 2026年11月28日（求人数・面談方法と時間・満足度調査5項目と集計方法を公式で確認して更新）／2026年11月11日（求人数を更新し、13都道府県の勤務地別求人数を当サイトで集計）</p>
+          <p className="text-xs text-text-muted mb-2">最終更新: 2026年12月15日（12職種別の求人数と公式の転職支援事例15件を当サイトで集計し、求人数・面談時間を更新）／2026年11月28日（求人数・面談方法と時間・満足度調査5項目と集計方法を公式で確認して更新）／2026年11月11日（求人数を更新し、13都道府県の勤務地別求人数を当サイトで集計）</p>
           <p className="text-text-secondary leading-relaxed">
             type女性の転職エージェント（「type女性」「タイプ女性の転職エージェント」とも検索されます）は、東証プライム上場の株式会社キャリアデザインセンターが運営する、女性の転職に特化した転職エージェントです。
             転職経験や子育て経験を生かしたキャリアアドバイザーによるサポートを掲げ、年間15,000名以上(2024年実績・公称)のキャリアカウンセリングを行っています。
@@ -126,7 +134,7 @@ export default function TypeWomanReview() {
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
-              <span><strong>キャリアカウンセリングの実績は年間15,000名以上(2024年実績・公称)です</strong>。求人総数38,524件・非公開求人27,775件(約7割、2026年11月28日時点の公式表記)と、女性特化型として大きな求人規模です。ただし求人は東京都勤務地に集中しています。</span>
+              <span><strong>キャリアカウンセリングの実績は年間15,000名以上(2024年実績・公称)です</strong>。求人総数38,682件・非公開求人27,273件(約7割、2026年12月15日時点の公式表記)と、女性特化型として大きな求人規模です。ただし求人は東京都勤務地に集中しています。</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
@@ -155,7 +163,7 @@ export default function TypeWomanReview() {
           ))}
         </div>
 
-        <h2>type女性の転職エージェントの基本データ【2026年11月28日更新】</h2>
+        <h2>type女性の転職エージェントの基本データ【2026年12月15日更新】</h2>
         <div className="overflow-x-auto mb-6">
           <table className="w-full text-sm border-collapse">
             <tbody>
@@ -164,17 +172,17 @@ export default function TypeWomanReview() {
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">所在地</th><td className="px-3 py-2 border-b">東京都港区赤坂3-21-20 赤坂ロングビーチビル</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">設立</th><td className="px-3 py-2 border-b">1993年7月8日</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">有料職業紹介事業許可番号</th><td className="px-3 py-2 border-b">13-ユ-040429</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">求人数</th><td className="px-3 py-2 border-b">求人総数38,524件・非公開求人27,775件(約7割)【2026年11月28日時点の公式表記。11月11日は38,146件・27,359件、10月14日は37,615件・26,786件、10月21日は37,603件・26,850件で、4週間で総数は531件増】</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">求人数</th><td className="px-3 py-2 border-b">求人総数38,682件・非公開求人27,273件(約7割)【2026年12月15日時点の公式表記。10月14日は37,615件・26,786件、11月11日は38,146件・27,359件、11月28日は38,524件・27,775件で、約2か月で総数は1,067件増】</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">勤務地別の求人数</th><td className="px-3 py-2 border-b">東京都: 公開8,617件・非公開22,933件／大阪府: 公開1,173件・非公開2,688件【2026年11月11日の公式求人検索の表示件数。13都道府県の一覧は下の表】</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">代表者</th><td className="px-3 py-2 border-b">代表取締役社長兼会長 多田 弘實</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">面談方法</th><td className="px-3 py-2 border-b">電話面談またはオンライン面談(来社不要)。平日(一部土曜日)10:00〜19:00開始(公式「無料転職相談」ページ、2026年11月28日確認)</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">面談方法</th><td className="px-3 py-2 border-b">電話面談またはオンライン面談(来社不要)。平日(一部土曜日)10:00から。最終の開始時刻は、公式「無料転職相談」ページでは19:00、「サービスの流れ」ページでは19:30と記載が分かれています。所要時間は30〜60分(2026年12月15日確認)</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">対象</th><td className="px-3 py-2 border-b">転職を考える女性(デザイナー・マーケティング・営業・ITエンジニア・コンサルティング等の複数職種)</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">サポート内容</th><td className="px-3 py-2 border-b">電話面談によるキャリアカウンセリング／求人紹介／応募書類の作成支援／応募企業ごとの面接対策／面接日程の調整／入社日などの条件交渉の代行／入社後フォロー／女性管理職比率・産育休取得率などの企業情報の確認</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">料金</th><td className="px-3 py-2 border-b">求職者は無料(企業側の成功報酬モデル)</td></tr>
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-text-muted mb-8">出典：<a href="https://type.woman-agent.jp/" rel="nofollow noopener" target="_blank" className="underline">type女性の転職エージェント公式サイト</a>(求人総数・非公開求人数は2026年11月28日、勤務地別の検索件数は2026年11月11日、サポート内容は10月14日に確認)および<a href="https://type.career-agent.jp/aboutus/" rel="nofollow noopener" target="_blank" className="underline">運営会社について(株式会社キャリアデザインセンター)</a>(所在地・設立・代表者・許可番号)、2026年10月14日確認。勤務地別の件数は複数勤務地の求人が重複して数えられる場合があります。当サイトでは口コミ・数値の創作は行っていません。</p>
+        <p className="text-xs text-text-muted mb-8">出典：<a href="https://type.woman-agent.jp/" rel="nofollow noopener" target="_blank" className="underline">type女性の転職エージェント公式サイト</a>(求人総数・非公開求人数は2026年12月15日、勤務地別の検索件数は2026年11月11日、サポート内容は10月14日に確認)および<a href="https://type.career-agent.jp/aboutus/" rel="nofollow noopener" target="_blank" className="underline">運営会社について(株式会社キャリアデザインセンター)</a>(所在地・設立・代表者・許可番号)、2026年10月14日確認。勤務地別の件数は複数勤務地の求人が重複して数えられる場合があります。当サイトでは口コミ・数値の創作は行っていません。</p>
 
         <h2>都道府県別の求人数（13都道府県・当サイト集計）</h2>
         <p className="text-sm text-text-secondary mb-4">
@@ -211,6 +219,60 @@ export default function TypeWomanReview() {
         </p>
         <p className="text-xs text-text-muted mb-8">出典：type女性の転職エージェント公式サイトの求人検索（勤務地別の検索結果ページ）、2026年11月11日に当サイトが確認。件数は日々変動します。</p>
 
+        <h2>職種別の求人数（12職種・当サイト集計）</h2>
+        <p className="text-sm text-text-secondary mb-4">
+          公式の求人検索で職種の大分類を1つずつ指定し、表示された件数を記録しました（2026年12月15日）。「事務職の求人は多いのか」「営業やITに偏っていないか」を確認するための表です。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">職種（公式の分類）</th><th className="bg-gray-50 text-left px-3 py-2 border-b">公開求人</th><th className="bg-gray-50 text-left px-3 py-2 border-b">非公開求人</th><th className="bg-gray-50 text-left px-3 py-2 border-b">合計</th></tr>
+            </thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">ITエンジニア・システムエンジニア</td><td className="px-3 py-2 border-b">5,549件</td><td className="px-3 py-2 border-b">13,617件</td><td className="px-3 py-2 border-b">19,166件</td></tr>
+              <tr><td className="px-3 py-2 border-b">マーケティング・企画・管理・経営</td><td className="px-3 py-2 border-b">2,167件</td><td className="px-3 py-2 border-b">6,702件</td><td className="px-3 py-2 border-b">8,869件</td></tr>
+              <tr><td className="px-3 py-2 border-b">営業</td><td className="px-3 py-2 border-b">2,693件</td><td className="px-3 py-2 border-b">4,166件</td><td className="px-3 py-2 border-b">6,859件</td></tr>
+              <tr><td className="px-3 py-2 border-b">専門職（コンサルタント・士業・金融・不動産）</td><td className="px-3 py-2 border-b">552件</td><td className="px-3 py-2 border-b">2,581件</td><td className="px-3 py-2 border-b">3,133件</td></tr>
+              <tr><td className="px-3 py-2 border-b">Webエンジニア・クリエイター</td><td className="px-3 py-2 border-b">381件</td><td className="px-3 py-2 border-b">1,010件</td><td className="px-3 py-2 border-b">1,391件</td></tr>
+              <tr><td className="px-3 py-2 border-b">事務・オフィスワーク</td><td className="px-3 py-2 border-b">312件</td><td className="px-3 py-2 border-b">592件</td><td className="px-3 py-2 border-b">904件</td></tr>
+              <tr><td className="px-3 py-2 border-b">電気・電子・機械・自動車・半導体</td><td className="px-3 py-2 border-b">213件</td><td className="px-3 py-2 border-b">525件</td><td className="px-3 py-2 border-b">738件</td></tr>
+              <tr><td className="px-3 py-2 border-b">販売職・接客業・サービス業</td><td className="px-3 py-2 border-b">208件</td><td className="px-3 py-2 border-b">372件</td><td className="px-3 py-2 border-b">580件</td></tr>
+              <tr><td className="px-3 py-2 border-b">クリエイティブ（広告・メディア・ファッション等）</td><td className="px-3 py-2 border-b">153件</td><td className="px-3 py-2 border-b">262件</td><td className="px-3 py-2 border-b">415件</td></tr>
+              <tr><td className="px-3 py-2 border-b">教育・保育・医療・福祉・公務員・その他</td><td className="px-3 py-2 border-b">75件</td><td className="px-3 py-2 border-b">216件</td><td className="px-3 py-2 border-b">291件</td></tr>
+              <tr><td className="px-3 py-2 border-b">建築・土木・設備</td><td className="px-3 py-2 border-b">155件</td><td className="px-3 py-2 border-b">132件</td><td className="px-3 py-2 border-b">287件</td></tr>
+              <tr><td className="px-3 py-2 border-b">医薬・化学・素材・食品</td><td className="px-3 py-2 border-b">22件</td><td className="px-3 py-2 border-b">97件</td><td className="px-3 py-2 border-b">119件</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-text-secondary mb-4">
+          <strong>当サイトの見方：</strong>最も多いのはITエンジニア・システムエンジニアの19,166件で、求人総数38,682件の約半分にあたります。一方、事務・オフィスワークは904件で約2%、販売・接客・サービスは580件です。事務職を希望する方は、応募できる求人が限られるため、派遣や総合型の転職エージェントも併せて検討することをおすすめします。営業や企画・マーケティングの経験がある方は、選択肢が比較的多くなります。
+        </p>
+        <p className="text-xs text-text-muted mb-8">
+          出典：type女性の転職エージェント公式サイトの求人検索（職種別の検索結果ページ）、2026年12月15日に当サイトが確認。複数の職種に該当する求人は重複して数えられるため、合計は求人総数と一致しません。
+        </p>
+        <h2>公式サイトの転職支援事例15件で見る年収の変化（当サイト集計）</h2>
+        <p className="text-sm text-text-secondary mb-4">
+          公式トップページには、利用者の転職支援事例が15件掲載されています（2026年12月15日確認）。運営会社が選んで掲載した事例のため利用者全体の傾向ではありませんが、年収が下がった例も含まれています。当サイトで転職前後の年収を集計しました。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">項目</th><th className="bg-gray-50 text-left px-3 py-2 border-b">15件の集計</th></tr>
+            </thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">年収が上がった・同じ・下がった</td><td className="px-3 py-2 border-b">12件・1件・2件</td></tr>
+              <tr><td className="px-3 py-2 border-b">年収の増減の中央値</td><td className="px-3 py-2 border-b">+40万円（平均は約+42万円）</td></tr>
+              <tr><td className="px-3 py-2 border-b">最も増えた例</td><td className="px-3 py-2 border-b">+110万円（29歳・経理事務からグループ経理財務へ、26歳・店舗スタッフから営業へ）</td></tr>
+              <tr><td className="px-3 py-2 border-b">最も減った例</td><td className="px-3 py-2 border-b">−35万円（28歳・プロジェクトマネージャーからエンジニアへ）</td></tr>
+              <tr><td className="px-3 py-2 border-b">転職前の年収の中央値</td><td className="px-3 py-2 border-b">380万円（最小280万円・最大710万円）</td></tr>
+              <tr><td className="px-3 py-2 border-b">転職後の年収の中央値</td><td className="px-3 py-2 border-b">426万円（最小300万円・最大750万円）</td></tr>
+              <tr><td className="px-3 py-2 border-b">年齢</td><td className="px-3 py-2 border-b">20代10件・30代5件（23〜39歳）。40代以上の事例はありません</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">
+          掲載されている声では、応募企業ごとの面接対策や履歴書の添削、希望に合わせた求人の提案、対応の速さに触れたものが見られます。否定的な内容は掲載されていません。出典：type女性の転職エージェント公式トップページ「女性の転職支援事例」、2026年12月15日に当サイトが集計。
+        </p>
         <h2>type女性の転職エージェントの口コミ・評判の傾向（出典明記）</h2>
         <p className="text-sm text-text-secondary mb-4">
           type女性の転職エージェントの口コミ・評判を、当サイトで確認できた範囲で整理します。
@@ -250,13 +312,13 @@ export default function TypeWomanReview() {
         <h2>type女性の転職エージェントの利用の流れ</h2>
         <ol className="list-decimal pl-5 space-y-1 text-sm text-text-secondary mb-3">
           <li><strong>登録</strong>：公式サイトから無料登録</li>
-          <li><strong>面談</strong>：電話でキャリアカウンセリング(来社不要)</li>
+          <li><strong>面談</strong>：登録から1週間以内に電話またはメールで連絡があり、電話またはオンラインでキャリアカウンセリング(来社不要・30〜60分)。日程はマイページからも選べます</li>
           <li><strong>求人紹介</strong>：非公開求人を含めて希望に合う求人を紹介</li>
           <li><strong>応募</strong>：マイページから応募。応募書類の作成もサポート</li>
           <li><strong>面接</strong>：日程調整の代行と応募企業ごとの面接対策</li>
           <li><strong>内定</strong>：入社日などの条件交渉の代行、入社後のフォロー</li>
         </ol>
-        <p className="text-xs text-text-muted mb-8">出典：type女性の転職エージェント公式サイト(2026年10月14日確認)。退会方法は公式サイト上のFAQでは確認できなかったため、利用を止めたい場合は担当アドバイザーに連絡してください。</p>
+        <p className="text-xs text-text-muted mb-8">出典：type女性の転職エージェント公式サイト(2026年10月14日確認、登録後の連絡と面談は2026年12月15日確認)。退会方法は公式サイト上のFAQでは確認できなかったため、利用を止めたい場合は担当アドバイザーに連絡してください。</p>
 
         <h2>type女性の転職エージェントの特徴（公式の公表情報より）</h2>
         <div className="space-y-4 mb-8">
@@ -271,7 +333,7 @@ export default function TypeWomanReview() {
             },
             {
               title: "非公開求人が約7割",
-              desc: "求人総数38,524件のうち約7割(27,775件)が非公開求人と公表されています(2026年11月28日時点)。登録することで一般公開されていない求人に出会えます。",
+              desc: "求人総数38,682件のうち約7割(27,273件)が非公開求人と公表されています(2026年12月15日時点)。登録することで一般公開されていない求人に出会えます。",
             },
             {
               title: "年収UP希望者の約79%が年収アップ(公称)",

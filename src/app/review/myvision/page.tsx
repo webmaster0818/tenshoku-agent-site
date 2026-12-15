@@ -36,7 +36,7 @@ const faqData = [
   },
   {
     q: "どこの会社が運営していますか？",
-    a: "株式会社MyVision(2022年6月設立、東京都港区虎ノ門4-1-1 神谷町トラストタワー24階)が運営しています。有料職業紹介事業許可番号は13-ユ-314719、資本金1億円です。従業員数は公式サイトの会社概要で446名と掲載されています(2026年11月11日確認。10月14日時点の採用ページでは423名)。",
+    a: "株式会社MyVision(2022年6月設立、東京都港区虎ノ門4-1-1 神谷町トラストタワー24階)が運営しています。有料職業紹介事業許可番号は13-ユ-314719、資本金1億円です。従業員数は公式サイトの会社概要で460名と掲載されています(2026年12月15日確認。11月11日時点では446名)。",
   },
   {
     q: "MyVisionは「やばい」「断られる」という評判は本当ですか？",
@@ -64,7 +64,15 @@ const faqData = [
   },
   {
     q: "MyVisionは「やばい」「やめとけ」と言われますが、本当ですか？",
-    a: "「やばい」と言われる背景としては、2022年6月設立の比較的新しい会社であること、担当者による対応の差や、希望と合わない求人を勧められたという口コミがあることが考えられます。一方で、会社概要では従業員446名・有料職業紹介事業許可番号13-ユ-314719が公表されており、ベイカレントから2025年度の紹介後採用決定人数2位のエージェントとして表彰されたことも公式に発表されています（いずれも2026年11月28日確認）。担当者との相性は口コミでも評価が分かれるため、初回面談で担当変更の可否を確認しておくと安心です。",
+    a: "「やばい」と言われる背景としては、2022年6月設立の比較的新しい会社であること、担当者による対応の差や、希望と合わない求人を勧められたという口コミがあることが考えられます。一方で、会社概要では従業員460名・有料職業紹介事業許可番号13-ユ-314719が公表されており（2026年12月15日確認）、ベイカレントから2025年度の紹介後採用決定人数2位のエージェントとして表彰されたことも公式に発表されています（2026年11月28日確認）。担当者との相性は口コミでも評価が分かれるため、初回面談で担当変更の可否を確認しておくと安心です。",
+  },
+  {
+    q: "30代後半以降でも、MyVisionでコンサルに転職すると年収は上がりますか？",
+    a: "公式データページ（2026年8月時点の集計、2026年12月15日確認）では、35歳以上で年収が上がった方の割合は56.3%、上がった方の平均アップ額は125.1万円です。24歳以下の81.3%、25〜29歳の72.3%と比べると割合は低く、4割強の方は横ばいまたは減少となっています。個人の結果を保証する値ではないため、希望年収の下限を面談で伝えておくことをおすすめします。",
+  },
+  {
+    q: "転職会議やOpenWorkに載っているMyVisionの口コミは、利用者の評判ですか？",
+    a: "利用者の評判ではなく、株式会社MyVisionの社員・元社員による勤務先としての口コミです。転職エージェントとしての評判を調べる場合は、Googleマップやコエテコキャリアなど、転職支援を受けた方が投稿する媒体をご確認ください。",
   },
 ];
 
@@ -72,7 +80,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "MyVision(マイビジョン)の評判・口コミ｜やばい？悪い評判と公式データ・MyVisionコンサルティングへの名称変更【2026年11月】",
-  dateModified: "2026-11-28",
+  dateModified: "2026-12-15",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/myvision/" },
@@ -112,7 +120,7 @@ export default function MyvisionReview() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
             MyVision(マイビジョン)の評判・口コミ｜やばい？悪い評判と公式データ・MyVisionコンサルティングへの名称変更【2026年11月】
           </h1>
-          <p className="text-xs text-text-muted mb-3">最終更新: 2026年11月28日（サービス名称の変更・ITコンサル転職者の提示年収データ・ファームからの表彰・「やばい」と言われる理由の節を追加）／2026年11月11日（公式データページの年齢分布・年収帯別の年収アップ率・転職期間、利用規約の確認点、従業員数を更新）</p>
+          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月15日（年齢別・入社年別の年収アップ率、転職理由と会社を選んだ基準、社員口コミと利用者口コミの違いを追加し、従業員数を更新）／2026年11月28日（サービス名称の変更・ITコンサル転職者の提示年収データ・ファームからの表彰・「やばい」と言われる理由の節を追加）／2026年11月11日（公式データページの年齢分布・年収帯別の年収アップ率・転職期間、利用規約の確認点、従業員数を更新）</p>
           <p className="text-text-secondary leading-relaxed">
             MyVisionは、株式会社MyVisionが運営するコンサルティング業界特化の転職エージェントです。
             利用者の8割がコンサル業界未経験と公表しており、業界説明からケース面接対策までを未経験者前提で支援するのが特徴です。
@@ -161,7 +169,7 @@ export default function MyvisionReview() {
           ))}
         </div>
 
-        <h2>MyVisionの基本データ【2026年11月11日更新】</h2>
+        <h2>MyVisionの基本データ【2026年12月15日更新】</h2>
         <div className="overflow-x-auto mb-6">
           <table className="w-full text-sm border-collapse">
             <tbody>
@@ -169,7 +177,7 @@ export default function MyvisionReview() {
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">運営会社</th><td className="px-3 py-2 border-b">株式会社MyVision</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">所在地</th><td className="px-3 py-2 border-b">東京都港区虎ノ門4-1-1 神谷町トラストタワー24階</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">代表者</th><td className="px-3 py-2 border-b">代表取締役社長 山口 翔平／代表取締役CEO 岡﨑 健斗</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">資本金・従業員</th><td className="px-3 py-2 border-b">資本金1億円・従業員446名(公式サイト会社概要、2026年11月11日確認)／設立2022年6月</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">資本金・従業員</th><td className="px-3 py-2 border-b">資本金1億円・従業員460名(公式サイト会社概要、2026年12月15日確認)／設立2022年6月</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">有料職業紹介事業許可番号</th><td className="px-3 py-2 border-b">13-ユ-314719</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">対象領域</th><td className="px-3 py-2 border-b">戦略コンサル／総合コンサル／ITコンサル／シンクタンク等のコンサルティングファーム</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">サポート内容</th><td className="px-3 py-2 border-b">キャリア相談／業界・個社説明／求人紹介／選考対策(ケース面接・Webテスト対策等)</td></tr>
@@ -177,7 +185,7 @@ export default function MyvisionReview() {
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-text-muted mb-8">出典：MyVision公式サイト(my-vision.co.jp)のトップページ・評判ページ・会社概要(2026年11月11日確認)、同社採用ページ(HRMOS)の会社情報(2026年10月14日確認)。公式サイトではサービス名を「MyVisionコンサルティング」とも表記しています。当サイトでは口コミ・数値の創作は行っていません。</p>
+        <p className="text-xs text-text-muted mb-8">出典：MyVision公式サイト(my-vision.co.jp)のトップページ・評判ページ(2026年11月11日確認)・会社概要(2026年12月15日確認)。公式サイトではサービス名を「MyVisionコンサルティング」とも表記しています。当サイトでは口コミ・数値の創作は行っていません。</p>
 
         <h2>MyVision(マイビジョン)の口コミ・評判（出典を明記した傾向）</h2>
         <p className="text-sm text-text-secondary mb-4">
@@ -238,15 +246,22 @@ export default function MyvisionReview() {
         </div>
         <p className="text-xs text-text-muted mb-8">出典：各掲載先、2026年10月21日確認。当サイトでは掲載先の点数を転記せず、件数と内容の傾向のみを記載しています。件数が少ないため、全体の評価を表すものではありません。</p>
 
+        <h3 className="font-bold text-navy mb-2">社員の口コミと、転職支援を受けた方の口コミの違い</h3>
+        <p className="text-sm text-text-secondary mb-4">
+          「MyVision 口コミ」「MyVision 評判」の検索結果には、転職会議・OpenWork・エン カイシャの評判のページも表示されます。これらは株式会社MyVisionで働く社員・元社員による<strong>勤務先としての評価</strong>で、転職エージェントとして利用した方の評価ではありません。たとえば転職会議の総合評点は3.21ですが（2026年12月15日確認）、公式が掲げるGoogle口コミ★4.8とは評価の対象が異なるため、比べることはできません。
+        </p>
+        <p className="text-sm text-text-secondary mb-8">
+          なお、株式会社MyVisionは一般社団法人 日本人材紹介事業協会の会員企業検索に掲載されています。得意分野は「コンサルティング領域への転職支援」とされ、従業員379人の全員が人材紹介部門と記載されています（2026年12月15日確認。公式サイトの会社概要は460名で、更新時期の違いとみられます）。
+        </p>
         <h2>MyVision(マイビジョン)は「やばい」？やめとけと言われる理由と、公表データで確かめられること</h2>
         <p className="text-sm text-text-secondary mb-4">
-          「マイビジョン やばい」「MyVision やめとけ」と検索される背景には、設立が2022年6月と比較的新しいこと、担当者によって対応に差がある・希望と合わない求人を勧められたといった口コミがあることが考えられます。ここでは、運営会社が公表している事実と、その数値の定義を整理しました（すべて2026年11月28日に公式サイトで確認）。
+          「マイビジョン やばい」「MyVision やめとけ」と検索される背景には、設立が2022年6月と比較的新しいこと、担当者によって対応に差がある・希望と合わない求人を勧められたといった口コミがあることが考えられます。ここでは、運営会社が公表している事実と、その数値の定義を整理しました（確認日の記載がないものは2026年11月28日に公式サイトで確認）。
         </p>
         <div className="overflow-x-auto mb-4">
           <table className="w-full text-sm border-collapse">
             <thead><tr><th className="bg-gray-50 text-left px-3 py-2 border-b">確かめたいこと</th><th className="bg-gray-50 text-left px-3 py-2 border-b">公表されている事実</th><th className="bg-gray-50 text-left px-3 py-2 border-b">読むときの注意</th></tr></thead>
             <tbody>
-              <tr><td className="px-3 py-2 border-b">実在する許可事業者か</td><td className="px-3 py-2 border-b">株式会社MyVision・設立2022年6月・資本金1億円・従業員446名・有料職業紹介事業許可番号13-ユ-314719（会社概要）</td><td className="px-3 py-2 border-b">許可番号は厚生労働省「人材サービス総合サイト」でも検索できます（当サイトの11/28の確認時は同サイトの検索がエラーで照合できませんでした）</td></tr>
+              <tr><td className="px-3 py-2 border-b">実在する許可事業者か</td><td className="px-3 py-2 border-b">株式会社MyVision・設立2022年6月・資本金1億円・従業員460名・有料職業紹介事業許可番号13-ユ-314719（会社概要、2026年12月15日確認）</td><td className="px-3 py-2 border-b">許可番号は厚生労働省「人材サービス総合サイト」でも検索できます（当サイトの11/28の確認時は同サイトの検索がエラーで照合できませんでした）</td></tr>
               <tr><td className="px-3 py-2 border-b">サービス名が変わったのはなぜか</td><td className="px-3 py-2 border-b">2026年6月30日にAI転職プラットフォーム「MyVision」を開始し、転職エージェントは「MyVisionコンサルティング」に名称変更（2026年7月9日 お知らせ）</td><td className="px-3 py-2 border-b">古い記事の「MyVision」は、現在のMyVisionコンサルティングを指している場合がほとんどです</td></tr>
               <tr><td className="px-3 py-2 border-b">ファームからの評価</td><td className="px-3 py-2 border-b">ベイカレント「TOP AGENT 2026 / VALUABLE AGENT」（2025年3月〜2026年2月の紹介後採用決定人数が2番目に多いエージェント、2026年7月30日発表）</td><td className="px-3 py-2 border-b">特定ファームでの実績で、すべてのファームでの評価ではありません</td></tr>
               <tr><td className="px-3 py-2 border-b">年収は上がるのか（ITコンサル）</td><td className="px-3 py-2 border-b">ITコンサル転職者の73.2%で提示年収が上昇。上昇した人の平均増加額107.6万円・中央値97.0万円。20代75.7%・30代68.8%。80.6%がコンサル業界未経験（2026年10月22日発表）</td><td className="px-3 py-2 border-b">対象は2023年7月1日〜2026年9月1日入社で、転職前年収と入社時の提示年収を確認できた方。転職後の実支給年収ではありません</td></tr>
@@ -257,7 +272,7 @@ export default function MyvisionReview() {
         <p className="text-sm text-text-secondary mb-2">
           否定的な口コミ（担当者による対応の差・希望と合わない求人の提案・面接対策の物足りなさ）は、前の「悪い評判・注意点で多い指摘」に出典つきでまとめています。会社の実在や許可の有無に関わる問題ではなく、使い方や相性の問題として書かれているものが中心です。
         </p>
-        <p className="text-xs text-text-muted mb-8">出典：MyVision公式サイトの会社概要・トップページ、お知らせ「転職プラットフォーム『MyVision』提供開始に伴うサービス名称変更のお知らせ」（2026年7月9日）・「ITコンサル転職者の73.2%で年収アップ」（2026年10月22日）・ベイカレント表彰のお知らせ（2026年7月30日）。いずれも2026年11月28日確認。</p>
+        <p className="text-xs text-text-muted mb-8">出典：MyVision公式サイトの会社概要・トップページ、お知らせ「転職プラットフォーム『MyVision』提供開始に伴うサービス名称変更のお知らせ」（2026年7月9日）・「ITコンサル転職者の73.2%で年収アップ」（2026年10月22日）・ベイカレント表彰のお知らせ（2026年7月30日）。2026年11月28日確認（従業員数は12月15日確認）。</p>
 
         <h2>MyVisionの公表数値と、その定義【2026年10月21日確認】</h2>
         <p className="text-sm text-text-secondary mb-4">
@@ -316,6 +331,41 @@ export default function MyvisionReview() {
             </tbody>
           </table>
         </div>
+        <h3 className="font-bold text-navy mb-2">年齢別・入社年別の年収アップ率（2023〜2026年入社者）</h3>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">年齢</th><th className="bg-gray-50 text-left px-3 py-2 border-b">年収が上がった方の割合</th><th className="bg-gray-50 text-left px-3 py-2 border-b">上がった方の平均アップ額</th></tr>
+            </thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">24歳以下</td><td className="px-3 py-2 border-b">81.3%</td><td className="px-3 py-2 border-b">+85.6万円</td></tr>
+              <tr><td className="px-3 py-2 border-b">25〜29歳</td><td className="px-3 py-2 border-b">72.3%</td><td className="px-3 py-2 border-b">+116万円</td></tr>
+              <tr><td className="px-3 py-2 border-b">30〜34歳</td><td className="px-3 py-2 border-b">64.7%</td><td className="px-3 py-2 border-b">+141.7万円</td></tr>
+              <tr><td className="px-3 py-2 border-b">35歳以上</td><td className="px-3 py-2 border-b">56.3%</td><td className="px-3 py-2 border-b">+125.1万円</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-text-secondary mb-4">
+          入社年別では、2023年63.6%、2024年62.4%、2025年64.8%、2026年72.7%です。年齢が上がるほど年収が上がる方の割合は下がり、35歳以上では4割強の方が横ばいまたは減少となっています。30代後半以降で相談する場合は、年収が下がる可能性も含めて条件を確認することをおすすめします。
+        </p>
+        <h3 className="font-bold text-navy mb-2">利用者が転職を考えた理由と、会社を選んだ基準</h3>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">順位</th><th className="bg-gray-50 text-left px-3 py-2 border-b">転職を考えた理由</th><th className="bg-gray-50 text-left px-3 py-2 border-b">会社を選んだ基準</th></tr>
+            </thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">1位</td><td className="px-3 py-2 border-b">キャリア成長・市場価値の向上 41.6%</td><td className="px-3 py-2 border-b">業務内容・案件 58.2%</td></tr>
+              <tr><td className="px-3 py-2 border-b">2位</td><td className="px-3 py-2 border-b">年収・待遇アップ 16.4%</td><td className="px-3 py-2 border-b">年収・報酬 48.0%</td></tr>
+              <tr><td className="px-3 py-2 border-b">3位</td><td className="px-3 py-2 border-b">新しい領域・業界への挑戦 9.6%</td><td className="px-3 py-2 border-b">キャリアパス 25.7%</td></tr>
+              <tr><td className="px-3 py-2 border-b">4位</td><td className="px-3 py-2 border-b">働き方・ワークライフバランス 8.2%</td><td className="px-3 py-2 border-b">社格・ネームバリュー 22.7%</td></tr>
+              <tr><td className="px-3 py-2 border-b">5位</td><td className="px-3 py-2 border-b">職場環境・評価・人間関係 7.8%</td><td className="px-3 py-2 border-b">ワークライフバランス・働き方 20.1%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">
+          出典：MyVision公式「データで見るMyVisionコンサルティング」（2026年8月時点の集計、2026年12月15日確認）。理由と基準は、初回面談前のアンケートと面談記録にもとづく値と説明されています。
+        </p>
         <h3 className="font-bold text-navy mb-2">転職にかかる期間（応募開始からの中央値）</h3>
         <ul className="space-y-1 text-sm text-text-secondary list-disc pl-5 mb-4">
           <li>応募から面接開始まで約15日、面接開始から内定まで約26日（内定まで約1.5か月）</li>
@@ -363,14 +413,14 @@ export default function MyvisionReview() {
             </thead>
             <tbody>
               <tr><td className="px-3 py-2 border-b">主な対象</td><td className="px-3 py-2 border-b">コンサルファーム（戦略・総合・IT・シンクタンク）。利用者の82%がコンサル未経験</td><td className="px-3 py-2 border-b">コンサルに加え、M&amp;A仲介・FAS・経営企画・PEファンド</td><td className="px-3 py-2 border-b">20代〜30代前半の若手ハイエンド層（コンサルに限らない）</td></tr>
-              <tr><td className="px-3 py-2 border-b">求人数の公開</td><td className="px-3 py-2 border-b">ポジション1,000超（時点の記載なし）</td><td className="px-3 py-2 border-b">求人総数は非公開</td><td className="px-3 py-2 border-b">当サイトでは確認できていません</td></tr>
+              <tr><td className="px-3 py-2 border-b">求人数の公開</td><td className="px-3 py-2 border-b">保有コンサル求人数 約12,000件（公式データページ、2026年12月15日確認）</td><td className="px-3 py-2 border-b">求人総数は非公開</td><td className="px-3 py-2 border-b">当サイトでは確認できていません</td></tr>
               <tr><td className="px-3 py-2 border-b">支援の特徴</td><td className="px-3 py-2 border-b">業界・個社の説明から、ケース面接・Webテスト対策まで</td><td className="px-3 py-2 border-b">業界の実情（大変さを含む）の情報提供、入社後までのフォロー</td><td className="px-3 py-2 border-b">初回面談では求人を紹介せず、キャリアプランの提案から始める</td></tr>
               <tr><td className="px-3 py-2 border-b">有料職業紹介事業許可番号</td><td className="px-3 py-2 border-b">13-ユ-314719</td><td className="px-3 py-2 border-b">27-ユ-304092</td><td className="px-3 py-2 border-b">13-ユ-308560</td></tr>
               <tr><td className="px-3 py-2 border-b">利用料金</td><td className="px-3 py-2 border-b">無料</td><td className="px-3 py-2 border-b">無料</td><td className="px-3 py-2 border-b">無料</td></tr>
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-text-muted mb-8">出典：各社公式サイト。確認日はMyVision 2026年10月21日、NewMA 2026年10月14日、ASSIGN 2026年7月20日です。詳細は各社のレビューページをご覧ください。</p>
+        <p className="text-xs text-text-muted mb-8">出典：各社公式サイト。確認日はMyVision 2026年10月21日（求人数のみ12月15日）、NewMA 2026年10月14日、ASSIGN 2026年7月20日です。詳細は各社のレビューページをご覧ください。</p>
 
         <h2>MyVisionの特徴（公式公表ベース）</h2>
         <div className="space-y-4 mb-8">
