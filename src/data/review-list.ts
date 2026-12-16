@@ -24,6 +24,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/en-agent/", name: "エン エージェント", tag: "30-40代・経験を活かす転職" },
       { href: "/review/jac/", name: "JACリクルートメント", tag: "ハイクラス" },
       { href: "/review/robert-walters/", name: "ロバート・ウォルターズ", tag: "外資系・グローバル企業" },
+      { href: "/review/ten-ki/", name: "転機", tag: "役員・部長クラスの移籍支援" },
       { href: "/review/assign/", name: "ASSIGN(アサイン)", tag: "若手ハイエンド" },
       { href: "/review/ambi/", name: "AMBI(アンビ)", tag: "若手ハイキャリア・スカウト" },
       { href: "/review/libz/", name: "LIBZ(リブズ)", tag: "逆求人型" },

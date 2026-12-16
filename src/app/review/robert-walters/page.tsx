@@ -200,6 +200,8 @@ export default function Page() {
         <ul className="mb-10">
           <li><Link href="/type/high-class/" className={link}>ハイクラス向けの転職エージェント</Link></li>
           <li><Link href="/review/jac/" className={link}>JACリクルートメントの評判</Link></li>
+          <li><Link href="/knowledge/cfo-tenshoku/" className={link}>CFOへの転職</Link></li>
+          <li><Link href="/review/ten-ki/" className={link}>転機の評判</Link></li>
           <li><Link href="/knowledge/gesshu-150man-tedori/" className={link}>月収150万円の手取り</Link></li>
           <li><Link href="/review/" className={link}>転職エージェント一覧</Link></li>
         </ul>

@@ -303,6 +303,7 @@ export default function CompanyCareer() {
             <Link href="/company/keshohin-salary/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">化粧品・日用品メーカーの年収ランキング</Link>
             <Link href="/company/kagaku-salary/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">化学業界の年収ランキング</Link>
             <Link href="/company/pigeon/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">ピジョン転職ガイド</Link>
+            <Link href="/knowledge/kao-dai2-shinsotsu/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">花王に第二新卒で入れるか</Link>
             <Link href="/company/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">企業別転職ガイド一覧</Link>
           </div>
         </div>

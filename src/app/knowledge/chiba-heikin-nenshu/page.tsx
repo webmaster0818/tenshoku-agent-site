@@ -442,6 +442,7 @@ export default function Page() {
           <li>最低賃金は時間額1,195円（令和8年10月1日発効）で、前年度から55円（4.8%）の引上げです。千葉県の平均の所定内実労働時間（月162時間）で働いた場合、月額は約19.4万円です（当サイト計算）。</li>
           <li>有効求人倍率（令和8年10月・季節調整値）は、勤務地で集計した就業地別が1.29倍、ハローワークの所在地で集計した受理地別が1.00倍です。就業地別は埼玉県1.14倍・東京都1.07倍・神奈川県1.02倍を上回っています。</li>
           <li>賃金構造基本統計調査には市町村別の表がないため、千葉市・船橋市・柏市など地域ごとの差は、この調査からは分かりません。</li>
+          <li>同じ方法で算出した<Link href="/knowledge/shizuoka-heikin-nenshu/" className="text-teal underline">静岡県の平均年収</Link>は約506.2万円です。</li>
           <li>手取りの目安は<Link href="/knowledge/tedori-550man/" className="text-teal underline">年収550万円の手取り</Link>・<Link href="/knowledge/gesshu-37man-tedori/" className="text-teal underline">月収37万円の手取り</Link>で確認できます。</li>
         </ul>
 
