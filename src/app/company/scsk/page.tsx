@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "SCSKの平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月23日提出、EDINETで2026年10月24日確認）によると、平均年間給与は7,969千円（約796万円・万円未満切り捨て・提出会社単体）です。764万円（2024年3月期）→787万円（2025年3月期）→796万円（2026年3月期）と推移しています（2025年3月期以前はIR BANK掲載値・2026年8月29日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月23日提出、EDINETで2026年10月24日確認）によると、平均年間給与は7,969千円（約796万円・万円未満切り捨て・提出会社単体）です。764万円（2024年3月期）→787万円（2025年3月期）→796万円（2026年3月期）と推移しています（2025年3月期・2024年3月期も各期の有価証券報告書の原本で確認・EDINETで2026年12月16日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "SCSKは中途採用を行っていますか？",
@@ -26,7 +26,7 @@ const faqData = [
   },
   {
     q: "SCSKはどんな会社ですか？",
-    a: "住友商事グループの大手SIerで、システム開発からITインフラ・BPOまで幅広く手がけています。本社は東京都江東区（豊洲）にあります。",
+    a: "住友商事グループのITサービス会社で、ITコンサルティング、システム開発、検証サービス、ITインフラ構築、ITマネジメント、IT機器・ソフトの販売、BPOなどを提供しています（有価証券報告書「事業の内容」）。本社は東京都江東区（豊洲）にあります。",
   },
   {
     q: "SCSKの平均勤続年数・平均年齢はどのくらいですか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "SCSKへの転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-08-29",
+  dateModified: "2026-12-16",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/scsk/" },
@@ -72,7 +72,7 @@ export default function CompanyCareer() {
         <p className="text-xs text-text-muted mb-6">SCSK 公式サイトのスクリーンショット(2026年9月16日取得)。最新の情報は公式サイトをご確認ください。</p>
         <div className="bg-warm-gray rounded-2xl p-6 sm:p-8 mb-8">
           <p className="text-text-secondary leading-relaxed">
-            SCSKは、住友商事グループの大手SIerで、システム開発からITインフラ・BPOまで幅広く手がけています。住友商事の子会社による公開買付けと株式併合を経て、2026年3月12日に東京証券取引所プライム市場の上場を廃止しており、現在は非上場です（旧証券コード9719）。
+            SCSKは、住友商事グループのITサービス会社で、ITコンサルティング、システム開発、ITインフラ構築、ITマネジメント、BPOなどを手がけています。住友商事の子会社による公開買付けと株式併合を経て、2026年3月12日に東京証券取引所プライム市場の上場を廃止しており、現在は非上場です（旧証券コード9719）。
             本記事では、有価証券報告書などの公開一次データをもとに、平均年収・中途採用の状況・選考の考え方を客観的に整理します。
           </p>
         </div>
@@ -94,9 +94,9 @@ export default function CompanyCareer() {
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約796万円（7,969千円、2026年3月期・有価証券報告書、EDINETで2026年10月24日確認）で、提出会社単体の全従業員の平均値です。</li>
-            <li>764万円（2024年3月期）→787万円（2025年3月期）→796万円（2026年3月期）と推移しています（3年連続で上昇）。</li>
+            <li>764万円（2024年3月期）→787万円（2025年3月期）→796万円（2026年3月期）と推移しています（2023年3月期の7,467千円から3期連続で前期を上回っています）。</li>
             <li>キャリア採用の情報は公式キャリア採用ページで確認できます（2026年8月29日確認）。</li>
-            <li>住友商事グループのSIerとしての安定した顧客基盤が特徴です。</li>
+            <li>有価証券報告書は、顧客企業を「多くの上場企業を含む日本の産業構造を代表する大手及び中堅企業」とし、親会社の住友商事を大口得意先と記載しています。</li>
           </ul>
         </div>
 
@@ -109,9 +109,9 @@ export default function CompanyCareer() {
                 { label: "上場区分", value: "非上場（2026年3月12日に東証プライム市場の上場を廃止。旧証券コード9719）" },
                 { label: "親会社", value: "住友商事株式会社（議決権の所有割合100.0%。うち37.5%は子会社のSCインベストメンツ・マネジメント株式会社を通じた間接所有。2026年3月31日現在）" },
                 { label: "本社", value: "東京都江東区（豊洲）" },
-                { label: "事業内容", value: "住友商事グループの大手SIer。システム開発からITインフラ・BPOまでフルラインナップ" },
+                { label: "事業内容", value: "ITコンサルティング、システム開発、検証サービス、ITインフラ構築、ITマネジメント、ITハード・ソフト販売、BPO等（有価証券報告書「事業の内容」）" },
                 { label: "平均年間給与", value: "約796万円（7,969千円、2026年3月期・有価証券報告書／提出会社）" },
-                { label: "直近3年の推移", value: "764万円（2024年3月期）→787万円（2025年3月期）→796万円（2026年3月期）" },
+                { label: "直近3年の推移", value: "764万円（7,642千円、2024年3月期）→787万円（7,877千円、2025年3月期）→796万円（7,969千円、2026年3月期）" },
                 { label: "平均年齢", value: "42歳8か月（同・提出会社）" },
                 { label: "平均勤続年数", value: "16年8か月（同・提出会社）" },
               ].map((row) => (
@@ -124,7 +124,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YHDD.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月23日提出、EDINETで2026年10月24日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年8月29日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、従業員数（8,493名）は就業人員で、平均年間給与は賞与及び基準外賃金を含みます。対前事業年度増減率は1.2%と記載されています。上場廃止日は<a href="https://www.jpx.co.jp/news/1023/20260209-11.html" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">日本取引所グループ「上場廃止等の決定：ＳＣＳＫ（株）」</a>（2026年2月9日公表、2026年10月24日確認）と同有価証券報告書の記載、親会社と議決権の所有割合は同有価証券報告書「関係会社の状況」に基づきます。上場廃止後も、同社は2026年3月期の有価証券報告書を提出しています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YHDD.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月23日提出、EDINETで2026年10月24日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W3BI.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同期の有価証券報告書</a>（2025年6月24日提出・PDF 11ページ・7,877千円・8,360名・42歳11か月・17年2か月）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TO9S.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同期の有価証券報告書</a>（2024年6月20日提出・PDF 11ページ・7,642千円・8,611名・43歳6か月・18年0か月）、2023年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R15F.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同期の有価証券報告書</a>（2023年6月22日提出・PDF 12ページ・7,467千円・8,470名）の「提出会社の状況」の原本（EDINETで2026年12月16日確認）に基づく提出会社単体・全従業員の平均です。万円表示は万円未満を切り捨てています。有価証券報告書の注記により、従業員数（8,493名）は就業人員で、平均年間給与は賞与及び基準外賃金を含みます。対前事業年度増減率は1.2%と記載されています。上場廃止日は<a href="https://www.jpx.co.jp/news/1023/20260209-11.html" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">日本取引所グループ「上場廃止等の決定：ＳＣＳＫ（株）」</a>（2026年2月9日公表、2026年10月24日確認）と同有価証券報告書の記載、親会社と議決権の所有割合は同有価証券報告書「関係会社の状況」に基づきます。上場廃止後も、同社は2026年3月期の有価証券報告書を提出しています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">SCSKの中途採用の状況</h2>
@@ -142,9 +142,9 @@ export default function CompanyCareer() {
         <div className="grid sm:grid-cols-2 gap-4 mb-8">
           {[
             { title: "SI・ITインフラの実務経験", desc: "大規模システムの開発・保守・インフラ構築の経験が中核事業に直結します。" },
-            { title: "顧客業種の業務知識", desc: "製造・流通・金融など幅広い顧客基盤を持ち、業種知識と組み合わせた提案力が評価されます。" },
-            { title: "働きやすさ重視の環境", desc: "健康経営・働き方改革の先進企業として知られ、長期就業志向が適合します（平均勤続16年8か月）。" },
-            { title: "上流工程・マネジメント経験", desc: "プロジェクトマネジメントや要件定義の経験はキャリア採用で広く求められます。" }
+            { title: "顧客業種の業務知識", desc: "有価証券報告書では、製造・通信・エネルギー・流通・サービス・メディア、銀行・保険・証券などを主な顧客業種に挙げています。担当したい業種の業務知識は、応募時に示せる材料になります。" },
+            { title: "働きやすさ重視の環境", desc: "有価証券報告書では、働き方改革や健康経営を中心に働きやすい環境を培ってきたと記載しています。平均勤続年数は16年8か月です（2026年3月期）。" },
+            { title: "上流工程・マネジメント経験", desc: "プロジェクトマネジメントや要件定義の経験が必要かどうかは職種により異なるため、募集要項の応募要件をご確認ください。" }
           ].map((point) => (
             <div key={point.title} className="card-hover p-5">
               <h3 className="font-bold text-navy mb-2">{point.title}</h3>
@@ -179,7 +179,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>約796万円（2026年3月期）は提出会社単体・全従業員の平均であり、職種・年代・役職により実際の水準は異なります。</li>
             <li>平均年間給与には賞与等の変動要素が含まれます。</li>
-            <li>住友商事グループのSIerとしての安定した顧客基盤が特徴です。</li>
+            <li>有価証券報告書は、顧客企業を「多くの上場企業を含む日本の産業構造を代表する大手及び中堅企業」とし、親会社の住友商事を大口得意先と記載しています。</li>
             <li>中途入社時の提示額はポジション・経験により個別に決まります。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-3">正確な想定年収は、転職エージェントを通じてポジションごとのレンジを確認することをおすすめします。</p>

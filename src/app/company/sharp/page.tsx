@@ -6,7 +6,7 @@ import FelmatCta, { FelmatTextLink } from "@/components/FelmatCta";
 export const metadata: Metadata = {
   title: "シャープへの転職は難しい？中途採用・平均年収・選考を解説【2026年】",
   description:
-    "シャープ（証券コード6753）への転職を有価証券報告書などの一次データで解説します。平均年間給与は約782万円（2026年3月期・有価証券報告書／単体）。直近の年収推移・中途採用の状況・選考の考え方までまとめました。",
+    "シャープ（証券コード6753）への転職を有価証券報告書などの一次データで解説します。平均年間給与は7,818千円（約781万円・2026年3月期・有価証券報告書／単体）です。直近の年収推移・中途採用の状況・選考の考え方までまとめました。",
   alternates: { canonical: "/company/sharp/" },
   openGraph: {
     images: ["/opengraph-image.jpg"],
@@ -18,23 +18,23 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "シャープの平均年収はいくらですか？",
-    a: "有価証券報告書（IR BANK・日経会社情報掲載値・2026年8月21日確認）によると、平均年間給与は約782万円（2026年3月期・提出会社単体）です。従業員5,553名の全従業員平均であり、職種・等級・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月23日提出、EDINETで2026年12月16日確認）によると、平均年間給与は7,818千円（約781万円・万円未満切り捨て・提出会社単体）です。前事業年度からの増減率は3.8%と記載されています。従業員5,553名の全従業員平均であり、職種・等級・役職により実際の年収は異なります。",
   },
   {
     q: "シャープの年収は上がっていますか？",
-    a: "有価証券報告書ベースの推移は718万円（2024年3月期）→753万円（2025年3月期）→782万円（2026年3月期）です（IR BANK掲載値・2026年8月21日確認）。3年連続で上昇しており(718→753→782万円)、構造改革後の処遇回復の傾向がうかがえます。平均年間給与には賞与等の変動要素が含まれ、中途入社時の提示額はポジション・等級により個別に決まります。",
+    a: "各期の有価証券報告書によると、7,369千円（2022年3月期）→7,088千円（2023年3月期）→7,188千円（2024年3月期）→7,532千円（2025年3月期）→7,818千円（2026年3月期）と推移しています（EDINETで2026年12月16日確認）。2023年3月期に下がった後、3期連続で前期を上回っています。上昇の理由は有価証券報告書の従業員の状況に記載がないため、当サイトでは断定しません。平均年間給与には賞与等の変動要素が含まれ、中途入社時の提示額はポジション・等級により個別に決まります。",
   },
   {
     q: "シャープは中途採用を行っていますか？",
-    a: "はい。採用情報は公式サイトの採用ページ（corporate.jp.sharp/recruit/）に集約されています(2026年8月21日確認)。最新の募集状況は公式採用ページでご確認ください。",
+    a: "はい。公式採用サイト（corporate.jp.sharp/recruit/）にキャリア採用のページがあり、正規雇用労働者の中途採用比率（国内連結）は2025年度33%と公表されています(2026年12月16日確認)。最新の募集状況は公式採用ページでご確認ください。",
   },
   {
     q: "シャープの平均年齢・従業員数はどのくらいですか？",
-    a: "有価証券報告書（IR BANK掲載値・2026年8月21日確認）によると、平均年齢は44.5歳、従業員数は5,553名（いずれも2026年3月期・提出会社単体）です。",
+    a: "2026年3月期の有価証券報告書（EDINETで2026年12月16日確認）によると、平均年齢は44.5歳、平均勤続年数は20.1年、従業員数は5,553名（いずれも提出会社単体）です。",
   },
   {
     q: "シャープの本社はどこですか？",
-    a: "日経会社情報（2026年8月21日確認）によると、本社は大阪市中央区久太郎町2-1-25です。勤務地はポジションにより異なります。",
+    a: "公式採用サイトと有価証券報告書（いずれも2026年12月16日確認）によると、本社は大阪市中央区久太郎町2-1-25です。2026年3月に堺市から移転しました。勤務地はポジションにより異なります。",
   },
 ];
 
@@ -42,7 +42,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "シャープへの転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-08-21",
+  dateModified: "2026-12-16",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/sharp/" },
@@ -76,7 +76,7 @@ export default function CompanyCareer() {
         <p className="text-xs text-text-muted mb-6">シャープ 公式サイトのスクリーンショット(2026年9月16日取得)。最新の情報は公式サイトをご確認ください。</p>
         <div className="bg-warm-gray rounded-2xl p-6 sm:p-8 mb-8">
           <p className="text-text-secondary leading-relaxed">
-            シャープ（証券コード6753）は、鴻海グループの下で構造改革を進めてきた総合エレクトロニクス企業です。平均年収は3年連続で上昇しており、AIoT家電やデバイス領域で経験者採用を行っています。
+            シャープ（証券コード6753）は、鴻海精密工業を親会社とする電機メーカーです。家電などの「スマートライフ」、複合機・スマートフォン・パソコンなどの「スマートワークプレイス」、「ディスプレイデバイス」の3事業を報告セグメントとしています。平均年間給与は2024年3月期から3期連続で前期を上回っています。
             本記事では、有価証券報告書などの公開一次データをもとに、平均年収・中途採用の状況・選考の考え方を客観的に整理します。
           </p>
         </div>
@@ -86,7 +86,7 @@ export default function CompanyCareer() {
             <li><a href="#s1" className="text-teal hover:underline">シャープ転職の要点</a></li>
             <li><a href="#s2" className="text-teal hover:underline">シャープの基本データ（有価証券報告書）</a></li>
             <li><a href="#s3" className="text-teal hover:underline">シャープで求められる人材</a></li>
-            <li><a href="#s4" className="text-teal hover:underline">シャープの選考フロー（一般的な流れ）</a></li>
+            <li><a href="#s4" className="text-teal hover:underline">シャープの選考フロー（公式公開）</a></li>
             <li><a href="#s5" className="text-teal hover:underline">シャープ転職で活用したい転職エージェント</a></li>
             <li><a href="#s6" className="text-teal hover:underline">シャープ転職 よくある質問</a></li>
           </ol>
@@ -95,11 +95,11 @@ export default function CompanyCareer() {
         <h2 id="s1">シャープ転職の要点</h2>
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li>平均年間給与は約782万円です（2026年3月期・有価証券報告書。IR BANK・日経会社情報掲載値・2026年8月21日確認）。提出会社単体5,553名の全従業員平均です。</li>
-            <li>推移は718万円（2024年3月期）→753万円（2025年3月期）→782万円（2026年3月期）です（有価証券報告書ベース）。</li>
-            <li>3年連続で上昇しています(718→753→782万円)。構造改革後の処遇回復の傾向がうかがえます。</li>
-            <li>採用情報は公式サイトの採用ページ（corporate.jp.sharp/recruit/）に集約されています(2026年8月21日確認)。</li>
-            <li>平均年齢は44.5歳です。数値は全従業員の平均であり、提示額はポジション・等級により個別に決まります。</li>
+            <li>平均年間給与は約781万円です（7,818千円、2026年3月期・有価証券報告書、EDINETで2026年12月16日確認）。提出会社単体5,553名の全従業員平均です。</li>
+            <li>推移は718万円（2024年3月期）→753万円（2025年3月期）→781万円（2026年3月期）です（各期の有価証券報告書・万円未満切り捨て）。</li>
+            <li>2023年3月期の7,088千円から3期連続で前期を上回っています。2022年3月期の7,369千円を、2025年3月期に上回りました。</li>
+            <li>公式採用サイト（corporate.jp.sharp/recruit/）にキャリア採用のページがあり、選考プロセスも公開されています(2026年12月16日確認)。</li>
+            <li>平均年齢は44.5歳、平均勤続年数は20.1年です。数値は全従業員の平均であり、提示額はポジション・等級により個別に決まります。</li>
           </ul>
         </div>
 
@@ -111,10 +111,11 @@ export default function CompanyCareer() {
                 { label: "社名", value: "シャープ株式会社" },
                 { label: "証券コード", value: "6753" },
                 { label: "本社", value: "大阪市中央区久太郎町2-1-25" },
-                { label: "事業内容", value: "家電・ディスプレイ・電子デバイス等の総合エレクトロニクス（鴻海精密工業グループ）" },
-                { label: "平均年間給与", value: "約782万円（2026年3月期・有価証券報告書／提出会社単体。IR BANK・日経会社情報掲載値・2026年8月21日確認）" },
-                { label: "直近の推移", value: "718万円（2024年3月期）→753万円（2025年3月期）→782万円（2026年3月期）" },
+                { label: "事業内容", value: "電気通信機器・電気機器及び電子応用機器全般並びに電子部品の製造・販売（親会社は鴻海精密工業）" },
+                { label: "平均年間給与", value: "約781万円（7,818千円、2026年3月期・有価証券報告書／提出会社単体）" },
+                { label: "直近の推移", value: "718万円（7,188千円、2024年3月期）→753万円（7,532千円、2025年3月期）→781万円（7,818千円、2026年3月期）" },
                 { label: "平均年齢", value: "44.5歳（同・提出会社単体）" },
+                { label: "平均勤続年数", value: "20.1年（同・提出会社単体）" },
                 { label: "従業員数", value: "5,553名（提出会社単体）" },
               ].map((row) => (
                 <tr key={row.label} className="border-b border-border">
@@ -126,15 +127,15 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※数値は有価証券報告書（IR BANK・日経会社情報掲載値・2026年8月21日確認）に基づく提出会社単体・全従業員の平均です。職種・等級・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※数値は各期の有価証券報告書「提出会社の状況」の原本（EDINETで2026年12月16日確認）に基づく提出会社単体・全従業員の平均です。2026年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YHZV.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同期の有価証券報告書</a>（2026年6月23日提出・PDF 74ページ・7,818千円・5,553名・44.5歳・20.1年）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W5F7.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同期の有価証券報告書</a>（2025年6月26日提出・PDF 11ページ・7,532千円・5,636名）、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TXZ3.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同期の有価証券報告書</a>（2024年6月28日提出・PDF 12ページ・7,188千円・5,029名）、2023年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R5CO.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同期の有価証券報告書</a>（2023年6月28日提出・PDF 13ページ・7,088千円・5,321名）、2022年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100OEYJ.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同期の有価証券報告書</a>（2022年6月24日提出・PDF 12ページ・7,369千円・5,674名）です。平均年間給与は賞与及び基準外賃金を含みます。万円表示は万円未満を切り捨てています。職種・等級・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">シャープで求められる人材</h2>
         <div className="grid sm:grid-cols-2 gap-4 mb-8">
           {[
-            { title: "家電・組込の実務経験", desc: "AIoT家電の商品化サイクルを支える組込ソフト・品質・生産技術の経験が主力領域と合致します。" },
-            { title: "ディスプレイ・デバイス技術", desc: "液晶・センサー等のデバイス開発は同社の技術資産で、半導体・材料系の専門性が活きます。" },
-            { title: "グローバル製造体制への適応", desc: "鴻海グループの製造網と連携するため、海外工場・サプライヤーとの協働経験が評価されます。" },
+            { title: "家電・組込の実務経験", desc: "冷蔵庫・エアコン・洗濯機・テレビなどの家電を扱う「スマートライフ」事業があり、組込ソフト・品質・生産技術の経験は事業内容と接点があります。" },
+            { title: "ディスプレイ・デバイス技術", desc: "ディスプレイモジュールや車載カメラなどを扱う事業です。一方で、有価証券報告書ではデバイス事業の縮小方針に沿って、カメラモジュール事業・半導体事業の譲渡完了と亀山第2工場の生産停止の決定が記載されています。応募前に募集部門の事業方針をご確認ください。" },
+            { title: "グローバル製造体制への適応", desc: "親会社は鴻海精密工業で、タイ・インドネシア・ベトナム・マレーシア・中国などに子会社があります（有価証券報告書）。海外工場やサプライヤーとの協働経験は接点になります。" },
             { title: "変化への耐性", desc: "事業ポートフォリオの見直しが続いてきた会社のため、変化を前提にキャリアを設計できることが重要です。" },
           ].map((point) => (
             <div key={point.title} className="card-hover p-5">
@@ -146,14 +147,14 @@ export default function CompanyCareer() {
 
         <FelmatCta slug="agent-navi" heading="20代・第二新卒の転職サポート(無料)" />
 
-        <h2 id="s4">シャープの選考フロー（一般的な流れ）</h2>
-        <p className="text-sm text-text-muted mb-4">※職種ごとの詳細な選考フローは応募先の募集要項で案内されます。以下は中途採用における一般的な流れの一例です。職種・時期により異なります。</p>
+        <h2 id="s4">シャープの選考フロー（公式公開）</h2>
+        <p className="text-sm text-text-muted mb-4">※<a href="https://corporate.jp.sharp/recruit/career/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式のキャリア採用ページ</a>に掲載されている選考プロセスです（2026年12月16日確認）。変更となる場合があると案内されています。</p>
         <div className="space-y-5 mb-8">
           {[
-            { step: 1, title: "採用ページから応募", desc: "公式採用ページでポジションを確認し、オンラインで応募します。" },
-            { step: 2, title: "書類選考", desc: "職務経歴と応募ポジションの要件適合性が確認されます。" },
-            { step: 3, title: "面接（複数回）", desc: "配属予定部門による面接が行われます。専門領域の深掘りが中心です。" },
-            { step: 4, title: "内定・条件提示", desc: "職務・等級に応じた条件が提示され、確認を経て入社となります。" },
+            { step: 1, title: "採用ページから応募", desc: "公式採用ページから応募します。郵送・FAX・メールでの応募は受け付けていないと案内されています。" },
+            { step: 2, title: "書類選考", desc: "エントリー内容をもとに書類選考が行われます。" },
+            { step: 3, title: "一次面接・Web適性テスト、最終面接", desc: "一次面接とWeb適性テストの後、最終面接が行われます。" },
+            { step: 4, title: "内定・条件提示", desc: "最終面接を通過すると内定となります。条件を確認したうえで入社を判断してください。" },
           ].map((s) => (
             <div key={s.step} className="flex gap-4 items-start">
               <span className="step-number text-base w-10 h-10">{s.step}</span>

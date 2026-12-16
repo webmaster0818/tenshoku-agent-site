@@ -6,7 +6,7 @@ import AgentHero from "@/components/AgentHero";
 
 export const metadata: Metadata = {
   title: "お仕事ラボの評判は？薬剤師特化の転職・派遣サービスを解説【2026年】",
-  description: "お仕事ラボは株式会社AXISが運営する薬剤師専門の転職・派遣サービスです。公開求人12,524件(2026年8月確認)・非公開求人多数で、正社員/パート/派遣に対応しています。有料職業紹介事業許可番号は13-ユ-307575です。公式情報にもとづいて解説します。",
+  description: "お仕事ラボは株式会社AXISが運営する薬剤師専門の転職・派遣サービスです。公開求人12,503件(2026年12月16日確認)・非公開求人多数で、正社員/パート/派遣に対応しています。有料職業紹介事業許可番号は13-ユ-307575です。公式情報にもとづいて解説します。",
   alternates: { canonical: "/review/oshigoto-lab/" },
 };
 
@@ -17,11 +17,11 @@ const faqData = [
   },
   {
     "q": "派遣薬剤師としても働けますか？",
-    "a": "お仕事ラボは正社員・パート・派遣の3形態に対応しており、派遣のお仕事専用ページも公式サイトに用意されています(2026年8月22日確認)。"
+    "a": "お仕事ラボは正社員・パート・派遣の3形態に対応しており、派遣のお仕事専用ページも公式サイトに用意されています(2026年12月16日確認)。"
   },
   {
     "q": "求人はどのくらいありますか？",
-    "a": "公開求人12,524件(公式サイト2026年8月21日更新表示)に加え、非公開求人も多数と公式に記載されています。希望エリアの求人量は検索画面でご確認ください。"
+    "a": "公開求人12,503件(公式サイト2026年12月16日更新表示)に加え、非公開求人も多数と公式に記載されています。希望エリアの求人量は検索画面でご確認ください。"
   }
 ];
 
@@ -53,7 +53,7 @@ export default function Page() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
             お仕事ラボの評判は？薬剤師特化の転職・派遣サービスを解説【2026年】
           </h1>
-          <p className="text-text-secondary leading-relaxed">お仕事ラボは、株式会社AXISが運営する薬剤師専門の転職・派遣サービスです。正社員・パート・派遣と雇用形態を横断して薬剤師の職場探しを支援し、公開求人は12,524件(2026年8月21日更新時点・当サイト8月22日確認)、非公開求人も多数と公式に掲げています。公式サイトで確認できる情報をもとに整理します。</p>
+          <p className="text-text-secondary leading-relaxed">お仕事ラボは、株式会社AXISが運営する薬剤師専門の転職・派遣サービスです。正社員・パート・派遣と雇用形態を横断して薬剤師の職場探しを支援し、公開求人は12,503件(2026年12月16日更新時点・当サイト同日確認)、非公開求人も多数と公式に掲げています。公式サイトで確認できる情報をもとに整理します。</p>
         </div>
 
         <AgentHero slug="oshigoto-lab" />
@@ -63,19 +63,19 @@ export default function Page() {
           <p className="font-bold text-teal mb-2 text-lg">この記事の要点</p>
           <ul className="space-y-2 text-sm text-text-secondary">
             <li className="flex items-start gap-2"><span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span><span><strong>薬剤師専門の転職・派遣サービスです</strong>。正社員・パート・派遣の3形態に対応しています。</span></li>
-            <li className="flex items-start gap-2"><span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span><span><strong>公開求人12,524件</strong>(公式サイト2026年8月21日更新表示・当サイト8月22日確認)に加え、非公開求人も多数あります。</span></li>
+            <li className="flex items-start gap-2"><span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span><span><strong>公開求人12,503件</strong>(公式サイト2026年12月16日更新表示・当サイト同日確認)に加え、非公開求人も多数あります。</span></li>
             <li className="flex items-start gap-2"><span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span><span><strong>有料職業紹介事業許可番号(13-ユ-307575)を公式サイトで確認しています</strong>。利用は無料です。</span></li>
           </ul>
         </div>
 
-        <h2>お仕事ラボの基本データ【2026年8月22日確認】</h2>
+        <h2>お仕事ラボの基本データ【2026年12月16日確認】</h2>
         <div className="overflow-x-auto mb-6">
           <table className="w-full text-sm border-collapse">
             <tbody>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">サービス名</th><td className="px-3 py-2 border-b">お仕事ラボ(薬剤師専門の転職・派遣サービス)</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">運営会社</th><td className="px-3 py-2 border-b">株式会社AXIS</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">運営会社</th><td className="px-3 py-2 border-b">株式会社AXIS(株式会社アイセイ薬局の100%子会社)</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">対象</th><td className="px-3 py-2 border-b">薬剤師(正社員・パート・派遣)</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">公開求人数</th><td className="px-3 py-2 border-b">12,524件(公式サイト2026年8月21日更新表示)</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">公開求人数</th><td className="px-3 py-2 border-b">12,503件(公式サイト2026年12月16日更新表示)</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">有料職業紹介事業許可番号</th><td className="px-3 py-2 border-b">13-ユ-307575</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">検索軸</th><td className="px-3 py-2 border-b">エリア/沿線/勤務形態/業種/詳細条件</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">料金</th><td className="px-3 py-2 border-b">求職者は無料</td></tr>
@@ -83,13 +83,13 @@ export default function Page() {
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-text-muted mb-8">出典：お仕事ラボ公式サイト(oshigoto-lab.com)、2026年8月22日確認。求人数は変動します。満足度等の表記は公式サイトに掲載されています(注記条件は公式サイトをご参照ください)。当サイトでは口コミ・数値の創作は行っていません。</p>
+        <p className="text-xs text-text-muted mb-8">出典：お仕事ラボ公式サイト(oshigoto-lab.com)、2026年12月16日確認。求人数は変動します。満足度等の表記は公式サイトに掲載されています(注記条件は公式サイトをご参照ください)。当サイトでは口コミ・数値の創作は行っていません。</p>
 
         <h2>お仕事ラボの特徴(公式の公表情報より)</h2>
         <div className="space-y-4 mb-8">
           <div className="card-hover p-5"><h3 className="font-bold text-navy mb-1 text-sm">薬剤師の3つの働き方に対応</h3><p className="text-sm text-text-secondary leading-relaxed">正社員・パート・派遣を横断して探せるため、ライフステージに合わせた働き方の変更(常勤→パート等)も同じサービス内で相談できます。</p></div>
           <div className="card-hover p-5"><h3 className="font-bold text-navy mb-1 text-sm">エリア・沿線からの求人検索</h3><p className="text-sm text-text-secondary leading-relaxed">全国の求人をエリア・沿線・駅から検索でき、生活圏ベースで職場を探せる実用的な設計です。</p></div>
-          <div className="card-hover p-5"><h3 className="font-bold text-navy mb-1 text-sm">非公開求人の保有</h3><p className="text-sm text-text-secondary leading-relaxed">公開12,000件超に加えて非公開求人多数と公式に掲げており、条件の良い薬局・病院求人へのアクセスが期待できます。</p></div>
+          <div className="card-hover p-5"><h3 className="font-bold text-navy mb-1 text-sm">非公開求人の保有</h3><p className="text-sm text-text-secondary leading-relaxed">公開求人12,503件(2026年12月16日更新表示)に加えて、非公開求人も多数と公式に掲げています。</p></div>
         </div>
 
         <h2>第三者サイトでのお仕事ラボの評判</h2>
@@ -100,7 +100,7 @@ export default function Page() {
             <li>件数が少なく投稿時期も古いため、現在のサービス内容を示すものではありません。みん評は、同サイトの性質上厳しい声が多くなり、低評価が多いことが必ずしも問題を示すものではないと注記しています。</li>
           </ul>
         </div>
-        <p className="text-xs text-text-muted mb-8">出典：<a href="https://minhyo.jp/oshigoto-lab" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">みん評「お仕事ラボの口コミ・評判」</a>(2026年11月11日取得)。同ページに株式会社AXISが運営する薬剤師向けのサービスとして掲載されていることを確認しています。件数・評価は取得日時点の値です。評点別の件数と投稿時期は当サイトが全6件を数えたもので、口コミ本文は転載せず当サイトで傾向を要約しています。</p>
+        <p className="text-xs text-text-muted mb-8">出典：<a href="https://minhyo.jp/oshigoto-lab" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">みん評「お仕事ラボの口コミ・評判」</a>(2026年12月16日取得)。同ページに株式会社AXISが運営する薬剤師向けのサービスとして掲載されていることを確認しています。件数・評価は取得日時点の値です。評点別の件数と投稿時期は当サイトが全6件を数えたもので、口コミ本文は転載せず当サイトで傾向を要約しています。</p>
 
         <FelmatCta slug="oshigoto-lab" heading="お仕事ラボ公式サイトで薬剤師の求人を探す" note="薬剤師専門の転職サービスです。利用は無料です。" />
 

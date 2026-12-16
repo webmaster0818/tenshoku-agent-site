@@ -25,7 +25,7 @@ const faqData = [
   },
   {
     "q": "60歳以上でも求人はありますか？",
-    "a": "「60歳以上活躍中」のこだわり条件検索が公式サイトに用意されており(2026年8月22日確認)、シニア歓迎求人を絞り込んで探せます。"
+    "a": "「60歳以上活躍中」のこだわり条件検索が公式サイトに用意されており(2026年12月16日確認)、シニア歓迎求人を絞り込んで探せます。"
   },
   {
     "q": "未経験でも警備員になれますか？",
@@ -69,7 +69,7 @@ export default function Page() {
           <p className="text-sm text-text-secondary leading-relaxed">
             0120-753-053は、株式会社ミライユが運営する警備員専門の求人・転職サイト「セキュリティーワーク」の無料相談窓口です。公式サイトでは「お電話でも無料相談受付中！」として掲載され、受付時間は平日9:30〜18:30です。公式サイトでは、電話で求人の相談ができる窓口として案内されています。この番号からの着信に心当たりがない場合は、セキュリティーワークへの会員登録や求人応募の有無をご確認ください。
           </p>
-          <p className="text-xs text-text-muted mt-2">出典：<a href="https://securityguard-work.com/" target="_blank" rel="noopener noreferrer" className="underline">セキュリティーワーク公式サイト</a>（ヘッダー・フッターの電話番号と受付時間、運営会社リンク先 <a href="https://miraiyu.co.jp/" target="_blank" rel="noopener noreferrer" className="underline">株式会社ミライユ</a>）。2026年10月27日に当サイトが確認しました。</p>
+          <p className="text-xs text-text-muted mt-2">出典：<a href="https://securityguard-work.com/" target="_blank" rel="noopener noreferrer" className="underline">セキュリティーワーク公式サイト</a>（ヘッダー・フッターの電話番号と受付時間、運営会社リンク先 <a href="https://miraiyu.co.jp/" target="_blank" rel="noopener noreferrer" className="underline">株式会社ミライユ</a>）。2026年12月16日に当サイトが確認しました。</p>
         </div>
 
         <div className="bg-teal/5 rounded-2xl p-5 sm:p-6 mb-10 border border-teal/15">
@@ -81,7 +81,7 @@ export default function Page() {
           </ul>
         </div>
 
-        <h2>セキュリティーワークの基本データ【2026年8月22日確認】</h2>
+        <h2>セキュリティーワークの基本データ【2026年12月16日確認】</h2>
         <div className="overflow-x-auto mb-6">
           <table className="w-full text-sm border-collapse">
             <tbody>
@@ -89,14 +89,14 @@ export default function Page() {
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">運営会社</th><td className="px-3 py-2 border-b">株式会社ミライユ</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">対象</th><td className="px-3 py-2 border-b">警備員・警備スタッフ(施設警備/交通誘導警備/機械警備)</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">こだわり条件</th><td className="px-3 py-2 border-b">60歳以上活躍中/ブランクOK/土日祝休み/大手企業/日払い・週払い可/正社員登用制度あり</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">対応エリア</th><td className="px-3 py-2 border-b">全国(都道府県・市区別検索)</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">対応エリア</th><td className="px-3 py-2 border-b">全国(都道府県・市区別検索)。公式サイトは東京都・神奈川県・千葉県・埼玉県を中心とした全国各地の求人を掲載と案内しています。掲載求人は845件です(2026年12月16日時点)</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">相談窓口</th><td className="px-3 py-2 border-b">電話無料相談 0120-753-053(平日9:30〜18:30)</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">料金</th><td className="px-3 py-2 border-b">求職者は無料</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">公式サイト</th><td className="px-3 py-2 border-b">securityguard-work.com</td></tr>
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-text-muted mb-8">出典：セキュリティーワーク公式サイト(securityguard-work.com)、2026年8月22日確認。当サイトでは口コミ・数値の創作は行っていません。なお、2026年11月15日に当サイトで調査した範囲では、口コミサイト「みん評」(サイト内検索・仕事探し/バイト探しサイトカテゴリの掲載一覧)と「コエテコキャリア」(サービス一覧全20ページ・390サービス)のいずれにもセキュリティーワークのページを確認できませんでした。サービス名と公式ドメイン名でのWeb検索でも、第三者の口コミサイトに評判のページを確認できませんでした。利用者による第三者の評判を確認できなかったため、当ページでは公式サイトの公表データをもとに特徴を整理しています。</p>
+        <p className="text-xs text-text-muted mb-8">出典：セキュリティーワーク公式サイト(securityguard-work.com)、2026年12月16日確認。当サイトでは口コミ・数値の創作は行っていません。なお、2026年11月15日に当サイトで調査した範囲では、口コミサイト「みん評」(サイト内検索・仕事探し/バイト探しサイトカテゴリの掲載一覧)と「コエテコキャリア」(サービス一覧全20ページ・390サービス)のいずれにもセキュリティーワークのページを確認できませんでした。サービス名と公式ドメイン名でのWeb検索でも、第三者の口コミサイトに評判のページを確認できませんでした。利用者による第三者の評判を確認できなかったため、当ページでは公式サイトの公表データをもとに特徴を整理しています。</p>
 
         <h2>セキュリティーワークの特徴(公式公表ベース)</h2>
         <div className="space-y-4 mb-8">

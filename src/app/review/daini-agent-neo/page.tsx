@@ -17,7 +17,7 @@ const faqData = [
   },
   {
     "q": "高卒・中退でも利用できますか？",
-    "a": "公式サイトの学歴区分に「大学中退・高卒・高校中退・中卒」が明示されており(2026年8月22日確認)、学歴を問わず支援対象としています。"
+    "a": "公式サイトの学歴区分に「大学中退・高卒・高校中退・中卒」が明示されており(2026年12月16日確認)、学歴を問わず支援対象としています。"
   },
   {
     "q": "他の20代特化エージェントとどう使い分ければいいですか？",
@@ -68,7 +68,7 @@ export default function Page() {
           </ul>
         </div>
 
-        <h2>第二新卒エージェントneoの基本データ【2026年8月22日確認】</h2>
+        <h2>第二新卒エージェントneoの基本データ【2026年12月16日確認】</h2>
         <div className="overflow-x-auto mb-6">
           <table className="w-full text-sm border-collapse">
             <tbody>
@@ -82,7 +82,7 @@ export default function Page() {
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-text-muted mb-8">出典：第二新卒エージェントneo公式サイト(daini-agent.jp)、2026年8月22日確認。当サイトでは口コミ・数値の創作は行っていません。</p>
+        <p className="text-xs text-text-muted mb-8">出典：第二新卒エージェントneo公式サイト(daini-agent.jp)、2026年12月16日確認。当サイトでは口コミ・数値の創作は行っていません。</p>
 
         <h2>第二新卒エージェントneoの特徴(公式公表ベース)</h2>
         <div className="space-y-4 mb-8">
@@ -95,11 +95,11 @@ export default function Page() {
         <div className="glass-card p-6 mb-4">
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>口コミサイト「コエテコキャリア」(GMOメディア株式会社運営)の第二新卒エージェントneoのページでは、口コミは2件、総合評価は5点満点中3.8です(★4が1件、★3が1件)。</li>
-            <li>1件は、社会人経験の少ない人に合う求人が多いという内容です。もう1件は、入社後も電話で長く相談に応じてもらえた点を他社より優れていると評価する一方で、求人の質や面接対策は十分ではなかったと述べています。</li>
+            <li>1件は、社会人経験の少ない人に合う求人が多いという内容です。もう1件は、入社後も電話で長く相談に応じてもらえた点を他社より優れていると評価する一方で、求人の質や面接対策は完璧とまでは言えないと述べています。</li>
             <li>件数が2件と少ないため、サービス全体の傾向を示すものではありません。コエテコキャリアは、無料登録・面談後の口コミ投稿にAmazonギフトカードを進呈するキャンペーンを案内しています。</li>
           </ul>
         </div>
-        <p className="text-xs text-text-muted mb-8">出典：<a href="https://coeteco.jp/career/job_change/daini-agent-neo" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">コエテコキャリア「第二新卒エージェントneoの評判・口コミ」</a>(2026年11月11日取得)。同ページに運営会社が株式会社ネオキャリア、URLがdaini-agent.jpと記載されていることを確認しています。件数・評価は取得日時点の値で、口コミ本文は転載せず当サイトで傾向を要約しています。</p>
+        <p className="text-xs text-text-muted mb-8">出典：<a href="https://coeteco.jp/career/job_change/daini-agent-neo" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">コエテコキャリア「第二新卒エージェントneoの評判・口コミ」</a>(2026年12月16日取得)。同ページに運営会社が株式会社ネオキャリア、URLがdaini-agent.jpと記載されていることを確認しています。件数・評価は取得日時点の値で、口コミ本文は転載せず当サイトで傾向を要約しています。</p>
 
         <FelmatCta slug="daini-agent-neo" heading="第二新卒エージェントneo公式サイトで就職・転職の相談をする" note="20代の就職・転職支援サービスです。利用は無料です。" />
 
