@@ -25,7 +25,11 @@ const faqData = [
   },
   {
     "q": "60歳以上でも求人はありますか？",
-    "a": "「60歳以上活躍中」のこだわり条件検索が公式サイトに用意されており(2026年12月16日確認)、シニア歓迎求人を絞り込んで探せます。"
+    "a": "「60歳以上活躍中・シニア歓迎」の条件に当てはまる求人は428件で、掲載求人845件の約51%です(2026年12月16日に公式サイトの検索結果で確認)。"
+  },
+  {
+    "q": "セキュリティーワークの口コミや評判はありますか？",
+    "a": "当サイトが確認した範囲では、利用者による第三者の口コミを掲載したページは見つかりませんでした。そのため当ページでは口コミの評価を掲載せず、公式サイトの求人数と利用規約の内容をもとに整理しています。"
   },
   {
     "q": "未経験でも警備員になれますか？",
@@ -105,6 +109,46 @@ export default function Page() {
           <div className="card-hover p-5"><h3 className="font-bold text-navy mb-1 text-sm">電話相談と会員機能</h3><p className="text-sm text-text-secondary leading-relaxed">フリーダイヤルの無料相談に加え、気になるリスト・閲覧履歴などの会員機能で複数求人を比較しながら進められます。</p></div>
         </div>
 
+        <h2>条件別の掲載求人数【2026年12月16日 当サイト調べ】</h2>
+        <p className="text-sm text-text-secondary leading-relaxed mb-3">公式サイトの検索結果ページに表示された件数を、条件ごとに当サイトが確認しました。掲載求人は全体で845件です。</p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead><tr><th className="bg-gray-50 text-left px-3 py-2 border-b">区分</th><th className="bg-gray-50 text-left px-3 py-2 border-b">条件</th><th className="bg-gray-50 text-left px-3 py-2 border-b">求人数</th></tr></thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">業務内容</td><td className="px-3 py-2 border-b">施設警備</td><td className="px-3 py-2 border-b">321件</td></tr>
+              <tr><td className="px-3 py-2 border-b">業務内容</td><td className="px-3 py-2 border-b">交通誘導警備</td><td className="px-3 py-2 border-b">474件</td></tr>
+              <tr><td className="px-3 py-2 border-b">業務内容</td><td className="px-3 py-2 border-b">機械警備</td><td className="px-3 py-2 border-b">7件</td></tr>
+              <tr><td className="px-3 py-2 border-b">雇用形態</td><td className="px-3 py-2 border-b">正社員</td><td className="px-3 py-2 border-b">222件</td></tr>
+              <tr><td className="px-3 py-2 border-b">雇用形態</td><td className="px-3 py-2 border-b">契約社員</td><td className="px-3 py-2 border-b">157件</td></tr>
+              <tr><td className="px-3 py-2 border-b">雇用形態</td><td className="px-3 py-2 border-b">アルバイト</td><td className="px-3 py-2 border-b">466件</td></tr>
+              <tr><td className="px-3 py-2 border-b">こだわり条件</td><td className="px-3 py-2 border-b">ブランクOK</td><td className="px-3 py-2 border-b">761件</td></tr>
+              <tr><td className="px-3 py-2 border-b">こだわり条件</td><td className="px-3 py-2 border-b">未経験歓迎</td><td className="px-3 py-2 border-b">601件</td></tr>
+              <tr><td className="px-3 py-2 border-b">こだわり条件</td><td className="px-3 py-2 border-b">60歳以上活躍中・シニア歓迎</td><td className="px-3 py-2 border-b">428件</td></tr>
+              <tr><td className="px-3 py-2 border-b">こだわり条件</td><td className="px-3 py-2 border-b">大手企業</td><td className="px-3 py-2 border-b">326件</td></tr>
+              <tr><td className="px-3 py-2 border-b">こだわり条件</td><td className="px-3 py-2 border-b">女性活躍中</td><td className="px-3 py-2 border-b">314件</td></tr>
+              <tr><td className="px-3 py-2 border-b">こだわり条件</td><td className="px-3 py-2 border-b">日払い・週払いあり</td><td className="px-3 py-2 border-b">188件</td></tr>
+              <tr><td className="px-3 py-2 border-b">こだわり条件</td><td className="px-3 py-2 border-b">正社員登用制度あり</td><td className="px-3 py-2 border-b">185件</td></tr>
+              <tr><td className="px-3 py-2 border-b">こだわり条件</td><td className="px-3 py-2 border-b">夜勤のみ可</td><td className="px-3 py-2 border-b">130件</td></tr>
+              <tr><td className="px-3 py-2 border-b">こだわり条件</td><td className="px-3 py-2 border-b">土日(祝)休み</td><td className="px-3 py-2 border-b">75件</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul className="space-y-1 text-sm text-text-secondary list-disc pl-5 mb-3">
+          <li>未経験歓迎は601件で、全体の約71%です。60歳以上活躍中・シニア歓迎は428件で、約51%です。</li>
+          <li>土日(祝)休みは75件で約9%、機械警備は7件です。これらの条件を優先する場合は、総合型の求人サイトとの併用をおすすめします。</li>
+          <li>雇用形態はアルバイトが466件と最も多く、正社員は222件で約26%です。</li>
+        </ul>
+        <p className="text-xs text-text-muted mb-8">出典：<a href="https://securityguard-work.com/search/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">セキュリティーワーク公式サイトの求人検索</a>(2026年12月16日確認)。1件の求人が複数の条件に当てはまる場合があります。割合は掲載求人845件に対する当サイトの計算値です。求人数は日々変わります。</p>
+
+        <h2>登録前に確認したい利用規約の内容</h2>
+        <ul className="space-y-2 text-sm text-text-secondary list-disc pl-5 mb-3">
+          <li><strong>業務委託の求人が含まれる場合があります</strong>：規約の職業紹介サービス第2条に、取り扱う求人企業の労働条件は業務委託である場合もあると記載されています。雇用契約を希望する場合は、応募前に契約の種類をご確認ください。</li>
+          <li><strong>労働条件はご自身で確認する必要があります</strong>：同じ第2条で、会員が求人企業に労働条件を直接確認した後に契約を結ぶものと定められています。</li>
+          <li><strong>連絡方法と録音</strong>：運営会社と、サービスを利用する求人企業から、電話・Eメール・郵便等で連絡を受けることがあります(第1条)。品質向上のため、会話が録音される場合があります(第2条)。</li>
+          <li><strong>手数料</strong>：求職者から手数料を受け取ることは一切ないと記載されています。</li>
+        </ul>
+        <p className="text-xs text-text-muted mb-8">出典：<a href="https://miraiyu.co.jp/service-statement/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">株式会社ミライユ「サービス利用規約」</a>(2026年12月16日確認)。</p>
+
         <A8Cta slug="security-work" heading="セキュリティーワーク公式サイトで警備の求人を探す" note="警備員に特化した求人・転職サイトです。利用は無料です。" />
 
         <h2>セキュリティーワークが向いている人・向いていない人</h2>
@@ -137,7 +181,7 @@ export default function Page() {
         </div>
 
         <h2>まとめ</h2>
-        <p>セキュリティーワークは、警備員に特化した全国対応の求人・転職サイトです。業務内容別・条件別の検索とシニアへの開かれた設計が特徴で、利用は無料です。警備業界内での転職・定年後の再就職の起点として使いやすいサービスです。</p>
+        <p>セキュリティーワークは、警備員に特化した全国対応の求人・転職サイトです。掲載求人845件のうち、未経験歓迎が約71%、60歳以上活躍中・シニア歓迎が約51%を占めており(2026年12月16日当サイト調べ)、利用は無料です。警備業界内での転職・定年後の再就職の起点として使いやすいサービスです。</p>
 
         <A8Cta slug="security-work" heading="セキュリティーワーク公式サイトで警備の求人を探す" note="警備員に特化した求人・転職サイトです。利用は無料です。" />
 
