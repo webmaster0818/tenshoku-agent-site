@@ -73,6 +73,7 @@ export default function Page() {
         { href: "/knowledge/tedori-2000man/", label: "年収2000万円の手取り" },
         { href: "/knowledge/tedori-1200man/", label: "年収1200万円の手取り" },
         { href: "/knowledge/gesshu-100man-tedori/", label: "月収100万円の手取り" },
+        { href: "/knowledge/gesshu-150man-tedori/", label: "月収150万円の手取り" },
         { href: "/type/high-class/", label: "ハイクラス向けの転職エージェント" },
         { href: "/review/bizreach/", label: "ビズリーチの評判と公表データ" },
       ]}

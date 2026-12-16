@@ -352,6 +352,7 @@ export default function Page() {
         <ul className="mb-10">
           {[
             { href: "/knowledge/bonus-100man-tedori/", label: "ボーナス100万円の手取り" },
+            { href: "/knowledge/bonus-90man-tedori/", label: "ボーナス90万円の手取り" },
             { href: "/knowledge/bonus-70man-tedori/", label: "ボーナス70万円の手取り" },
             { href: "/knowledge/nenshu-500man-shokugyo/", label: "年収500万円の職業" },
             { href: "/knowledge/bonus-40man-tedori/", label: "ボーナス40万円の手取り" },
