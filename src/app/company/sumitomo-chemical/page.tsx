@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "住友化学の平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月22日提出、EDINETで2026年10月25日確認）によると、平均年間給与は9,585,195円（約958万円・提出会社単体）です。842万円（2024年3月期）→818万円（2025年3月期）→958万円（2026年3月期）と推移しています（2025年3月期以前はIR BANK掲載値・2026年9月10日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月22日提出、EDINETで2026年12月17日確認）によると、平均年間給与は9,585,195円（約958万円・提出会社単体）です。842万円（2024年3月期）→818万円（2025年3月期）→958万円（2026年3月期）と推移しています（いずれも各期の有価証券報告書の原本をEDINETで2026年12月17日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "住友化学は中途採用を行っていますか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "住友化学への転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-09-06",
+  dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/sumitomo-chemical/" },
@@ -93,10 +93,10 @@ export default function CompanyCareer() {
         <h2 id="s1">住友化学転職の要点</h2>
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li>平均年間給与は約958万円（9,585,195円、2026年3月期・有価証券報告書、EDINETで2026年10月25日確認）。提出会社単体の全従業員の平均値です。</li>
+            <li>平均年間給与は約958万円（9,585,195円、2026年3月期・有価証券報告書、EDINETで2026年12月17日確認）。提出会社単体の全従業員の平均値です。</li>
             <li>842万円（2024年3月期）→818万円（2025年3月期）→958万円（2026年3月期）と推移しています（直近期に140万円の大幅上昇）。</li>
             <li>キャリア採用の情報は経験者採用の専用サイトで確認できます（2026年9月10日確認）。</li>
-            <li>直近期の+140万円は業績連動賞与の回復を含むと考えられますが、有価証券報告書の記載からは内訳を特定できないため、当サイトでは断定を控えます。</li>
+            <li>直近期は前期から約140万円（対前事業年度増減率17.1%）上昇しています。有価証券報告書の従業員の状況には要因の記載がないため、当サイトでは理由を断定しません。</li>
           </ul>
         </div>
 
@@ -123,7 +123,42 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YAUO.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月22日提出、EDINETで2026年10月25日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年9月10日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、従業員数（6,465人、臨時従業員422人は外数）には嘱託・パートタイマー・派遣社員・他の法人等への出向者を含まず、平均年間給与は賞与及び基準外賃金を含みます。対前事業年度増減率は17.1%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YAUO.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月22日提出、EDINETで2026年12月17日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VXZW.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同</a>、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TMMW.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同</a>（いずれもEDINETで2026年12月17日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、従業員数（6,465人、臨時従業員422人は外数）には嘱託・パートタイマー・派遣社員・他の法人等への出向者を含まず、平均年間給与は賞与及び基準外賃金を含みます。対前事業年度増減率は17.1%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+        </p>
+
+        <h3 className="font-bold text-navy mb-3">住友化学（提出会社）の直近3期の推移</h3>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">決算期</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">従業員数</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">平均年齢</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">平均勤続年数</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">平均年間給与</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">原本</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                { term: "2024年3月期", doc: "S100TMMW", emp: "6,706人", age: "41.6歳", tenure: "15.7年", pay: "8,424,481円" },
+                { term: "2025年3月期", doc: "S100VXZW", emp: "6,669人", age: "42.1歳", tenure: "16.3年", pay: "8,183,357円" },
+                { term: "2026年3月期", doc: "S100YAUO", emp: "6,465人", age: "42.4歳", tenure: "16.7年", pay: "9,585,195円" },
+              ].map((r) => (
+                <tr key={r.term} className="border-b border-border">
+                  <td className="py-3 px-4 font-bold text-navy whitespace-nowrap">{r.term}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.emp}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.age}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.tenure}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.pay}</td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.doc}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">
+          ※各期の有価証券報告書「従業員の状況」の記載値です（EDINETで2026年12月17日確認）。従業員数は、各期とも嘱託・パートタイマー・派遣社員・他の法人等への出向者を含みません。2026年3月期の増加額は1,401,838円です。
         </p>
 
         <h2 id="s3">住友化学の中途採用の状況</h2>
@@ -143,7 +178,7 @@ export default function CompanyCareer() {
             { title: "経験者採用の専用サイト", desc: "キャリア採用に専用サイトを設けており、中途の入口が明確な会社です。" },
             { title: "農薬・生活環境分野の強み", desc: "農業関連(クロップサイエンス)は世界的な事業で、バイオ・農学系の経験が活きます。" },
             { title: "石化再編の変化期", desc: "石油化学事業の構造改革が進む局面です。" },
-            { title: "直近+140万円の給与回復", desc: "業績回復に伴い直近期の平均給与が大きく回復しています(有価証券報告書の記載からは内訳を特定できないため、断定は控えます)。" }
+            { title: "直近期は前期比+140万円", desc: "平均年間給与は818万円（2025年3月期）から958万円（2026年3月期）に上昇しました。年度による変動が大きいため、複数年の推移でご確認ください。" }
           ].map((point) => (
             <div key={point.title} className="card-hover p-5">
               <h3 className="font-bold text-navy mb-2">{point.title}</h3>
@@ -178,7 +213,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>約958万円（2026年3月期）は提出会社単体・全従業員の平均であり、職種・年代・役職により実際の水準は異なります。</li>
             <li>平均年間給与には賞与等の変動要素が含まれます。</li>
-            <li>直近期の+140万円は業績連動賞与の回復を含むと考えられますが、有価証券報告書の記載からは内訳を特定できないため、当サイトでは断定を控えます。</li>
+            <li>直近期は前期から約140万円（対前事業年度増減率17.1%）上昇しています。有価証券報告書の従業員の状況には要因の記載がないため、当サイトでは理由を断定しません。</li>
             <li>中途入社時の提示額はポジション・経験により個別に決まります。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-3">正確な想定年収は、転職エージェントを通じてポジションごとのレンジをご確認ください。</p>

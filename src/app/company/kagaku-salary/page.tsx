@@ -30,11 +30,11 @@ const ranking = [
 const faqData = [
   {
     q: "化学業界で平均年収が一番高いのはどこですか？",
-    a: "有価証券報告書(IR BANK掲載値を2026年9月10日確認)では、三菱ケミカルグループが約1,188万円(2026年3月期・持株会社単体)でトップです。ただし同社のHD単体は平均年齢50.2歳・勤続24.3年と年齢構成が高く、平均給与は上振れしやすい母集団です。事業会社ベースの比較では住友化学 約958万円・信越化学 約898万円などが上位になります。",
+    a: "各社の有価証券報告書の原本(2026年12月17日確認)では、三菱ケミカルグループが約1,188万円(2026年3月期・持株会社単体)でトップです。ただし同社のHD単体は平均年齢50.2歳・勤続24.3年と年齢構成が高く、従業員数も27名(前期末から387名減)です。同じ有価証券報告書によると、事業会社の三菱ケミカル(従業員15,002名)の平均年間給与は8,846千円です。事業会社ベースの比較では住友化学 約958万円・信越化学 約898万円などが上位になります。",
   },
   {
     q: "化学業界の年収は上がっていますか？",
-    a: "収録9社のうち8社が直近期に上昇しています(2026年9月10日・IR BANK掲載の有価証券報告書の数値で確認)。特に住友化学(+140万円)・三菱ケミカルG(+129万円)・レゾナックHD(+106万円)の上昇が大きく、業績回復と賃上げの両方が反映されています。",
+    a: "収録9社すべてが直近期に上昇しています(各社の有価証券報告書の原本で2026年12月17日に確認)。特に住友化学(+140万円)・三菱ケミカルG(+129万円)・レゾナックHD(+106万円)の上昇が大きくなっています。ただし三菱ケミカルGの有価証券報告書は、主な要因を事業会社との機能再編に伴う従業員構成の変化と説明しており、賃上げ幅を示す値ではありません。",
   },
   {
     q: "この数値は研究職の平均年収ですか？",
@@ -54,7 +54,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "化学業界の年収ランキング【有価証券報告書準拠】",
-  dateModified: "2026-09-10",
+  dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/kagaku-salary/" },
@@ -117,7 +117,44 @@ export default function KagakuSalaryRanking() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※各社の有価証券報告書「従業員の状況」記載の平均年間給与（提出会社・賞与含む）です。IR BANK掲載値を2026年9月10日に確認しました。三菱ケミカルG・レゾナックHDは持株会社単体の数値です。12月期(レゾナック)と3月期が混在するため、時点差にご留意ください。
+          ※各社の有価証券報告書「従業員の状況」記載の平均年間給与（提出会社・賞与含む）です。直近3期分を各社の有価証券報告書の原本（EDINET）で2026年12月17日に確認しました。金額は万円未満を切り捨て、増減額は切り捨て後の値の差で示しています。三菱ケミカルG・レゾナックHDは持株会社単体の数値です。12月期(レゾナック)と3月期が混在するため、時点差にご留意ください。
+        </p>
+
+        <h2>化学9社の平均年間給与の推移（直近3期・有価証券報告書の原本）</h2>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">会社</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">2024年3月期</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">2025年3月期</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">2026年3月期</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                { name: "三菱ケミカルグループ", d1: "S100TRLF", v1: "9,732,210円", d2: "S100W27P", v2: "10,598,955円", d3: "S100YFSR", v3: "11,889千円" },
+                { name: "レゾナックHD", d1: "S100T4LL", v1: "10,262,296円", d2: "S100VHA9", v2: "10,259,833円", d3: "S100XTT8", v3: "11,319,076円" },
+                { name: "住友化学", d1: "S100TMMW", v1: "8,424,481円", d2: "S100VXZW", v2: "8,183,357円", d3: "S100YAUO", v3: "9,585,195円" },
+                { name: "信越化学工業", d1: "S100TO0V", v1: "8,865,000円", d2: "S100W0RG", v2: "8,759,000円", d3: "S100YE9I", v3: "8,988,000円" },
+                { name: "三井化学", d1: "S100TSNO", v1: "8,641,248円", d2: "S100W2O4", v2: "8,506,254円", d3: "S100YGUI", v3: "8,717,118円" },
+                { name: "旭化成", d1: "S100TQ91", v1: "7,528,168円", d2: "S100W2HS", v2: "8,000,906円", d3: "S100YGRD", v3: "8,483,519円" },
+                { name: "日東電工", d1: "S100TOGO", v1: "7,615千円", d2: "S100VYH3", v2: "8,336千円", d3: "S100YCAR", v3: "8,437千円" },
+                { name: "東レ", d1: "S100TPXK", v1: "7,651千円", d2: "S100W2HQ", v2: "8,205千円", d3: "S100YFG9", v3: "8,384千円" },
+                { name: "東ソー", d1: "S100TO2P", v1: "7,405千円", d2: "S100VWX1", v2: "7,959千円", d3: "S100YE5Q", v3: "8,288千円" },
+              ].map((r) => (
+                <tr key={r.name} className="border-b border-border">
+                  <td className="py-3 px-4 font-bold text-navy">{r.name}</td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.d1}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">{r.v1}</a></td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.d2}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">{r.v2}</a></td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.d3}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">{r.v3}</a></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">
+          ※提出会社の平均年間給与を、各期の有価証券報告書の原本（EDINET、2026年12月17日確認）から記載単位のまま転記しています。金額から原本のPDFを開けます。算定範囲は期によって変わる場合があります。
         </p>
 
         <h2>各社の特徴と転職ガイド</h2>
@@ -145,7 +182,7 @@ export default function KagakuSalaryRanking() {
           </div>
           <div className="card-hover p-5">
             <h3 className="font-bold text-navy mb-2 text-sm">業績連動の振れ幅が大きい</h3>
-            <p className="text-xs text-text-secondary leading-relaxed">住友化学の+140万円のように、市況産業であるため、賞与の変動が平均給与を大きく動かします。単年ではなく推移で確認することをおすすめします。</p>
+            <p className="text-xs text-text-secondary leading-relaxed">住友化学のように前期から約140万円上昇した会社もあり、年度による変動があります。単年ではなく推移で確認することをおすすめします。</p>
           </div>
         </div>
 

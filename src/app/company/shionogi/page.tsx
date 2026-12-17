@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "塩野義製薬の平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月19日提出、EDINETで2026年10月28日確認）によると、平均年間給与は10,300,842円（約1,030万円・提出会社単体）です。964万円（2024年3月期）→1,003万円（2025年3月期）→1,030万円（2026年3月期）と推移しています。（2025年3月期以前はIR BANK掲載値・2026年9月6日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月19日提出、EDINETで2026年12月17日確認）によると、平均年間給与は10,300,842円（約1,030万円・提出会社単体）です。964万円（2024年3月期）→1,003万円（2025年3月期）→1,030万円（2026年3月期）と推移しています（いずれも各期の有価証券報告書の原本をEDINETで2026年12月17日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "塩野義製薬は中途採用を行っていますか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "塩野義製薬への転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-09-06",
+  dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/shionogi/" },
@@ -93,10 +93,10 @@ export default function CompanyCareer() {
         <h2 id="s1">塩野義転職の要点</h2>
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li>平均年間給与は約1,030万円（10,300,842円、2026年3月期・有価証券報告書、EDINETで2026年10月28日確認）。提出会社単体の全従業員の平均値です。</li>
-            <li>964万円（2024年3月期）→1,003万円（2025年3月期）→1,030万円（2026年3月期）と推移しており、2年連続の上昇で1,000万円台に到達しています。</li>
+            <li>平均年間給与は約1,030万円（10,300,842円、2026年3月期・有価証券報告書、EDINETで2026年12月17日確認）。提出会社単体の全従業員の平均値です。</li>
+            <li>964万円（2024年3月期）→1,003万円（2025年3月期）→1,030万円（2026年3月期）と推移しています。2025年3月期からは法定外福利厚生を含む値のため、2024年3月期との単純な比較はできません。</li>
             <li>キャリア採用の情報は公式採用情報ページで確認できます（2026年9月6日確認）。</li>
-            <li>2年連続の上昇で1,000万円台に到達しました。全従業員平均であり、職種による差があります。</li>
+            <li>2026年3月期は、2025年12月に日本たばこ産業から承継した従業員を含めて算定されています。全従業員平均であり、職種による差があります。</li>
           </ul>
         </div>
 
@@ -123,7 +123,42 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YF57.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月19日提出、EDINETで2026年10月28日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年9月6日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、従業員数（2,808人）は就業人員数で、定年後再雇用者・契約社員等の臨時雇用人員157人は外数です。平均年間給与は賞与、基準外賃金および法定外福利厚生を含みます。2025年12月にJT医薬事業を吸収分割したことにより従業員数は前事業年度末から679人増加しており、日本たばこ産業株式会社から承継した従業員を含めて算定されています（平均勤続年数は同社への入社時点から起算）。対前事業年度増減率は2.7%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YF57.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月19日提出、EDINETで2026年12月17日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VZCM.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同</a>、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TPGD.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同</a>（いずれもEDINETで2026年12月17日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、従業員数（2,808人）は就業人員数で、定年後再雇用者・契約社員等の臨時雇用人員157人は外数です。平均年間給与は賞与、基準外賃金および法定外福利厚生を含みます。2025年12月にJT医薬事業を吸収分割したことにより従業員数は前事業年度末から679人増加しており、日本たばこ産業株式会社から承継した従業員を含めて算定されています（平均勤続年数は同社への入社時点から起算）。対前事業年度増減率は2.7%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+        </p>
+
+        <h3 className="font-bold text-navy mb-3">塩野義製薬（提出会社）の直近3期の推移</h3>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">決算期</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">従業員数</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">平均年齢</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">平均勤続年数</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">平均年間給与</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">原本</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                { term: "2024年3月期", doc: "S100TPGD", emp: "2,117人", age: "40.9歳", tenure: "15.1年", pay: "9,644,010円" },
+                { term: "2025年3月期", doc: "S100VZCM", emp: "2,129人", age: "41.5歳", tenure: "15.2年", pay: "10,034,029円" },
+                { term: "2026年3月期", doc: "S100YF57", emp: "2,808人", age: "42.4歳", tenure: "15.6年", pay: "10,300,842円" },
+              ].map((r) => (
+                <tr key={r.term} className="border-b border-border">
+                  <td className="py-3 px-4 font-bold text-navy whitespace-nowrap">{r.term}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.emp}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.age}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.tenure}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.pay}</td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.doc}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">
+          ※各期の有価証券報告書「従業員の状況」の記載値です（EDINETで2026年12月17日確認）。平均年間給与に含まれる項目は、2024年3月期が「賞与及び基準外賃金」、2025年3月期以降は「賞与、基準外賃金及び法定外福利厚生」と注記されています。集計する項目が変わっているため、2024年3月期と2025年3月期以降の単純な比較はできません。
         </p>
 
         <h2 id="s3">塩野義の中途採用の状況</h2>
@@ -178,7 +213,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>約1,030万円（2026年3月期）は提出会社単体・全従業員の平均であり、職種・年代・役職により実際の水準は異なります。</li>
             <li>平均年間給与には賞与等の変動要素が含まれます。</li>
-            <li>2年連続の上昇で1,000万円台に到達しました。全従業員平均であり、職種による差があります。</li>
+            <li>2026年3月期は、2025年12月に日本たばこ産業から承継した従業員を含めて算定されています。全従業員平均であり、職種による差があります。</li>
             <li>中途入社時の提示額はポジション・経験により個別に決まります。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-3">正確な想定年収は、転職エージェントを通じてポジションごとのレンジを確認することをおすすめします。</p>

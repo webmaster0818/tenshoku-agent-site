@@ -30,11 +30,11 @@ const ranking = [
 const faqData = [
   {
     q: "電力・ガス業界で平均年収が一番高いのはどこですか？",
-    a: "有価証券報告書(IR BANK掲載値を2026年9月14日確認)では、電源開発(J-POWER)が約1,188万円(2026年3月期)でトップです。小売を持つ電力会社では中部電力 約945万円・関西電力 約938万円が上位で、都市ガスでは大阪ガスが約845万円と東京ガス(約784万円)を上回りました。",
+    a: "各社の有価証券報告書の原本(2026年12月17日確認)では、電源開発(J-POWER)が約1,188万円(2026年3月期)でトップです。小売を持つ電力会社では中部電力 約945万円・関西電力 約938万円が上位で、都市ガスでは大阪ガスが約845万円と東京ガス(約784万円)を上回りました。",
   },
   {
     q: "電力・ガス業界の年収は上がっていますか？",
-    a: "収録9社のうち8社が直近期に上昇しています(2026年9月14日・IR BANK掲載の有価証券報告書の数値で確認)。特に東邦ガス(2年で+143万円。ただし2026年3月期に算出基準を変更しており、同じ基準での対前期増減率は4.4%)・J-POWER(2年で+143万円)・大阪ガス(直近期+107万円)の伸びが大きく、電気・ガス料金の制度環境の変化と処遇改善が反映されています。唯一、関西電力は直近期▼35万円ですが、その前期に+142万円上昇していました。",
+    a: "収録9社のうち8社が直近期に上昇しています(各社の有価証券報告書の原本で2026年12月17日に確認)。特に東邦ガス(2年で+143万円。ただし2026年3月期に算出基準を変更しており、同じ基準での対前期増減率は4.4%)・J-POWER(2年で+143万円)・大阪ガス(直近期+107万円)の伸びが大きくなっています。唯一、関西電力は直近期▼35万円ですが、その前期に+142万円上昇していました。",
   },
   {
     q: "この数値は技術職の平均年収ですか？",
@@ -54,7 +54,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "電力・ガス業界の年収ランキング【有価証券報告書準拠】",
-  dateModified: "2026-09-14",
+  dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/denryoku-gas-salary/" },
@@ -117,7 +117,44 @@ export default function DenryokuGasSalaryRanking() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※各社の有価証券報告書「従業員の状況」記載の平均年間給与（提出会社・賞与含む）です。IR BANK掲載値を2026年9月14日に確認しています。算定範囲は会社ごとに異なり、東京ガス・大阪ガス・東邦ガスは管理職を算定対象に含まない値です。東京電力HDは持株会社単体の数値です。いずれも2026年3月期で時点が揃っています。
+          ※各社の有価証券報告書「従業員の状況」記載の平均年間給与（提出会社・賞与含む）です。直近3期分を各社の有価証券報告書の原本（EDINET）で2026年12月17日に確認しました。金額は万円未満を切り捨て、増減額は切り捨て後の値の差で示しています。算定範囲は会社ごとに異なり、東京ガス・大阪ガス・東邦ガスは管理職を算定対象に含まない値です。東京電力HDは持株会社単体の数値です（同じ有価証券報告書によると、東京電力パワーグリッドは従業員13,888人・平均年間給与8,239,033円です）。いずれも2026年3月期で時点が揃っています。
+        </p>
+
+        <h2>電力・ガス9社の平均年間給与の推移（直近3期・有価証券報告書の原本）</h2>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">会社</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">2024年3月期</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">2025年3月期</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">2026年3月期</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                { name: "電源開発(J-POWER)", d1: "S100TWUQ", v1: "10,459,535円", d2: "S100W4NR", v2: "11,170,431円", d3: "S100YISC", v3: "11,883,541円" },
+                { name: "中部電力", d1: "S100T3LA", v1: "8,544,013円", d2: "S100VZ3E", v2: "8,988,818円", d3: "S100YDH0", v3: "9,452,983円" },
+                { name: "関西電力", d1: "S100TUNQ", v1: "8,313,252円", d2: "S100W38I", v2: "9,732,263円", d3: "S100YFXZ", v3: "9,389,646円" },
+                { name: "東京電力HD", d1: "S100TVQJ", v1: "8,324,494円", d2: "S100W4QX", v2: "8,595,666円", d3: "S100YIHR", v3: "8,828,772円" },
+                { name: "東北電力", d1: "S100TOO5", v1: "7,795,789円", d2: "S100W1ER", v2: "8,326,785円", d3: "S100YEK2", v3: "8,725,434円" },
+                { name: "大阪ガス", d1: "S100TS4T", v1: "7,125,308円", d2: "S100W0XR", v2: "7,381,559円", d3: "S100YFQT", v3: "8,458千円" },
+                { name: "九州電力", d1: "S100TTZH", v1: "7,529,881円", d2: "S100W361", v2: "8,068,484円", d3: "S100YHHO", v3: "8,420,008円" },
+                { name: "東京ガス", d1: "S100TUIH", v1: "7,353,239円", d2: "S100W10L", v2: "7,646,369円", d3: "S100YH8W", v3: "7,840,953円" },
+                { name: "東邦ガス", d1: "S100TTYV", v1: "5,901,527円", d2: "S100W1IJ", v2: "6,767,453円", d3: "S100YGFW", v3: "7,332,353円" },
+              ].map((r) => (
+                <tr key={r.name} className="border-b border-border">
+                  <td className="py-3 px-4 font-bold text-navy">{r.name}</td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.d1}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">{r.v1}</a></td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.d2}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">{r.v2}</a></td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.d3}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">{r.v3}</a></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">
+          ※提出会社の平均年間給与を、各期の有価証券報告書の原本（EDINET、2026年12月17日確認）から記載単位のまま転記しています。金額から原本のPDFを開けます。算定範囲は期によって変わる場合があります。
         </p>
 
         <h2>各社の特徴と転職ガイド</h2>

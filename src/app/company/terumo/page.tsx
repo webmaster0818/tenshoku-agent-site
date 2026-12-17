@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "テルモの平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月23日提出、EDINETで2026年10月28日確認）によると、平均年間給与は8,216,621円（約821万円・提出会社単体）です。755万円（2024年3月期）→778万円（2025年3月期）→821万円（2026年3月期）と推移しています。（2025年3月期以前はIR BANK掲載値・2026年9月2日確認）。提出会社の正社員の平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月23日提出、EDINETで2026年12月17日確認）によると、平均年間給与は8,216,621円（約821万円・提出会社単体）です。755万円（2024年3月期）→778万円（2025年3月期）→821万円（2026年3月期）と推移しています（いずれも各期の有価証券報告書の原本をEDINETで2026年12月17日確認）。提出会社の正社員の平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "テルモは中途採用を行っていますか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "テルモへの転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-09-02",
+  dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/terumo/" },
@@ -93,10 +93,10 @@ export default function CompanyCareer() {
         <h2 id="s1">テルモ転職の要点</h2>
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li>平均年間給与は約821万円です（8,216,621円、2026年3月期・有価証券報告書、EDINETで2026年10月28日確認）。提出会社単体の正社員のみで算出された平均値です。</li>
+            <li>平均年間給与は約821万円です（8,216,621円、2026年3月期・有価証券報告書、EDINETで2026年12月17日確認）。提出会社単体の正社員のみで算出された平均値です。</li>
             <li>755万円（2024年3月期）→778万円（2025年3月期）→821万円（2026年3月期）と推移しており、2年連続で上昇しています。</li>
             <li>キャリア採用は公式キャリア採用情報ページで確認できます（2026年9月2日確認）。</li>
-            <li>直近2年で計66万円上昇しています。</li>
+            <li>直近2年で計66万円上昇しています。この間、平均年齢は40.3歳で変わっていません。</li>
           </ul>
         </div>
 
@@ -123,7 +123,42 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YGMG.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月23日提出、EDINETで2026年10月28日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年9月2日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、従業員数（5,736人）は就業人員数で、社外への出向者及び派遣社員等を含みません。平均年齢・平均勤続年数・平均年間給与は当社正社員のみで算出されており、平均年間給与（税込）は基準外賃金及び賞与を含みます。対前事業年度増減率は5.5%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YGMG.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月23日提出、EDINETで2026年12月17日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VWHX.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同</a>、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TULJ.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同</a>（いずれもEDINETで2026年12月17日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、従業員数（5,736人）は就業人員数で、社外への出向者及び派遣社員等を含みません。平均年齢・平均勤続年数・平均年間給与は当社正社員のみで算出されており、平均年間給与（税込）は基準外賃金及び賞与を含みます。対前事業年度増減率は5.5%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+        </p>
+
+        <h3 className="font-bold text-navy mb-3">テルモ（提出会社）の直近3期の推移</h3>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">決算期</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">従業員数</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">平均年齢</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">平均勤続年数</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">平均年間給与</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">原本</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                { term: "2024年3月期", doc: "S100TULJ", emp: "5,554人", age: "40.3歳", tenure: "15.9年", pay: "7,554,701円" },
+                { term: "2025年3月期", doc: "S100VWHX", emp: "5,633人", age: "40.3歳", tenure: "15.7年", pay: "7,784,646円" },
+                { term: "2026年3月期", doc: "S100YGMG", emp: "5,736人", age: "40.3歳", tenure: "15.6年", pay: "8,216,621円" },
+              ].map((r) => (
+                <tr key={r.term} className="border-b border-border">
+                  <td className="py-3 px-4 font-bold text-navy whitespace-nowrap">{r.term}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.emp}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.age}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.tenure}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.pay}</td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.doc}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">
+          ※各期の有価証券報告書「従業員の状況」の記載値です（EDINETで2026年12月17日確認）。平均年齢・平均勤続年数・平均年間給与は、各期とも正社員のみで算出されています。2年間の増加額は661,920円で、平均年齢は3期とも40.3歳です。
         </p>
 
         <h2 id="s3">テルモの中途採用の状況</h2>
@@ -178,7 +213,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>約821万円（2026年3月期）は提出会社単体・正社員の平均であり、職種・年代・役職により実際の水準は異なります。</li>
             <li>平均年間給与には賞与等の変動要素が含まれます。</li>
-            <li>直近2年で計66万円上昇しています。</li>
+            <li>直近2年で計66万円上昇しています。この間、平均年齢は40.3歳で変わっていません。</li>
             <li>中途入社時の提示額はポジション・経験により個別に決まります。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-3">正確な想定年収は、転職エージェントを通じてポジションごとのレンジを確認することをおすすめします。</p>

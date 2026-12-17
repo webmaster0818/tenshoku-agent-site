@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "清水建設の平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月22日提出、EDINETで2026年10月19日確認）によると、平均年間給与は10,431千円（約1,043万円・提出会社単体）です。982万円（2024年3月期）→1,011万円（2025年3月期）→1,043万円（2026年3月期）と推移しています（2025年3月期以前はIR BANK掲載値・2026年9月12日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月22日提出、EDINETで2026年12月17日確認）によると、平均年間給与は10,431千円（約1,043万円・提出会社単体）です。982万円（2024年3月期）→1,011万円（2025年3月期）→1,043万円（2026年3月期）と推移しています（いずれも各期の有価証券報告書の原本をEDINETで2026年12月17日確認）。契約社員199人を除く従業員11,235人の平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "清水建設は中途採用を行っていますか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "清水建設への転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-09-06",
+  dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/shimizu/" },
@@ -93,10 +93,10 @@ export default function CompanyCareer() {
         <h2 id="s1">清水建設転職の要点</h2>
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li>平均年間給与は約1,043万円（10,431千円、2026年3月期・有価証券報告書、EDINETで2026年10月19日確認）。提出会社単体の平均値で、有価証券報告書の注記により契約社員199人を除く従業員11,235人を対象としています。</li>
+            <li>平均年間給与は約1,043万円（10,431千円、2026年3月期・有価証券報告書、EDINETで2026年12月17日確認）。提出会社単体の平均値で、有価証券報告書の注記により契約社員199人を除く従業員11,235人を対象としています。</li>
             <li>982万円（2024年3月期）→1,011万円（2025年3月期）→1,043万円（2026年3月期）と推移しています（3年連続で上昇）。</li>
             <li>キャリア採用の情報は公式採用情報ページで確認できます（2026年9月12日確認）。</li>
-            <li>全従業員平均であり、施工管理・設計・本社部門などで水準は異なります。</li>
+            <li>契約社員を除く全職種の平均であり、施工管理・設計・本社部門などで水準は異なります。</li>
           </ul>
         </div>
 
@@ -123,7 +123,42 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDXD.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月22日提出、EDINETで2026年10月19日確認）、それ以前の推移はIR BANK掲載値（2026年9月12日確認）に基づく提出会社単体の平均です（2026年3月期は契約社員を除く従業員11,235人が対象です。有価証券報告書記載の対前事業年度増減率5.9%は、2024年5月1日以降の採用者を除いて算出された値です）。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDXD.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月22日提出、EDINETで2026年12月17日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W7C5.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同</a>、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TSMP.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同</a>（いずれもEDINETで2026年12月17日確認）に基づく提出会社単体の平均です（2026年3月期は契約社員を除く従業員11,235人が対象です。有価証券報告書記載の対前事業年度増減率5.9%は、2024年5月1日以降の採用者を除いて算出された値です）。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+        </p>
+
+        <h3 className="font-bold text-navy mb-3">清水建設（提出会社）の直近3期の推移</h3>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">決算期</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">従業員数</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">平均年齢</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">平均勤続年数</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">平均年間給与</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">原本</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                { term: "2024年3月期", doc: "S100TSMP", emp: "10,949人（うち契約社員459人）", age: "43.6歳", tenure: "15.9年", pay: "9,821千円" },
+                { term: "2025年3月期", doc: "S100W7C5", emp: "11,163人（うち契約社員329人）", age: "43.7歳", tenure: "16.0年", pay: "10,116千円" },
+                { term: "2026年3月期", doc: "S100YDXD", emp: "11,434人（うち契約社員199人）", age: "43.7歳", tenure: "16.1年", pay: "10,431千円" },
+              ].map((r) => (
+                <tr key={r.term} className="border-b border-border">
+                  <td className="py-3 px-4 font-bold text-navy whitespace-nowrap">{r.term}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.emp}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.age}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.tenure}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.pay}</td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.doc}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">
+          ※各期の有価証券報告書「従業員の状況」の記載値です（EDINETで2026年12月17日確認）。平均年齢・平均勤続年数・平均年間給与は、各期とも契約社員を除く従業員が対象です。2023年3月期は9,716千円（<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R7BX.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>）で、2026年3月期まで3年連続で上昇しています。
         </p>
 
         <h2 id="s3">清水建設の中途採用の状況</h2>
@@ -141,7 +176,7 @@ export default function CompanyCareer() {
         <div className="grid sm:grid-cols-2 gap-4 mb-8">
           {[
             { title: "スーパーゼネコンの一角", desc: "国内最大手5社の一つで、大型建築の実績が厚い会社です。" },
-            { title: "着実な上昇基調", desc: "982万円→1,043万円と3年連続で上昇しています。" },
+            { title: "着実な上昇基調", desc: "2023年3月期の971万円から2026年3月期の1,043万円まで、3年連続で上昇しています。" },
             { title: "技術開発への投資", desc: "先端分野の技術開発・研究への取り組みを公表しています。" },
             { title: "京橋の本社", desc: "本社は東京都中央区京橋です(2026年9月12日公式確認)。" }
           ].map((point) => (
@@ -176,9 +211,9 @@ export default function CompanyCareer() {
         <h2 id="s6">清水建設の年収の考え方</h2>
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li>約1,043万円（2026年3月期）は提出会社単体・全従業員の平均であり、職種・年代・役職により実際の水準は異なります。</li>
+            <li>約1,043万円（2026年3月期）は提出会社単体・契約社員を除く従業員の平均であり、職種・年代・役職により実際の水準は異なります。</li>
             <li>平均年間給与には賞与等の変動要素が含まれます。</li>
-            <li>全従業員平均であり、施工管理・設計・本社部門などで水準は異なります。</li>
+            <li>契約社員を除く全職種の平均であり、施工管理・設計・本社部門などで水準は異なります。</li>
             <li>中途入社時の提示額はポジション・経験により個別に決まります。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-3">正確な想定年収は、転職エージェントを通じてポジションごとのレンジを確認することをおすすめします。</p>

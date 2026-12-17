@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const ranking = [
   { rank: 1, slug: "hankyu-hanshin", name: "阪急阪神HD", salary: "約919万円", term: "2026年3月期", note: "鉄道×不動産×エンタメ(宝塚・阪神)の複合グループです。2年連続で上昇しています。", hd: true, field: "私鉄(関西)" },
   { rank: 2, slug: "tokyu", name: "東急", salary: "約903万円", term: "2026年3月期", note: "渋谷再開発の不動産比重が高い事業持株会社です。2年で+127万円上昇しています。", hd: true, field: "私鉄(関東)" },
-  { rank: 3, slug: "jr-central", name: "JR東海", salary: "約860万円", term: "2026年3月期", note: "東海道新幹線とリニアを擁します。平均37.0歳と若く、2年連続で+50万円の賃上げとなっています。", hd: false, field: "JR" },
+  { rank: 3, slug: "jr-central", name: "JR東海", salary: "約860万円", term: "2026年3月期", note: "東海道新幹線とリニアを擁します。平均37.0歳と若く、2年連続で50万円ずつ上昇しています。", hd: false, field: "JR" },
   { rank: 4, slug: "tokyo-metro", name: "東京メトロ", salary: "約836万円", term: "2026年3月期", note: "2024年10月に上場しました。地下鉄9路線を運営し、平均勤続18.1年の安定した構成です。", hd: false, field: "地下鉄" },
   { rank: 5, slug: "odakyu", name: "小田急電鉄", salary: "約827万円", term: "2026年3月期", note: "平均勤続22.0年は収録8社で最長であり、長期就業型の構成です。", hd: false, field: "私鉄(関東)" },
   { rank: 6, slug: "kintetsu-ghd", name: "近鉄グループHD", salary: "約822万円", term: "2026年3月期", note: "日本最長の私鉄路線網に加え、国際物流(近鉄エクスプレス)も展開しています。", hd: true, field: "私鉄(関西)" },
@@ -29,11 +29,11 @@ const ranking = [
 const faqData = [
   {
     q: "鉄道業界で平均年収が一番高いのはどこですか？",
-    a: "有価証券報告書(2026年3月期・IR BANK掲載値を2026年9月10日確認)では、阪急阪神ホールディングスが約919万円(持株会社単体)でトップです。東急 約903万円、JR東海 約860万円が続きます。阪急阪神・東急・近鉄はHD(持株会社)単体の数値で、電鉄事業会社の平均とは母集団が異なる点にご留意ください。",
+    a: "各社の有価証券報告書の原本(2026年3月期・2026年12月17日確認)では、阪急阪神ホールディングスが約919万円(持株会社単体)でトップです。東急 約903万円、JR東海 約860万円が続きます。阪急阪神・東急・近鉄はHD(持株会社)単体の数値で、電鉄事業会社の平均とは母集団が異なる点にご留意ください。",
   },
   {
     q: "鉄道業界の年収は上がっていますか？",
-    a: "収録8社すべてが2年連続で上昇しています(2026年9月10日・IR BANK掲載の有価証券報告書の数値で確認)。特にJR東海(2年で+100万円)・東急(+127万円)・JR東日本(+94万円)の上昇幅が大きく、全社的な賃上げトレンドが数字に表れています。",
+    a: "収録8社すべてが2年連続で上昇しています(各社の有価証券報告書の原本で2026年12月17日に確認)。特にJR東海(2年で+100万円)・東急(+127万円)・JR東日本(+94万円)の上昇幅が大きくなっています。",
   },
   {
     q: "JR3社の年収に差はありますか？",
@@ -53,7 +53,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "鉄道業界の年収ランキング【有価証券報告書準拠】",
-  dateModified: "2026-09-10",
+  dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/tetsudo-salary/" },
@@ -116,7 +116,43 @@ export default function TetsudoSalaryRanking() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※数値は各社の有価証券報告書「従業員の状況」に記載の平均年間給与（提出会社・賞与含む）です。IR BANK掲載値を2026年9月10日に確認しました。阪急阪神HD・東急・近鉄GHDは持株会社(事業持株会社)単体の数値です。
+          ※数値は各社の有価証券報告書「従業員の状況」に記載の平均年間給与（提出会社・賞与含む）です。直近3期分を各社の有価証券報告書の原本（EDINET）で2026年12月17日に確認しました。金額は万円未満を切り捨て、増減額は切り捨て後の値の差で示しています。阪急阪神HD・東急・近鉄GHDは持株会社(事業持株会社)単体の数値です。同じ有価証券報告書によると、事業会社の平均年間給与は、阪急電鉄（従業員3,118人）が7,943,736円、近畿日本鉄道（同6,674人）が6,405,420円です。
+        </p>
+
+        <h2>鉄道8社の平均年間給与の推移（直近3期・有価証券報告書の原本）</h2>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">会社</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">2024年3月期</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">2025年3月期</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">2026年3月期</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                { name: "阪急阪神HD", d1: "S100TMC4", v1: "8,709,153円", d2: "S100VXO3", v2: "9,000,236円", d3: "S100YCBL", v3: "9,198,043円" },
+                { name: "東急", d1: "S100TS53", v1: "7,767,497円", d2: "S100W6EI", v2: "8,831,436円", d3: "S100YE63", v3: "9,034,606円" },
+                { name: "JR東海", d1: "S100TNI7", v1: "7,602,898円", d2: "S100W2Z6", v2: "8,102,357円", d3: "S100YD7H", v3: "8,605,695円" },
+                { name: "東京メトロ", d1: "S100TPK6", v1: "7,620,379円", d2: "S100W3LV", v2: "7,950,155円", d3: "S100YHLQ", v3: "8,365,521円" },
+                { name: "小田急電鉄", d1: "S100TVYV", v1: "7,533,063円", d2: "S100W2L1", v2: "7,997,380円", d3: "S100YIM7", v3: "8,274,183円" },
+                { name: "近鉄グループHD", d1: "S100TPG9", v1: "7,801,837円", d2: "S100VZTK", v2: "7,969,737円", d3: "S100YCLR", v3: "8,228,945円" },
+                { name: "JR東日本", d1: "S100TNNU", v1: "7,251,825円", d2: "S100VYOS", v2: "7,670,057円", d3: "S100YC7N", v3: "8,191,696円" },
+                { name: "JR西日本", d1: "S100TOS4", v1: "6,650,824円", d2: "S100VYFN", v2: "6,841,776円", d3: "S100YCFK", v3: "7,276,931円" },
+              ].map((r) => (
+                <tr key={r.name} className="border-b border-border">
+                  <td className="py-3 px-4 font-bold text-navy">{r.name}</td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.d1}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">{r.v1}</a></td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.d2}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">{r.v2}</a></td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.d3}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">{r.v3}</a></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">
+          ※提出会社の平均年間給与を、各期の有価証券報告書の原本（EDINET、2026年12月17日確認）から記載単位のまま転記しています。金額から原本のPDFを開けます。算定範囲は期によって変わる場合があります。
         </p>
 
         <h2>各社の特徴と転職ガイド</h2>
@@ -143,8 +179,8 @@ export default function TetsudoSalaryRanking() {
             <p className="text-xs text-text-secondary leading-relaxed">JR東海37.0歳・JR西37.4歳と、小田急43.5歳・近鉄44.6歳では年齢構成が大きく違います。平均年収は平均年齢が高いほど高くなる傾向があるため、順位がそのまま水準の優劣を示すものではありません。</p>
           </div>
           <div className="card-hover p-5">
-            <h3 className="font-bold text-navy mb-2 text-sm">全社が賃上げトレンド</h3>
-            <p className="text-xs text-text-secondary leading-relaxed">収録8社すべてが2年連続で上昇しています(最大は東急の+127万円/2年)。コロナ禍からの回復と全社的な賃上げが反映されています。</p>
+            <h3 className="font-bold text-navy mb-2 text-sm">8社すべてが2年連続で上昇</h3>
+            <p className="text-xs text-text-secondary leading-relaxed">収録8社すべてが2年連続で上昇しています(最大は東急の+127万円/2年)。有価証券報告書の平均年間給与は賞与を含む値で、賃上げ率そのものを示すものではありません。</p>
           </div>
         </div>
 

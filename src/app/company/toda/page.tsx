@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "戸田建設の平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月22日提出、EDINETで2026年10月26日確認）によると、平均年間給与は10,382,444円（約1,038万円・提出会社単体）です。841万円（2024年3月期）→941万円（2025年3月期）→1,038万円（2026年3月期）と推移しています（2025年3月期以前はIR BANK掲載値・2026年9月12日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月22日提出、EDINETで2026年12月17日確認）によると、平均年間給与は10,382,444円（約1,038万円・提出会社単体）です。841万円（2024年3月期）→941万円（2025年3月期）→1,038万円（2026年3月期）と推移しています（いずれも各期の有価証券報告書の原本をEDINETで2026年12月17日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "戸田建設は中途採用を行っていますか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "戸田建設への転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-09-06",
+  dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/toda/" },
@@ -93,10 +93,10 @@ export default function CompanyCareer() {
         <h2 id="s1">戸田建設転職の要点</h2>
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li>平均年間給与は約1,038万円（10,382,444円、2026年3月期・有価証券報告書、EDINETで2026年10月26日確認）。提出会社単体の全従業員の平均値です。</li>
+            <li>平均年間給与は約1,038万円（10,382,444円、2026年3月期・有価証券報告書、EDINETで2026年12月17日確認）。提出会社単体の全従業員の平均値です。</li>
             <li>841万円（2024年3月期）→941万円（2025年3月期）→1,038万円（2026年3月期）と推移しています（2年で計197万円上昇）。</li>
             <li>キャリア採用は公式採用情報ページで確認できます（2026年9月12日確認）。</li>
-            <li>平均年齢44.27歳・勤続18.35年は有価証券報告書の表記のままです。2年で+197万円の上昇は業績・処遇改善の反映と考えられますが、有価証券報告書の記載からは内訳を特定できないため、当サイトでは断定を控えます。</li>
+            <li>平均年齢44.27歳・勤続18.35年は有価証券報告書の表記のままです。有価証券報告書の従業員の状況には上昇の要因の記載がないため、当サイトでは理由を断定しません。</li>
           </ul>
         </div>
 
@@ -123,7 +123,42 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YG3E.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月22日提出、EDINETで2026年10月26日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年9月12日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、従業員数（4,404名）は就業人員数で、平均年間給与は当事業年度に支給した実績に基づき賞与及び基準外賃金を含みます。期間の定めなく基幹業務に従事する総合職・エリア総合職に限った平均年間給与は10,660,033円と併記されています。対前事業年度増減率は10.33%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YG3E.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月22日提出、EDINETで2026年12月17日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W4H2.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同</a>、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TV43.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同</a>（いずれもEDINETで2026年12月17日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、従業員数（4,404名）は就業人員数で、平均年間給与は当事業年度に支給した実績に基づき賞与及び基準外賃金を含みます。期間の定めなく基幹業務に従事する総合職・エリア総合職に限った平均年間給与は10,660,033円と併記されています。対前事業年度増減率は10.33%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+        </p>
+
+        <h3 className="font-bold text-navy mb-3">戸田建設（提出会社）の直近3期の推移</h3>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">決算期</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">従業員数</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">平均年齢</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">平均勤続年数</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">平均年間給与</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">原本</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                { term: "2024年3月期", doc: "S100TV43", emp: "4,231名", age: "44.1歳", tenure: "18.7年", pay: "8,411,280円" },
+                { term: "2025年3月期", doc: "S100W4H2", emp: "4,315名", age: "44.6歳", tenure: "18.7年", pay: "9,410,230円" },
+                { term: "2026年3月期", doc: "S100YG3E", emp: "4,404名", age: "44.27歳", tenure: "18.35年", pay: "10,382,444円" },
+              ].map((r) => (
+                <tr key={r.term} className="border-b border-border">
+                  <td className="py-3 px-4 font-bold text-navy whitespace-nowrap">{r.term}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.emp}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.age}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.tenure}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.pay}</td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.doc}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">
+          ※各期の有価証券報告書「従業員の状況」の記載値です（EDINETで2026年12月17日確認）。2年間の増加額は1,971,164円です。総合職・エリア総合職に限った平均年間給与は、2025年3月期が9,683,713円、2026年3月期が10,660,033円です（2024年3月期は記載がありません）。
         </p>
 
         <h2 id="s3">戸田建設の中途採用の状況</h2>
@@ -143,7 +178,7 @@ export default function CompanyCareer() {
             { title: "2年で+197万円", desc: "841万円→1,038万円と大きく水準が切り上がり、1,000万円台に到達しました。" },
             { title: "医療・教育建築の実績", desc: "病院・学校などの建築で長年の実績がある会社です。" },
             { title: "浮体式洋上風力への挑戦", desc: "洋上風力発電など新領域への取り組みを公表しています。" },
-            { title: "勤続18.35年の高定着", desc: "収録9社で最長クラスの定着度です。" }
+            { title: "平均勤続18.35年", desc: "当サイトの建設年収ランキング9社では、西松建設（18.9年）・熊谷組（18.6年）に次ぐ3番目の長さです（2026年3月期）。" }
           ].map((point) => (
             <div key={point.title} className="card-hover p-5">
               <h3 className="font-bold text-navy mb-2">{point.title}</h3>
@@ -178,7 +213,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>約1,038万円（2026年3月期）は提出会社単体・全従業員の平均であり、職種・年代・役職により実際の水準は異なります。</li>
             <li>平均年間給与には賞与等の変動要素が含まれます。</li>
-            <li>平均年齢44.27歳・勤続18.35年は有価証券報告書の表記のままです。2年で+197万円の上昇は業績・処遇改善の反映と考えられますが、有価証券報告書の記載からは内訳を特定できないため、当サイトでは断定を控えます。</li>
+            <li>平均年齢44.27歳・勤続18.35年は有価証券報告書の表記のままです。有価証券報告書の従業員の状況には上昇の要因の記載がないため、当サイトでは理由を断定しません。</li>
             <li>中途入社時の提示額はポジション・経験により個別に決まります。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-3">正確な想定年収は、転職エージェントを通じてポジションごとのレンジを確認することをおすすめします。</p>

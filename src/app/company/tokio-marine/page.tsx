@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "東京海上ホールディングスの平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月26日提出、EDINETで2026年11月3日確認）によると、平均年間給与は14,871,103円（約1,487万円・提出会社単体）です。1,390万円（2024年3月期）→1,535万円（2025年3月期）→1,487万円（2026年3月期）と推移しています。（2025年3月期以前はIR BANK掲載値・2026年9月6日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月26日提出、EDINETで2026年12月17日確認）によると、平均年間給与は14,871,103円（約1,487万円・提出会社単体）です。1,390万円（2024年3月期）→1,535万円（2025年3月期）→1,487万円（2026年3月期）と推移しています（いずれも各期の有価証券報告書の原本をEDINETで2026年12月17日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "東京海上ホールディングスは中途採用を行っていますか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "東京海上ホールディングスへの転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-09-06",
+  dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/tokio-marine/" },
@@ -93,8 +93,8 @@ export default function CompanyCareer() {
         <h2 id="s1">東京海上HD転職の要点</h2>
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li>平均年間給与は約1,487万円（14,871,103円、2026年3月期・有価証券報告書、EDINETで2026年11月3日確認）。提出会社単体の全従業員の平均値です。</li>
-            <li>1,390万円（2024年3月期）→1,535万円（2025年3月期）→1,487万円（2026年3月期）と推移しています（1,400〜1,500万円台の高水準）。</li>
+            <li>平均年間給与は約1,487万円（14,871,103円、2026年3月期・有価証券報告書、EDINETで2026年12月17日確認）。提出会社単体の全従業員の平均値です。</li>
+            <li>1,390万円（2024年3月期）→1,535万円（2025年3月期）→1,487万円（2026年3月期）と推移しています（3期の範囲は約1,390万〜1,535万円）。</li>
             <li>キャリア採用は東京海上日動の公式キャリア採用サイトで確認できます（2026年9月6日確認）。</li>
             <li>提出会社は持株会社単体(本社機能中心)であり、東京海上日動など事業会社の平均とは別の数値です。</li>
           </ul>
@@ -123,7 +123,42 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YLS8.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月26日提出、EDINETで2026年11月3日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年9月6日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、従業員数（1,339人）は就業人員数です。当社従業員はその大部分が子会社からの出向者で、平均勤続年数は出向者の各子会社における勤続年数を通算しています。平均年間給与には賞与および基準外賃金が含まれます。対前事業年度増減率は△3.2%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YLS8.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月26日提出、EDINETで2026年12月17日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VZFR.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同</a>、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TOZP.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同</a>（いずれもEDINETで2026年12月17日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、従業員数（1,339人）は就業人員数です。当社従業員はその大部分が子会社からの出向者で、平均勤続年数は出向者の各子会社における勤続年数を通算しています。平均年間給与には賞与および基準外賃金が含まれます。対前事業年度増減率は△3.2%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+        </p>
+
+        <h3 className="font-bold text-navy mb-3">東京海上ホールディングス（提出会社）の直近3期の推移</h3>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">決算期</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">従業員数</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">平均年齢</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">平均勤続年数</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">平均年間給与</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">原本</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                { term: "2024年3月期", doc: "S100TOZP", emp: "1,117人", age: "42.8歳", tenure: "16.8年", pay: "13,902,022円" },
+                { term: "2025年3月期", doc: "S100VZFR", emp: "1,232人", age: "41.7歳", tenure: "16.2年", pay: "15,356,700円" },
+                { term: "2026年3月期", doc: "S100YLS8", emp: "1,339人", age: "42.4歳", tenure: "14.8年", pay: "14,871,103円" },
+              ].map((r) => (
+                <tr key={r.term} className="border-b border-border">
+                  <td className="py-3 px-4 font-bold text-navy whitespace-nowrap">{r.term}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.emp}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.age}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.tenure}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.pay}</td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.doc}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">
+          ※各期の有価証券報告書「従業員の状況」の記載値です（EDINETで2026年12月17日確認）。この値は持株会社単体の平均です。同じ2026年3月期の有価証券報告書によると、グループで従業員数が最も多い東京海上日動火災保険は、従業員16,064人・平均年齢42.6歳・平均勤続年数13.1年・平均年間給与9,059,913円です。
         </p>
 
         <h2 id="s3">東京海上HDの中途採用の状況</h2>

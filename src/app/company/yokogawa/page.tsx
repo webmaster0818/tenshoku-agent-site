@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "横河電機の平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月18日提出、EDINETで2026年10月21日確認）によると、平均年間給与は9,486,104円（約948万円・提出会社単体）です。920万円（2024年3月期）→926万円（2025年3月期）→948万円（2026年3月期）と推移しています（2025年3月期以前はIR BANK掲載値・2026年8月29日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月18日提出、EDINETで2026年12月17日確認）によると、平均年間給与は9,486,104円（約948万円・提出会社単体）です。920万円（2024年3月期）→926万円（2025年3月期）→948万円（2026年3月期）と推移しています（いずれも各期の有価証券報告書の原本をEDINETで2026年12月17日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "横河電機は中途採用を行っていますか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "横河電機への転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-08-29",
+  dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/yokogawa/" },
@@ -93,10 +93,10 @@ export default function CompanyCareer() {
         <h2 id="s1">横河電機転職の要点</h2>
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li>平均年間給与は約948万円（9,486,104円、2026年3月期・有価証券報告書、EDINETで2026年10月21日確認）。提出会社単体の全従業員の平均値です。</li>
+            <li>平均年間給与は約948万円（9,486,104円、2026年3月期・有価証券報告書、EDINETで2026年12月17日確認）。提出会社単体の全従業員の平均値です。</li>
             <li>920万円（2024年3月期）→926万円（2025年3月期）→948万円（2026年3月期）と推移しています（3年連続で上昇）。</li>
             <li>キャリア採用の情報は公式キャリア採用情報ページで確認できます（2026年8月29日確認）。</li>
-            <li>平均948万円は当サイト収録メーカーでも上位の水準です。</li>
+            <li>平均勤続年数は18.0年（2024年3月期）→17.1年→16.0年（2026年3月期）と短くなっており、平均年齢も44.9歳から44.0歳へ下がっています。</li>
           </ul>
         </div>
 
@@ -123,7 +123,42 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YE3H.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月18日提出、EDINETで2026年10月21日確認）、それ以前の推移はIR BANK掲載値（2026年8月29日確認）に基づく提出会社単体・全従業員の平均です。有価証券報告書の注記により、従業員数・平均年齢・平均勤続年数は就業人員（出向受入者73人を含み、他社への出向者253人を含まない）を対象とし、平均年間給与（税込、基準外賃金及び賞与を含む）は在籍者を対象として算定されています。対前事業年度増減率は2.4%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YE3H.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月18日提出、EDINETで2026年12月17日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VY8X.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同</a>、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TN0N.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同</a>（いずれもEDINETで2026年12月17日確認）に基づく提出会社単体・全従業員の平均です。有価証券報告書の注記により、従業員数・平均年齢・平均勤続年数は就業人員（出向受入者73人を含み、他社への出向者253人を含まない）を対象とし、平均年間給与（税込、基準外賃金及び賞与を含む）は在籍者を対象として算定されています。対前事業年度増減率は2.4%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+        </p>
+
+        <h3 className="font-bold text-navy mb-3">横河電機（提出会社）の直近3期の推移</h3>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">決算期</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">従業員数</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">平均年齢</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">平均勤続年数</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">平均年間給与</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">原本</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                { term: "2024年3月期", doc: "S100TN0N", emp: "2,269人", age: "44.9歳", tenure: "18.0年", pay: "9,207,599円" },
+                { term: "2025年3月期", doc: "S100VY8X", emp: "2,242人", age: "44.6歳", tenure: "17.1年", pay: "9,266,539円" },
+                { term: "2026年3月期", doc: "S100YE3H", emp: "2,240人", age: "44.0歳", tenure: "16.0年", pay: "9,486,104円" },
+              ].map((r) => (
+                <tr key={r.term} className="border-b border-border">
+                  <td className="py-3 px-4 font-bold text-navy whitespace-nowrap">{r.term}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.emp}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.age}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.tenure}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.pay}</td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.doc}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">
+          ※各期の有価証券報告書「従業員の状況」の記載値です（EDINETで2026年12月17日確認）。2023年3月期は8,864,854円（<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100R3OV.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>）で、2026年3月期まで3年連続で上昇しています。
         </p>
 
         <h2 id="s3">横河電機の中途採用の状況</h2>
@@ -178,7 +213,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>約948万円（2026年3月期）は提出会社単体・全従業員の平均であり、職種・年代・役職により実際の水準は異なります。</li>
             <li>平均年間給与には賞与等の変動要素が含まれます。</li>
-            <li>平均948万円は当サイト収録メーカーでも上位の水準です。</li>
+            <li>平均勤続年数は18.0年（2024年3月期）→17.1年→16.0年（2026年3月期）と短くなっており、平均年齢も44.9歳から44.0歳へ下がっています。</li>
             <li>中途入社時の提示額はポジション・経験により個別に決まります。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-3">正確な想定年収は、転職エージェントを通じてポジションごとのレンジを確認することをおすすめします。</p>

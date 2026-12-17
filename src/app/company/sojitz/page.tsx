@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "双日の平均年収はいくらですか？",
-    a: "2026年3月期の有価証券報告書（2026年6月9日提出、EDINETで2026年10月27日確認）によると、平均年間給与は12,571,801円（約1,257万円・提出会社単体）です。1,247万円（2024年3月期）→1,274万円（2025年3月期）→1,257万円（2026年3月期）と推移しています。（2025年3月期以前はIR BANK掲載値・2026年9月5日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
+    a: "2026年3月期の有価証券報告書（2026年6月9日提出、EDINETで2026年12月17日確認）によると、平均年間給与は12,571,801円（約1,257万円・提出会社単体）です。1,247万円（2024年3月期）→1,274万円（2025年3月期）→1,257万円（2026年3月期）と推移しています（いずれも各期の有価証券報告書の原本をEDINETで2026年12月17日確認）。提出会社の全従業員平均であり、職種・年代・役職により実際の年収は異なります。",
   },
   {
     q: "双日は中途採用を行っていますか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "双日への転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-09-05",
+  dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/sojitz/" },
@@ -93,8 +93,8 @@ export default function CompanyCareer() {
         <h2 id="s1">双日転職の要点</h2>
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li>平均年間給与は約1,257万円（12,571,801円、2026年3月期・有価証券報告書、EDINETで2026年10月27日確認）。提出会社単体の全従業員の平均値です。</li>
-            <li>1,247万円（2024年3月期）→1,274万円（2025年3月期）→1,257万円（2026年3月期）と推移しています。1,250万円前後で高止まりしており、最新期は微減です。</li>
+            <li>平均年間給与は約1,257万円（12,571,801円、2026年3月期・有価証券報告書、EDINETで2026年12月17日確認）。提出会社単体の全従業員の平均値です。</li>
+            <li>1,247万円（2024年3月期）→1,274万円（2025年3月期）→1,257万円（2026年3月期）と推移しています。3期とも1,200万円台で、最新期は前期比1.3%の減少です。</li>
             <li>キャリア採用の情報は公式キャリア採用ページで確認できます（2026年9月5日確認）。</li>
             <li>7大商社では最も若い構成(平均40.5歳)での平均1,257万円です。全従業員平均であり、賞与等を含む値です。</li>
           </ul>
@@ -123,7 +123,42 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Y9EI.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月9日提出、EDINETで2026年10月27日確認）、2025年3月期以前の推移はIR BANK掲載値（2026年9月5日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、平均年間給与は賞与、超過勤務手当、基準外給与を含みます。従業員数は2,519名で、海外現地社員・受入出向者を加え、出向者542名を除いた就業人員数は2,094名です。対前事業年度増減率は△1.3%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Y9EI.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月9日提出、EDINETで2026年12月17日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VY7S.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同</a>、2024年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100TMUB.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同</a>（いずれもEDINETで2026年12月17日確認）に基づく提出会社単体の平均です。有価証券報告書の注記により、平均年間給与は賞与、超過勤務手当、基準外給与を含みます。従業員数は2,519名で、海外現地社員・受入出向者を加え、出向者542名を除いた就業人員数は2,094名です。対前事業年度増減率は△1.3%と記載されています。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+        </p>
+
+        <h3 className="font-bold text-navy mb-3">双日（提出会社）の直近3期の推移</h3>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">決算期</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">従業員数</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">平均年齢</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">平均勤続年数</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">平均年間給与</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">原本</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                { term: "2024年3月期", doc: "S100TMUB", emp: "2,513名", age: "41.4歳", tenure: "15.0年", pay: "12,471,658円" },
+                { term: "2025年3月期", doc: "S100VY7S", emp: "2,486名", age: "41.0歳", tenure: "15.0年", pay: "12,742,594円" },
+                { term: "2026年3月期", doc: "S100Y9EI", emp: "2,519名", age: "40.5歳", tenure: "14.7年", pay: "12,571,801円" },
+              ].map((r) => (
+                <tr key={r.term} className="border-b border-border">
+                  <td className="py-3 px-4 font-bold text-navy whitespace-nowrap">{r.term}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.emp}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.age}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.tenure}</td>
+                  <td className="py-3 px-4 text-text-secondary">{r.pay}</td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.doc}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">
+          ※各期の有価証券報告書「従業員の状況」の記載値です（EDINETで2026年12月17日確認）。3期とも1,200万円台で、2026年3月期は前期から170,793円減っています。
         </p>
 
         <h2 id="s3">双日の中途採用の状況</h2>

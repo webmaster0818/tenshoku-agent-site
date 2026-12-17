@@ -24,17 +24,17 @@ const ranking = [
   { rank: 6, slug: "yakult", name: "ヤクルト本社", salary: "約854万円", term: "2026年3月期", note: "乳酸菌研究を核に40の国・地域で事業を展開しています。", hd: false, field: "乳酸菌飲料" },
   { rank: 7, slug: "nissin-hd", name: "日清食品HD", salary: "約842万円", term: "2026年3月期", note: "平均39.5歳・勤続8.7年(HD単体)と、食品大手では珍しい流動型の構成です。", hd: true, field: "即席麺" },
   { rank: 8, slug: "toyo-suisan", name: "東洋水産（マルちゃん）", salary: "約698万円", term: "2026年3月期", note: "即席麺・水産の大手です。マルちゃんブランドの北米即席麺事業が成長を牽引しています。", hd: false, field: "即席麺・水産" },
-  { rank: 9, slug: "calbee", name: "カルビー", salary: "約685万円", term: "2026年3月期", note: "スナック最大手です。前期819万円からの低下は工場勤務の無期契約社員を正社員等級へ統合し単体従業員が+1,421名となった算入範囲の変化によるもので、待遇の引き下げを意味するものではありません。", hd: false, field: "スナック菓子" },
+  { rank: 9, slug: "calbee", name: "カルビー", salary: "約685万円", term: "2026年3月期", note: "スナック最大手です。2026年3月期から無期転換社員1,338名を従業員数に含めており、前期819万円とは算定範囲が異なります。有価証券報告書に記載の対前事業年度増減率は+0.6%です。", hd: false, field: "スナック菓子" },
 ];
 
 const faqData = [
   {
     q: "食品・飲料業界で平均年収が一番高いのはどこですか？",
-    a: "有価証券報告書(IR BANK掲載値を2026年9月8日確認)では、アサヒグループホールディングスが約1,335万円(2025年12月期・持株会社単体)でトップです。サントリー食品インターナショナル約1,170万円、味の素約1,061万円が続きます。アサヒ・キリン・明治・日清食品は持株会社単体の数値で、事業会社の平均とは母集団が異なる点にご注意ください。",
+    a: "各社の有価証券報告書の原本(2026年12月17日確認)では、アサヒグループホールディングスが約1,335万円(2025年12月期・持株会社単体)でトップです。サントリー食品インターナショナル約1,170万円、味の素約1,061万円が続きます。アサヒ・キリン・明治・日清食品は持株会社単体の数値で、事業会社の平均とは母集団が異なる点にご注意ください。",
   },
   {
     q: "持株会社(HD)の年収と事業会社の年収は違うのですか？",
-    a: "違います。有価証券報告書の平均年間給与は「提出会社単体」の数値で、持株会社の場合は本社機能に勤める社員中心の平均です。アサヒビールやキリンビールなど事業会社の全社員平均とは異なります(事業会社単体の有価証券報告書は提出されないため公表値がありません)。グループの給与水準を示す参考指標としてご覧ください。",
+    a: "違います。有価証券報告書の平均年間給与は「提出会社単体」の数値で、持株会社の場合は本社機能に勤める社員中心の平均です。アサヒビールやキリンビールなど事業会社の全社員平均とは異なります。なお、2026年3月期の有価証券報告書には主な事業会社の値も記載されており、株式会社明治は8,517千円、日清食品株式会社は7,622,267円です(12月期のアサヒ・キリンの有価証券報告書には事業会社の平均年間給与の記載がありません)。グループの給与水準を示す参考指標としてご覧ください。",
   },
   {
     q: "ビール3社(アサヒ・キリン・サントリー)の年収に差はありますか？",
@@ -42,7 +42,7 @@ const faqData = [
   },
   {
     q: "食品業界の年収は上がっていますか？",
-    a: "会社により分かれます(2026年9月8日・IR BANK掲載の有価証券報告書の数値で確認)。アサヒGHD(+117万円)・サントリー食品(+9万円で2年連続上昇)・味の素(+25万円)は上昇した一方、日清食品HDは微減でした。カルビーは前期比134万円低下していますが、これは無期契約社員を正社員等級体系へ統合し単体従業員が+1,421名となった算入範囲の変化によるもので、待遇の引き下げを意味しません。業績連動と制度変更の両方が数値を動かす業界のため、単年ではなく、推移と注記をあわせてご確認いただくことをおすすめします。",
+    a: "会社により分かれます(各社の有価証券報告書の原本で2026年12月17日に確認)。アサヒGHD(+117万円)・明治HD(+29万円)・味の素(+25万円)・ヤクルト本社(+16万円)・サントリー食品(+9万円で2年連続上昇)は上昇し、東洋水産は+0.1%とほぼ横ばいでした。一方、日清食品HDは△4.3%、キリンHDは約2万円の減少です。カルビーは前期比134万円低下していますが、2026年3月期から無期転換社員1,338名を従業員数に含めたことで算定範囲が変わっており、有価証券報告書に記載の対前事業年度増減率は+0.6%です。業績と算定範囲の両方で数値が動くため、単年ではなく、推移と注記をあわせてご確認いただくことをおすすめします。",
   },
   {
     q: "食品大手の中途採用はどこに応募すればいいですか？",
@@ -54,7 +54,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "食品・飲料業界の年収ランキング【有価証券報告書準拠】",
-  dateModified: "2026-09-08",
+  dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/shokuhin-salary/" },
@@ -117,7 +117,44 @@ export default function ShokuhinSalaryRanking() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※各社の有価証券報告書「従業員の状況」に記載された平均年間給与（提出会社・賞与含む）です。IR BANK掲載値を2026年9月8日に確認しました。アサヒ・キリン・明治・日清食品は持株会社単体の数値です。12月期と3月期が混在するため、単純比較の際は時点差にご留意ください。
+          ※各社の有価証券報告書「従業員の状況」に記載された平均年間給与（提出会社・賞与含む）です。直近3期分を各社の有価証券報告書の原本（EDINET）で2026年12月17日に確認しました。金額は万円未満を切り捨て、増減額は切り捨て後の値の差で示しています。アサヒ・キリン・明治・日清食品は持株会社単体の数値です。12月期と3月期が混在するため、単純比較の際は時点差にご留意ください。
+        </p>
+
+        <h2>食品・飲料9社の平均年間給与の推移（直近3期・有価証券報告書の原本）</h2>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">会社</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">2024年3月期</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">2025年3月期</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">2026年3月期</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                { name: "アサヒグループHD（12月期）", d1: "S100T4G7", v1: "12,326,738円", d2: "S100VHC1", v2: "12,181,758円", d3: "S100YSGA", v3: "13,351,606円" },
+                { name: "サントリー食品インターナショナル（12月期）", d1: "S100T62P", v1: "11,142,087円", d2: "S100VHVQ", v2: "11,611,682円", d3: "S100XSOA", v3: "11,708,279円" },
+                { name: "味の素", d1: "S100TNWR", v1: "10,727,465円", d2: "S100VXJA", v2: "10,367,410円", d3: "S100Y992", v3: "10,613,479円" },
+                { name: "キリンHD（12月期）", d1: "S100T4MO", v1: "9,565,557円", d2: "S100VH7L", v2: "10,007,382円", d3: "S100XTVS", v3: "9,985,539円" },
+                { name: "明治HD", d1: "S100TW0N", v1: "10,368千円", d2: "S100W6WK", v2: "9,098千円", d3: "S100YILP", v3: "9,380千円" },
+                { name: "ヤクルト本社", d1: "S100TLP1", v1: "9,067,789円", d2: "S100W0D2", v2: "8,384,792円", d3: "S100YCBJ", v3: "8,549,009円" },
+                { name: "日清食品HD", d1: "S100TR1G", v1: "7,721,488円", d2: "S100W2GG", v2: "8,805,270円", d3: "S100YEWB", v3: "8,425,365円" },
+                { name: "東洋水産", d1: "S100TTWS", v1: "6,370千円", d2: "S100W6LA", v2: "6,982千円", d3: "S100YDW0", v3: "6,986千円" },
+                { name: "カルビー", d1: "S100TQWG", v1: "7,702千円", d2: "S100VYXR", v2: "8,199千円", d3: "S100YEHI", v3: "6,856千円" },
+              ].map((r) => (
+                <tr key={r.name} className="border-b border-border">
+                  <td className="py-3 px-4 font-bold text-navy">{r.name}</td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.d1}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">{r.v1}</a></td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.d2}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">{r.v2}</a></td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.d3}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">{r.v3}</a></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">
+          ※提出会社の平均年間給与を、各期の有価証券報告書の原本（EDINET、2026年12月17日確認）から記載単位のまま転記しています。金額から原本のPDFを開けます。「12月期」の会社は、左から2023年・2024年・2025年の12月期の値です。算定範囲は期によって変わる場合があります。
         </p>
 
         <h2>各社の特徴と転職ガイド</h2>
@@ -145,7 +182,7 @@ export default function ShokuhinSalaryRanking() {
           </div>
           <div className="card-hover p-5">
             <h3 className="font-bold text-navy mb-2 text-sm">業績連動・決算期で変動</h3>
-            <p className="text-xs text-text-secondary leading-relaxed">賞与の業績連動や算入範囲の変更で年度により大きく動きます(アサヒ+117万円、カルビーは制度変更由来の-134万円が典型例)。12月期と3月期の混在にもご留意ください。</p>
+            <p className="text-xs text-text-secondary leading-relaxed">賞与の業績連動や算入範囲の変更で年度により大きく動きます(アサヒ+117万円、カルビーは算定範囲の変更で-134万円)。12月期と3月期の混在にもご留意ください。</p>
           </div>
         </div>
 

@@ -30,11 +30,11 @@ const ranking = [
 const faqData = [
   {
     q: "ゼネコンで平均年収が一番高いのはどこですか？",
-    a: "有価証券報告書(IR BANK掲載値を2026年9月12日確認)では、鹿島建設が約1,245万円(2026年3月期)でトップです。大林組が約1,239万円と6万円差で続き、大成建設約1,191万円まで、スーパーゼネコン3社が1,200万円前後に並びます。準大手でも西松建設が約1,061万円と1,000万円を超えています。",
+    a: "各社の有価証券報告書の原本(2026年12月17日確認)では、鹿島建設が約1,245万円(2026年3月期)でトップです。大林組が約1,239万円と6万円差で続き、大成建設約1,191万円まで、スーパーゼネコン3社が1,200万円前後に並びます。準大手でも西松建設が約1,061万円と1,000万円を超えています。",
   },
   {
     q: "ゼネコンの年収は上がっていますか？",
-    a: "収録9社のうち8社が直近期に上昇しています(2026年9月12日・IR BANK掲載の有価証券報告書の数値で確認)。特に西松建設(2年で+227万円)・戸田建設(2年で+197万円)・大林組(2年で+173万円)・大成建設(直近期+133万円)の伸びが大きく、建設需要と処遇改善が反映されています。唯一、長谷工コーポレーションは直近期▼18万円ですが、その前期に+94万円上昇していました。",
+    a: "収録9社のうち8社が直近期に上昇しています(各社の有価証券報告書の原本で2026年12月17日に確認)。特に西松建設(2年で+227万円)・戸田建設(2年で+197万円)・大林組(2年で+173万円)・大成建設(直近期+133万円)の伸びが大きくなっています。唯一、長谷工コーポレーションは直近期▼18万円ですが、その前期に+94万円上昇していました。",
   },
   {
     q: "この数値は施工管理の平均年収ですか？",
@@ -54,7 +54,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "建設ゼネコンの年収ランキング【有価証券報告書準拠】",
-  dateModified: "2026-09-12",
+  dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/kensetsu-salary/" },
@@ -116,7 +116,44 @@ export default function KensetsuSalaryRanking() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※各社の有価証券報告書「従業員の状況」記載の平均年間給与（提出会社・賞与含む）です。IR BANK掲載値を2026年9月12日に確認しました。いずれも2026年3月期で時点が揃っています。竹中工務店は非上場のため有価証券報告書ベースの比較対象外です。
+          ※各社の有価証券報告書「従業員の状況」記載の平均年間給与（提出会社・賞与含む）です。直近3期分を各社の有価証券報告書の原本（EDINET）で2026年12月17日に確認しました。金額は万円未満を切り捨て、増減額は切り捨て後の値の差で示しています。清水建設は契約社員を除く従業員の平均です。いずれも2026年3月期で時点が揃っています。竹中工務店は非上場のため有価証券報告書ベースの比較対象外です。
+        </p>
+
+        <h2>ゼネコン9社の平均年間給与の推移（直近3期・有価証券報告書の原本）</h2>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">会社</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">2024年3月期</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">2025年3月期</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">2026年3月期</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                { name: "鹿島建設", d1: "S100TP3I", v1: "11,771,990円", d2: "S100W14C", v2: "11,847,369円", d3: "S100YGGI", v3: "12,454,406円" },
+                { name: "大林組", d1: "S100TXH2", v1: "10,660,340円", d2: "S100W0FJ", v2: "11,404,238円", d3: "S100YITC", v3: "12,393,648円" },
+                { name: "大成建設", d1: "S100TL7V", v1: "10,246,769円", d2: "S100VY00", v2: "10,580,204円", d3: "S100YBGF", v3: "11,910,134円" },
+                { name: "西松建設", d1: "S100TRPW", v1: "8,340千円", d2: "S100W4Y9", v2: "9,752千円", d3: "S100YEDU", v3: "10,618千円" },
+                { name: "清水建設", d1: "S100TSMP", v1: "9,821千円", d2: "S100W7C5", v2: "10,116千円", d3: "S100YDXD", v3: "10,431千円" },
+                { name: "長谷工コーポレーション", d1: "S100TQ78", v1: "9,634,304円", d2: "S100W5AH", v2: "10,578,846円", d3: "S100YJVQ", v3: "10,399,403円" },
+                { name: "戸田建設", d1: "S100TV43", v1: "8,411,280円", d2: "S100W4H2", v2: "9,410,230円", d3: "S100YG3E", v3: "10,382,444円" },
+                { name: "五洋建設", d1: "S100TRIE", v1: "8,894,342円", d2: "S100W0M5", v2: "9,253,158円", d3: "S100YF3Y", v3: "9,358,808円" },
+                { name: "熊谷組", d1: "S100TUWN", v1: "8,481,654円", d2: "S100W6FA", v2: "8,493,850円", d3: "S100YK9Q", v3: "9,179,351円" },
+              ].map((r) => (
+                <tr key={r.name} className="border-b border-border">
+                  <td className="py-3 px-4 font-bold text-navy">{r.name}</td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.d1}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">{r.v1}</a></td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.d2}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">{r.v2}</a></td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.d3}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">{r.v3}</a></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">
+          ※提出会社の平均年間給与を、各期の有価証券報告書の原本（EDINET、2026年12月17日確認）から記載単位のまま転記しています。金額から原本のPDFを開けます。算定範囲は期によって変わる場合があります。
         </p>
 
         <h2>各社の特徴と転職ガイド</h2>

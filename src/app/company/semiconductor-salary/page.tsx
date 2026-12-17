@@ -23,7 +23,7 @@ const ranking = [
   { rank: 4, slug: "advantest", name: "アドバンテスト", salary: "約1,097万円", term: "2026年3月期", note: "半導体テスタ（試験装置）で世界トップクラスのメーカーです。単体は連結の3割弱の人員であり、グループ全体の給与水準を示す値ではない点にご注意ください。", hd: false, field: "半導体試験装置" },
   { rank: 5, slug: "screen-hd", name: "SCREENホールディングス", salary: "約1,080万円", term: "2026年3月期", note: "半導体洗浄装置などを手がけるSCREENグループの純粋持株会社です。有価証券報告書の数値は持株会社単体653名（本社機能中心）の平均であり、SCREENセミコンダクターソリューションズ等の事業会社の水準を示す値ではない点にご注意ください。", hd: true, field: "洗浄装置（グループ）" },
   { rank: 6, slug: "murata", name: "村田製作所", salary: "約838万円", term: "2026年3月期", note: "積層セラミックコンデンサ（MLCC）で世界シェア首位級の、スマホ・車載向けを支える京都の電子部品大手です。装置ではなく電子部品・デバイスのメーカーです。", hd: false, field: "電子部品（MLCC）" },
-  { rank: 7, slug: "tokyo-seimitsu", name: "東京精密", salary: salaryMan("tokyo-seimitsu"), term: "2026年3月期", note: "プローバ・ウェーハダイシング等の計測・加工装置と精密測定機器のメーカーです（ACCRETECHブランド）。前事業年度比+5.7%で、IR BANK集計の推移では過去12年の最高水準です。", hd: false, field: "計測・加工装置" },
+  { rank: 7, slug: "tokyo-seimitsu", name: "東京精密", salary: salaryMan("tokyo-seimitsu"), term: "2026年3月期", note: "プローバ・ウェーハダイシング等の計測・加工装置と精密測定機器のメーカーです（ACCRETECHブランド）。前事業年度比+5.7%で、2015年3月期から2026年3月期までの12期で最も高い値です（各期の有価証券報告書の原本で2026年12月17日に確認）。", hd: false, field: "計測・加工装置" },
   { rank: 8, slug: "rohm", name: "ローム", salary: "約803万円", term: "2026年3月期", note: "京都本社の半導体メーカーです。パワー半導体・カスタムLSIが主力で、SiCパワー半導体への投資を拡大しています。装置ではなく半導体デバイスそのものを製造しています。", hd: false, field: "半導体（パワー・LSI）" },
   { rank: 9, slug: "renesas", name: "ルネサスエレクトロニクス", salary: "約749万円", term: "2025年12月期", note: "マイコン(MCU)中心の半導体デバイス大手です。12月決算のため2025年12月期が最新確定値です。889万→809万→749万円と直近3年は減少傾向にあり、装置メーカー群との差にはデバイス市況の年度間変動も影響しています。", hd: false, field: "半導体デバイス(マイコン)" },
 ];
@@ -55,7 +55,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "半導体業界の年収ランキング【有価証券報告書準拠】",
-  dateModified: "2026-10-17",
+  dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/semiconductor-salary/" },

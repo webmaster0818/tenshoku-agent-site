@@ -22,14 +22,14 @@ const ranking = [
   { rank: 4, slug: "eisai", name: "エーザイ", salary: "約1,123万円", term: "2026年3月期", note: "認知症薬レカネマブが事業の柱です。平均勤続18.5年の長期就業型です。", hd: false, field: "神経・がん" },
   { rank: 5, slug: "daiichisankyo", name: "第一三共", salary: "約1,097万円", term: "2026年3月期", note: "ADC(エンハーツ)でがん領域が急伸しています。平均勤続19.9年は収録8社で最長です。", hd: false, field: "がん・ADC" },
   { rank: 6, slug: "ono-yakuhin", name: "小野薬品工業", salary: "約1,093万円", term: "2026年3月期", note: "オプジーボによるがん免疫領域が主力です。なお、有価証券報告書の注記によると、2026年3月期から基準外賃金を含めて算出されているため、前期以前の値との単純な比較はできません。", hd: false, field: "がん免疫" },
-  { rank: 7, slug: "shionogi", name: "塩野義製薬", salary: "約1,030万円", term: "2026年3月期", note: "感染症のリーディングカンパニーです。2年連続で上昇し、1,000万円台に到達しました。", hd: false, field: "感染症" },
+  { rank: 7, slug: "shionogi", name: "塩野義製薬", salary: "約1,030万円", term: "2026年3月期", note: "感染症のリーディングカンパニーです。2025年3月期から法定外福利厚生を含む値に変わっているため、2024年3月期以前との単純な比較はできません。", hd: false, field: "感染症" },
   { rank: 8, slug: "otsuka-hd", name: "大塚ホールディングス", salary: "約1,000万円", term: "2025年12月期", note: "大塚製薬・大鵬薬品等の持株会社です。HD単体は少数精鋭の本社機能の数値です。", hd: true, field: "医薬+NC" },
 ];
 
 const faqData = [
   {
     q: "製薬業界で平均年収が一番高いのはどこですか？",
-    a: "有価証券報告書(IR BANK掲載値を2026年9月6日確認)では、中外製薬が約1,350万円(2025年12月期)でトップです。武田薬品工業 約1,144万円、アステラス製薬 約1,131万円、エーザイ 約1,123万円が続きます。中外製薬は直近期に143万円上昇しており、業績連動賞与の影響が大きいと考えられます(有価証券報告書の記載からはは、内訳までは特定できません)。",
+    a: "各社の有価証券報告書の原本(2026年12月17日確認)では、中外製薬が約1,350万円(2025年12月期)でトップです。武田薬品工業 約1,144万円、アステラス製薬 約1,131万円、エーザイ 約1,123万円が続きます。中外製薬は直近期に143万円上昇しました。",
   },
   {
     q: "この数値はMR・研究職の平均年収ですか？",
@@ -37,7 +37,7 @@ const faqData = [
   },
   {
     q: "製薬業界の年収は上がっていますか？",
-    a: "収録8社のうち6社が直近期に上昇しています(2026年9月6日・IR BANK掲載の有価証券報告書の数値で確認)。特に中外製薬(+143万円)・エーザイ(+68万円)・武田薬品(+41万円)の上昇が目立ちます。なお、小野薬品は2026年3月期から基準外賃金を含めて算出されているため(有価証券報告書の注記)、前期との単純な比較はできません。一方で第一三共・大塚HDは微減で、会社による差があります。",
+    a: "収録8社のうち6社が直近期に上昇しています(各社の有価証券報告書の原本で2026年12月17日に確認)。上昇額は中外製薬(+143万円)・アステラス製薬(+85万円)・エーザイ(+68万円)・武田薬品(+41万円)の順に大きくなっています。なお、小野薬品は2026年3月期から基準外賃金を含めて算出されているため(有価証券報告書の注記)、前期との単純な比較はできません。一方で第一三共は約17万円、大塚HDは約63万円下がっており、会社による差があります。",
   },
   {
     q: "未経験から製薬業界へ転職できますか？",
@@ -53,7 +53,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "製薬業界の年収ランキング【有価証券報告書準拠】",
-  dateModified: "2026-09-06",
+  dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/seiyaku-salary/" },
@@ -116,7 +116,43 @@ export default function SeiyakuSalaryRanking() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※各社の有価証券報告書「従業員の状況」記載の平均年間給与（提出会社・賞与含む）です。IR BANK掲載値を2026年9月6日に確認しています。大塚ホールディングスのみ持株会社単体の数値です。決算期が各社で異なるため、単純比較の際は時点差にご留意ください。
+          ※各社の有価証券報告書「従業員の状況」記載の平均年間給与（提出会社・賞与含む）です。直近3期分を各社の有価証券報告書の原本（EDINET）で2026年12月17日に確認しました。金額は万円未満を切り捨て、増減額は切り捨て後の値の差で示しています。大塚ホールディングスのみ持株会社単体の数値です。決算期が各社で異なるため、単純比較の際は時点差にご留意ください。
+        </p>
+
+        <h2>製薬8社の平均年間給与の推移（直近3期・有価証券報告書の原本）</h2>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">会社</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">2024年3月期</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">2025年3月期</th>
+                <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy">2026年3月期</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                { name: "中外製薬（12月期）", d1: "S100T5H8", v1: "11,980,884円", d2: "S100VHBT", v2: "12,073,828円", d3: "S100XTBJ", v3: "13,507,769円" },
+                { name: "武田薬品工業", d1: "S100TNTP", v1: "10,813千円", d2: "S100W07G", v2: "11,038千円", d3: "S100YB5L", v3: "11,445千円" },
+                { name: "アステラス製薬", d1: "S100TNPZ", v1: "11,104,334円", d2: "S100VXR3", v2: "10,462,753円", d3: "S100YBPK", v3: "11,315,057円" },
+                { name: "エーザイ", d1: "S100TM93", v1: "10,538,622円", d2: "S100VXIO", v2: "10,556,563円", d3: "S100YB05", v3: "11,233,821円" },
+                { name: "第一三共", d1: "S100TLVV", v1: "11,134,849円", d2: "S100W17I", v2: "11,142,879円", d3: "S100YEY0", v3: "10,976,771円" },
+                { name: "小野薬品工業", d1: "S100TMQ7", v1: "9,868,642円", d2: "S100VY8R", v2: "10,173,024円", d3: "S100YA20", v3: "10,935,334円" },
+                { name: "塩野義製薬", d1: "S100TPGD", v1: "9,644,010円", d2: "S100VZCM", v2: "10,034,029円", d3: "S100YF57", v3: "10,300,842円" },
+                { name: "大塚ホールディングス（12月期）", d1: "S100T6VU", v1: "10,456,264円", d2: "S100VJ30", v2: "10,634,077円", d3: "S100XUA7", v3: "10,004,876円" },
+              ].map((r) => (
+                <tr key={r.name} className="border-b border-border">
+                  <td className="py-3 px-4 font-bold text-navy">{r.name}</td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.d1}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">{r.v1}</a></td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.d2}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">{r.v2}</a></td>
+                  <td className="py-3 px-4"><a href={`https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/${r.d3}.pdf`} target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">{r.v3}</a></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">
+          ※提出会社の平均年間給与を、各期の有価証券報告書の原本（EDINET、2026年12月17日確認）から記載単位のまま転記しています。金額から原本のPDFを開けます。「12月期」の会社は、左から2023年・2024年・2025年の12月期の値です。算定範囲は期によって変わる場合があります。
         </p>
 
         <h2>各社の特徴と転職ガイド</h2>
@@ -144,7 +180,7 @@ export default function SeiyakuSalaryRanking() {
           </div>
           <div className="card-hover p-5">
             <h3 className="font-bold text-navy mb-2 text-sm">業績連動・決算期で変動</h3>
-            <p className="text-xs text-text-secondary leading-relaxed">主力品の伸びで賞与が動きます(中外製薬の直近+143万円が典型例)。12月期決算(中外・大塚)と3月期決算が混在する点にもご留意ください。</p>
+            <p className="text-xs text-text-secondary leading-relaxed">平均年間給与は賞与を含むため、年度により動きます(中外製薬は直近期に+143万円、大塚HDは約63万円の減少)。12月期決算(中外・大塚)と3月期決算が混在する点にもご留意ください。</p>
           </div>
         </div>
 

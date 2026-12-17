@@ -119,7 +119,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※数値は有価証券報告書（提出会社）に基づく全社平均です。カルビーは2026年3月期に単体従業員が3,711名へ+1,421名増加しており（工場勤務の無期契約社員を正社員等級体系へ統合する人事制度変更と整合）、平均年間給与が前期の約819万円から約685万円へ変化したのは算入範囲の変化によるものです。待遇の引き下げを意味するものではありません。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YEHI.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月19日提出）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VYXR.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同</a>（8,199千円、いずれもEDINETで2026年12月17日確認）に基づく提出会社単体の平均です。2026年3月期の平均年間給与は6,856千円（対前事業年度増減率0.6%）です。有価証券報告書には、従来は従業員に含めていなかった無期転換社員1,338名を2026年3月期から従業員数に含めた旨が注記されています。カルビーは2026年3月期に単体従業員が3,711名へ+1,421名増加しており（工場勤務の無期契約社員を正社員等級体系へ統合する人事制度変更と整合）、平均年間給与が前期の約819万円から約685万円へ変化したのは算入範囲の変化によるものです。待遇の引き下げを意味するものではありません。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">カルビーの中途採用の状況</h2>
