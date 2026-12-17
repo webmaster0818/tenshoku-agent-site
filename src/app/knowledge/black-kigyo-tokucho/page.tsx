@@ -264,6 +264,7 @@ export default function Page() {
 
         <h2>関連ページ</h2>
         <ul className="mb-10">
+          <li><Link href="/review/jobtalk/" className="text-teal font-bold hover:underline">転職会議の評判</Link></li>
           <li><Link href="/knowledge/kaisha-yamekata/" className="text-teal font-bold hover:underline">会社の辞め方（民法・労働基準法と退職後の手続き）</Link></li>
           <li><Link href="/knowledge/zangyo-average/" className="text-teal font-bold hover:underline">残業時間の平均</Link></li>
           <li><Link href="/knowledge/annual-holidays-120/" className="text-teal font-bold hover:underline">年間休日120日</Link></li>

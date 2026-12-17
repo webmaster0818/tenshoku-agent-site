@@ -261,6 +261,7 @@ export default function Page() {
 
         <h2>関連ページ</h2>
         <ul className="mb-10">
+          <li><Link href="/review/jobtalk/" className="text-teal font-bold hover:underline">転職会議の評判</Link></li>
           <li><Link href="/review/bizreach/" className="text-teal font-bold hover:underline">ビズリーチの評判</Link></li>
           <li><Link href="/review/miidas/" className="text-teal font-bold hover:underline">ミイダスの評判</Link></li>
           <li><Link href="/knowledge/multiple/" className="text-teal font-bold hover:underline">転職サービスの複数利用・掛け持ちのコツ</Link></li>

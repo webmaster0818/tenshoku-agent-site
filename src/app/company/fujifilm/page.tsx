@@ -224,6 +224,7 @@ export default function CompanyCareer() {
         <div className="mt-10 pt-8 border-t border-border">
           <h3 className="font-bold text-navy mb-4">関連ページ</h3>
           <div className="flex flex-col sm:flex-row gap-3 flex-wrap">
+            <Link href="/knowledge/fujifilm-dai2-shinsotsu/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">富士フイルムに第二新卒で入れるか</Link>
             <Link href="/company/maker-salary/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">メーカー年収ランキング</Link>
             <Link href="/company/olympus/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">オリンパス転職ガイド</Link>
             <Link href="/company/terumo/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">テルモ転職ガイド</Link>

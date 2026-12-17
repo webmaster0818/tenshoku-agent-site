@@ -20,6 +20,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/workport/", name: "ワークポート", tag: "全職種・全国拠点" },
       { href: "/review/en-tenshoku/", name: "エン転職", tag: "求人サイト・取材型" },
       { href: "/review/rikunabi-next/", name: "リクナビNEXT", tag: "求人サイト・Indeed Japan提供" },
+      { href: "/review/jobtalk/", name: "転職会議", tag: "企業の口コミ・求人サイト" },
       { href: "/review/ecareer/", name: "イーキャリア", tag: "求人サイト・ソフトバンクグループ" },
       { href: "/review/en-agent/", name: "エン エージェント", tag: "30-40代・経験を活かす転職" },
       { href: "/review/jac/", name: "JACリクルートメント", tag: "ハイクラス" },

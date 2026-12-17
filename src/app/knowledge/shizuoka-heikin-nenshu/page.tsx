@@ -140,6 +140,7 @@ const faq = [
 const related: [string, string][] = [
   ["愛知県の平均年収", "/knowledge/aichi-heikin-nenshu/"],
   ["長野県の平均年収", "/knowledge/nagano-heikin-nenshu/"],
+  ["鹿児島県の平均年収", "/knowledge/kagoshima-heikin-nenshu/"],
   ["千葉県の平均年収", "/knowledge/chiba-heikin-nenshu/"],
   ["転職で年収は上がるのか", "/knowledge/tenshoku-nenshu-agaru/"],
   ["名古屋の転職エージェント", "/area/nagoya/"],

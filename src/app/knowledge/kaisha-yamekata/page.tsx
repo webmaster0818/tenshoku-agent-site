@@ -248,6 +248,7 @@ export default function Page() {
 
         <h2>関連ページ</h2>
         <ul className="mb-10">
+          <li><Link href="/knowledge/yukyu-tsukaikiru/" className="text-teal font-bold hover:underline">有給休暇を使い切る方法</Link></li>
           <li><Link href="/knowledge/black-kigyo-tokucho/" className="text-teal font-bold hover:underline">ブラック企業の特徴</Link></li>
           <li><Link href="/knowledge/when-to-start/" className="text-teal font-bold hover:underline">転職エージェントに登録するタイミング</Link></li>
           <li><Link href="/knowledge/flow/" className="text-teal font-bold hover:underline">転職エージェント利用の流れ</Link></li>

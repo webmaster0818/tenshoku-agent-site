@@ -66,6 +66,7 @@ const related: [string, string][] = [
   ["花王への転職は難しい？平均年収と中途採用", "/company/kao/"],
   ["化粧品・日用品メーカーの年収ランキング", "/company/keshohin-salary/"],
   ["味の素に第二新卒で入れるか", "/knowledge/ajinomoto-dai2-shinsotsu/"],
+  ["富士フイルムに第二新卒で入れるか", "/knowledge/fujifilm-dai2-shinsotsu/"],
   ["社会人2年目の転職", "/knowledge/shakaijin-2nenme-tenshoku/"],
   ["第二新卒におすすめの転職エージェント", "/type/second-new-grad/"],
 ];
