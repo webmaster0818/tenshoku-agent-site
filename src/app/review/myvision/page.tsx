@@ -463,7 +463,7 @@ export default function MyvisionReview() {
           <div className="card-hover p-5">
             <h3 className="font-bold text-navy mb-2">他サービスの方が合う人</h3>
             <ul className="space-y-1 text-sm text-text-secondary list-disc pl-4">
-              <li>M&amp;A仲介・FAS・PEファンドなど金融系も見たい人 →<Link href="/review/newma/" className="text-teal underline">NewMA</Link>との併用が候補です</li>
+              <li>M&amp;A仲介・FAS・PEファンドなど金融系も見たい人 →<Link href="/review/newma/" className="text-teal underline">NewMA</Link>や<Link href="/review/remedy/" className="text-teal underline">リメディ</Link>との併用が候補です</li>
               <li>コンサル以外の職種も幅広く見たい人 →<Link href="/review/recruit-agent/" className="text-teal underline">リクルートエージェント</Link>や<Link href="/review/doda/" className="text-teal underline">doda</Link>などの総合型が向きます</li>
               <li>スカウトを待ちながら市場価値を測りたい人 →<Link href="/review/bizreach/" className="text-teal underline">ビズリーチ</Link>が選択肢になります</li>
             </ul>

@@ -208,6 +208,7 @@ export default function Page() {
         <h2>30代女性の転職で使える当サイトのページ</h2>
         <ul className="mb-10">
           <li><Link href="/type/women/" className="text-teal font-bold hover:underline">女性におすすめの転職エージェント</Link>：女性向けのサービスを公式データで比較</li>
+          <li><Link href="/review/realme-career/" className="text-teal font-bold hover:underline">リアルミーキャリアの口コミ・評判</Link>：時短勤務の正社員求人を扱う転職エージェントの集計結果</li>
           <li><Link href="/age/30s/" className="text-teal font-bold hover:underline">30代におすすめの転職エージェント</Link>：30代向けのサービスの比較</li>
           <li><Link href="/knowledge/annual-holidays-120/" className="text-teal font-bold hover:underline">年間休日120日</Link>：休日数を条件に求人を比べるときの目安</li>
           <li><Link href="/knowledge/tedori-gesshu-30man/" className="text-teal font-bold hover:underline">手取り30万円の額面</Link>：転職先の提示月給から手取りを逆算するときの目安</li>

@@ -240,6 +240,7 @@ export default function Page() {
           <li><Link href="/knowledge/senryaku-consul-tenshoku/" className={link}>戦略コンサルへの転職</Link></li>
           <li><Link href="/knowledge/kouninkaikeishi-nenshu-3000man/" className={link}>公認会計士で年収3000万円は可能か</Link></li>
           <li><Link href="/type/high-class/" className={link}>ハイクラス向けの転職エージェント</Link></li>
+          <li><Link href="/review/remedy/" className={link}>リメディの口コミ・評判（不動産ファンド・PEファンドの転職支援）</Link></li>
           <li><Link href="/knowledge/nenshu-400man-shokugyo/" className={link}>年収400万円台の職業</Link></li>
         </ul>
 

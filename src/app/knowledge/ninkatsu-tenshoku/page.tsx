@@ -236,7 +236,7 @@ export default function Page() {
         </div>
         <p className="mb-10">
           転職エージェントとの面談の準備は<Link href="/knowledge/interview-prep/" className={link}>転職エージェントとの面談の進め方</Link>、30代女性の転職は<Link href="/knowledge/30dai-josei-tenshoku/" className={link}>30代女性の転職</Link>、条件交渉の進め方は<Link href="/knowledge/how-to-choose/" className={link}>転職エージェントの選び方</Link>にまとめています。
-          女性向けの転職支援は<Link href="/type/women/" className={link}>女性向けの転職エージェント比較</Link>に掲載しています。
+          女性向けの転職支援は<Link href="/type/women/" className={link}>女性向けの転職エージェント比較</Link>、入社時から時短勤務ができる正社員求人を扱うサービスは<Link href="/review/realme-career/" className={link}>リアルミーキャリアの口コミ・評判</Link>に掲載しています。
         </p>
 
         <h2>よくある質問</h2>

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/review/ties/" },
   title: TITLE,
   description:
-    "タイズの評判を、Googleマップの評価（4.6・250件）と厚生労働省に登録された就職者数（令和7年度1,836人）で確認しています。運営会社・許可番号・求人数・対象職種・費用・相談の流れを公式情報で整理しています（2026年12月3日確認）。",
+    "タイズの評判を、Googleマップの評価（4.6・250件）と厚生労働省に登録された就職者数（令和7年度1,836人）で確認しています。運営会社・許可番号・求人数・対象職種・費用・相談の流れを公式情報で整理しています（2026年12月17日更新）。",
   openGraph: {
     images: ["/opengraph-image.jpg"],
     title: TITLE,
@@ -23,7 +23,7 @@ const articleJsonLd = {
   "@type": "Article",
   headline: TITLE,
   datePublished: "2026-12-03",
-  dateModified: "2026-12-03",
+  dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/ties/" },
@@ -33,11 +33,11 @@ const articleJsonLd = {
 const faqData = [
   {
     q: "タイズとはどのような転職エージェントですか？",
-    a: "株式会社タイズ（大阪市北区梅田、2005年7月設立）が運営する、メーカーへの転職に特化した転職エージェントです。会社概要では、事業内容を「メーカー業界およびコンサルティング業界に特化した人材紹介事業、採用代行事業」としています。公式サイトでは「創業以来、関西メーカー一筋に転職支援を行ってきた」と案内しており、現在は大阪本社のほかに関東営業所（東京都港区）と東海営業所（名古屋市）があります（2026年12月3日確認）。",
+    a: "株式会社タイズ（大阪市北区梅田、2005年7月設立）が運営する、メーカーへの転職に特化した転職エージェントです。会社概要では、事業内容を「メーカー業界およびコンサルティング業界に特化した人材紹介事業、採用代行事業」としています。公式サイトでは「創業以来、関西メーカー一筋に転職支援を行ってきた」と案内しており、現在は大阪本社のほかに関東営業所（東京都港区）と東海営業所（名古屋市）があります（2026年12月17日確認）。",
   },
   {
     q: "タイズの利用に費用はかかりますか？",
-    a: "求職者の費用はかかりません。公式サイトの「ご登録から内定・退社、転職までの流れ」に「すべての転職支援サービスは無料です」と記載しています（2026年12月3日確認）。",
+    a: "求職者の費用はかかりません。公式サイトの「ご登録から内定・退社、転職までの流れ」に「すべての転職支援サービスは無料です」と記載しています（2026年12月17日確認）。",
   },
   {
     q: "タイズの口コミ・評判はどうですか？",
@@ -45,19 +45,35 @@ const faqData = [
   },
   {
     q: "関西以外に住んでいても利用できますか？",
-    a: "拠点は大阪本社・関東営業所・東海営業所の3か所で、求人検索では関西のほか北海道・東北から九州・沖縄、海外までの地域を条件に選べます。ただし、公式サイトは関西のメーカーを中心に支援してきたと案内しているため、希望する地域の求人がどの程度あるかは、登録後に担当者へご確認ください（2026年12月3日確認）。",
+    a: "拠点は大阪本社・関東営業所・東海営業所の3か所で、求人検索では関西のほか北海道・東北から九州・沖縄、海外までの地域を条件に選べます。ただし、公式サイトは関西のメーカーを中心に支援してきたと案内しているため、希望する地域の求人がどの程度あるかは、登録後に担当者へご確認ください（2026年12月17日確認）。",
   },
   {
     q: "どのような職種が対象ですか？",
-    a: "公式サイトでは、転職支援が可能な職種の例として、研究開発・設計、生産技術、生産管理、品質管理・保証、製造オペレーター・保全、SE・IT、営業、経営企画・事業企画、経理・財務を挙げています。技術職に限らず、メーカーの営業職や管理部門も対象です（2026年12月3日確認）。",
+    a: "公式サイトでは、転職支援が可能な職種の例として、研究開発・設計、生産技術、生産管理、品質管理・保証、製造オペレーター・保全、SE・IT、営業、経営企画・事業企画、経理・財務を挙げています。技術職に限らず、メーカーの営業職や管理部門も対象です（2026年12月17日確認）。",
   },
   {
     q: "登録すれば必ず求人を紹介してもらえますか？",
-    a: "必ずとは限りません。公式サイトの転職までの流れには「ご経験やご希望によっては、企業側へのご応募や面談などのサービスをご提供できない場合がございます」と記載されています。申し込み後は3営業日を目途に返信があると案内しています（2026年12月3日確認）。",
+    a: "必ずとは限りません。公式サイトの転職までの流れには「ご経験やご希望によっては、企業側へのご応募や面談などのサービスをご提供できない場合がございます」と記載されています。申し込み後は3営業日を目途に返信があると案内しています（2026年12月17日確認）。",
   },
   {
     q: "タイズの求人数はどのくらいですか？",
-    a: "公式サイトのトップページでは、公開求人8,569件、非公開求人5,000件以上と表示されています（2026年12月3日確認）。求人数は日々変わるため、最新の件数は公式サイトでご確認ください。",
+    a: "公式サイトのトップページでは、公開求人8,603件、非公開求人5,000件以上と表示されています（2026年12月17日確認。12月3日は8,569件）。このほか、転職サイト「ミドルの転職」の同社のページには11,164件が掲載されています（同日確認）。同サイト上の掲載数であり、同社が保有する求人の総数ではありません。",
+  },
+  {
+    q: "タイズから連絡が来ないのはなぜですか？",
+    a: "公式サイトでは、申し込み後3営業日を目途に返信し、担当コンサルタントから電話かメールで面談の連絡を行うと案内しています。一方で、経験や希望によっては応募や面談のサービスを提供できない場合があるとも記載されています。3営業日を過ぎても連絡がない場合は、迷惑メールの設定を確認したうえで、大阪本社（06-6343-9391）へ問い合わせる方法があります（2026年12月17日確認）。",
+  },
+  {
+    q: "すぐに転職しない場合や、連絡がしつこいと感じる場合はどうすればよいですか？",
+    a: "公式サイトでは「転職しない方が良い人に無理に転職を勧めることはありません」と説明しており、すぐに転職しない人向けに、求人や業界の情報をLINEで受け取る方法も用意しています。連絡の頻度や手段の希望は、最初の面談で伝えることをおすすめします。なお、正当な理由なく連絡に返信しない場合は、サービスの提供を終了することがあると規約に定められています（2026年12月17日確認）。",
+  },
+  {
+    q: "タイズを退会する方法は？",
+    a: "2026年11月27日付の公式のお知らせでは、登録情報の削除や退会を希望する場合は、お問い合わせフォームまたはメール（privacy2026@ee-ties.com）で連絡するよう案内しています。個人情報に関する窓口として、電話（06-6343-9391、平日10時〜17時）も案内されています。退会専用の手続きページは、当サイトでは確認できませんでした（2026年12月17日確認）。",
+  },
+  {
+    q: "タイズで個人情報の漏えいがあったというのは本当ですか？",
+    a: "公式サイトは2026年11月27日に、マイページへの不正アクセスにより、メッセージ機能の利用者119件の情報が漏えいした可能性があると公表しています。12月15日には別の事案として、登録ページの設定不備により、メールアドレス39,051件などが委託先サービスへ送信され、広告運用事業者が閲覧できる状態だったと公表しました。いずれも対応は完了し、対象者には個別に連絡していると説明しています。詳しくは本ページの「個人情報に関する公式のお知らせ」をご覧ください（2026年12月17日確認）。",
   },
 ];
 
@@ -112,7 +128,7 @@ export default function TiesReview() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
             タイズの評判・口コミは？関西メーカー専門の転職エージェントを公式情報と厚労省データで確認
           </h1>
-          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月3日（公式サイト・会社概要・転職までの流れ、厚生労働省「人材サービス総合サイト」、Googleマップを12月3日に確認）</p>
+          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月17日（公式サイト・会社概要・お知らせ・利用規約を12月17日、厚生労働省「人材サービス総合サイト」とGoogleマップを12月3日に確認）</p>
           <p className="text-text-secondary leading-relaxed">
             タイズは、株式会社タイズが運営するメーカー専門の転職エージェントです。大阪に本社を置き、関西のメーカーへの転職支援を中心に事業を行ってきました。
             本ページでは、運営会社・許可番号・求人数・対象職種・相談の流れを公式サイトで確認し、厚生労働省に登録された就職者数とGoogleマップの評価の傾向をあわせて整理しています。
@@ -132,7 +148,7 @@ export default function TiesReview() {
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
-              <span><strong>公開求人は8,569件、非公開求人は5,000件以上と表示されています</strong>（2026年12月3日時点）。</span>
+              <span><strong>公開求人は8,603件、非公開求人は5,000件以上と表示されています</strong>（2026年12月17日時点）。</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
@@ -142,13 +158,17 @@ export default function TiesReview() {
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
               <span><strong>求職者の費用はかかりません</strong>。公式サイトに「すべての転職支援サービスは無料です」と記載しています。</span>
             </li>
+            <li className="flex items-start gap-2">
+              <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
+              <span><strong>2026年11月と12月に、個人情報に関するお知らせを2件公表しています</strong>。登録を検討している方は、<a href="#privacy-notice" className="underline">公表内容の整理</a>をご確認ください。</span>
+            </li>
           </ul>
         </div>
 
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-10">
           {[
             { label: "令和7年度の就職者数", value: "1,836人" },
-            { label: "公開求人数（12/3時点）", value: "8,569件" },
+            { label: "公開求人数（12/17時点）", value: "8,603件" },
             { label: "設立", value: "2005年7月" },
             { label: "求職者の費用", value: "無料" },
           ].map((s) => (
@@ -161,7 +181,7 @@ export default function TiesReview() {
 
         <FelmatCta slug="taiz" heading="タイズの公式サイトでメーカーの求人紹介を申し込む" note="すべての転職支援サービスは無料です（公式サイト「転職までの流れ」より）。" />
 
-        <h2>タイズの基本データ【2026年12月3日確認】</h2>
+        <h2>タイズの基本データ【2026年12月17日確認】</h2>
         <div className="overflow-x-auto mb-4">
           <table className="w-full text-sm border-collapse">
             <tbody>
@@ -169,10 +189,11 @@ export default function TiesReview() {
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">運営会社</th><td className="px-3 py-2 border-b">株式会社タイズ（代表取締役 今井 良祐、従業員数140名）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">設立</th><td className="px-3 py-2 border-b">2005年7月</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">拠点</th><td className="px-3 py-2 border-b">大阪本社（大阪市北区梅田 ハービスENTオフィスタワー）／関東営業所（東京都港区港南）／東海営業所（名古屋市中村区名駅）</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">拠点の開設時期</th><td className="px-3 py-2 border-b">関東は2023年8月3日に営業部の新設を、東海は2025年4月10日に名古屋への拠点開設を公式サイトで告知。東海営業所は2026年9月7日に現在の所在地へ移転</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">有料職業紹介事業許可番号</th><td className="px-3 py-2 border-b">27-ユ-300393（許可年月日 平成18年7月1日）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">事業内容</th><td className="px-3 py-2 border-b">メーカー業界およびコンサルティング業界に特化した人材紹介事業、採用代行事業</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">対象職種の例</th><td className="px-3 py-2 border-b">研究開発・設計／生産技術／生産管理／品質管理・保証／製造オペレーター・保全／SE・IT／営業／経営企画・事業企画／経理・財務</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">求人数</th><td className="px-3 py-2 border-b">公開求人8,569件／非公開求人5,000件以上</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">求人数</th><td className="px-3 py-2 border-b">公開求人8,603件／非公開求人5,000件以上</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">面談の方法</th><td className="px-3 py-2 border-b">対面または電話</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">求職者の費用</th><td className="px-3 py-2 border-b">無料</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">グループ</th><td className="px-3 py-2 border-b">株式会社じげん（東証プライム・3679）の連結子会社</td></tr>
@@ -182,8 +203,10 @@ export default function TiesReview() {
         <p className="text-xs text-text-muted mb-8">
           出典：<a href={`${OFFICIAL_URL}about/company/`} className="underline">株式会社タイズ「会社概要」</a>・
           <a href={OFFICIAL_URL} className="underline">タイズ公式サイト（トップページ）</a>・
-          <a href={`${OFFICIAL_URL}service/flow/`} className="underline">「ご登録から内定・退社、転職までの流れ」</a>、
-          許可年月日は<a href={MHLW_URL} rel="nofollow noopener" target="_blank" className="underline">厚生労働省「人材サービス総合サイト」</a>（いずれも2026年12月3日確認）。
+          <a href={`${OFFICIAL_URL}service/flow/`} className="underline">「ご登録から内定・退社、転職までの流れ」</a>・
+          <a href={`${OFFICIAL_URL}news/`} className="underline">「お知らせ」</a>・
+          <a href={`${OFFICIAL_URL}news/432834/`} className="underline">東海営業所の移転のお知らせ</a>（2026年12月17日確認）、
+          許可年月日は<a href={MHLW_URL} rel="nofollow noopener" target="_blank" className="underline">厚生労働省「人材サービス総合サイト」</a>（2026年12月3日確認）。
           グループ関係は、株式会社じげんの2025年5月12日付の適時開示で「当社の連結子会社の株式会社タイズ」と記載されていることによります。
         </p>
 
@@ -293,12 +316,20 @@ export default function TiesReview() {
             <h3 className="font-bold text-navy mb-1">3. 公称値と根拠の記載</h3>
             <p className="text-sm text-text-secondary leading-relaxed">
               トップページには「10万人以上の利用実績」「転職実績シェアNo.1企業多数」と掲載されています。
-              後者には「2023年度 中途採用シェア 弊社調べ」と注記がありますが、対象企業や算出方法は記載されていません。当サイトでは、これらの数値を同社の公称値として扱っています。
+              後者には「2023年度 中途採用シェア 弊社調べ」と注記があります。
+              また、「中途入社人数がNo.1の企業一例」（2025年度 中途採用シェア、弊社調べ）として次の8社を挙げています。
+            </p>
+            <p className="text-sm text-text-secondary leading-relaxed mt-2">
+              <Link href="/company/murata/" className="text-teal underline">村田製作所</Link>／ダイキン工業／<Link href="/company/kubota/" className="text-teal underline">クボタ</Link>／住友電気工業／<Link href="/company/kepco/" className="text-teal underline">関西電力</Link>／<Link href="/company/screen-hd/" className="text-teal underline">SCREENホールディングス</Link>／椿本チエイン／日本電気硝子
+            </p>
+            <p className="text-sm text-text-secondary leading-relaxed mt-2">
+              ここでいう採用シェアは、代表インタビュー（MoreJob、2025年6月25日）の説明によると、ある企業の中途採用者のうちタイズが採用を支援した人の割合を指します。年間200人の採用のうち50人を支援した場合は25%です。
+              企業ごとの割合や人数は公表されていないため、当サイトでは同社の公称値として扱っています。
             </p>
           </div>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          出典：<a href={OFFICIAL_URL} className="underline">タイズ公式サイト（トップページ）</a>・<a href={`${OFFICIAL_URL}ties-service/no1/`} className="underline">「メーカーへの転職合格率No1企業多数」</a>（2026年12月3日確認）。上記は公式の案内であり、当サイトがサービスを利用して確かめた内容ではありません。
+          出典：<a href={OFFICIAL_URL} className="underline">タイズ公式サイト（トップページ）</a>・<a href={`${OFFICIAL_URL}ties-service/no1/`} className="underline">「メーカーへの転職合格率No1企業多数」</a>・<a href="https://morejob.co.jp/mirai/ee-ties" rel="nofollow noopener" target="_blank" className="underline">MoreJobの代表インタビュー</a>（2026年12月17日確認）。上記は公式の案内であり、当サイトがサービスを利用して確かめた内容ではありません。
         </p>
 
         <h2>登録から入社までの流れ</h2>
@@ -311,7 +342,37 @@ export default function TiesReview() {
           <li><strong>入社後のフォロー：</strong>入社後もキャリアの相談に応じると案内しています。</li>
         </ol>
         <p className="text-xs text-text-muted mb-8">
-          出典：<a href={`${OFFICIAL_URL}service/flow/`} className="underline">タイズ「ご登録から内定・退社、転職までの流れ」</a>（2026年12月3日確認）。
+          出典：<a href={`${OFFICIAL_URL}service/flow/`} className="underline">タイズ「ご登録から内定・退社、転職までの流れ」</a>（2026年12月17日確認）。
+        </p>
+
+        <h2 id="privacy-notice">個人情報に関する公式のお知らせ（2026年11月・12月）</h2>
+        <p className="text-sm text-text-secondary mb-3">
+          株式会社タイズは、個人情報の取り扱いに関するお知らせを2件公表しています。両者は別の事案と説明されています。内容を当サイトが整理しました。
+        </p>
+        <div className="overflow-x-auto mb-3">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr className="bg-gray-50">
+                <th className="text-left px-3 py-2 border-b w-28">項目</th>
+                <th className="text-left px-3 py-2 border-b">2026年11月27日公表</th>
+                <th className="text-left px-3 py-2 border-b">2026年12月15日公表</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">内容</td><td className="px-3 py-2 border-b">マイページのメッセージ機能に第三者の不正アクセスがあり、情報が漏えいした可能性</td><td className="px-3 py-2 border-b">登録ページの設定不備などにより、登録者の情報が委託先サービスへ送信・保存され、広告運用事業者が閲覧できる状態だった（不正アクセスではないと説明）</td></tr>
+              <tr><td className="px-3 py-2 border-b">対象と件数</td><td className="px-3 py-2 border-b">メッセージ機能の利用者119件（氏名、やり取りの内容、記載していた場合は電話番号）</td><td className="px-3 py-2 border-b">メールアドレス39,051件（2022年7月29日〜2026年12月4日）／氏名・電話番号・生年月日などの全部または一部1,609件（2025年8月6日〜2026年12月8日）。一部重複あり</td></tr>
+              <tr><td className="px-3 py-2 border-b">対象外の情報</td><td className="px-3 py-2 border-b">履歴書・職務経歴書などのファイル</td><td className="px-3 py-2 border-b">パスワード、職務経歴書・履歴書の内容</td></tr>
+              <tr><td className="px-3 py-2 border-b">被害の有無</td><td className="px-3 py-2 border-b">公表時点で、本件に起因する被害の報告は受けていないと説明</td><td className="px-3 py-2 border-b">公表時点で、広告運用事業者による窃取や二次利用の事実は確認されていないと説明</td></tr>
+              <tr><td className="px-3 py-2 border-b">会社の対応</td><td className="px-3 py-2 border-b">11月26日に不正アクセスを防止する対応を完了。個人情報保護委員会へ報告し、対象者へ個別に連絡</td><td className="px-3 py-2 border-b">12月8日までに送信を停止し、閲覧権限を変更。個人情報保護委員会などへ速報を提出し、対象者へ順次メールで連絡</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-text-secondary mb-3">
+          過去に登録した方で対象かどうかを確かめたい場合は、公式のお知らせに記載された問い合わせフォームまたはメール（privacy2026@ee-ties.com）へ連絡するよう案内されています。
+          同社を装った不審なメールや電話への注意も呼びかけています。
+        </p>
+        <p className="text-xs text-text-muted mb-8">
+          出典：株式会社タイズ<a href={`${OFFICIAL_URL}news/435173/`} className="underline">「当社マイページへの不正アクセスによる個人情報漏えいの可能性について」（2026年11月27日）</a>・<a href={`${OFFICIAL_URL}news/435984/`} className="underline">「当社サービスの登録ページにおけるお客様の個人情報の不適切な取り扱いに関するお詫びとお知らせ」（2026年12月15日）</a>（いずれも2026年12月17日確認）。
         </p>
 
         <h2 id="reviews">タイズの口コミ・評判（Googleマップ）</h2>
@@ -396,7 +457,7 @@ export default function TiesReview() {
         <p>
           タイズは、2005年に大阪で設立され、関西を中心とするメーカーへの転職を支援してきた転職エージェントです。
           厚生労働省に登録された令和7年度の就職者数は1,836人で、当サイトが同じ日に確認した専門特化型5社のなかで最も多く、6か月以内の離職者の割合は0.4%でした。
-          Googleマップの評価は4.6・250件で、本文を確認できた投稿には高い評価と低い評価の両方が含まれていました。求職者の費用はかからないため、希望する地域・職種の求人があるかを面談で確かめたうえで、総合型エージェントと併用することをおすすめします。
+          Googleマップの評価は4.6・250件で、本文を確認できた投稿には高い評価と低い評価の両方が含まれていました。求職者の費用はかかりません。2026年11月と12月に個人情報に関するお知らせを公表しているため、登録前に内容を確認し、希望する地域・職種の求人があるかを面談で確かめたうえで、総合型エージェントと併用することをおすすめします。
         </p>
         <p className="text-sm text-text-secondary mb-8">
           公式サイト：<a href={OFFICIAL_URL} className="text-teal underline">タイズ（ee-ties.com）</a>

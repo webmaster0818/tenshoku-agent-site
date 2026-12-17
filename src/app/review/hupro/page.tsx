@@ -121,6 +121,7 @@ export default function Page() {
             <ul className="space-y-1 text-sm text-text-secondary list-disc pl-4">
               <li>士業・管理部門以外の職種を希望する人 →総合型エージェントの利用をおすすめします</li>
               <li>経理特化でじっくり比較したい人 →<a href="/review/keiri-jobs/" className="text-teal underline">経理Jobs</a>との併用をおすすめします</li>
+              <li>公認会計士・税理士として会計事務所や監査法人の求人も比べたい人 →<a href="/review/rex-advisors/" className="text-teal underline">レックスアドバイザーズ</a>も比較対象になります</li>
             </ul>
           </div>
         </div>

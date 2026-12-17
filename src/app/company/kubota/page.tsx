@@ -192,6 +192,7 @@ export default function CompanyCareer() {
             { name: "doda", href: "/review/doda/", desc: "エージェントサービスと求人サイトの両方を利用できます。同業他社も含めて比較検討しやすい点が強みです。" },
             { name: "JACリクルートメント", href: "/review/jac/", desc: "ミドル・ハイクラスや専門職に強みがあります。年収レンジの高いポジションの紹介に定評があります。" },
             { name: "ビズリーチ", href: "/review/bizreach/", desc: "スカウト型のサービスです。市場価値の把握や、管理職・専門職の情報収集に適しています。" },
+            { name: "タイズ", href: "/review/ties/", desc: "関西のメーカーへの転職支援を中心とするエージェントです。公式サイトでは、同社経由の中途入社人数が最も多い企業の一例としてクボタを挙げています（2025年度、同社調べ）。" },
           ].map((agent) => (
             <div key={agent.name} className="card-hover p-5">
               <div className="flex items-center justify-between mb-2">

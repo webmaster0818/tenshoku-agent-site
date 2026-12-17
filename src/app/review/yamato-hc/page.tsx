@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/review/yamato-hc/" },
   title: TITLE,
   description:
-    "ヤマトヒューマンキャピタルの評判を、Googleマップの評価（4.6・145件）と厚生労働省に登録された就職者数で確認しています。M&A・ファンド・コンサルの支援領域、許可番号、費用、相談の流れを公式情報で整理しています（2026年12月3日確認）。",
+    "ヤマトヒューマンキャピタルの評判を、Googleマップ（4.6・145件）とみん評（5件）、厚生労働省に登録された就職者数で確認しています。支援領域、コンサルタントの指名、費用、相談の流れも公式情報で整理しています（2026年12月17日更新）。",
   openGraph: {
     images: ["/opengraph-image.jpg"],
     title: TITLE,
@@ -23,7 +23,7 @@ const articleJsonLd = {
   "@type": "Article",
   headline: TITLE,
   datePublished: "2026-12-03",
-  dateModified: "2026-12-03",
+  dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/yamato-hc/" },
@@ -33,19 +33,19 @@ const articleJsonLd = {
 const faqData = [
   {
     q: "ヤマトヒューマンキャピタルとはどのような転職エージェントですか？",
-    a: "ヤマトヒューマンキャピタル株式会社（東京都千代田区平河町、代表取締役 堀江 大介氏）が運営する、経営×ファイナンス領域の転職エージェントです。公式サイトでは、M&A・ファンド、コンサルティング、事業会社（外資IT・SaaS・スタートアップの経営幹部など）、金融（投資銀行・証券・アセットマネジメントなど）の4つを支援領域としています（2026年12月3日確認）。",
+    a: "ヤマトヒューマンキャピタル株式会社（東京都千代田区平河町、代表取締役 堀江 大介氏）が運営する、経営×ファイナンス領域の転職エージェントです。公式サイトでは、M&A・ファンド、コンサルティング、金融（投資銀行・証券・アセットマネジメントなど）、大手事業会社（外資IT・製造業・経営企画など）、スタートアップ（CFO・CTOなどの経営幹部やエンジニア）の5つを支援領域としています（2026年12月17日確認）。",
   },
   {
     q: "ヤマトヒューマンキャピタルの利用に費用はかかりますか？",
-    a: "求職者の費用はかかりません。公式サイトの「求職者のみなさまへ」では、求職者から徴収する手数料について「手数料は一切申し受けません」と記載しています。キャリア相談の申し込みも無料と案内しています（2026年12月3日確認）。",
+    a: "求職者の費用はかかりません。公式サイトの「求職者のみなさまへ」では、求職者から徴収する手数料について「手数料は一切申し受けません」と記載しています。キャリア相談の申し込みも無料と案内しています（2026年12月17日確認）。",
   },
   {
     q: "ヤマトヒューマンキャピタルの口コミ・評判はどうですか？",
-    a: "Googleマップの「ヤマトヒューマンキャピタル㈱」の評価は4.6・145件です（2026年12月3日取得）。APIで本文を取得できた5件はすべて★5で、書類添削・面接対策・年収交渉まで一貫して支援を受けた、志望企業に詳しい別の担当者との面談を設けてもらったという内容でした。ただし、取得できたのは5件のみで低い評価の内容は確認できておらず、うち1件には文章作成ツールの下書きと思われる文言が残っていました。",
+    a: "Googleマップの「ヤマトヒューマンキャピタル㈱」の評価は4.6・145件です（2026年12月3日取得）。APIで本文を取得できた5件はすべて★5で、書類添削・面接対策・年収交渉まで一貫して支援を受けた、志望企業に詳しい別の担当者との面談を設けてもらったという内容でした。ただし、取得できたのは5件のみで低い評価の内容は確認できておらず、うち1件には文章作成ツールの下書きと思われる文言が残っていました。口コミサイト「みん評」には5件が掲載されており、満足度は5が3件・4が2件です（2026年12月17日確認）。みん評が表示する総合点は2.74で、投稿の単純平均（4.6）とは一致しません。",
   },
   {
     q: "未経験からM&AやPEファンドに転職できますか？",
-    a: "公式サイトでは「未経験から M＆A、PEファンド、VC、投資銀行など難関職種への転職支援実績多数」と案内しています。ただし、未経験者を対象とする求人の数や採用の条件は公表されていません。経歴によって紹介できる求人は変わるため、キャリア相談で確認することをおすすめします（2026年12月3日確認）。",
+    a: "公式サイトでは「未経験から M＆A、PEファンド、VC、投資銀行など難関職種への転職支援実績多数」と案内しています。ただし、未経験者を対象とする求人の数や採用の条件は公表されていません。経歴によって紹介できる求人は変わるため、キャリア相談で確認することをおすすめします（2026年12月17日確認）。",
   },
   {
     q: "CARINAR（キャリナー）とはどう違いますか？",
@@ -53,11 +53,23 @@ const faqData = [
   },
   {
     q: "地方在住でも相談できますか？",
-    a: "公式サイトでは、キャリア相談をオンラインで受け付けています。拠点は東京本社と福岡支社で、厚生労働省に登録された取扱地域は「国内」です。求人の勤務地は企業によって異なるため、希望する地域の求人があるかはキャリア相談でご確認ください（2026年12月3日確認）。",
+    a: "公式サイトでは、キャリア相談をオンラインで受け付けています。拠点は東京本社と福岡支社で、厚生労働省に登録された取扱地域は「国内」です。求人の勤務地は企業によって異なるため、希望する地域の求人があるかはキャリア相談でご確認ください（2026年12月17日確認）。",
   },
   {
     q: "求人数は公開されていますか？",
-    a: "公式サイトのトップページでは「求人数 6,000件以上！」と案内しています（2026年12月3日確認）。確認日時点の公称値で、当サイトでは件数を独自に数えていません。",
+    a: "公式サイトのトップページでは「求人数 6,000件以上！」と案内しています（2026年12月17日確認）。このほか、転職サイト「AMBI」の同社のページには2,103件（うち非公開求人668件）が掲載されています（同日確認）。AMBI上の掲載数であり、同社が保有する求人の総数ではありません。",
+  },
+  {
+    q: "担当者（コンサルタント）を指名できますか？",
+    a: "公式サイトの「コンサルタント紹介」には121名が掲載されており、得意領域で絞り込んで経歴を確認できます。うち114名には「相談する」のボタンがあり、担当者を選んで相談を申し込めます。希望した担当者が必ず担当するかどうかは明記されていないため、申し込みの際にご確認ください（2026年12月17日確認）。",
+  },
+  {
+    q: "「やばい」「激務」という評判は本当ですか？",
+    a: "「やばい」「激務」という検索語には、転職支援を利用した人の評価と、同社で働く社員の評価が混ざっています。OpenWorkやエン カイシャの評判などに掲載されているのは社員の口コミで、転職支援サービスの評価ではありません。利用者の投稿として当サイトが確認できたGoogleマップの5件とみん評の5件は、いずれも★4以上でした。一方、厚生労働省の登録情報では、紹介後6か月以内の離職者の割合が令和7年度に8.8%へ上がっています。入社後のミスマッチを避けるため、求人票と実際の条件の違いを面談で確認しておくことをおすすめします。",
+  },
+  {
+    q: "退会や個人情報の削除はできますか？",
+    a: "公式サイトに退会専用の手続きの案内は見当たりませんが、プライバシーポリシーには、登録者本人からの申し出により、個人情報の確認・変更・削除に電話やメールで対応すると記載されています。連絡先は contact@yamatohc.co.jp です（2026年12月17日確認）。",
   },
 ];
 
@@ -102,7 +114,7 @@ export default function YamatoHcReview() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
             ヤマトヒューマンキャピタルの評判・口コミは？M&amp;A・ファンド・コンサル転職の支援内容と就職実績を確認
           </h1>
-          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月3日（公式サイト・会社概要・「求職者のみなさまへ」、厚生労働省「人材サービス総合サイト」、Googleマップを12月3日に確認）</p>
+          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月17日（公式サイト・会社概要・コンサルタント紹介・「求職者のみなさまへ」とみん評を12月17日、厚生労働省「人材サービス総合サイト」とGoogleマップを12月3日に確認）</p>
           <p className="text-text-secondary leading-relaxed">
             ヤマトヒューマンキャピタル（YHC）は、M&amp;A・PEファンド・VC・投資銀行・コンサルティングファーム・スタートアップの経営幹部などへの転職を支援する転職エージェントです。
             本ページでは、支援領域・許可番号・求職者の費用・転職支援の流れを公式サイトで確認し、厚生労働省に登録された就職者数とGoogleマップの評価の傾向をあわせて整理しています。
@@ -114,7 +126,7 @@ export default function YamatoHcReview() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
-              <span><strong>M&amp;A・ファンド、コンサル、事業会社、金融の4領域が支援対象です</strong>。代表は野村證券出身で、M&amp;A業界のキャリアに関する書籍を出版しています。</span>
+              <span><strong>M&amp;A・ファンド、コンサル、金融、大手事業会社、スタートアップの5領域が支援対象です</strong>。代表は野村證券出身で、M&amp;A業界のキャリアに関する書籍を出版しています。</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
@@ -122,7 +134,7 @@ export default function YamatoHcReview() {
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
-              <span><strong>Googleマップの評価は4.6・145件です</strong>。本文を確認できた投稿は、書類添削から年収交渉までの支援を挙げる内容でした。</span>
+              <span><strong>Googleマップの評価は4.6・145件です</strong>。本文を確認できた投稿は、書類添削から年収交渉までの支援を挙げる内容でした。口コミサイト「みん評」には5件の投稿があります。</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
@@ -147,7 +159,7 @@ export default function YamatoHcReview() {
 
         <FelmatCta slug="yamato-hc" heading="ヤマトヒューマンキャピタルの公式サイトで無料キャリア相談を申し込む" note="求職者からの手数料はかかりません（公式サイト「求職者のみなさまへ」より）。" />
 
-        <h2>ヤマトヒューマンキャピタルの基本データ【2026年12月3日確認】</h2>
+        <h2>ヤマトヒューマンキャピタルの基本データ【2026年12月17日確認】</h2>
         <div className="overflow-x-auto mb-4">
           <table className="w-full text-sm border-collapse">
             <tbody>
@@ -155,9 +167,11 @@ export default function YamatoHcReview() {
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">運営会社</th><td className="px-3 py-2 border-b">ヤマトヒューマンキャピタル株式会社（Yamato Human Capital, Inc.）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">代表者</th><td className="px-3 py-2 border-b">代表取締役 堀江 大介（野村證券、ITベンチャー、コンサルティング業界専門の人材紹介会社を経て創業と紹介されています）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">所在地</th><td className="px-3 py-2 border-b">本社：東京都千代田区平河町2-5-3 MIDORI.so NAGATACHO／福岡支社：福岡市博多区祇園町8-13 第一プリンスビル1F</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">設立・従業員数</th><td className="px-3 py-2 border-b">2017年10月13日／法人全体119名、うち人材紹介部門95名（AMBIの同社ページの記載）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">資本金</th><td className="px-3 py-2 border-b">5,000万円</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">有料職業紹介事業許可番号</th><td className="px-3 py-2 border-b">13-ユ-309116（許可年月日 平成30年1月1日、取扱職種 全職種、取扱地域 国内）</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">支援領域（公式表記）</th><td className="px-3 py-2 border-b">M&amp;A・ファンド（M&amp;Aアドバイザー、M&amp;A仲介、PEファンド、VC）／コンサルティング（戦略、総合系、FAS、事業再生、SIer・ITコンサル）／事業会社（外資IT、大手SaaS、AI企業、スタートアップのCTO・CPO、経営企画、ファンド投資先CXOなど）／金融（投資銀行、商業銀行、証券会社、アセットマネジメント）</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">支援領域（公式表記）</th><td className="px-3 py-2 border-b">M&amp;A・ファンド（M&amp;Aアドバイザー、M&amp;A仲介、PEファンド、VC、ファンド投資先）／コンサルティング（戦略、総合系、FAS、事業再生、AI・IT）／金融（投資銀行、商業銀行、証券会社、アセットマネジメント）／大手事業会社（外資IT・SaaS、製造業、経営企画、生産技術・設計・R&amp;Dなど）／スタートアップ（CFO・COO・CTOなどのCXO、テックリード、エンジニア）</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">コンサルタント</th><td className="px-3 py-2 border-b">121名（公式サイトの「コンサルタント紹介」の掲載人数）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">求人数</th><td className="px-3 py-2 border-b">6,000件以上（公式サイトの公称値）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">相談の方法</th><td className="px-3 py-2 border-b">オンラインのキャリア相談（公式サイトのフォームから申し込み）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">求職者の費用</th><td className="px-3 py-2 border-b">無料（求職者からの手数料は一切なし）</td></tr>
@@ -168,8 +182,48 @@ export default function YamatoHcReview() {
         <p className="text-xs text-text-muted mb-8">
           出典：<a href={OFFICIAL_URL} className="underline">ヤマトヒューマンキャピタル公式サイト</a>・
           <a href={`${OFFICIAL_URL}company`} className="underline">「会社概要」</a>・
-          <a href={`${OFFICIAL_URL}seekers`} className="underline">「求職者のみなさまへ」</a>、
-          許可年月日・取扱範囲は<a href={MHLW_URL} rel="nofollow noopener" target="_blank" className="underline">厚生労働省「人材サービス総合サイト」</a>。いずれも2026年12月3日確認。
+          <a href={`${OFFICIAL_URL}seekers`} className="underline">「求職者のみなさまへ」</a>・
+          <a href={`${OFFICIAL_URL}consult`} className="underline">「コンサルタント紹介」</a>、
+          設立・従業員数は<a href="https://en-ambi.com/agency/a-2306/" rel="nofollow noopener" target="_blank" className="underline">AMBI「ヤマトヒューマンキャピタル株式会社」</a>（いずれも2026年12月17日確認）、
+          許可年月日・取扱範囲は<a href={MHLW_URL} rel="nofollow noopener" target="_blank" className="underline">厚生労働省「人材サービス総合サイト」</a>（2026年12月3日確認）。
+        </p>
+
+        <h2 id="consultants">コンサルタント121名の得意領域と指名の方法</h2>
+        <p className="text-sm text-text-secondary mb-3">
+          公式サイトの「コンサルタント紹介」では、得意領域でコンサルタントを絞り込み、経歴を読んだうえで相談を申し込めます。
+          当サイトが2026年12月17日時点の掲載内容を領域別に数えた結果は次のとおりです。
+        </p>
+        <div className="overflow-x-auto mb-3">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr className="bg-gray-50">
+                <th className="text-left px-3 py-2 border-b">得意領域（公式サイトの分類）</th>
+                <th className="text-right px-3 py-2 border-b">掲載人数</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                ["コンサル", 26],
+                ["キャリア発掘", 22],
+                ["人材", 20],
+                ["M&A仲介", 13],
+                ["スタートアップ", 13],
+                ["IT／SaaS", 11],
+                ["大手事業会社", 9],
+                ["投資銀行／金融", 8],
+                ["PE／VC", 1],
+              ].map(([k, n]) => (
+                <tr key={k}><td className="px-3 py-2 border-b">{k}</td><td className="text-right px-3 py-2 border-b">{n}名</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <ul className="space-y-1 text-sm text-text-secondary list-disc pl-5 mb-3">
+          <li><strong>指名して相談できる人数：</strong>121名のうち114名に「相談する」のボタンがあります。残りの7名は紹介文のみの掲載です。</li>
+          <li><strong>領域の偏り：</strong>主な得意領域を「PE／VC」としているコンサルタントは1名です。ただし、1人に1つの領域だけが付いている場合がほとんどで、紹介文でファンドの支援経験に触れているコンサルタントはほかにもいます。ファンドを志望する場合は、紹介文まで確認して選ぶことをおすすめします。</li>
+        </ul>
+        <p className="text-xs text-text-muted mb-8">
+          出典：<a href={`${OFFICIAL_URL}consult`} className="underline">ヤマトヒューマンキャピタル公式「コンサルタント紹介」</a>（2026年12月17日確認）を当サイトが集計。1名が3つの領域に登録されているため、領域別の合計は121名と一致しません。
         </p>
 
         <h2>公式サイトが示す支援の特徴と、公称値の扱い</h2>
@@ -197,7 +251,7 @@ export default function YamatoHcReview() {
           算出方法が公開されている客観的な数値としては、次の節の厚生労働省の登録情報があります。公称値は参考程度にとどめ、登録情報とあわせてご確認ください。
         </p>
         <p className="text-xs text-text-muted mb-8">
-          出典：<a href={OFFICIAL_URL} className="underline">ヤマトヒューマンキャピタル公式サイト（トップページ「選ばれる理由」）</a>（2026年12月3日確認）。
+          出典：<a href={OFFICIAL_URL} className="underline">ヤマトヒューマンキャピタル公式サイト（トップページ「選ばれる理由」）</a>（2026年12月17日確認）。
         </p>
 
         <h2 id="placements">ヤマトヒューマンキャピタルの就職実績（厚生労働省の登録情報）</h2>
@@ -278,12 +332,12 @@ export default function YamatoHcReview() {
           <li><strong>退職交渉・転職：</strong>円満に退職するための交渉の進め方を伝えます。</li>
         </ol>
         <p className="text-xs text-text-muted mb-8">
-          出典：<a href={OFFICIAL_URL} className="underline">ヤマトヒューマンキャピタル公式サイト「転職支援の流れ」</a>（2026年12月3日確認）。上記は公式の案内であり、当サイトがサービスを利用して確かめた内容ではありません。
+          出典：<a href={OFFICIAL_URL} className="underline">ヤマトヒューマンキャピタル公式サイト「転職支援の流れ」</a>（2026年12月17日確認）。上記は公式の案内であり、当サイトがサービスを利用して確かめた内容ではありません。
         </p>
 
-        <h2 id="reviews">ヤマトヒューマンキャピタルの口コミ・評判（Googleマップ）</h2>
+        <h2 id="reviews">ヤマトヒューマンキャピタルの口コミ・評判（Googleマップ・みん評）</h2>
         <p className="text-sm text-text-secondary mb-3">
-          当サイトでは、提供元や評価の件数を確認できる投稿のみを対象にしています。2026年12月3日時点で件数と本文を確認できたのは、Googleマップの評価です。
+          当サイトでは、提供元や評価の件数を確認できる投稿のみを対象にしています。件数と本文を確認できたのは、Googleマップ（2026年12月3日取得）とみん評（2026年12月17日確認）です。
         </p>
         <div className="overflow-x-auto mb-3">
           <table className="w-full text-sm border border-gray-200">
@@ -301,20 +355,27 @@ export default function YamatoHcReview() {
                 <td className="px-3 py-2 border-b">担当者の名前を挙げて、書類添削・面接対策・最終面接前の対面面談・年収交渉まで一貫して支援を受けた（複数件）、志望企業に詳しい別の担当者との面談を設けてもらった、個人で応募していた求人についても良い面・悪い面を助言してもらった、という内容です。</td>
               </tr>
               <tr>
-                <td className="px-3 py-2 border-b">コエテコキャリア・みん評（口コミサイト）</td>
+                <td className="px-3 py-2 border-b"><a href="https://minhyo.jp/yamatohc" rel="nofollow noopener" target="_blank" className="underline">みん評「ヤマトヒューマンキャピタル」</a></td>
+                <td className="px-3 py-2 border-b">5件（満足度5が3件・4が2件、2026年3月〜6月の投稿）。サイトが表示する総合点は2.74</td>
+                <td className="px-3 py-2 border-b">経歴や価値観まで掘り下げて聞いてもらえた、企業ごとの選考の特徴を具体的に教えてもらえた、夜間でも連絡が取れた、という内容です。最終的に別の会社へ進んだ人や、転職を決めていない段階での相談を勧める人の投稿も含まれています。</td>
+              </tr>
+              <tr>
+                <td className="px-3 py-2 border-b">コエテコキャリア（口コミサイト）</td>
                 <td className="px-3 py-2 border-b">確認できず</td>
-                <td className="px-3 py-2 border-b">いずれもページは存在しますが、アクセス制限により当日は内容を確認できませんでした。</td>
+                <td className="px-3 py-2 border-b">アクセス制限により内容を確認できませんでした。</td>
               </tr>
             </tbody>
           </table>
         </div>
         <ul className="space-y-2 text-sm text-text-secondary list-disc pl-5 mb-3">
           <li><strong>投稿を読むときの注意：</strong>本文を取得できた5件のうち1件は、冒頭に「以下は、そのままGoogle口コミに投稿できる、詳細で自然な文章です。事実と異なる箇所だけ調整してください。」という文言が残っていました。文章作成ツールで作った下書きをそのまま投稿した可能性があり、当サイトでは内容の真偽を判断できません。</li>
+          <li><strong>みん評の総合点：</strong>投稿5件はいずれも4以上ですが、総合点は2.74と表示されています。総合点は投稿の単純平均（4.6）と一致しないため、点数だけでなく投稿の内容をご確認ください。</li>
+          <li><strong>社員の口コミとの区別：</strong>OpenWorkやエン カイシャの評判に掲載されているのは同社で働く社員の評価です。転職支援の利用者の評価ではないため、本ページでは扱っていません。</li>
           <li><strong>低い評価の内容：</strong>APIで取得できる本文は5件までで、145件のうち低い評価の件数や内容は確認できていません。</li>
           <li><strong>評価の範囲：</strong>投稿は運営会社の転職支援全体に対するもので、CARINAR経由の相談かどうかは区別されていません。</li>
         </ul>
         <p className="text-xs text-text-muted mb-8">
-          出典：Googleマップ「ヤマトヒューマンキャピタル㈱」（Google Places APIで2026年12月3日に取得。住所は公式サイトの会社概要と一致）。要約は当サイトによるもので、個人が特定される担当者名は掲載していません。
+          出典：Googleマップ「ヤマトヒューマンキャピタル㈱」（Google Places APIで2026年12月3日に取得。住所は公式サイトの会社概要と一致）、みん評（2026年12月17日確認）。要約は当サイトによるもので、個人が特定される担当者名は掲載していません。
         </p>
 
         <h2>ヤマトヒューマンキャピタルが向いている人・他サービスと併用したい人</h2>
@@ -331,7 +392,7 @@ export default function YamatoHcReview() {
           <div className="card-hover p-5">
             <h3 className="font-bold text-navy mb-2">他サービスとの併用を検討したい人</h3>
             <ul className="space-y-1 text-sm text-text-secondary list-disc pl-4">
-              <li>担当者を経歴や動画から自分で選びたい人 →同じ運営会社の<Link href="/review/carinar/" className="text-teal underline">CARINAR</Link>が候補です</li>
+              <li>運営会社以外のエージェントも含めて、担当者を動画から選びたい人 →同じ運営会社の<Link href="/review/carinar/" className="text-teal underline">CARINAR</Link>が候補です</li>
               <li>コンサル・M&amp;A・FASの求人を他社とも比べたい人 →<Link href="/review/remedy/" className="text-teal underline">リメディ</Link>や<Link href="/review/newma/" className="text-teal underline">NewMA</Link>も比較対象になります</li>
               <li>公認会計士・税理士・経理として会計分野で転職したい人 →<Link href="/review/rex-advisors/" className="text-teal underline">レックスアドバイザーズ</Link>が候補です</li>
               <li>外資系・管理職の求人を幅広く見たい人 →<Link href="/review/jac/" className="text-teal underline">JACリクルートメント</Link>が候補です</li>
@@ -354,7 +415,7 @@ export default function YamatoHcReview() {
 
         <h2>まとめ</h2>
         <p>
-          ヤマトヒューマンキャピタルは、M&amp;A・ファンド・コンサル・金融・事業会社の経営ポジションを支援領域とする転職エージェントです。
+          ヤマトヒューマンキャピタルは、M&amp;A・ファンド、コンサル、金融、大手事業会社、スタートアップを支援領域とする転職エージェントです。
           厚生労働省に登録された就職者数は令和7年度に478人へ増えた一方、6か月以内の離職者の割合も8.8%に上がっています。
           Googleマップの評価は4.6・145件ですが、本文を確認できたのは一部に限られます。求職者の費用はかからないため、キャリア相談で希望する領域の求人と支援内容を確かめたうえで、他の専門特化型エージェントと比べることをおすすめします。
         </p>

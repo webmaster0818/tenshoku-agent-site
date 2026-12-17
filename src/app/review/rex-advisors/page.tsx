@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/review/rex-advisors/" },
   title: TITLE,
   description:
-    "レックスアドバイザーズの評判を、Googleマップの投稿と厚生労働省に登録された就職者数（令和7年度558人）で確認しています。運営会社・許可番号・対象資格・求職者の費用・相談の流れを公式情報で整理しています（2026年12月3日確認）。",
+    "レックスアドバイザーズの評判を、Googleマップの投稿と厚生労働省に登録された就職者数（令和7年度558人）で確認しています。運営会社・許可番号・対象資格・求職者の費用・相談の流れを公式情報で整理しています（2026年12月17日更新）。",
   openGraph: {
     images: ["/opengraph-image.jpg"],
     title: TITLE,
@@ -23,7 +23,7 @@ const articleJsonLd = {
   "@type": "Article",
   headline: TITLE,
   datePublished: "2026-12-03",
-  dateModified: "2026-12-03",
+  dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/rex-advisors/" },
@@ -33,11 +33,11 @@ const articleJsonLd = {
 const faqData = [
   {
     q: "レックスアドバイザーズとはどのような転職エージェントですか？",
-    a: "株式会社レックスアドバイザーズ（東京都千代田区、2002年10月設立）が運営する、公認会計士・税理士・経理・財務の転職支援に特化した転職エージェントです。同社の沿革では、2004年4月に人材紹介事業を開始し、2006年10月に公認会計士・税理士、経理財務系の人材紹介に特化したと記載しています。求職者向けサイトは「career-adv.jp」です（2026年12月3日確認）。",
+    a: "株式会社レックスアドバイザーズ（東京都千代田区、2002年10月設立）が運営する、公認会計士・税理士・経理・財務の転職支援に特化した転職エージェントです。同社の沿革では、2004年4月に人材紹介事業を開始し、2006年10月に公認会計士・税理士、経理財務系の人材紹介に特化したと記載しています。求職者向けサイトは「career-adv.jp」です（2026年12月17日確認）。",
   },
   {
     q: "レックスアドバイザーズの利用に費用はかかりますか？",
-    a: "求職者の費用はかかりません。求職者向けサイトでは、転職エージェントの費用を「完全無料（企業側から紹介料を得る）」と案内しています。職業安定法により、職業紹介事業者は原則として求職者から手数料を受け取ることができません（2026年12月3日確認）。",
+    a: "求職者の費用はかかりません。求職者向けサイトでは、転職エージェントの費用を「完全無料（企業側から紹介料を得る）」と案内しています。職業安定法により、職業紹介事業者は原則として求職者から手数料を受け取ることができません（2026年12月17日確認）。",
   },
   {
     q: "レックスアドバイザーズの口コミ・評判はどうですか？",
@@ -45,19 +45,35 @@ const faqData = [
   },
   {
     q: "どのような資格・職種の人が対象ですか？",
-    a: "公式サイトの人材紹介事業の説明では、公認会計士・税理士と、管理部門人材（経理・財務・総務・人事・法務・経営企画・内部監査等）を対象としています。求人検索では、公認会計士・会計士試験合格・税理士・税理士科目合格・USCPA・簿記1級・簿記2級を条件に選べます。紹介先は会計事務所・税理士法人、監査法人、財務系コンサルティングファーム、事業会社などです（2026年12月3日確認）。",
+    a: "公式サイトの人材紹介事業の説明では、公認会計士・税理士と、管理部門人材（経理・財務・総務・人事・法務・経営企画・内部監査等）を対象としています。求人検索では、公認会計士・会計士試験合格・税理士・税理士科目合格・USCPA・簿記1級・簿記2級を条件に選べます。紹介先は会計事務所・税理士法人、監査法人、財務系コンサルティングファーム、事業会社などです（2026年12月17日確認）。",
   },
   {
     q: "地方在住でも利用できますか？",
-    a: "拠点は東京本社・大阪支社・名古屋支社・岡山オフィス・福岡オフィスの5か所です。求人検索は全国47都道府県と海外を勤務地として選べます。よくある質問では、LINE・メール・電話でのサポートや、平日夜間・休日の打ち合わせにも対応すると案内しています。希望する地域に求人があるかは、登録前に求人検索でご確認ください（2026年12月3日確認）。",
+    a: "拠点は東京本社・大阪支社・名古屋支社・岡山オフィス・福岡オフィスの5か所です。求人検索は全国47都道府県と海外を勤務地として選べます。よくある質問では、LINE・メール・電話でのサポートや、平日夜間・休日の打ち合わせにも対応すると案内しています。希望する地域に求人があるかは、登録前に求人検索でご確認ください（2026年12月17日確認）。",
   },
   {
     q: "登録したら必ず転職しなければなりませんか？",
-    a: "いいえ。公式サイトのよくある質問では、登録したからといって必ず転職しなければならないわけではなく、情報収集のための相談も受け付けていると案内しています。他の転職サービスとの併用も「問題ございません」と記載しています（2026年12月3日確認）。",
+    a: "いいえ。公式サイトのよくある質問では、登録したからといって必ず転職しなければならないわけではなく、情報収集のための相談も受け付けていると案内しています。他の転職サービスとの併用も「問題ございません」と記載しています（2026年12月17日確認）。",
   },
   {
     q: "求人数は公開されていますか？",
-    a: "2026年12月3日時点で、求職者向けサイトのトップページ・求人検索ページに求人の総数は表示されていませんでした。当サイトでは、確認できない数値は掲載していません。",
+    a: "2026年12月17日時点で、求職者向けサイトのトップページ・求人検索ページに求人の総数は表示されていませんでした。当サイトでは、確認できない数値は掲載していません。",
+  },
+  {
+    q: "在職中でも利用できますか？登録後の連絡はいつ来ますか？",
+    a: "利用できます。公式サイトのよくある質問では、平日夜間や休日の打ち合わせに対応し、企業とのやり取りも同社が代行すると案内しています。登録後は3営業日以内に担当者から連絡があると記載されています（2026年12月17日確認）。",
+  },
+  {
+    q: "連絡がしつこいと感じたときはどうすればよいですか？",
+    a: "利用規約では、電子メール・郵便・電話・FAXなどで連絡することに登録者があらかじめ同意する扱いになっています。一方、よくある質問ではLINE・メール・電話でのサポートが可能と案内しているため、希望する連絡手段や時間帯を最初の打ち合わせで伝えることをおすすめします。なお、正当な理由なく連絡に返信しない場合や、支援の開始通知から1か月を過ぎても連絡がない場合は、サービスの提供を終了することがあると規約に定められています（2026年12月17日確認）。",
+  },
+  {
+    q: "退会（登録の解除）や個人情報の削除はできますか？",
+    a: "公式サイトに退会専用の手続きの案内は見当たりませんが、利用規約には、個人情報の開示・訂正・削除を希望する場合の申出先として「個人情報相談窓口」（電話03-5510-1131、info@career-adv.jp）が記載されています。本人確認のうえで速やかに対応するとしています（2026年12月17日確認）。",
+  },
+  {
+    q: "科目合格者や税務未経験、30代・40代でも相談できますか？",
+    a: "相談できます。公式サイトのよくある質問では、税理士試験の科目合格者の利用や、税理士資格・税務経験のない人の登録も受け付けると案内しています。未経験から経理を目指す場合は、日商簿記2級以上の取得（または勉強中）などが評価の対象になると説明しています。日本人材紹介事業協会の会員企業ページでは、同社の人材紹介の対象を「30代〜50代」としています（2026年12月17日確認）。",
   },
 ];
 
@@ -104,7 +120,7 @@ export default function RexAdvisorsReview() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
             レックスアドバイザーズの評判・口コミは？会計士・税理士・経理の転職支援を公式情報と厚労省データで確認
           </h1>
-          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月3日（公式サイト・会社概要・沿革、厚生労働省「人材サービス総合サイト」、Googleマップを12月3日に確認）</p>
+          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月17日（公式サイト・会社情報・沿革・利用規約と日本人材紹介事業協会の会員企業ページを12月17日、厚生労働省「人材サービス総合サイト」とGoogleマップを12月3日に確認）</p>
           <p className="text-text-secondary leading-relaxed">
             レックスアドバイザーズは、株式会社レックスアドバイザーズが運営する公認会計士・税理士・経理・財務分野の転職エージェントです。
             本ページでは、運営会社・許可番号・対象資格・求職者の費用・相談の流れを公式サイトで確認し、厚生労働省に登録された就職者数と、確認できた口コミの状況をあわせて整理しています。
@@ -153,20 +169,23 @@ export default function RexAdvisorsReview() {
 
         <FelmatCta slug="rex" heading="レックスアドバイザーズの公式サイトで非公開求人の紹介を申し込む" note="転職支援サービスの利用は無料です（求職者向けサイトの案内より）。" />
 
-        <h2>レックスアドバイザーズの基本データ【2026年12月3日確認】</h2>
+        <h2>レックスアドバイザーズの基本データ【2026年12月17日確認】</h2>
         <div className="overflow-x-auto mb-4">
           <table className="w-full text-sm border-collapse">
             <tbody>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">サービス名</th><td className="px-3 py-2 border-b">レックスアドバイザーズ（REX）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">運営会社</th><td className="px-3 py-2 border-b">株式会社レックスアドバイザーズ（代表取締役 岡村 康男）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">設立</th><td className="px-3 py-2 border-b">2002年10月（資本金6,000万円）</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">従業員数</th><td className="px-3 py-2 border-b">104人（うち人材紹介部門50人。日本人材紹介事業協会の会員企業ページの記載）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">拠点</th><td className="px-3 py-2 border-b">東京本社（千代田区平河町）／大阪支社（大阪市北区梅田）／名古屋支社（名古屋市中区栄）／岡山オフィス（岡山市北区）／福岡オフィス（福岡市中央区天神）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">有料職業紹介事業許可番号</th><td className="px-3 py-2 border-b">13-ユ-300031（許可年月日 平成16年4月1日）／労働者派遣事業 派13-310252</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">対象</th><td className="px-3 py-2 border-b">公認会計士・税理士（科目合格者を含む）・USCPA・簿記1級/2級保有者、経理・財務・総務・人事・法務・経営企画・内部監査などの管理部門人材</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">対象の年代・紹介の形態</th><td className="px-3 py-2 border-b">30代〜50代／一般登録型とサーチ型（同協会の会員企業ページの記載。年齢による利用制限は、求職者向けサイトには記載されていません）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">主な紹介先</th><td className="px-3 py-2 border-b">会計事務所・税理士法人／監査法人／財務系コンサルティングファーム／法律事務所／事業会社の管理部門</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">サポートの方法</th><td className="px-3 py-2 border-b">打ち合わせ（面談）・電話・メール・LINE</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">求職者の費用</th><td className="px-3 py-2 border-b">無料</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">関連サービス</th><td className="px-3 py-2 border-b">人材派遣（会計・特許・法律業界）／求人媒体「アカナビ」（会計事務所・経理の女性・主婦向け）／会計人ニュースメディア「KaikeiZine」</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">認定</th><td className="px-3 py-2 border-b">職業紹介優良事業者（認定期間2026年4月1日〜2029年3月31日）／公式サイトに「えるぼし」「くるみん」の認定マークを掲載（女性活躍推進・子育て支援に関する企業としての認定で、転職支援の質を評価するものではありません）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">上場</th><td className="px-3 py-2 border-b">2026年7月 東京証券取引所 TOKYO PRO Market（証券コード 602A）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">求人数</th><td className="px-3 py-2 border-b">求職者向けサイトに総数の表示なし</td></tr>
             </tbody>
@@ -176,8 +195,10 @@ export default function RexAdvisorsReview() {
           出典：<a href={`${CORP_URL}company`} className="underline">株式会社レックスアドバイザーズ「会社情報」</a>・
           <a href={`${CORP_URL}company/history`} className="underline">「沿革」</a>・
           <a href={`${CORP_URL}services/career`} className="underline">「人材紹介事業」</a>・
-          <a href={OFFICIAL_URL} className="underline">求職者向けサイト（career-adv.jp）</a>、
-          許可年月日は<a href={MHLW_URL} rel="nofollow noopener" target="_blank" className="underline">厚生労働省「人材サービス総合サイト」</a>。いずれも2026年12月3日確認。
+          <a href={OFFICIAL_URL} className="underline">求職者向けサイト（career-adv.jp）</a>・
+          <a href="https://www.career-adv.jp/page/1020/" className="underline">「職業紹介優良事業者」の認定のお知らせ</a>・
+          <a href="https://www.jesra.or.jp/search/1207" rel="nofollow noopener" target="_blank" className="underline">日本人材紹介事業協会「会員企業検索」</a>（2026年12月17日確認）、
+          許可年月日は<a href={MHLW_URL} rel="nofollow noopener" target="_blank" className="underline">厚生労働省「人材サービス総合サイト」</a>（2026年12月3日確認）。
           TOKYO PRO Marketは、特定投資家（プロ投資家）向けの市場です。
         </p>
 
@@ -274,12 +295,12 @@ export default function RexAdvisorsReview() {
           </div>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          出典：<a href={OFFICIAL_URL} className="underline">レックスアドバイザーズ求職者向けサイト</a>（トップページ・よくある質問、2026年12月3日確認）。上記は公式の案内であり、当サイトがサービスを利用して確かめた内容ではありません。
+          出典：<a href={OFFICIAL_URL} className="underline">レックスアドバイザーズ求職者向けサイト</a>（トップページ・よくある質問、2026年12月17日確認）。上記は公式の案内であり、当サイトがサービスを利用して確かめた内容ではありません。
         </p>
 
         <h2>転職サポートの流れ</h2>
         <ol className="space-y-2 text-sm text-text-secondary list-decimal pl-5 mb-3">
-          <li><strong>登録：</strong>求職者向けサイトの転職支援サービス登録フォームから申し込みます（公式サイトでは約2分と案内）。</li>
+          <li><strong>登録：</strong>求職者向けサイトの転職支援サービス登録フォームから申し込みます（公式サイトでは約2分と案内）。登録後3営業日以内に担当者から連絡があります。</li>
           <li><strong>コンサルタントとの打ち合わせ・求人紹介：</strong>専門のコンサルタントが個別に打ち合わせを行い、求人を紹介します。</li>
           <li><strong>履歴書・職務経歴書の作成：</strong>書き方やアピールポイントの助言を受けます。</li>
           <li><strong>選考（書類・面接）：</strong>応募手続きは同社が行い、日程調整と面接対策の支援があります。</li>
@@ -287,7 +308,33 @@ export default function RexAdvisorsReview() {
           <li><strong>入社：</strong>円満退社に向けた助言と、入社までのフォローがあります。</li>
         </ol>
         <p className="text-xs text-text-muted mb-8">
-          出典：<a href={`${OFFICIAL_URL}merit/support/`} className="underline">レックスアドバイザーズ「転職サポートの流れ」</a>（2026年12月3日確認）。
+          出典：<a href={`${OFFICIAL_URL}merit/support/`} className="underline">レックスアドバイザーズ「転職サポートの流れ」</a>・<a href={`${OFFICIAL_URL}faq/`} className="underline">「転職Q&amp;A」</a>（2026年12月17日確認）。
+        </p>
+
+        <h2>登録前に確認しておきたい利用規約のポイント</h2>
+        <p className="text-sm text-text-secondary mb-3">
+          レックスアドバイザーズの「サービス利用規約」のうち、求職者に関わる主な定めを当サイトが整理しました。
+        </p>
+        <div className="overflow-x-auto mb-3">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr className="bg-gray-50">
+                <th className="text-left px-3 py-2 border-b w-40">項目</th>
+                <th className="text-left px-3 py-2 border-b">規約の内容（要約）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">登録の審査（第3条）</td><td className="px-3 py-2 border-b">申し込み後に所定の審査を行うことがあり、サービスの提供が不適切と判断した場合は申し込みを断ることがあります。</td></tr>
+              <tr><td className="px-3 py-2 border-b">個人情報の削除（第4条）</td><td className="px-3 py-2 border-b">開示・訂正・削除は「個人情報相談窓口」に申し出ます。</td></tr>
+              <tr><td className="px-3 py-2 border-b">連絡の方法（第5条）</td><td className="px-3 py-2 border-b">電子メール・郵便・電話・FAXなどによる連絡に、あらかじめ同意したものとして扱われます。</td></tr>
+              <tr><td className="px-3 py-2 border-b">見送りの理由（第7条）</td><td className="px-3 py-2 border-b">求人との照合にあたっての検討基準や判断理由は伝えられないとしています。</td></tr>
+              <tr><td className="px-3 py-2 border-b">サービスの終了（第9条）</td><td className="px-3 py-2 border-b">支援の開始通知から1か月を過ぎても連絡がない場合や、正当な理由なく連絡に返信しない場合などは、事前の通知なく提供を終了することがあります。</td></tr>
+              <tr><td className="px-3 py-2 border-b">禁止事項（第10条）</td><td className="px-3 py-2 border-b">紹介を受けた求人企業に、同社の承諾なく直接連絡をとって選考を受けること、または入社することは禁止されています。</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">
+          出典：<a href={`${OFFICIAL_URL}riyokiyaku/`} className="underline">株式会社レックスアドバイザーズ「サービス利用規約」</a>（2026年12月17日確認）。要約は当サイトによるものです。正確な内容は規約の原文をご確認ください。
         </p>
 
         <h2 id="reviews">レックスアドバイザーズの口コミ・評判の確認状況</h2>

@@ -65,6 +65,7 @@ const related: [string, string][] = [
   ["転機の評判（役員・部長クラスの移籍支援）", "/review/ten-ki/"],
   ["JACリクルートメントの評判", "/review/jac/"],
   ["ロバート・ウォルターズの評判", "/review/robert-walters/"],
+  ["ヤマトヒューマンキャピタルの評判（M&A・経営幹部の転職支援）", "/review/yamato-hc/"],
   ["ハイクラス向けの転職エージェント", "/type/high-class/"],
   ["公認会計士の転職", "/knowledge/kouninkaikeishi-tenshoku/"],
   ["コンサルから事業会社への転職", "/knowledge/consul-jigyo-kaisha-tenshoku/"],
