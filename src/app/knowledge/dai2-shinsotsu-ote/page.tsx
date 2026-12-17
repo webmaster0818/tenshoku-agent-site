@@ -245,6 +245,7 @@ export default function Page() {
 
         <h2>関連ページ</h2>
         <ul className="mb-10">
+          <li><Link href="/knowledge/revenge-tenshoku/" className="text-teal font-bold hover:underline">リベンジ転職とは</Link></li>
           <li><Link href="/knowledge/dai2-shinsotsu-itsumade/" className="text-teal font-bold hover:underline">第二新卒はいつまで</Link></li>
           <li><Link href="/type/second-new-grad/" className="text-teal font-bold hover:underline">第二新卒におすすめの転職エージェント</Link></li>
           <li><Link href="/age/20s/" className="text-teal font-bold hover:underline">20代におすすめの転職エージェント</Link></li>

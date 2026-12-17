@@ -96,6 +96,7 @@ const faq = [
   },
 ];
 const related: [string, string][] = [
+  ["リベンジ転職とは", "/knowledge/revenge-tenshoku/"],
   ["社会人2年目の転職", "/knowledge/shakaijin-2nenme-tenshoku/"],
   ["第二新卒はいつまで", "/knowledge/dai2-shinsotsu-itsumade/"],
   ["転職は何年目が多いか", "/knowledge/tenshoku-nanenme/"],

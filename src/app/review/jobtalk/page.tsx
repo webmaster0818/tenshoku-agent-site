@@ -69,6 +69,7 @@ const faq = [
   },
 ];
 const related: [string, string][] = [
+  ["転職サイトGreenの評判", "/review/green/"],
   ["ウォンテッドリーの評判", "/review/wantedly/"],
   ["ビズリーチの評判", "/review/bizreach/"],
   ["リクナビNEXTの評判", "/review/rikunabi-next/"],

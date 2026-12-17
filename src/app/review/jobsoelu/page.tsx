@@ -130,6 +130,9 @@ export default function Page() {
         <div className="mt-10 pt-8 border-t border-border">
           <h3 className="font-bold text-navy mb-4">関連ページ</h3>
           <div className="flex flex-col sm:flex-row flex-wrap gap-3">
+            <Link href="/review/kaigobatake/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
+              かいご畑の評判
+            </Link>
             <Link href="/review/nishima-pharma/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               にしまファーマの詳細
             </Link>
