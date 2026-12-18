@@ -22,7 +22,7 @@ const faqData = [
   },
   {
     "q": "ロームは中途採用を行っていますか？",
-    "a": "はい。公式採用サイトに「キャリア採用について」のページがあり、「随時求人を行っています」と記載されています（2026年8月1日確認）。募集中の職種は採用サイトからリンクされた求人検索システムで職種一覧・職種カテゴリー・都道府県別に確認できます。"
+    "a": "はい。公式採用サイトに「キャリア採用について」のページがあり、「随時求人を行っています」と記載されています（2026年12月18日確認）。募集中の職種は採用サイトからリンクされた求人検索システムで職種一覧・職種カテゴリー・都道府県別に確認できます。"
   },
   {
     "q": "ロームの転職難易度は高いですか？",
@@ -103,7 +103,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約803.5万円（2026年3月期・有価証券報告書・提出会社単体。賞与及び基準外賃金を含む）。対前事業年度増減率は△0.8%です。</li>
             <li>単体4,199人・連結21,756人の半導体メーカーです。平均年齢は42.4歳、平均勤続年数は14.0年です。</li>
-            <li>公式採用サイトにキャリア採用の専用ページがあり、「随時求人を行っています」と明記されています（2026年8月1日確認）。</li>
+            <li>公式採用サイトにキャリア採用の専用ページがあり、「随時求人を行っています」と明記されています（2026年12月18日確認）。</li>
             <li>京都市右京区の本社をはじめ、勤務地・職種は求人検索システムで都道府県別に確認できます。</li>
             <li>平均年間給与は2024年3月期の8,793千円を境に、2025年3月期8,102千円、2026年3月期8,035千円と2期続けて前期を下回っています。</li>
             <li>2026年3月期は、SiC事業の固定資産を中心とした減損損失により、1,584億円の親会社株主に帰属する当期純損失を計上しました。また、2026年3月27日付で、東芝デバイス＆ストレージの半導体事業・三菱電機のパワーデバイス事業との事業・経営統合に向けた協議を始める基本合意書を締結しています（有価証券報告書）。応募前に最新の発表をご確認ください。</li>
@@ -139,12 +139,12 @@ export default function CompanyCareer() {
 
         <h2 id="s3">ロームの中途採用の状況</h2>
         <div className="glass-card p-6 mb-8">
-          <p className="text-sm text-text-secondary mb-4">2026年8月1日時点で、ロームの<a href="https://micro.rohm.com/jp/employment/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式採用サイト</a>には新卒採用と並んで<a href="https://micro.rohm.com/jp/employment/recruit_carrier.html" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">「キャリア採用について」</a>のページがあり、キャリア採用（中途採用）を実施しています。</p>
+          <p className="text-sm text-text-secondary mb-4">2026年12月18日時点で、ロームの<a href="https://micro.rohm.com/jp/employment/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式採用サイト</a>には新卒採用と並んで<a href="https://micro.rohm.com/jp/employment/recruit_carrier.html" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">「キャリア採用について」</a>のページがあり、キャリア採用（中途採用）を実施しています。</p>
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>キャリア採用ページに「随時求人を行っていますので、まずは募集中の職種についてお調べください」と明記されています。</li>
             <li>募集中の職種は、採用サイトからリンクされた求人検索システムで「職種一覧」「職種カテゴリー一覧」「都道府県別」などから確認できます（個別の職種名の掲載は時期により変動します）。</li>
             <li>採用区分は新卒採用・キャリア採用・留学生採用・グループ会社採用に分かれており、グループ会社の求人は別枠で案内されています。</li>
-            <li>※2026年8月1日に公式採用サイトで確認した情報です。募集状況は変動するため、最新の情報は公式サイトでご確認ください。</li>
+            <li>※2026年12月18日に公式採用サイトで確認した情報です。募集状況は変動するため、最新の情報は公式サイトでご確認ください。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-4">20代・第二新卒でロームのような大手企業を目指す場合は、<FelmatTextLink slug="agent-navi" text="転職AGENT Navi(PR)" />などの若手特化エージェントで、求人の紹介と応募書類の添削を受ける方法があります。</p>
         </div>

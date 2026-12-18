@@ -22,7 +22,7 @@ const faqData = [
   },
   {
     q: "東急は中途採用を行っていますか？",
-    a: "はい。公式採用サイト（www.tokyu-recruit.jp/）でキャリア採用の情報を確認できます（2026年9月10日確認）。",
+    a: "はい。公式サイトの採用情報ページ（www.tokyu.co.jp/company/recruit/）にキャリア採用の募集情報が掲載されており、募集職種はキャリア採用サイト（www.tokyu-careerrecruit.jp）で確認できます（2026年12月18日確認）。東急電鉄の鉄道エキスパート職（車両・土木・建築・電気）のキャリア採用と、過去に在籍していた方向けのリジョイン採用も案内されています。なお、www.tokyu-recruit.jp は新卒採用サイトです。",
   },
   {
     q: "東急はどんな会社ですか？",
@@ -95,7 +95,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約903万円（9,034,606円、2026年3月期・有価証券報告書、EDINETで2026年10月25日確認）。提出会社単体の全従業員の平均値です。</li>
             <li>776万円（2024年3月期）→883万円（2025年3月期）→903万円（2026年3月期）と推移しています（2年で計127万円上昇）。</li>
-            <li>キャリア採用の情報は公式採用サイトで確認できます（2026年9月10日確認）。</li>
+            <li>キャリア採用の情報は公式サイトの採用情報ページで確認できます（2026年12月18日確認）。</li>
             <li>2019年10月1日に鉄軌道業を東急電鉄株式会社へ会社分割により移転しており、提出会社(東急)は不動産・経営管理中心の事業持株会社です。鉄道現業の平均とは異なります。</li>
           </ul>
         </div>
@@ -128,10 +128,10 @@ export default function CompanyCareer() {
 
         <h2 id="s3">東急の中途採用の状況</h2>
         <div className="glass-card p-6 mb-8">
-          <p className="text-sm text-text-secondary mb-4">2026年9月10日時点で、<a href="https://www.tokyu-recruit.jp/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式採用サイト</a>を確認できます。</p>
+          <p className="text-sm text-text-secondary mb-4">2026年12月18日時点で、<a href="https://www.tokyu.co.jp/company/recruit/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式サイトの採用情報ページ</a>にキャリア採用の募集情報が掲載されています。東急電鉄の鉄道エキスパート職のキャリア採用とリジョイン採用の案内もあります。新卒採用は別の採用サイト（www.tokyu-recruit.jp）です。</p>
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li>公式採用サイトで新卒・キャリア採用の情報を公開しています。</li>
-            <li>都市開発・生活サービス・デジタルなど職種別のキャリア採用があります。</li>
+            <li>キャリア採用の募集職種は<a href="https://www.tokyu-careerrecruit.jp/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">キャリア採用サイト</a>に掲載されています。</li>
+            <li>キャリア採用サイトでは、都市開発やデジタルプラットフォームなどの部署で働く社員の紹介が掲載されています。</li>
             <li>※募集状況は変動するため、最新情報は公式採用サイトでご確認ください。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-4">20代・第二新卒で東急のような大手企業を目指す場合は、<FelmatTextLink slug="agent-navi" text="転職AGENT Navi(PR)" />などの若手特化エージェントで、求人の紹介と応募書類の添削を受ける方法があります。</p>
