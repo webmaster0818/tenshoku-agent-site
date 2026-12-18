@@ -110,6 +110,7 @@ export default function JinzaiSalaryRanking() {
       related={[
         { href: "/company/it-consultant-salary/", label: "ITコンサル・SIerの年収ランキングも見る" },
         { href: "/company/saas-salary/", label: "SaaS企業の年収ランキングも見る" },
+        { href: "/company/precious-partners/", label: "プレシャスパートナーズ（採用コンサルティング）の平均年収と事業" },
       ]}
     >
       <h2>持株会社と事業会社の平均年間給与</h2>

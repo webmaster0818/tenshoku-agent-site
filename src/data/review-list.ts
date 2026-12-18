@@ -123,6 +123,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/yamato-hc/", name: "ヤマトヒューマンキャピタル", tag: "M&A・ファンド" },
       { href: "/review/kotora/", name: "コトラ", tag: "金融・コンサル・ハイクラス" },
       { href: "/review/axis-consulting/", name: "アクシスコンサルティング", tag: "コンサル・ポストコンサル" },
+      { href: "/review/fortna/", name: "フォルトナ", tag: "コンサル・ポストコンサル" },
       { href: "/review/professional-bank/", name: "プロフェッショナルバンク", tag: "経営・管理職・コンサル" },
       { href: "/review/elite-network/", name: "エリートネットワーク", tag: "正社員専門・管理部門" },
       { href: "/review/ties/", name: "タイズ", tag: "関西メーカー" },
