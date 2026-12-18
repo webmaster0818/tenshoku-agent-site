@@ -5,12 +5,12 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/review/fortna/" },
-  title: "フォルトナの評判は？厚労省の就職者数689人・6か月以内の離職5人を一次情報で確認【2026年12月】",
+  title: "フォルトナはどんな転職エージェント？厚労省の就職者数689人・6か月以内の離職5人を一次情報で確認【2026年12月】",
   description:
-    "コンサル転職に強い転職エージェント、フォルトナの評判を判断する材料を一次情報で確認しました。厚生労働省の人材サービス総合サイトでは令和7年度の就職者数が689人、6か月以内の離職は5人です。受賞実績、受付中の選考会10件、手数料の公表値、利用時の注意点もまとめています。",
+    "コンサル転職に強い転職エージェント、フォルトナの特徴を一次情報で確認しました。厚生労働省の人材サービス総合サイトでは令和7年度の就職者数が689人、6か月以内の離職は5人です。受賞実績、受付中の選考会10件、手数料の公表値、利用時の注意点もまとめています。",
   openGraph: {
     images: ["/opengraph-image.jpg"],
-    title: "フォルトナの評判は？厚労省の就職者数689人・6か月以内の離職5人を確認",
+    title: "フォルトナはどんな転職エージェント？厚労省の就職者数689人・6か月以内の離職5人を確認",
     description: "厚生労働省の公表値、公式サイトの受賞実績・選考会・よくある質問からフォルトナの特徴を確認しています。",
   },
 };
@@ -46,7 +46,7 @@ function Table({ head, rows, right = true }: { head: string[]; rows: ReactNode[]
 const faq = [
   {
     q: "フォルトナの口コミの評価はどうですか？",
-    a: "当サイトでは、出典を確認できない口コミの集計は掲載していません。客観的に確認できる事実として、厚生労働省の人材サービス総合サイトでは令和7年度の就職者数が689人、無期雇用で就職後6か月以内に離職した人が5人と公表されています。",
+    a: "2026年12月19日に当サイトで確認した時点では、みん評のフォルトナのページに利用者の口コミの投稿は0件で（AIによる要約のみ掲載）、ワンキャリア転職のフォルトナのページにもクチコミの掲載はありませんでした。当サイトでは、出典を確認できない口コミの集計は掲載していません。客観的に確認できる事実として、厚生労働省の人材サービス総合サイトでは令和7年度の就職者数が689人、無期雇用で就職後6か月以内に離職した人が5人と公表されています。",
   },
   {
     q: "フォルトナは無料で使えますか？",
@@ -99,11 +99,11 @@ export default function Page() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <Breadcrumb items={[{ name: "転職サービス解説", href: "/review/" }, { name: "フォルトナの評判" }]} />
+      <Breadcrumb items={[{ name: "転職サービス解説", href: "/review/" }, { name: "フォルトナ" }]} />
       <article className="prose-custom max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <div className="bg-warm-gray rounded-2xl p-6 sm:p-8 mb-10">
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
-            フォルトナの評判は？厚労省の就職者数689人・6か月以内の離職5人を一次情報で確認
+            フォルトナはどんな転職エージェント？厚労省の就職者数689人・6か月以内の離職5人を一次情報で確認
           </h1>
           <p className="text-text-secondary leading-relaxed">
             <strong>フォルトナは、コンサルティングファームへの転職とコンサル出身者の転職（ポストコンサル）を中心に扱う転職エージェントです。</strong>厚生労働省の人材サービス総合サイトでは、令和7年度の就職者数が<strong>689人</strong>、無期雇用で就職後6か月以内に離職した人は<strong>5人</strong>（当サイト計算で0.7%）でした。

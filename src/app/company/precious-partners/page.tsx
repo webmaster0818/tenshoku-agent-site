@@ -171,6 +171,26 @@ export default function Page() {
           転職エージェントの選び方は<Link href="/knowledge/agent-urajijo/" className={link}>転職エージェントの裏事情</Link>でも解説しています。
         </p>
 
+        <h2>社員・元社員の口コミサイトでの評判</h2>
+        <p>就活会議のプレシャスパートナーズのページでは、社員・元社員による総合評価は5点満点中3.0（口コミ回答数92件）と表示されています。この評点と口コミは、転職会議から転載されたものです。</p>
+        <Table
+          head={["項目", "評点"]}
+          rows={[
+            ["総合評価", "3.0"],
+            ["やりがい", "3.5"],
+            ["女性の働きやすさ", "3.6"],
+            ["福利厚生", "3.4"],
+            ["社員・管理職", "3.3"],
+            ["スキルアップ", "3.2"],
+            ["成長・将来性", "2.9"],
+            ["年収・評価", "2.8"],
+            ["入社後のギャップ", "2.4"],
+            ["ワークライフ", "2.3"],
+          ]}
+        />
+        <p className="mb-4">項目別では「女性の働きやすさ」「やりがい」の評点が高く、「ワークライフ」「入社後のギャップ」の評点が低くなっています。OpenWorkの企業ページは、社員クチコミの数が足りず評価が表示されていませんでした。いずれも個人の投稿にもとづく評価で、口コミ本文は転載していません。</p>
+        <p className="text-xs text-text-muted mb-10">出典：<a href="https://syukatsu-kaigi.jp/companies/88176" target="_blank" rel="nofollow noopener noreferrer" className="hover:underline">就活会議「プレシャスパートナーズの新卒採用・就職・企業情報」</a>（評点・口コミは転職会議からの転載）、<a href="https://www.openwork.jp/a0C1000000qcxe6/analysis/" target="_blank" rel="nofollow noopener noreferrer" className="hover:underline">OpenWork「プレシャスパートナーズの企業分析」</a>。いずれも2026年12月19日取得。件数・評点は取得日時点の値です。</p>
+
         <h2>よくある質問</h2>
         <div className="space-y-4 mb-10">
           {faq.map((f) => (

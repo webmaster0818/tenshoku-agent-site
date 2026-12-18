@@ -258,7 +258,7 @@ export default function Page() {
           <li><Link href="/knowledge/consul-jigyo-kaisha-tenshoku/" className={link}>コンサルから事業会社への転職</Link></li>
           <li><Link href="/knowledge/dai2-shinsotsu-consul/" className={link}>第二新卒でコンサルに転職できるか</Link></li>
           <li><Link href="/review/myvision/" className={link}>MyVisionの評判</Link></li>
-          <li><Link href="/review/fortna/" className={link}>フォルトナの評判</Link></li>
+          <li><Link href="/review/fortna/" className={link}>フォルトナ（コンサル転職）</Link></li>
           <li><Link href="/review/kotora/" className={link}>コトラの評判</Link></li>
           <li><Link href="/knowledge/gaishi-agent/" className={link}>外資系に強い転職エージェント</Link></li>
           <li><Link href="/review/" className={link}>転職エージェント一覧</Link></li>
