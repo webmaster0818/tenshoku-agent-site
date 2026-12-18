@@ -5,7 +5,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/knowledge/sonymusic-dai2-shinsotsu/" },
-  title: "ソニーミュージックに第二新卒で入れる？新卒採用は「職歴のない既卒」まで、中途の公開求人17件はすべて契約社員【公式で確認】",
+  title: "ソニーミュージックに第二新卒で入れる？新卒採用は「職歴のない既卒」まで、中途の公開求人17件はすべて有期雇用【公式で確認】",
   description:
     "ソニーミュージックに第二新卒で入れるかを公式採用サイトで確認しました。2028年度の新卒採用は職歴（アルバイトを除く）のない既卒者までが対象で、正社員として働いた方は応募できません。中途の公開求人17件の雇用形態・未経験可の件数・給与も集計しています。",
   openGraph: {
