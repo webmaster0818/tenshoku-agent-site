@@ -340,6 +340,7 @@ export default function Page() {
           <li><Link href="/knowledge/it-eigyo-agent/" className="text-teal font-bold hover:underline">IT営業の転職エージェント</Link></li>
           <li><Link href="/type/inexperienced/" className="text-teal font-bold hover:underline">未経験向け転職エージェントの比較</Link></li>
           <li><Link href="/review/rework/" className="text-teal font-bold hover:underline">Re:WORK（リワーク）エージェントの評判</Link></li>
+          <li><Link href="/review/tsuginoshigoto/" className="text-teal font-bold hover:underline">ツギノシゴト（未経験・初学者向けエンジニア転職支援）の評判</Link></li>
           <li><Link href="/type/it-engineer/" className="text-teal font-bold hover:underline">ITエンジニアにおすすめの転職エージェント</Link></li>
           <li><Link href="/review/levtech/" className="text-teal font-bold hover:underline">レバテックキャリアの評判</Link></li>
           <li><Link href="/knowledge/it-kigyo-miwakekata/" className="text-teal font-bold hover:underline">入ってはいけないIT企業の見分け方</Link></li>

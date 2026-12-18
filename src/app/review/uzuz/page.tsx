@@ -151,6 +151,9 @@ export default function Page() {
             <Link href="/type/inexperienced/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               未経験向けエージェントまとめ
             </Link>
+            <Link href="/review/tsuginoshigoto/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
+              ツギノシゴト（未経験エンジニア向け）の評判
+            </Link>
             <Link href="/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               ランキングTOPへ
             </Link>
