@@ -210,6 +210,7 @@ export default function CompanyCareer() {
             <Link href="/company/fujitsu/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">富士通転職ガイド</Link>
             <Link href="/company/hitachi/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">日立製作所転職ガイド</Link>
             <Link href="/company/ntt/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">NTT転職ガイド</Link>
+            <Link href="/knowledge/nec-dai2-shinsotsu/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">NECに第二新卒で入れるか</Link>
             <Link href="/company/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">企業別転職ガイド一覧</Link>
           </div>
         </div>
