@@ -290,6 +290,7 @@ export default function Page() {
           <li><Link href="/knowledge/freelance-agent/" className={link}>ITフリーランスエージェントの比較</Link></li>
           <li><Link href="/knowledge/dai2-shinsotsu-consul/" className={link}>第二新卒でコンサルに転職できるか</Link></li>
           <li><Link href="/review/jac/" className={link}>JACリクルートメントの評判</Link></li>
+          <li><Link href="/review/enworld/" className={link}>エンワールドの公開求人1,329件の内訳と厚労省の就職者数</Link></li>
         </ul>
 
         <h2>出典</h2>

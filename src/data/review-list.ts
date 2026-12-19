@@ -25,6 +25,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/ecareer/", name: "イーキャリア", tag: "求人サイト・ソフトバンクグループ" },
       { href: "/review/en-agent/", name: "エン エージェント", tag: "30-40代・経験を活かす転職" },
       { href: "/review/jac/", name: "JACリクルートメント", tag: "ハイクラス" },
+      { href: "/review/enworld/", name: "エンワールド", tag: "外資系・グローバル企業" },
       { href: "/review/robert-walters/", name: "ロバート・ウォルターズ", tag: "外資系・グローバル企業" },
       { href: "/review/ten-ki/", name: "転機", tag: "役員・部長クラスの移籍支援" },
       { href: "/review/assign/", name: "ASSIGN(アサイン)", tag: "若手ハイエンド" },
@@ -38,6 +39,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/unison-career/", name: "ユニゾンキャリア", tag: "IT・Web特化" },
       { href: "/review/kikkake-agent/", name: "キッカケエージェント", tag: "IT経験者・厳選応募" },
       { href: "/review/levtech/", name: "レバテックキャリア", tag: "IT特化大手" },
+      { href: "/review/levtech-direct/", name: "レバテックダイレクト", tag: "ITエンジニア向けスカウト型" },
       { href: "/review/geekly/", name: "ギークリー", tag: "IT・Web・ゲーム" },
       { href: "/review/meitec-next/", name: "メイテックネクスト", tag: "メーカー・技術職" },
       { href: "/review/techclips/", name: "TechClipsエージェント", tag: "SIer/SES脱出" },
@@ -50,6 +52,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/levtech-freelance/", name: "レバテックフリーランス", tag: "ITフリーランス案件" },
       { href: "/review/itpropartners/", name: "ITプロパートナーズ", tag: "週2〜3日・リモート案件" },
       { href: "/review/pe-bank/", name: "PE-BANK", tag: "ITフリーランス案件・手数料公開" },
+      { href: "/review/midworks/", name: "Midworks", tag: "ITフリーランス・報酬保障" },
     ],
   },
   {

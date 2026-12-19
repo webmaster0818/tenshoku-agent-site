@@ -81,7 +81,7 @@ export default function KeshohinSalaryRanking() {
             東証プライム市場に上場し、東証33業種で「化学」に分類される会社のうち、化粧品またはトイレタリー・日用品（洗剤・衛生用品・生活日用品など）を主力事業とする8社を当サイトが選定しています。業界の全社を網羅したランキングではありません。
           </p>
           <p className="mt-2">
-            ベビー用品のピジョン（東証33業種「その他製品」）は選定基準に当てはまらないため順位に含めていません。参考として、同社の2025年12月期の平均年間給与は約827万円です（<Link href="/company/pigeon/" className="text-teal hover:underline">ピジョンの転職ガイド</Link>に掲載）。非上場の化粧品会社や外資系企業の日本法人は、同じ基準の一次データがないため掲載していません。
+            ベビー用品のピジョン（東証33業種「その他製品」）は選定基準に当てはまらないため順位に含めていません。参考として、同社の2025年12月期の平均年間給与は約827万円です（<Link href="/company/pigeon/" className="text-teal hover:underline">ピジョンの転職ガイド</Link>に掲載）。非上場の化粧品会社や外資系企業の日本法人は、同じ基準の一次データがないため掲載していません。資生堂の新卒採用の職種別の応募条件は<Link href="/knowledge/shiseido-dai2-shinsotsu/" className="text-teal hover:underline">資生堂に第二新卒で入れるか</Link>でまとめています。
           </p>
         </>
       }

@@ -138,6 +138,8 @@ const dataGuides = [
   { href: "/knowledge/sonymusic-dai2-shinsotsu/", title: "ソニーミュージックに第二新卒で入れるか", desc: "新卒採用は職歴（アルバイト除く）のない既卒者まで。キャリア採用の公開求人17件はすべて有期雇用・未経験可は9件" },
   { href: "/knowledge/nec-dai2-shinsotsu/", title: "NECに第二新卒で入れるか", desc: "新卒採用は既卒も職歴の有無を問わず応募可。キャリア採用369件中「第二新卒歓迎」10件の必須経験と想定年収" },
   { href: "/knowledge/cybozu-dai2-shinsotsu/", title: "サイボウズに第二新卒で入れるか", desc: "就業経験1年未満なら新卒採用に応募可。キャリア採用36件を全件開いて必須の経験年数を集計・「第二新卒歓迎」は2件" },
+  { href: "/knowledge/honda-dai2-shinsotsu/", title: "ホンダに第二新卒で入れるか", desc: "新卒採用は2023年4月〜2026年3月の卒業なら職歴があっても応募可。キャリア採用547件中「第二新卒歓迎」4件・「未経験歓迎」50件" },
+  { href: "/knowledge/shiseido-dai2-shinsotsu/", title: "資生堂に第二新卒で入れるか", desc: "新卒採用10職種の募集対象を確認。経験年数の上限がない職種は5つ・研究開発などは就労経験5年未満" },
   { href: "/knowledge/amazon-dai2-shinsotsu/", title: "Amazonに第二新卒で入れるか", desc: "日本の公開求人722件を応募資格の経験年数で集計。「第二新卒」と明記した求人は物流拠点のプロセスアシスタント15件" },
   { href: "/knowledge/fujitsu-dai2-shinsotsu/", title: "富士通に第二新卒で入れるか", desc: "新卒採用は既卒も「職歴の有無は問いません」。キャリア採用は応募制限なし・求人の必須経験と給与の下限" },
   { href: "/knowledge/marubeni-dai2-shinsotsu/", title: "丸紅に第二新卒で入れるか", desc: "就業経験があればキャリア採用・無ければ既卒でも新卒採用。掲載中の募集10件の必須経験年数" },
