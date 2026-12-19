@@ -22,7 +22,7 @@ const faqData = [
   },
   {
     "q": "SMCは中途採用を行っていますか？",
-    "a": "はい。2026年8月12日時点で、公式採用サイトにキャリア採用（中途採用）の専用ページがあります。営業・技術（製品開発・生産技術など）・企画業務系（経理・人事・総務・購買など）の職種と、勤務地域限定の技能・製造・一般事務系の職種で、それぞれ別の応募窓口が案内されています。最新の募集職種は公式採用サイトでご確認ください。"
+    "a": "はい。2026年12月19日時点で、公式採用サイトにキャリア採用（中途採用）の専用ページがあります。営業・技術（製品開発・生産技術など）・企画業務系（経理・人事・総務・購買など）の職種と、勤務地域限定の技能・製造・一般事務系の職種で、それぞれ別の応募窓口が案内されています。最新の募集職種は公式採用サイトでご確認ください。"
   },
   {
     "q": "SMCの転職難易度は高いですか？",
@@ -46,7 +46,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "SMCへの転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-08-12",
+  dateModified: "2026-12-19",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/smc/" },
@@ -102,7 +102,7 @@ export default function CompanyCareer() {
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約780万円です（7,804,768円、2026年3月期・有価証券報告書、EDINETで2026年10月23日確認）。提出会社単体6,560名の全従業員平均です。</li>
-            <li>公式採用サイトにキャリア採用ページがあり、営業・技術・企画業務系と技能・製造・一般事務系（勤務地域限定）で別々の応募窓口が案内されています（2026年8月12日確認）。</li>
+            <li>公式採用サイトにキャリア採用ページがあり、営業・技術・企画業務系と技能・製造・一般事務系（勤務地域限定）で別々の応募窓口が案内されています（2026年12月19日確認）。</li>
             <li>平均勤続19.7年・平均年齢41.1歳と、長期就業の傾向が顕著です。</li>
             <li>事業内容は自動制御機器製品の製造加工・販売と、焼結濾過体・各種濾過装置の製造・販売です。</li>
           </ul>
@@ -136,13 +136,13 @@ export default function CompanyCareer() {
 
         <h2 id="s3">SMCの中途採用の状況</h2>
         <div className="glass-card p-6 mb-8">
-          <p className="text-sm text-text-secondary mb-4">2026年8月12日時点で、SMCの<a href="https://www.smcworld.com/about/recruit/ja-jp/index.html" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式採用情報ページ</a>から<a href="https://smcrecruit.smcworld.com/career/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">キャリア採用（中途採用）ページ</a>にアクセスでき、職掌別の応募窓口が案内されています。</p>
+          <p className="text-sm text-text-secondary mb-4">2026年12月19日時点で、SMCの<a href="https://www.smcworld.com/about/recruit/ja-jp/index.html" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式採用情報ページ</a>から<a href="https://smcrecruit.smcworld.com/career/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">キャリア採用（中途採用）ページ</a>にアクセスでき、職掌別の応募窓口が案内されています。</p>
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>営業職・技術職（製品開発・生産技術など）・企画業務職（経理・人事・総務・購買・生産戦略企画・知的財産など）のキャリア採用窓口があります。</li>
             <li>技能職・製造職・一般事務職は、勤務地域限定の職種として拠点ごとに募集する別窓口が用意されています。</li>
             <li>キャリア採用ページには、新卒・中途・経歴に関係なくフラットな環境である旨の記載があります。</li>
-            <li>正規雇用労働者の中途採用比率も公式サイト上で公表されており、中途入社の受け入れ実績が開示されています。</li>
-            <li>※2026年8月12日に公式サイト・キャリア採用ページで確認しました。募集状況は変動するため、最新の情報は公式採用サイトにてご確認ください。</li>
+            <li>正規雇用労働者の中途採用比率は、キャリア採用ページで2021年度16.9%・2022年度43.5%・2023年度26.8%と公表されています（公表日2024年4月17日。2023年度は2024年7月1日に修正）。</li>
+            <li>※2026年12月19日に公式サイト・キャリア採用ページで確認しました。募集状況は変動するため、最新の情報は公式採用サイトにてご確認ください。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-4">20代・第二新卒でSMCのような大手企業を目指す場合は、<FelmatTextLink slug="agent-navi" text="転職AGENT Navi(PR)" />などの若手特化エージェントで、求人の紹介と応募書類の添削を受ける方法があります。</p>
         </div>

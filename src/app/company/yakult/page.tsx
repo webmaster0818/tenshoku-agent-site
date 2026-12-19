@@ -22,11 +22,11 @@ const faqData = [
   },
   {
     "q": "ヤクルト本社は中途採用を行っていますか？",
-    "a": "はい。生産技術・品質管理・研究開発・営業などの職種でキャリア採用が行われることがあります。募集状況は時期により変動するため、公式採用サイトでご確認ください。"
+    "a": "はい。2026年12月19日にHRMOSの募集職種一覧で確認した時点では、海外駐在前提の3職種（海外工場管理者候補・海外事業所管理部門責任者候補・海外事業所営業部門の将来の幹部候補）と、物流戦略マネージャー（物流統括部・東京）の計4職種が掲載されていました。募集状況は時期により変動するため、最新の情報は公式の募集職種一覧でご確認ください。"
   },
   {
     "q": "ヤクルト本社の転職難易度は高いですか？",
-    "a": "国民的ブランドを持つ安定企業で長期雇用型のため、中途の募集枠は多くありません。食品・飲料・研究開発での専門経験を持つ方が有利です。"
+    "a": "2026年12月19日時点のキャリア採用の掲載は4職種で、うち3職種は海外駐在が前提です。求人の必須要件には、海外拠点への赴任や、消費財メーカーでの営業経験・物流企画やSCMの業務経験など、募集職種に直結する実務経験が挙げられています。"
   },
   {
     "q": "ヤクルトレディの募集とは違うのですか？",
@@ -125,15 +125,15 @@ export default function CompanyCareer() {
         <h2 id="s3">ヤクルト本社の中途採用の状況</h2>
         <div className="glass-card p-6 mb-8">
           <p className="text-sm text-text-secondary mb-4">
-            ヤクルト本社は<a href="https://www.yakult.co.jp/saiyou/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式採用情報サイト</a>に<a href="https://www.yakult.co.jp/saiyou/career-info/index.html" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">「キャリア採用」区分</a>を設けており、募集職種は公式案内先の<a href="https://hrmos.co/pages/yakult" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">HRMOSの募集職種一覧</a>に掲載されます。2026年7月31日確認時点で掲載されていたキャリア採用求人は「☆海外駐在前提☆海外工場管理者候補」「☆海外駐在前提☆海外事業所管理部門責任者候補」の2職種のみでした（公式表記のまま）。
+            ヤクルト本社は<a href="https://www.yakult.co.jp/saiyou/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式採用情報サイト</a>に<a href="https://www.yakult.co.jp/saiyou/career-info/index.html" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">「キャリア採用」区分</a>を設けており、募集職種は公式案内先の<a href="https://hrmos.co/pages/yakult" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">HRMOSの募集職種一覧</a>に掲載されます。2026年12月19日にHRMOSの募集職種一覧で確認したキャリア採用求人は、「☆海外駐在前提☆海外工場管理者候補」「☆海外駐在前提☆海外事業所管理部門責任者候補」「☆海外駐在前提☆海外事業所営業部門　将来の幹部候補」「物流戦略マネージャー（DX・ネットワーク最適化）」（物流統括部・東京）の4職種でした（公式表記のまま）。
           </p>
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>採用区分は新卒／高専／障がい者／キャリアの4区分です。キャリア採用の求人はHRMOSの掲載分で確認できます。</li>
-            <li>確認時点の掲載は海外駐在前提の2職種のみで、国内勤務前提のキャリア求人は掲載されていませんでした（勤務地等の詳細は各求人ページで確認できます）。</li>
+            <li>2026年7月31日の確認時は海外駐在前提の2職種のみでしたが、12月19日時点では海外駐在前提の3職種と、東京勤務の物流戦略マネージャー1職種が掲載されていました（勤務地等の詳細は各求人ページで確認できます）。</li>
             <li>応募には顔写真付き履歴書と職務経歴書の提出が必須です。書類選考の通過者にのみ連絡する旨が公式に記載されています。</li>
             <li>採用に関する問い合わせはメールのみで受け付けています（電話不可）。ヤクルトグループ関連会社や販売会社でも社員やヤクルトスタッフの募集を行っている場合があります（詳細は各社へ直接お問い合わせください）。ヤクルトレディの募集は別枠です。</li>
           </ul>
-          <p className="text-xs text-text-muted mt-4">※2026年7月31日に公式採用サイトで確認した情報です。募集状況は変動するため、最新の情報は公式サイトでご確認ください。</p>
+          <p className="text-xs text-text-muted mt-4">※2026年7月31日に公式採用サイトで確認した情報です。求人の件数・職種は2026年12月19日にHRMOSの募集職種一覧で確認しました（公式採用サイト yakult.co.jp/saiyou/ は12月19日時点でシステムメンテナンス中のため閲覧できませんでした）。募集状況は変動するため、最新の情報は公式サイトでご確認ください。</p>
           <p className="text-sm text-text-secondary mt-4">20代・第二新卒でヤクルト本社のような大手企業を目指す場合は、<FelmatTextLink slug="agent-navi" text="転職AGENT Navi(PR)" />などの若手特化エージェントで、求人の紹介と応募書類の添削を受ける方法があります。</p>
         </div>
 

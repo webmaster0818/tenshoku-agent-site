@@ -22,7 +22,7 @@ const faqData = [
   },
   {
     q: "サントリー食品インターナショナルは中途採用を行っていますか？",
-    a: "はい。サントリーグループの公式採用情報ページ（www.suntory.co.jp/recruit/）でキャリア採用の情報を確認できます（2026年9月8日確認）。",
+    a: "はい。サントリーグループの公式採用情報ページ（www.suntory.co.jp/recruit/）の「経験者採用」で職種一覧を確認できます。2026年12月19日の確認時点では18職種が掲載され、うち8職種が募集中でした。サントリービバレッジ＆フード株式会社のマーケティング部門に配属される「食品ブランドマーケティング」も掲載されていましたが、確認時点では「現在募集していません」の表示でした。",
   },
   {
     q: "サントリー食品インターナショナルはどんな会社ですか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "サントリー食品インターナショナルへの転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-11-22",
+  dateModified: "2026-12-19",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/suntory-bf/" },
@@ -95,7 +95,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約1,170万円（11,708,279円、2025年12月期・有価証券報告書、EDINETで2026年11月22日確認）。提出会社単体の全従業員の平均値です。</li>
             <li>1,114万円（2023年12月期）→1,161万円（2024年12月期）→1,170万円（2025年12月期）と推移しており、2年連続で上昇して1,100万円台後半となっています。</li>
-            <li>キャリア採用の情報はサントリーグループの公式採用情報ページで確認できます（2026年9月8日確認）。</li>
+            <li>キャリア採用の情報はサントリーグループの公式採用情報ページの「経験者採用」で確認できます（2026年12月19日確認・掲載18職種のうち募集中8職種）。</li>
             <li>サントリーホールディングス(非上場)ではなく、上場している清涼飲料事業会社の数値です。</li>
           </ul>
         </div>
@@ -128,10 +128,10 @@ export default function CompanyCareer() {
 
         <h2 id="s3">サントリー食品の中途採用の状況</h2>
         <div className="glass-card p-6 mb-8">
-          <p className="text-sm text-text-secondary mb-4">2026年9月8日時点で、<a href="https://www.suntory.co.jp/recruit/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">サントリーグループの公式採用情報ページ</a>を確認できます。</p>
+          <p className="text-sm text-text-secondary mb-4">2026年12月19日時点で、<a href="https://www.suntory.co.jp/recruit/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">サントリーグループの公式採用情報ページ</a>を確認できます。</p>
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li>サントリーグループ共通の採用情報ページからキャリア採用の窓口を確認できます。</li>
-            <li>職種別のキャリア採用がグループ横断で行われています。</li>
+            <li>サントリーグループ共通の採用情報ページに<a href="https://www.suntory.co.jp/recruit/careers/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">経験者採用の職種一覧</a>があり、2026年12月19日時点で18職種が掲載されていました。うち募集中は8職種（商品（中味）開発、セキュリティ・クラウド・ネットワークのエンジニア、外食コンサルタントなど）で、10職種は「現在募集していません」の表示でした。</li>
+            <li>求人はサントリーホールディングスの名義で掲載され、配属先が職種ごとに記載されています。サントリービバレッジ＆フードのマーケティング部門に配属される「食品ブランドマーケティング」は、確認時点では募集していませんでした。</li>
             <li>※募集状況は変動するため、最新の情報は公式採用ページでご確認ください。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-4">20代・第二新卒でサントリー食品インターナショナルのような大手企業を目指す場合は、<FelmatTextLink slug="agent-navi" text="転職AGENT Navi(PR)" />などの若手特化型の転職エージェントで、求人の紹介と応募書類の添削を受ける方法があります。</p>
