@@ -268,6 +268,7 @@ export default function MakerSalaryRanking() {
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/company/game-salary/" className="btn-outline px-8 py-3">ゲーム会社の年収ランキングも見る</Link>
             <Link href="/company/it-consultant-salary/" className="btn-outline px-8 py-3">ITコンサル・SIerの年収ランキングも見る</Link>
+            <Link href="/knowledge/agc-dai2-shinsotsu/" className="btn-outline px-8 py-3">AGCに第二新卒で入れるか</Link>
             <Link href="/company/" className="btn-accent px-8 py-3">企業別転職ガイド一覧を見る</Link>
           </div>
         </div>

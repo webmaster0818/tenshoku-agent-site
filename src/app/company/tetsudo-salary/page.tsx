@@ -221,6 +221,7 @@ export default function TetsudoSalaryRanking() {
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/company/shokuhin-salary/" className="btn-outline px-8 py-3">食品・飲料の年収ランキングも見る</Link>
             <Link href="/company/maker-salary/" className="btn-outline px-8 py-3">メーカーの年収ランキングも見る</Link>
+            <Link href="/knowledge/tobu-dai2-shinsotsu/" className="btn-outline px-8 py-3">東武鉄道に第二新卒で入れるか</Link>
             <Link href="/company/" className="btn-accent px-8 py-3">企業別転職ガイド一覧を見る</Link>
           </div>
         </div>
