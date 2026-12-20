@@ -334,6 +334,10 @@ export default function MercariCareer() {
           ))}
         </div>
 
+        <p className="mb-8 text-sm text-text-secondary">
+          社会人経験が3年以内の方は、<Link href="/knowledge/mercari-dai2-shinsotsu/" className="text-teal font-bold hover:underline">メルカリに第二新卒で入れるか</Link>のページで、新卒採用の応募要件と第二新卒が応募できる募集を確認できます。
+        </p>
+
         {/* FAQ */}
         <h2 id="s7">メルカリ転職 よくある質問</h2>
         <div className="mb-8">

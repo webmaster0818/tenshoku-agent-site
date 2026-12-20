@@ -90,6 +90,7 @@ const related: [string, string][] = [
   ["ビズリーチの評判", "/review/bizreach/"],
   ["JACリクルートメントの評判", "/review/jac/"],
   ["プロフェッショナルバンクの評判", "/review/professional-bank/"],
+  ["顧問バンクはどんなサービス？（顧問として登録する条件）", "/review/komon-bank/"],
 ];
 const sources: [string, string][] = [
   ["転機 公式サイト", `${B}/`],

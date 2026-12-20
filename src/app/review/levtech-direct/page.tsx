@@ -86,6 +86,7 @@ const related: [string, string][] = [
   ["レバテックキャリアの評判", "/review/levtech/"],
   ["レバテックフリーランスの評判", "/review/levtech-freelance/"],
   ["ITエンジニア向け転職エージェント", "/type/it-engineer/"],
+  ["LAPRASはどんな転職サービス？", "/review/lapras/"],
   ["ビズリーチのプレミアムステージとは", "/knowledge/bizreach-premium-stage/"],
   ["転職サービス解説一覧", "/review/"],
 ];

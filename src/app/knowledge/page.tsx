@@ -141,6 +141,8 @@ const dataGuides = [
   { href: "/knowledge/mitsubishi-corp-dai2-shinsotsu/", title: "三菱商事に第二新卒で入れるか", desc: "総合職の第二新卒採用は新卒入社後の就業3年以内が対象。2026年の選考日程と総合職キャリア採用者数の推移" },
   { href: "/knowledge/agc-dai2-shinsotsu/", title: "AGCに第二新卒で入れるか", desc: "第二新卒採用の枠は受付終了。キャリア採用46件の必須経験を集計・「社会人経験1〜3年目」が条件の求人は2件" },
   { href: "/knowledge/tobu-dai2-shinsotsu/", title: "東武鉄道に第二新卒で入れるか", desc: "総合職は2023年3月以降の卒業なら応募可。鉄道専門職の経験者採用は第二新卒歓迎・コース別の採用人数" },
+  { href: "/knowledge/mercari-dai2-shinsotsu/", title: "メルカリに第二新卒で入れるか", desc: "新卒採用は学生が対象。募集139件のうち第二新卒の参加を明記したのは28卒向けエンジニアインターン1件・中途127件の経験年数を集計" },
+  { href: "/knowledge/benesse-dai2-shinsotsu/", title: "ベネッセに第二新卒で入れるか", desc: "正社員経験がなければ既卒でも年次を問わず新卒で応募可。正社員経験がある人は中途採用・中途採用比率53%" },
   { href: "/knowledge/honda-dai2-shinsotsu/", title: "ホンダに第二新卒で入れるか", desc: "新卒採用は2023年4月〜2026年3月の卒業なら職歴があっても応募可。キャリア採用547件中「第二新卒歓迎」4件・「未経験歓迎」50件" },
   { href: "/knowledge/shiseido-dai2-shinsotsu/", title: "資生堂に第二新卒で入れるか", desc: "新卒採用10職種の募集対象を確認。経験年数の上限がない職種は5つ・研究開発などは就労経験5年未満" },
   { href: "/knowledge/amazon-dai2-shinsotsu/", title: "Amazonに第二新卒で入れるか", desc: "日本の公開求人722件を応募資格の経験年数で集計。「第二新卒」と明記した求人は物流拠点のプロセスアシスタント15件" },

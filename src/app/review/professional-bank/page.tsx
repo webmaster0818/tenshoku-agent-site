@@ -276,6 +276,7 @@ export default function Page() {
           <li><Link href="/review/kotora/" className={link}>コトラの評判</Link></li>
           <li><Link href="/review/axis-consulting/" className={link}>アクシスコンサルティングの評判</Link></li>
           <li><Link href="/review/jac/" className={link}>JACリクルートメントの評判</Link></li>
+          <li><Link href="/review/komon-bank/" className={link}>顧問バンク（経営・管理職経験を顧問として活かす）</Link></li>
           <li><Link href="/knowledge/deloitte-tax-nenshu/" className={link}>デロイト トーマツ税理士法人の年収</Link></li>
           <li><Link href="/industry/consulting/" className={link}>コンサル転職におすすめの転職エージェント</Link></li>
           <li><Link href="/review/" className={link}>転職エージェント一覧</Link></li>

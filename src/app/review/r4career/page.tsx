@@ -140,6 +140,9 @@ export default function Page() {
             <Link href="/review/doda/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               dodaの詳細
             </Link>
+            <Link href="/review/hurex/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
+              ヒューレックス（地方の転職）の詳細
+            </Link>
             <Link href="/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               ランキングTOPへ
             </Link>
