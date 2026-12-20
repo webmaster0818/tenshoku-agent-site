@@ -22,15 +22,15 @@ const faqData = [
   },
   {
     "q": "THKは中途採用を行っていますか？",
-    "a": "2026年8月12日時点で、公式サイト（thk.com）の会社情報セクションには中途採用（キャリア採用）の常設ページ・エントリー窓口は確認できませんでした。中途で入社するルートは、転職エージェント経由の求人や転職サイト掲載求人などが中心になるとみられます。最新の募集状況は公式サイトでご確認ください。"
+    "a": "行っています。公式サイト（thk.com）の採用情報から入る採用サイトに「キャリア採用」の区分があり、2026年12月20日の確認時点では内部監査・内部統制、制御システム開発（モビリティ）、制御設計・開発（高精度位置決めシステム）、IoTサービス「OMNIedge」関連のプロジェクトマネージャー・アンプ開発エンジニア・データサイエンティスト、機械設計（山梨）の7職種が掲載されていました。募集職種は時期により変わるため、最新の状況は公式の採用サイトでご確認ください。"
   },
   {
     "q": "THKの転職難易度は高いですか？",
-    "a": "LMガイド（直動案内機器）を世界に先駆けて開発した機械要素部品の大手メーカーで、機械設計・生産技術・材料など製造業での専門経験を持つ方が親和性の高い事業内容です。公式サイトに中途採用の常設窓口が確認できないため（2026年8月12日時点）、求人情報の入手には転職エージェントの活用が有効です。"
+    "a": "LMガイド（直動案内機器）を世界に先駆けて開発した機械要素部品の大手メーカーで、機械設計・生産技術・材料など製造業での専門経験を持つ方が親和性の高い事業内容です。公式の採用サイトにはキャリア採用の募集が掲載されています（2026年12月20日確認・7職種）。掲載職種は制御・IoT・機械設計などの技術系と内部監査で、各職種の経験が求められます。"
   },
   {
     "q": "THKの平均勤続年数・平均年齢はどのくらいですか？",
-    "a": "2025年12月期の有価証券報告書によると、平均勤続年数は19.2年、平均年齢は41.5歳（提出会社）です。平均勤続19.2年は長期就業の傾向を示す数値です。"
+    "a": "2025年12月期の有価証券報告書によると、平均勤続年数は19.2年、平均年齢は41.5歳（提出会社）です。"
   },
   {
     "q": "THKの従業員数はどのくらいですか？",
@@ -38,7 +38,7 @@ const faqData = [
   },
   {
     "q": "THKの本社はどこですか？",
-    "a": "本社は東京都港区芝浦2-12-10です（公式サイト会社概要・2026年8月12日確認）。国内には支店・テクノセンターや生産拠点があり、勤務地はポジションにより異なります。"
+    "a": "本社は東京都港区芝浦2-12-10です（公式サイト会社概要・2026年12月20日確認）。国内には支店・テクノセンターや生産拠点があり、勤務地はポジションにより異なります。"
   }
 ];
 
@@ -46,7 +46,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "THKへの転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-08-12",
+  dateModified: "2026-12-20",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/thk/" },
@@ -102,8 +102,8 @@ export default function CompanyCareer() {
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は648万円です（6,481,721円、2025年12月期・有価証券報告書、EDINETで2026年10月22日確認）。提出会社単体4,016名の全従業員平均です。</li>
-            <li>平均年齢は41.5歳、平均勤続年数は19.2年です（同・提出会社）。平均勤続19.2年と、長期就業の傾向が顕著です。</li>
-            <li>2026年8月12日時点で、公式サイト（thk.com）の会社情報セクションに中途採用（キャリア採用）の常設ページは確認できませんでした。求人情報は転職エージェント経由で収集する方法が有効です。</li>
+            <li>平均年齢は41.5歳、平均勤続年数は19.2年です（同・提出会社）。</li>
+            <li>公式の<a href="https://thk-recruit.snar.jp/index.aspx" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">採用サイト</a>に「キャリア採用」の区分があり、2026年12月20日の確認時点で7職種が掲載されていました。</li>
             <li>12月末決算のため、有価証券報告書の最新確定値は2025年12月期のものです。</li>
           </ul>
         </div>
@@ -137,12 +137,14 @@ export default function CompanyCareer() {
 
         <h2 id="s3">THKの中途採用の状況</h2>
         <div className="glass-card p-6 mb-8">
-          <p className="text-sm text-text-secondary mb-4">2026年8月12日時点で、THKの<a href="https://www.thk.com/jp/ja/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式サイト</a>の会社情報セクション（会社概要・事業領域・拠点一覧等）には、中途採用（キャリア採用）の常設ページやエントリー窓口は確認できませんでした。</p>
+          <p className="text-sm text-text-secondary mb-4">THKの<a href="https://www.thk.com/jp/ja/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式サイト</a>のメニューにある「採用情報」から、新卒採用とキャリア採用の応募窓口（<a href="https://thk-recruit.snar.jp/index.aspx" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">採用サイト</a>）に進めます。2026年12月20日の確認時点で、キャリア採用には次の7職種が掲載されていました。</p>
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li>公式サイトの日本語トップページおよび会社情報配下のページを確認しましたが、採用情報への導線は確認できませんでした（/jp/ja/recruit/ 等のURLも存在しません）。</li>
-            <li>中途で入社するルートは、転職エージェント経由の求人や転職サイト掲載求人などが中心になるとみられます。</li>
-            <li>事業内容から、機械設計・生産技術・品質保証・材料など製造業系の専門職種との親和性が高いと考えられます。</li>
-            <li>※2026年8月12日に公式サイト（thk.com）で確認しました。募集状況・サイト構成は変動するため、最新情報は公式サイトでご確認ください。</li>
+            <li>内部監査・内部統制</li>
+            <li>制御システム開発（モビリティ）、制御設計・開発（高精度位置決めシステム）</li>
+            <li>IoTサービス「OMNIedge」関連のプロジェクトマネージャー、アンプ開発エンジニア、データサイエンティスト</li>
+            <li>機械設計（山梨・半導体・自動車関連装置）</li>
+            <li>新卒採用の募集要項では、卒業後3年以内・入社時30歳未満で職歴のない既卒の方も新卒として応募できると案内されています。</li>
+            <li>※募集職種は時期により変わります。最新情報は公式の採用サイトでご確認ください。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-4">20代・第二新卒でTHKのような大手企業を目指す場合は、<FelmatTextLink slug="agent-navi" text="転職AGENT Navi(PR)" />などの若手特化型の転職エージェントで、求人の紹介と応募書類の添削を受ける方法があります。</p>
         </div>
@@ -165,7 +167,7 @@ export default function CompanyCareer() {
         <FelmatCta slug="agent-navi" heading="20代・第二新卒の転職サポート(無料)" />
 
         <h2 id="s5">THKの選考フロー（一般的な流れ）</h2>
-        <p className="text-sm text-text-muted mb-4">※中途採用の選考フローは公式サイトで確認できなかったため、以下は中途採用における一般的な選考の流れの一例です。職種・時期により異なります。</p>
+        <p className="text-sm text-text-muted mb-4">※以下は中途採用における一般的な選考の流れの一例です。職種ごとの応募方法は公式の採用サイトでご確認ください。職種・時期により異なります。</p>
         <div className="space-y-5 mb-8">
           {[
             { step: 1, title: "書類選考", desc: "履歴書・職務経歴書を提出します。応募職種で求められる経験・スキルとの適合性が確認されます。" },
@@ -195,7 +197,7 @@ export default function CompanyCareer() {
         </div>
 
         <h2 id="s7">THK転職で活用したい転職エージェント</h2>
-        <p className="text-sm text-text-muted mb-4">公式サイトに中途採用の常設窓口が確認できないため、求人情報の入手には複数の転職エージェントに登録して広く情報を集める方法が有効です。</p>
+        <p className="text-sm text-text-muted mb-4">公式の採用サイトへの直接応募に加えて、転職エージェントで同業他社の求人もあわせて集めると比較しやすくなります。</p>
         <div className="space-y-4 mb-8">
           {[
             { name: "リクルートエージェント", href: "/review/recruit-agent/", desc: "業界最大級の求人数を有するエージェントです。大手からニッチ企業まで幅広く、非公開求人の紹介を受けられる可能性があります。" },

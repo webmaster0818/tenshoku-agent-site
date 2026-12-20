@@ -61,7 +61,7 @@ export const COMPANIES: { slug: string; name: string; salary: string; tag: strin
   { slug: "minebea-mitsumi", name: "ミネベアミツミ", salary: "約785万円（有価証券報告書）", tag: "電子部品" },
   { slug: "smc", name: "SMC", salary: "約780万円（有価証券報告書）", tag: "空圧機器" },
   { slug: "ibiden", name: "イビデン", salary: "約766万円（有価証券報告書）", tag: "電子部品" },
-  { slug: "hamamatsu-photonics", name: "浜松ホトニクス", salary: "約728万円（有価証券報告書）", tag: "光技術" },
+  { slug: "hamamatsu-photonics", name: "浜松ホトニクス", salary: "約760万円（有価証券報告書）", tag: "光技術" },
   { slug: "nabtesco", name: "ナブテスコ", salary: "約715万円（有価証券報告書）", tag: "精密機器" },
   { slug: "taiyo-yuden", name: "太陽誘電", salary: "約661万円（有価証券報告書）", tag: "電子部品" },
   { slug: "thk", name: "THK", salary: "約648万円（有価証券報告書）", tag: "機械要素部品" },
