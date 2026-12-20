@@ -227,6 +227,7 @@ export default function CompanyCareer() {
             <Link href="/company/shosha-salary/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">総合商社 年収ランキング</Link>
             <Link href="/company/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">企業別転職ガイド一覧</Link>
             <Link href="/company/mitsubishi-corp/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">三菱商事転職ガイド</Link>
+            <Link href="/knowledge/mitsui-bussan-dai2-shinsotsu/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">三井物産に第二新卒で入れるか</Link>
             <Link href="/company/itochu/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">伊藤忠商事転職ガイド</Link>
             <Link href="/company/marubeni/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">丸紅転職ガイド</Link>
           </div>

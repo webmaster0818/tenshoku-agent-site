@@ -258,6 +258,7 @@ export default function ItConsultantSalaryRanking() {
           <h2 className="text-xl font-extrabold text-white mb-3 border-none pb-0 mt-0">金融業界への転職を考えたら</h2>
           <p className="text-white/70 text-sm mb-6">各社の転職ガイドで一次データを確認したうえで、ポジションごとの詳細は転職エージェントを通じてご確認ください。</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
+            <Link href="/knowledge/nissay-dai2-shinsotsu/" className="btn-outline px-8 py-3">日本生命に第二新卒で入れるか</Link>
             <Link href="/company/maker-salary/" className="btn-outline px-8 py-3">メーカーの年収ランキングも見る</Link>
             <Link href="/company/game-salary/" className="btn-outline px-8 py-3">ゲーム会社の年収ランキングも見る</Link>
             <Link href="/company/" className="btn-accent px-8 py-3">企業別転職ガイド一覧を見る</Link>

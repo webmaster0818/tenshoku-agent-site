@@ -216,6 +216,7 @@ export default function Page() {
         <h2>関連ページ</h2>
         <ul className="mb-10">
           <li><Link href="/company/kinyu-salary/" className="text-teal font-bold hover:underline">金融業界の年収ランキング</Link></li>
+          <li><Link href="/knowledge/orix-dai2-shinsotsu/" className="text-teal font-bold hover:underline">オリックスに第二新卒で入れるか</Link></li>
           <li><Link href="/company/mitsubishi-corp/" className="text-teal font-bold hover:underline">三菱商事の平均年収</Link></li>
           <li><Link href="/knowledge/tedori-1000man/" className="text-teal font-bold hover:underline">年収1,000万円の手取り</Link></li>
           <li><Link href="/type/high-class/" className="text-teal font-bold hover:underline">ハイクラス向けの転職エージェント</Link></li>
