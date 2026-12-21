@@ -493,7 +493,7 @@ export default function Page() {
           <li>都道府県別の値は事業所の所在地で集計されています。兵庫県に住み、大阪府内の事業所で働く人の賃金は兵庫県の値には含まれません。</li>
           <li>平均値は一部の高い賃金に引き上げられるため、多くの人の実感より高めに出ることがあります。</li>
           <li>年収の目安は額面です。手取りの目安は<Link href="/knowledge/tedori-550man/" className="text-teal underline">年収550万円の手取り</Link>・<Link href="/knowledge/tedori-500man/" className="text-teal underline">年収500万円の手取り</Link>のページで確認できます。</li>
-          <li>ほかの府県の水準は<Link href="/knowledge/aichi-heikin-nenshu/" className="text-teal underline">愛知県の平均年収</Link>・<Link href="/knowledge/saitama-heikin-nenshu/" className="text-teal underline">埼玉県の平均年収</Link>のページでも同じ方法で算出しています。転職で賃金が上がった人の割合は<Link href="/knowledge/tenshoku-nenshu-agaru/" className="text-teal underline">転職で年収は上がるのか</Link>にまとめています。</li>
+          <li>ほかの府県の水準は<Link href="/knowledge/aichi-heikin-nenshu/" className="text-teal underline">愛知県の平均年収</Link>・<Link href="/knowledge/tokushima-heikin-nenshu/" className="text-teal underline">徳島県の平均年収</Link>・<Link href="/knowledge/saitama-heikin-nenshu/" className="text-teal underline">埼玉県の平均年収</Link>のページでも同じ方法で算出しています。転職で賃金が上がった人の割合は<Link href="/knowledge/tenshoku-nenshu-agaru/" className="text-teal underline">転職で年収は上がるのか</Link>にまとめています。</li>
         </ul>
 
         <h2>兵庫県の平均年収 よくある質問</h2>

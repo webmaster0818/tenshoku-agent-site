@@ -300,6 +300,8 @@ export default function Page() {
           <li><Link href="/company/nintendo/" className={link}>任天堂の中途採用の選考フロー・面接</Link></li>
           <li><Link href="/knowledge/dentsu-dai2-shinsotsu/" className={link}>電通に第二新卒で入れるか</Link></li>
           <li><Link href="/knowledge/sony-dai2-shinsotsu/" className={link}>ソニーに第二新卒で入れるか</Link></li>
+          <li><Link href="/knowledge/cygames-dai2-shinsotsu/" className={link}>Cygamesに第二新卒で入れるか</Link></li>
+          <li><Link href="/knowledge/capcom-shoninkyu/" className={link}>カプコンの初任給</Link></li>
           <li><Link href="/knowledge/dai2-shinsotsu-ote/" className={link}>第二新卒で大手企業に転職できるか</Link></li>
           <li><Link href="/knowledge/designer-agent/" className={link}>デザイナーの転職エージェント</Link></li>
           <li><Link href="/age/20s/" className={link}>20代の転職エージェント比較</Link></li>

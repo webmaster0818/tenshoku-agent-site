@@ -165,6 +165,7 @@ export default function Page() {
         <ul className="mb-10">
           <li><Link href="/company/cyberagent/" className={link}>サイバーエージェントに転職するには（年収・キャリア採用）</Link></li>
           <li><Link href="/knowledge/nttdata-dai2-shinsotsu/" className={link}>NTTデータに第二新卒で入れるか</Link></li>
+          <li><Link href="/knowledge/cygames-dai2-shinsotsu/" className={link}>Cygamesに第二新卒で入れるか</Link></li>
           <li><Link href="/knowledge/dai2-shinsotsu-ote/" className={link}>第二新卒で大手企業に転職する</Link></li>
           <li><Link href="/knowledge/dai2-shinsotsu-itsumade/" className={link}>第二新卒はいつまで</Link></li>
         </ul>

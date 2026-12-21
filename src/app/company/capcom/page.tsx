@@ -279,6 +279,7 @@ export default function CapcomCareer() {
           <h3 className="font-bold text-navy mb-4">関連ページ</h3>
           <div className="flex flex-col sm:flex-row gap-3 flex-wrap">
             <Link href="/company/game-salary/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">ゲーム会社 年収ランキング</Link>
+            <Link href="/knowledge/capcom-shoninkyu/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">カプコンの初任給</Link>
             <Link href="/company/nintendo/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               任天堂転職ガイド
             </Link>

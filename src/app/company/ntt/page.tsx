@@ -232,6 +232,7 @@ export default function CompanyCareer() {
           <h3 className="font-bold text-navy mb-4">関連ページ</h3>
           <div className="flex flex-col sm:flex-row gap-3 flex-wrap">
             <Link href="/company/kddi/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">KDDI転職ガイド</Link>
+            <Link href="/knowledge/docomo-dai2-shinsotsu/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">NTTドコモに第二新卒で入れるか</Link>
             <Link href="/company/fujitsu/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">富士通転職ガイド</Link>
             <Link href="/company/nri/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">野村総合研究所転職ガイド</Link>
             <Link href="/company/sakura-internet/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">さくらインターネット転職ガイド</Link>
