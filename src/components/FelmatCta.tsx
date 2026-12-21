@@ -36,6 +36,9 @@ const FELMAT_TAGS: Record<string, string> = {
     '<a href="https://t.felmat.net/fmcl?ak=X97674.1.61412369.J1389963" target="_blank" rel="nofollow noopener">未経験・微経験のITエンジニア転職なら【ツギノシゴト】 </a><img src="https://t.felmat.net/fmimp/X97674.61412369.J1389963" width="1" height="1" alt="" style="border:none;" />',
   taiz:
     '<a href="https://t.felmat.net/fmcl?ak=Z35795.1.S68996O.J1389963" target="_blank" rel="nofollow noopener">関西メーカー専門の求人サイト「タイズ」エントリー獲得プロモーション</a><img src="https://t.felmat.net/fmimp/Z35795.S68996O.J1389963" width="1" height="1" alt="" style="border:none;" />',
+  // 2026-12-21 追加（施主 mi26rock 支給の広告リンク URL そのまま・テキストリンク）
+  "nishima-pharma":
+    '<a href="https://t.felmat.net/fmcl?ak=T108678.1.H151264F.J1389963" target="_blank" rel="nofollow noopener">にしまファーマ公式サイトで無料相談する</a>',
   "be-marketer-career":
     '<a href="https://t.felmat.net/fmcl?ak=N12194M.1.A168684U.J1389963" target="_blank" rel="nofollow noopener"><img src="https://t.felmat.net/fmimg/N12194M.A168684U.J1389963" width="300" height="300" alt="" border="0" /></a>',
   // 2026-12-15 追加（12/14申請分・支給バナーそのまま）
@@ -59,6 +62,7 @@ const FELMAT_CLICK_URLS: Record<string, string> = {
   remedy: "https://t.felmat.net/fmcl?ak=C10593U.1.T1492008.J1389963",
   carinar: "https://t.felmat.net/fmcl?ak=C12207X.1.M1688446.J1389963",
   "be-marketer-career": "https://t.felmat.net/fmcl?ak=N12194M.1.A168684U.J1389963",
+  "nishima-pharma": "https://t.felmat.net/fmcl?ak=T108678.1.H151264F.J1389963",
 };
 
 export function FelmatTextLink({ slug, text }: { slug: string; text: string }) {

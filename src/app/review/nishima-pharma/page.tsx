@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AgentHero from "@/components/AgentHero";
+import FelmatCta from "@/components/FelmatCta";
 
 export const metadata: Metadata = {
   title: "にしまファーマの特徴と公式データ｜医療業界特化の転職エージェントを解説【2026年】",
@@ -165,6 +166,8 @@ export default function Page() {
         <p className="text-sm text-text-secondary leading-relaxed mb-3">掲載されているのは、運営会社が取材した、転職が決まった方の事例です。なお、公式サイトの「支援実績」では、年収が上がった方の割合を52.0%、下がった方の割合を37.8%と公表しています。年収の見込みは面談時に個別にご確認ください。</p>
         <p className="text-xs text-text-muted mb-8">出典：<a href="https://nishimapharma.co.jp/blog/category/interview/uservoice/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">にしまファーマ公式ブログ「利用者の声」</a>(全25件)、<a href="https://nishimapharma.co.jp/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">にしまファーマ公式サイト「支援実績」</a>(いずれも2026年12月18日確認)。分類と件数は当サイトが本文を読んで数えたもので、公式の集計ではありません。</p>
 
+        <FelmatCta slug="nishima-pharma" heading="にしまファーマ公式サイトで無料相談する" note="医療業界特化の転職エージェントです。利用は無料です。" />
+
         <h2>にしまファーマが向いている人・向いていない人</h2>
         <div className="grid sm:grid-cols-2 gap-4 mb-8">
           <div className="card-hover p-5">
@@ -183,6 +186,8 @@ export default function Page() {
             </ul>
           </div>
         </div>
+
+        <FelmatCta slug="nishima-pharma" heading="にしまファーマ公式サイトで無料相談する" note="医療業界特化の転職エージェントです。利用は無料です。" />
 
         <h2>にしまファーマ よくある質問</h2>
         <div className="mb-8">
