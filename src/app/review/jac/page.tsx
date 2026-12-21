@@ -364,6 +364,9 @@ export default function JacReview() {
             <Link href="/review/bizreach/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               ビズリーチの詳細
             </Link>
+            <Link href="/review/spencer-stuart/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
+              スペンサースチュアートとは
+            </Link>
             <Link href="/review/recruit-agent/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               リクルートエージェントの詳細
             </Link>

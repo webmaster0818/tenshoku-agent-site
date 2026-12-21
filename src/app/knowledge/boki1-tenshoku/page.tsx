@@ -217,6 +217,8 @@ export default function Page() {
         <h2>関連ページ</h2>
         <ul className="mb-10">
           <li><Link href="/knowledge/tenshoku-tekisei-kensa/" className={link}>転職の適性検査の種類と対策</Link></li>
+          <li><Link href="/knowledge/keiri-nenshu-1000man/" className={link}>経理で年収1000万円は可能か</Link></li>
+          <li><Link href="/knowledge/zeirishi-tenshoku-nansai/" className={link}>税理士の転職は何歳までか</Link></li>
           <li><Link href="/knowledge/gesshu-37man-tedori/" className={link}>月収37万円の手取り</Link></li>
           <li><Link href="/knowledge/tenshoku-nanenme/" className={link}>転職は何年目が多いか</Link></li>
           <li><Link href="/knowledge/kouninkaikeishi-tenshoku/" className={link}>公認会計士の転職</Link></li>

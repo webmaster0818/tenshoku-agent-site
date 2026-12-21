@@ -430,6 +430,12 @@ export default function RexAdvisorsReview() {
             <Link href="/review/keiri-jobs/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               経理Jobsの詳細
             </Link>
+            <Link href="/knowledge/zeirishi-tenshoku-nansai/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
+              税理士の転職は何歳までか
+            </Link>
+            <Link href="/knowledge/keiri-nenshu-1000man/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
+              経理で年収1000万円は可能か
+            </Link>
             <Link href="/review/zeicari/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               ゼイキャリの詳細
             </Link>

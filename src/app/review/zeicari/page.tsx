@@ -134,6 +134,9 @@ export default function Page() {
             <Link href="/review/hupro/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               ヒュープロの詳細
             </Link>
+            <Link href="/knowledge/zeirishi-tenshoku-nansai/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
+              税理士の転職は何歳までか
+            </Link>
             <Link href="/review/keiri-jobs/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               経理Jobsの詳細
             </Link>

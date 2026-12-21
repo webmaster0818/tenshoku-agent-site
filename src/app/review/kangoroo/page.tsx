@@ -478,6 +478,9 @@ export default function KangorooReview() {
         <div className="mt-10 pt-8 border-t border-border">
           <h3 className="font-bold text-navy mb-4">看護roo!転職を他社と比較・併用する</h3>
           <div className="flex flex-col sm:flex-row flex-wrap gap-3">
+            <Link href="/review/mynavi-kangoshi/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
+              マイナビ看護師の評判
+            </Link>
             <Link href="/industry/nurse/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               看護師向け転職支援サービスの比較
             </Link>

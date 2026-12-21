@@ -134,6 +134,9 @@ export default function Page() {
             <Link href="/review/doda/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               dodaの詳細
             </Link>
+            <Link href="/knowledge/keiri-nenshu-1000man/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
+              経理で年収1000万円は可能か
+            </Link>
             <Link href="/knowledge/how-to-choose/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               エージェントの選び方
             </Link>

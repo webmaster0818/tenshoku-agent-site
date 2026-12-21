@@ -237,6 +237,8 @@ const dataGuides = [
   { href: "/knowledge/freelance-engineer-yametoke/", title: "フリーランスエンジニアはやめとけと言われる理由", desc: "収入の不安定さ59.0%・取引トラブル37.7%（政府調査）。会社員との保険の違いとフリーランス法" },
   { href: "/knowledge/tenshoku-tekisei-kensa/", title: "転職の適性検査の種類と対策", desc: "中途採用向けSPI３-G・玉手箱・GAB・CAB・TG-WEBの内容と所要時間を公式サイトで比較" },
   { href: "/knowledge/boki1-tenshoku/", title: "簿記1級は転職に有利か", desc: "直近5回の合格率10.5〜21.2%・税理士試験の受験資格・会計事務従事者の年収の目安" },
+  { href: "/knowledge/keiri-nenshu-1000man/", title: "経理で年収1000万円は可能か", desc: "経理・財務の求人3,124件の提示年収の内訳と、会計事務従事者の年齢別・企業規模別の年収" },
+  { href: "/knowledge/zeirishi-tenshoku-nansai/", title: "税理士の転職は何歳までか", desc: "雇われて働く税理士・会計士の年齢構成と経験年数、税理士試験の年齢別合格率、求人の年齢制限の決まり" },
   { href: "/knowledge/gesshu-37man-tedori/", title: "月収37万円の手取り", desc: "令和8年の税制で約29.1万円。標準報酬月額38万円の下限と平均月給が37万円前後の9職種" },
   { href: "/knowledge/gesshu-20man-tedori/", title: "月給20万円の手取り", desc: "令和8年の税制で約16.2万円。最低賃金を満たす年間休日の下限（東京都は131日）" },
   { href: "/knowledge/gesshu-24man-tedori/", title: "月給24万円の手取り", desc: "令和8年の税制で約19.3万円。月給24.9万円と25万円の境目と25〜29歳の職種別比較" },

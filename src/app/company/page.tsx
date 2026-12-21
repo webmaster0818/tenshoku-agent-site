@@ -70,6 +70,7 @@ export default function CompanyIndexPage() {
             <li><Link href="/company/keshohin-uriage/" className="text-navy underline">化粧品メーカーの売上高ランキング【有価証券報告書準拠】上場7社と花王の化粧品事業</Link></li>
             <li><Link href="/company/game-uriage/" className="text-navy underline">ゲーム会社の売上高ランキング【有価証券報告書準拠】上場9社とゲーム事業だけの売上比較</Link></li>
             <li><Link href="/company/fukuoka-salary/" className="text-navy underline">福岡の企業 年収ランキング【有価証券報告書準拠】上場企業と中核子会社71社</Link></li>
+            <li><Link href="/company/kyoto-salary/" className="text-navy underline">京都の企業 年収ランキング【有価証券報告書準拠】上場企業と中核子会社55社</Link></li>
             <li><Link href="/company/supermarket-salary/" className="text-navy underline">スーパーの売上高ランキング【有価証券報告書準拠】上場12社の平均年収つき</Link></li>
             <li><Link href="/review/levtech/" className="text-navy underline">レバテックキャリアの評判（IT・エンジニア特化）</Link></li>
             <li><Link href="/review/recruit-agent/" className="text-navy underline">リクルートエージェントの評判（求人数最大級）</Link></li>
