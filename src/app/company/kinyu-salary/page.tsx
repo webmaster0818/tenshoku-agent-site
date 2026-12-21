@@ -45,7 +45,7 @@ const faqData = [
   },
   {
     q: "金融業界の中途採用はどこに応募すればいいですか？",
-    a: "8グループとも事業会社(三菱UFJ銀行・三井住友銀行・野村證券・東京海上日動・損保ジャパン・三井住友海上など)が公式キャリア採用サイトで募集を公開しています(2026年9月6日確認)。ハイクラス・専門職は非公開求人も多いため、金融に強い転職エージェントやスカウト型サービスの併用が有効です。",
+    a: "事業会社(三菱UFJ銀行・三井住友銀行・野村證券・東京海上日動・損保ジャパン・三井住友海上など)が公式のキャリア採用サイトで募集要項や職務一覧を公開しています(2026年12月21日確認)。みずほのキャリア採用サイトは確認時点でメンテナンス中で、内容を確認できませんでした。あわせて転職エージェントやスカウト型サービスで募集状況を確認する方法もあります。",
   },
 ];
 
@@ -53,7 +53,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "金融業界の年収ランキング【有価証券報告書準拠】",
-  dateModified: "2026-12-17",
+  dateModified: "2026-12-21",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/kinyu-salary/" },

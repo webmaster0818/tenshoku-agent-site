@@ -46,7 +46,7 @@ const faqData = [
   },
   {
     q: "総合商社の中途採用はどこに応募すればいいですか？",
-    a: "9社とも公式のキャリア採用サイト(または採用ポータル)で募集ポジションを公開しています(2026年9月5日確認)。加えて商社は非公開求人・スカウト経由の採用も多いため、ハイクラス向け転職エージェントやスカウト型サービスの併用が有効です。",
+    a: "9社とも公式サイトにキャリア採用の案内があります(2026年12月21日確認)。三井物産・住友商事・双日・阪和興業などは募集ポジションや募集部署を掲載しています。一方で、三菱商事のキャリア採用サイトは確認時点で掲載中の選考がいずれも「募集終了」、伊藤忠商事はキャリア登録(外部の登録サイト)での受付、兼松は「募集は原則人材紹介会社経由」で一部の求人のみ直接応募を受け付ける形でした。募集の有無は時期により変わるため、あわせて転職エージェントやスカウト型サービスで募集状況を確認する方法もあります。",
   },
 ];
 
@@ -54,7 +54,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "総合商社の年収ランキング【有価証券報告書準拠】",
-  dateModified: "2026-12-17",
+  dateModified: "2026-12-21",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/shosha-salary/" },

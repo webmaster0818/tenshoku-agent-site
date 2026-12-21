@@ -45,7 +45,7 @@ const faqData = [
   },
   {
     q: "製薬大手の中途採用はどこに応募すればいいですか？",
-    a: "8社とも公式サイトに採用ページがあります(2026年9月6日確認・武田はグローバル採用ポータルjobs.takeda.com、小野はrecruit.ono-pharma.com等)。専門職は非公開求人も多いため、メディカル・製薬に強いエージェントやスカウト型サービスの併用が有効です。",
+    a: "8社とも公式サイトに採用ページがあります(2026年12月21日確認・武田はグローバル採用ポータルjobs.takeda.com、小野はrecruit.ono-pharma.com等)。あわせて転職エージェントやスカウト型サービスで募集状況を確認する方法もあります。",
   },
 ];
 
@@ -53,7 +53,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "製薬業界の年収ランキング【有価証券報告書準拠】",
-  dateModified: "2026-12-17",
+  dateModified: "2026-12-21",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/seiyaku-salary/" },
