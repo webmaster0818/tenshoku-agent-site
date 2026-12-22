@@ -186,7 +186,7 @@ export default function SeiyakuSalaryRanking() {
 
         <h2>製薬業界の転職で活用したいエージェント</h2>
         <p className="text-sm text-text-muted mb-4">
-          製薬は専門職の非公開求人が多い業界です。複数のエージェントに登録し、求人と情報を幅広く集めることをおすすめします。
+          公式採用ページの確認に加えて、複数の転職エージェントに登録すると、求人と情報を幅広く集めやすくなります。
         </p>
         <div className="space-y-4 mb-8">
           {[

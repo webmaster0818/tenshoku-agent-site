@@ -66,7 +66,7 @@ export default function MynaviReview() {
           <p className="text-text-secondary leading-relaxed">
             マイナビ転職エージェントは、株式会社マイナビが運営する転職エージェントです。
             20代・第二新卒の転職支援に特に強く、手厚いサポート体制が最大の特徴です。
-            非公開求人を多数保有しており、IT・メーカー・営業職の転職に定評があります。
+            非公開求人は、面談で経験や希望条件を伺った後、応募可能な場合に案内すると公式サイトに記載されています（2026年12月22日確認）。
           </p>
         </div>
 
@@ -99,7 +99,7 @@ export default function MynaviReview() {
         {/* Summary Stats */}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-10">
           {[
-            { label: "非公開求人", value: "多数" },
+            { label: "非公開求人", value: "あり" },
             { label: "得意年代", value: "20代〜30代" },
             { label: "対応エリア", value: "全国" },
             { label: "サポート", value: "手厚い" },

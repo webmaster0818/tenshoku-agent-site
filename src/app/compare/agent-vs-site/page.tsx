@@ -36,7 +36,7 @@ const faqJsonLd = {
 const comparisonItems = [
   { item: "担当者", agent: "専任のキャリアアドバイザー", site: "なし（自分で対応）" },
   { item: "求人の探し方", agent: "アドバイザーが紹介", site: "自分で検索・応募" },
-  { item: "非公開求人", agent: "あり（多数）", site: "なし" },
+  { item: "非公開求人", agent: "あり（有無・件数は会社により異なる）", site: "なし" },
   { item: "書類添削", agent: "あり", site: "なし" },
   { item: "面接対策", agent: "あり", site: "なし" },
   { item: "年収交渉", agent: "代行してくれる", site: "自分で行う" },

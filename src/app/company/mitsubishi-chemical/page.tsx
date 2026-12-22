@@ -22,7 +22,7 @@ const faqData = [
   },
   {
     q: "三菱ケミカルグループは中途採用を行っていますか？",
-    a: "はい。公式サイトの三菱ケミカルの公式採用ページ（www.m-chemical.co.jp/saiyo/）でキャリア採用の情報を確認できます（2026年9月10日確認）。",
+    a: "はい。事業会社の三菱ケミカルがキャリア採用サイト（www.m-chemical.co.jp/saiyo/career/）を設け、募集中のポジションを公開しています（2026年12月22日確認）。",
   },
   {
     q: "三菱ケミカルグループはどんな会社ですか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "三菱ケミカルグループへの転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-09-06",
+  dateModified: "2026-12-22",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/mitsubishi-chemical/" },
@@ -95,7 +95,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約1,188万円（11,889千円、2026年3月期・有価証券報告書、EDINETで2026年10月25日確認）で、提出会社単体の全従業員の平均値です。</li>
             <li>973万円（2024年3月期）→1,059万円（2025年3月期）→1,188万円（2026年3月期）と推移しています（2年で計215万円上昇し化学収録9社トップ）。ただし、有価証券報告書の注記では、2026年3月期の増加の主な要因は持株会社の体制変更に伴う従業員構成の変化（提出会社の従業員は27名）とされています。</li>
-            <li>キャリア採用の情報は三菱ケミカルの公式採用ページで確認できます（2026年9月10日確認）。</li>
+            <li>キャリア採用の情報は三菱ケミカルの公式キャリア採用サイトで確認できます（2026年12月22日確認）。</li>
             <li>提出会社は持株会社単体(平均年齢50.2歳・勤続24.3年)であり、三菱ケミカルなど事業会社の平均とは別の数値です。年齢構成が高い分、平均給与は上振れしやすい点にご注意ください。</li>
           </ul>
         </div>
@@ -128,10 +128,10 @@ export default function CompanyCareer() {
 
         <h2 id="s3">三菱ケミカルGの中途採用の状況</h2>
         <div className="glass-card p-6 mb-8">
-          <p className="text-sm text-text-secondary mb-4">2026年9月10日時点で、<a href="https://www.m-chemical.co.jp/saiyo/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">三菱ケミカルの公式採用ページ</a>を確認できます。</p>
+          <p className="text-sm text-text-secondary mb-4">キャリア採用の情報は、<a href="https://www.m-chemical.co.jp/saiyo/career/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">三菱ケミカルの公式キャリア採用サイト</a>で確認できます（2026年12月22日確認）。</p>
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li>事業会社の三菱ケミカルが公式採用ページでキャリア採用を公開しています。</li>
-            <li>研究開発・生産技術・コーポレートなど職種別の採用です。</li>
+            <li>求人一覧には、研究開発・製造技術・設備技術・コーポレート・営業/事業企画管理などの区分で募集が掲載されています。</li>
+            <li>希望に合うポジションの募集時に案内を受けられるキャリア登録と、WEB面談の窓口もあります。</li>
             <li>※募集状況は変動するため、最新情報は公式採用ページでご確認ください。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-4">20代・第二新卒で三菱ケミカルグループのような大手企業を目指す場合は、<FelmatTextLink slug="agent-navi" text="転職AGENT Navi(PR)" />などの若手特化型の転職エージェントで、求人の紹介と応募書類の添削を受ける方法があります。</p>

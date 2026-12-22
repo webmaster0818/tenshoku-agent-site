@@ -227,7 +227,7 @@ export default function CapcomCareer() {
         {/* おすすめ転職エージェント */}
         <h2 id="s7">カプコン転職で活用したい転職エージェント</h2>
         <p className="text-sm text-text-muted mb-4">
-          ゲーム業界の開発職は非公開求人や業界特化の求人が多いため、複数のエージェントに登録して情報を広く集めるのが有効です。
+          公式採用ページの確認に加えて、複数の転職エージェントに登録すると、求人情報を広く集めて比較検討しやすくなります。
         </p>
         <div className="space-y-4 mb-8">
           {[
@@ -265,7 +265,7 @@ export default function CapcomCareer() {
             カプコン転職を成功させるために
           </h2>
           <p className="text-white/70 text-sm mb-6">
-            人気のゲーム企業であるため、転職エージェントを活用して非公開求人の情報収集や選考対策を行うことをおすすめします。
+            公式採用ページで募集職種を確認し、必要に応じて転職エージェントで情報収集や選考対策を行うことをおすすめします。
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/" className="btn-accent px-8 py-3">

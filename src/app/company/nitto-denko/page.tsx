@@ -22,7 +22,7 @@ const faqData = [
   },
   {
     q: "日東電工は中途採用を行っていますか？",
-    a: "はい。公式採用情報ページ（www.nitto.com/jp/ja/employment/）でキャリア採用の情報を確認できます（2026年9月10日確認）。",
+    a: "はい。公式のキャリア採用ページ（hrmos.co/pages/nitto-group）に求人が98件掲載されています。2025年度のキャリア採用の入社実績は112名と記載されています（2026年12月22日確認）。",
   },
   {
     q: "日東電工はどんな会社ですか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "日東電工への転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-12-14",
+  dateModified: "2026-12-22",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/nitto-denko/" },
@@ -95,7 +95,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約843万円（8,437千円、2026年3月期・有価証券報告書、EDINETで2026年10月26日確認）。提出会社単体の全従業員の平均値です。</li>
             <li>761万円（2024年3月期）→833万円（2025年3月期）→843万円（2026年3月期）と推移しています（2年連続で上昇。2023年3月期は8,226千円で、2024年3月期は前期を下回っていました）。</li>
-            <li>キャリア採用の情報は公式採用情報ページで確認できます（2026年9月10日確認）。</li>
+            <li>キャリア採用の求人は公式のキャリア採用ページに98件掲載されています（2026年12月22日確認）。</li>
             <li>全従業員平均であり、職種による差があります。</li>
           </ul>
         </div>
@@ -128,10 +128,10 @@ export default function CompanyCareer() {
 
         <h2 id="s3">日東電工の中途採用の状況</h2>
         <div className="glass-card p-6 mb-8">
-          <p className="text-sm text-text-secondary mb-4">2026年9月10日時点で、<a href="https://www.nitto.com/jp/ja/employment/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式採用情報ページ</a>を確認できます。</p>
+          <p className="text-sm text-text-secondary mb-4">キャリア採用の情報は、<a href="https://hrmos.co/pages/nitto-group" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式のキャリア採用ページ</a>で確認できます（2026年12月22日確認）。</p>
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li>公式サイトの採用情報から新卒・キャリア採用の窓口を確認できます。</li>
-            <li>機能材料の研究開発・生産技術・グローバル職の採用があります。</li>
+            <li>応募方法は、求人への応募と、経歴を登録して適した募集の案内を受けるプレエントリー制度の2つです。</li>
+            <li>選考は、書類選考、一次選考（適性検査・WEB面接・AIインタビュー）、最終選考（対面面接）の順に進むと案内されています。</li>
             <li>※募集状況は変動するため、最新の情報は公式採用ページでご確認ください。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-4">20代・第二新卒で日東電工のような大手企業を目指す場合は、<FelmatTextLink slug="agent-navi" text="転職AGENT Navi(PR)" />などの若手特化エージェントで、求人の紹介と応募書類の添削を受ける方法があります。</p>

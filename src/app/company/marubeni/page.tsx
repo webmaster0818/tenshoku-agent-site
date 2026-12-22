@@ -22,7 +22,7 @@ const faqData = [
   },
   {
     q: "丸紅は中途採用を行っていますか？",
-    a: "はい。公式キャリア採用情報（www.marubeni-recruit.com/mid-career）でキャリア採用の情報を確認できます（2026年9月5日確認）。",
+    a: "はい。公式のキャリア採用情報では、キャリア採用を「通年・ポジション別」で実施しており、本社課長職に占めるキャリア採用者の割合は約2割と記載しています。求人一覧には、監査部・経理部・金属部門・企業投資部など8件と、キャリア登録1件が掲載されています（2026年12月22日確認）。",
   },
   {
     q: "丸紅はどんな会社ですか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "丸紅への転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-12-13",
+  dateModified: "2026-12-22",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/marubeni/" },
@@ -83,7 +83,7 @@ export default function CompanyCareer() {
             <li><a href="#s2" className="text-teal hover:underline">丸紅の基本データ（有価証券報告書）</a></li>
             <li><a href="#s3" className="text-teal hover:underline">丸紅の中途採用の状況</a></li>
             <li><a href="#s4" className="text-teal hover:underline">丸紅で求められる人材</a></li>
-            <li><a href="#s5" className="text-teal hover:underline">丸紅の選考フロー（一般的な流れ）</a></li>
+            <li><a href="#s5" className="text-teal hover:underline">丸紅の選考フロー（公式記載）</a></li>
             <li><a href="#s6" className="text-teal hover:underline">丸紅の年収の考え方</a></li>
             <li><a href="#s7" className="text-teal hover:underline">丸紅転職で活用したい転職エージェント</a></li>
             <li><a href="#s8" className="text-teal hover:underline">丸紅転職 よくある質問</a></li>
@@ -95,7 +95,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約1,784万円（17,843,699円、2026年3月期・有価証券報告書、EDINETで2026年10月27日確認）。提出会社単体の全従業員の平均値です。</li>
             <li>1,654万円（2024年3月期）→1,708万円（2025年3月期）→1,784万円（2026年3月期）と推移しています（2023年3月期の15,939,292円から3期連続で上昇）。</li>
-            <li>キャリア採用の情報は公式キャリア採用情報ページで確認できます（2026年9月5日確認）。</li>
+            <li>キャリア採用は通年・ポジション別で、公式の求人一覧に8件（ほかにキャリア登録1件）が掲載されています（2026年12月22日確認）。</li>
             <li>2023年3月期（15,939,292円）から3期連続の上昇です。全従業員平均であり、賞与等を含む値です。</li>
           </ul>
         </div>
@@ -128,10 +128,12 @@ export default function CompanyCareer() {
 
         <h2 id="s3">丸紅の中途採用の状況</h2>
         <div className="glass-card p-6 mb-8">
-          <p className="text-sm text-text-secondary mb-4">2026年9月5日時点で、<a href="https://www.marubeni-recruit.com/mid-career" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式キャリア採用情報</a>を確認できます。</p>
+          <p className="text-sm text-text-secondary mb-4">2026年12月22日に、<a href="https://www.marubeni-recruit.com/mid-career/entry" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式キャリア採用情報</a>で確認した内容は次のとおりです。</p>
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li>公式採用サイトにキャリア採用情報の一覧が公開されています。</li>
-            <li>営業部門・コーポレート部門のポジション別採用が中心です。</li>
+            <li>キャリア採用は通年・ポジション別です。募集部署ごとに応募条件が異なり、対象の部署は随時変更されます。</li>
+            <li>求人一覧の掲載は、コーポレート側が監査部・経理部・営業経理部の3件、営業側が金属部門3件・企業投資部1件・エアロスペース・モビリティ部門1件です。</li>
+            <li>中長期的に転職を検討する人向けに、希望に合う募集情報の案内を受けられるキャリア登録があります。</li>
+            <li>本社課長職に占めるキャリア採用者の割合は約2割と記載されています。</li>
             <li>※募集状況は変動するため、最新情報は公式採用サイトでご確認ください。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-4">20代・第二新卒で丸紅のような大手企業を目指す場合は、<FelmatTextLink slug="agent-navi" text="転職AGENT Navi(PR)" />などの若手特化エージェントで、求人の紹介と応募書類の添削を受ける方法があります。</p>
@@ -143,7 +145,7 @@ export default function CompanyCareer() {
             { title: "食料・アグリ事業の知見", desc: "穀物取扱いや食品流通は丸紅の看板領域で、食品・農業関連の実務経験が直結します。" },
             { title: "電力・インフラの経験", desc: "IPP(独立系発電事業)など電力事業に強く、エネルギー業界経験が評価されます。" },
             { title: "挑戦を歓迎する文化", desc: "「正・新・和」の社是のもと、新領域への挑戦を重視する文化があります。" },
-            { title: "財務・リスク管理の実務", desc: "事業投資のリスク管理・財務系ポジションの採用も継続的にあります。" }
+            { title: "財務・リスク管理の実務", desc: "2026年12月22日時点の公式の求人一覧には、監査部・経理部・営業経理部の募集が掲載されています。" }
           ].map((point) => (
             <div key={point.title} className="card-hover p-5">
               <h3 className="font-bold text-navy mb-2">{point.title}</h3>
@@ -154,14 +156,16 @@ export default function CompanyCareer() {
 
         <FelmatCta slug="agent-navi" heading="20代・第二新卒の転職サポート(無料)" />
 
-        <h2 id="s5">丸紅の選考フロー（一般的な流れ）</h2>
-        <p className="text-sm text-text-muted mb-4">※職種ごとの詳細な選考フローは応募先の募集要項で案内されます。以下は中途採用における一般的な選考の流れの一例です。職種・時期により異なります。</p>
+        <h2 id="s5">丸紅の選考フロー（公式記載）</h2>
+        <p className="text-sm text-text-muted mb-4">※公式のキャリア採用情報に記載された選考ステップです（2026年12月22日確認）。</p>
         <div className="space-y-5 mb-8">
           {[
-            { step: 1, title: "採用ページからエントリー", desc: "公式採用ページで求人を確認し、希望ポジションにエントリーします。" },
-            { step: 2, title: "書類選考", desc: "履歴書・職務経歴書を基に、応募求人の要件との適合性が確認されます。" },
-            { step: 3, title: "面接（複数回）", desc: "現場マネージャー・部門責任者等による面接が行われます。主に実務経験と応募職種との適合性が確認されます。" },
-            { step: 4, title: "内定・条件提示", desc: "選考を通過すると内定となります。経験・能力を考慮した条件が提示されます。" },
+            { step: 1, title: "エントリー", desc: "募集部署一覧から希望部署を選択して応募します。" },
+            { step: 2, title: "書類選考", desc: "応募情報をもとに書類選考が行われ、合格者に適性検査が案内されます。" },
+            { step: 3, title: "適性検査", desc: "WEB試験を受検し、合格者に面接が案内されます。" },
+            { step: 4, title: "面接（複数回）", desc: "複数回の面接が実施されます。" },
+            { step: 5, title: "内定", desc: "最終面接の合格者に、入社にあたっての面談が実施されます。" },
+            { step: 6, title: "入社", desc: "選考状況や都合を踏まえて、入社日が個別に決まります。" },
           ].map((s) => (
             <div key={s.step} className="flex gap-4 items-start">
               <span className="step-number text-base w-10 h-10">{s.step}</span>

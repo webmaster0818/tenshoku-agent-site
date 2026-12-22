@@ -46,7 +46,7 @@ const faqData = [
   },
   {
     q: "化学大手の中途採用はどこに応募すればいいですか？",
-    a: "9社とも公式サイトに採用ページがあります(2026年9月10日確認)。住友化学は経験者採用の専用サイト(sumitomochem-careers.com)、三井化学はキャリア採用専用ページを設けるなど、中途の入口が明確な会社が増えています。専門職は非公開求人も多いため、メーカーに強い転職エージェントやスカウト型サービスの併用が有効です。",
+    a: "各社の公式のキャリア採用窓口からの応募が基本です(2026年12月22日確認)。求人一覧を公開しているのは、三菱ケミカル(m-chemical.co.jp/saiyo/career/)・レゾナック・住友化学(経験者採用サイト・求人26件)・旭化成(旭化成グループの求人60件)・日東電工(98件)・東レ(toray.co.jp/saiyou/career/)・東ソーです。信越化学工業はキャリア採用の専用サイトではなく、公式の採用情報ページでプラントエンジニアリング職(機械・電気・計装・プロセス)のキャリア採用を案内しています。三井化学は公式サイトにキャリア採用のページがありますが、確認時点で当サイトから内容を閲覧できず、募集状況は確認できませんでした。件数は日々変動します。あわせて転職エージェントやスカウト型サービスで募集状況を確認する方法もあります。",
   },
 ];
 
@@ -54,7 +54,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "化学業界の年収ランキング【有価証券報告書準拠】",
-  dateModified: "2026-12-17",
+  dateModified: "2026-12-22",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/kagaku-salary/" },
@@ -188,7 +188,7 @@ export default function KagakuSalaryRanking() {
 
         <h2>化学業界の転職で活用したい転職エージェント</h2>
         <p className="text-sm text-text-muted mb-4">
-          化学は研究・生産技術の専門職採用が中心で、非公開求人も多い業界です。複数の転職エージェントに登録し、求人と情報を幅広く集めることをおすすめします。
+          公式採用ページの確認に加えて、複数の転職エージェントに登録すると、求人と情報を幅広く集めやすくなります。
         </p>
         <div className="space-y-4 mb-8">
           {[

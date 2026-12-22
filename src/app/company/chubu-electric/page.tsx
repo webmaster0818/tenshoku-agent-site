@@ -22,7 +22,7 @@ const faqData = [
   },
   {
     q: "中部電力は中途採用を行っていますか？",
-    a: "はい。公式採用サイト（saiyo.chuden.jp/）でキャリア採用の情報を確認できます（2026年9月14日確認）。",
+    a: "はい。公式サイトのキャリア（中途）採用情報（www.chuden.co.jp/recruit/career/）から、中部電力のキャリア採用サイトで募集職種を確認できます（2026年12月22日確認）。",
   },
   {
     q: "中部電力はどんな会社ですか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "中部電力への転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-09-06",
+  dateModified: "2026-12-22",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/chubu-electric/" },
@@ -95,7 +95,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約945万円（9,452,983円、2026年3月期・有価証券報告書、EDINETで2026年10月26日確認）。提出会社単体の全従業員の平均値です。</li>
             <li>854万円（2024年3月期）→898万円（2025年3月期）→945万円（2026年3月期）と推移しています（2年連続上昇(計91万円)）。</li>
-            <li>キャリア採用は公式採用サイトで確認できます（2026年9月14日確認）。</li>
+            <li>キャリア採用は公式サイトのキャリア（中途）採用情報で確認できます（2026年12月22日確認）。</li>
             <li>全従業員平均であり、職種・配属による差があります。</li>
           </ul>
         </div>
@@ -128,10 +128,10 @@ export default function CompanyCareer() {
 
         <h2 id="s3">中部電力の中途採用の状況</h2>
         <div className="glass-card p-6 mb-8">
-          <p className="text-sm text-text-secondary mb-4">2026年9月14日時点で、<a href="https://saiyo.chuden.jp/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式採用サイト</a>を確認できます。</p>
+          <p className="text-sm text-text-secondary mb-4">キャリア採用の情報は、<a href="https://www.chuden.co.jp/recruit/career/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式のキャリア（中途）採用情報</a>で確認できます（2026年12月22日確認）。</p>
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li>採用専用サイトで新卒・キャリア採用の情報を公開しています。</li>
-            <li>技術系(電気・土木・情報)を中心に職種別の採用があります。</li>
+            <li>キャリア採用の窓口は、中部電力・中部電力パワーグリッド・中部電力ミライズの3社で分かれています。</li>
+            <li>中部電力のキャリア採用サイトでは、募集職種一覧を公開しています。</li>
             <li>※募集状況は変動するため、最新情報は公式採用サイトでご確認ください。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-4">20代・第二新卒で中部電力のような大手企業を目指す場合は、<FelmatTextLink slug="agent-navi" text="転職AGENT Navi(PR)" />などの若手特化エージェントで、求人の紹介と応募書類の添削を受ける方法があります。</p>

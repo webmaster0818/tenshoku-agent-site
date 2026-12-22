@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     "q": "SaaSfieldの利用に費用はかかりますか？",
-    "a": "求職者の利用は無料です。採用企業側が報酬を負担する人材紹介の標準モデルです。"
+    "a": "求職者の利用は無料です。公式サイトに「完全無料でご利用いただけます」と記載されています(2026年12月22日確認)。"
   },
   {
     "q": "IS・FS・CSとは何ですか？",
@@ -24,7 +24,7 @@ const faqData = [
   },
   {
     "q": "営業未経験でもSaaS業界に転職できますか？",
-    "a": "SaaSfieldは未経験からの挑戦を主対象に掲げています(2026年8月22日確認)。ただしポジションにより求められる素養が異なるため、まずは面談で適性と戦略を確認することをおすすめします。"
+    "a": "公式サイトは「SaaS業界へ未経験から転職」と掲げ、SaaS業界の営業職は未経験からの挑戦も多いと説明しています(2026年12月22日確認)。ただしポジションにより求められる素養が異なるため、まずは面談で適性と戦略を確認することをおすすめします。"
   }
 ];
 
@@ -68,27 +68,30 @@ export default function Page() {
           </ul>
         </div>
 
-        <h2>SaaSfieldの基本データ【2026年8月22日確認】</h2>
+        <h2>SaaSfieldの基本データ【2026年12月22日確認】</h2>
         <div className="overflow-x-auto mb-6">
           <table className="w-full text-sm border-collapse">
             <tbody>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">サービス名</th><td className="px-3 py-2 border-b">SaaSfield(サースフィールド・SaaS業界特化の転職支援)</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">運営会社</th><td className="px-3 py-2 border-b">株式会社AMIキャリア</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">運営会社</th><td className="px-3 py-2 border-b">株式会社AMIキャリア(2024年10月設立・資本金1,000万円・代表者 土田貴之)</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">所在地</th><td className="px-3 py-2 border-b">東京都中央区銀座1-22-11-2F</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">特化領域</th><td className="px-3 py-2 border-b">SaaS業界の転職(IS/FS/CSなどの営業職種を中心に)</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">有料職業紹介事業許可番号</th><td className="px-3 py-2 border-b">13-ユ-317207</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">支援方針</th><td className="px-3 py-2 border-b">可能性を見つけて引き出し、最適なSaaS企業を紹介(公式サイト記載)</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">料金</th><td className="px-3 py-2 border-b">求職者は無料</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">料金</th><td className="px-3 py-2 border-b">求職者は無料(公式サイトの表記は「完全無料」)</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">求人件数</th><td className="px-3 py-2 border-b">公式サイトに記載なし</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">公式サイト</th><td className="px-3 py-2 border-b">amic.capoo.jp/lp/saasfield</td></tr>
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-text-muted mb-8">出典：SaaSfield公式サイト(amic.capoo.jp/lp/saasfield)、2026年8月22日確認。当サイトでは口コミ・数値の創作は行っていません。なお、2026年11月16日に当サイトで調査した範囲では、口コミサイト「みん評」(サイト内検索)(「SaaSfield」「サースフィールド」で検索)と「コエテコキャリア」(サービス一覧全20ページ)のいずれにもSaaSfieldのページを確認できませんでした。サービス名と公式ドメイン名でのWeb検索でも、第三者の口コミサイトに評判のページを確認できませんでした。利用者による第三者の評判を確認できなかったため、当ページでは公式サイトの公表データをもとに特徴を整理しています。</p>
+        <p className="text-xs text-text-muted mb-8">出典：SaaSfield公式サイト(amic.capoo.jp/lp/saasfield)、2026年12月22日確認。当サイトでは口コミ・数値の創作は行っていません。なお、2026年11月16日に当サイトで調査した範囲では、口コミサイト「みん評」(サイト内検索)(「SaaSfield」「サースフィールド」で検索)と「コエテコキャリア」(サービス一覧全20ページ)のいずれにもSaaSfieldのページを確認できませんでした。サービス名と公式ドメイン名でのWeb検索でも、第三者の口コミサイトに評判のページを確認できませんでした。利用者による第三者の評判を確認できなかったため、当ページでは公式サイトの公表データをもとに特徴を整理しています。</p>
 
         <h2>SaaSfieldの特徴(公式公表ベース)</h2>
         <div className="space-y-4 mb-8">
           <div className="card-hover p-5"><h3 className="font-bold text-navy mb-1 text-sm">SaaS営業のポジション別適性を前提にした支援</h3><p className="text-sm text-text-secondary leading-relaxed">IS・FS・CSはポジションごと、プロダクトごとに求められるスキルや適性が異なるという前提を明示し、準備を整えてから挑戦する支援設計です。</p></div>
-          <div className="card-hover p-5"><h3 className="font-bold text-navy mb-1 text-sm">未経験からの挑戦を主対象とした支援</h3><p className="text-sm text-text-secondary leading-relaxed">「SaaSが流行ってそう」という浅い理解での大量エントリーがお見送りにつながる実態を指摘し、業界理解から伴走する構成を掲げています。</p></div>
-          <div className="card-hover p-5"><h3 className="font-bold text-navy mb-1 text-sm">じっくり型の転職支援</h3><p className="text-sm text-text-secondary leading-relaxed">「じっくりと、根気よく、芽が出るまで、あなたのペースで」という支援方針を公式に明記しており、急かされたくない人に合う設計です。</p></div>
+          <div className="card-hover p-5"><h3 className="font-bold text-navy mb-1 text-sm">未経験からの挑戦を想定した支援</h3><p className="text-sm text-text-secondary leading-relaxed">「SaaSが流行ってそう」という浅い理解での大量エントリーがお見送りにつながる実態を指摘し、準備をしてから挑戦することの必要性を説明しています。</p></div>
+          <div className="card-hover p-5"><h3 className="font-bold text-navy mb-1 text-sm">じっくり型の転職支援</h3><p className="text-sm text-text-secondary leading-relaxed">「じっくりと、根気よく、芽が出るまで、あなたのペースで」という支援方針を明記しています。「大量の求人票」を送りつけることはしないとも説明しています。</p></div>
+          <div className="card-hover p-5"><h3 className="font-bold text-navy mb-1 text-sm">担当者の経歴と担当業界</h3><p className="text-sm text-text-secondary leading-relaxed">コンサル歴10年以上のメンバーが担当すると説明しています。紹介されているキャリアアドバイザーは4名で、担当・得意業界は人材、IT・コンサル、製造・不動産、Web広告、通信キャリアなどです。SaaS企業の支援実績や紹介先の企業名は記載されていないため、面談で確認することをおすすめします。</p></div>
         </div>
 
         <h2>SaaSfieldが向いている人・向いていない人</h2>

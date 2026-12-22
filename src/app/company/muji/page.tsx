@@ -263,7 +263,7 @@ export default function MujiCareer() {
             良品計画転職を成功させるために
           </h2>
           <p className="text-white/70 text-sm mb-6">
-            人気企業だからこそ、転職エージェントを活用して非公開求人の情報や選考のポイントを事前に把握しておくことをおすすめします。
+            公式採用ページで募集職種を確認し、必要に応じて転職エージェントで選考の情報を集めることをおすすめします。
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/" className="btn-accent px-8 py-3">

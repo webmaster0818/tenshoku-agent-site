@@ -127,7 +127,7 @@ export default function CompanyCareer() {
           <p className="text-sm text-text-secondary mb-4">2026年7月31日時点で、象印マホービンの<a href="https://www.zojirushi.co.jp/saiyo/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式採用サイト</a>は新卒採用のみで、中途採用（キャリア採用）の窓口掲載はありません。募集職種として掲載されているのは新卒向けの「設計開発職」「総合職」で、中途向けの職種・選考プロセスの記載は確認できませんでした。</p>
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>採用サイトのメニュー（キャリアモデル／社員インタビュー／募集要項／採用プロセス・Q&A等）に中途採用・キャリア採用の項目はありません。</li>
-            <li>中途で入社するルートは公式サイト外の求人（転職エージェント経由の非公開求人等）が中心になるとみられます。</li>
+            <li>公式サイト以外の求人サイトや転職エージェントでの中途募集の有無は、当サイトでは確認できていません。</li>
             <li>最新の情報は、公式採用ページの更新状況をご確認ください。</li>
             <li>※2026年7月31日に公式採用サイトで確認しました。募集状況は変動するため、最新の情報は公式サイトでご確認ください。</li>
           </ul>
@@ -181,7 +181,7 @@ export default function CompanyCareer() {
         </div>
 
         <h2 id="s7">象印マホービン転職で活用したい転職エージェント</h2>
-        <p className="text-sm text-text-muted mb-4">非公開求人も多い領域のため、複数のエージェントに登録して求人情報を広く集めるのが有効です。</p>
+        <p className="text-sm text-text-muted mb-4">公式採用ページの確認に加えて、複数の転職エージェントに登録すると、求人情報を広く集めて比較検討しやすくなります。</p>
         <div className="space-y-4 mb-8">
           {[
             { name: "リクルートエージェント", href: "/review/recruit-agent/", desc: "業界最大級の求人数を有するエージェントです。大手からニッチ企業まで幅広く、非公開求人の紹介を受けられる可能性があります。" },

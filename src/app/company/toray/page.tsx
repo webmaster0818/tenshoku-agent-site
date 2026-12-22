@@ -22,7 +22,7 @@ const faqData = [
   },
   {
     q: "東レは中途採用を行っていますか？",
-    a: "はい。公式採用情報ページ（www.toray.co.jp/careers/）でキャリア採用の情報を確認できます（2026年9月10日確認）。",
+    a: "はい。公式のキャリア採用情報（www.toray.co.jp/saiyou/career/）に、スタッフ職、研究・技術開発職、工務・エンジニアリング職、システムエンジニアリング職の募集が掲載されています（2026年12月22日確認）。",
   },
   {
     q: "東レはどんな会社ですか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "東レへの転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-09-06",
+  dateModified: "2026-12-22",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/toray/" },
@@ -95,7 +95,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約838万円（8,384千円、2026年3月期・有価証券報告書、EDINETで2026年10月22日確認）。提出会社単体の全従業員の平均値です。</li>
             <li>765万円（2024年3月期）→820万円（2025年3月期）→838万円（2026年3月期）と推移しています（2年連続で上昇）。</li>
-            <li>キャリア採用の情報は公式採用情報ページで確認できます（2026年9月10日確認）。</li>
+            <li>キャリア採用は公式のキャリア採用情報に募集職種が掲載されています（2026年12月22日確認）。</li>
             <li>全従業員平均であり、研究職・工場・本社で水準は異なります。</li>
           </ul>
         </div>
@@ -128,10 +128,10 @@ export default function CompanyCareer() {
 
         <h2 id="s3">東レの中途採用の状況</h2>
         <div className="glass-card p-6 mb-8">
-          <p className="text-sm text-text-secondary mb-4">2026年9月10日時点で、<a href="https://www.toray.co.jp/careers/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式採用情報ページ</a>を確認できます。</p>
+          <p className="text-sm text-text-secondary mb-4">キャリア採用の情報は、<a href="https://www.toray.co.jp/saiyou/career/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式キャリア採用情報</a>で確認できます（2026年12月22日確認）。</p>
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li>公式サイトのCareersページから新卒・キャリア採用の窓口を確認できます。</li>
-            <li>研究・技術系を中心に職種別の採用があります。</li>
+            <li>募集職種は、スタッフ職、研究・技術開発職、工務・エンジニアリング職、システムエンジニアリング職の4区分です。</li>
+            <li>経歴に合う募集があった場合に案内を受けられるキャリア登録もあります。</li>
             <li>※募集状況は変動するため、最新情報は公式採用ページにてご確認ください。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-4">20代・第二新卒で東レなどの大手企業を目指す場合は、<FelmatTextLink slug="agent-navi" text="転職AGENT Navi(PR)" />などの若手特化型の転職エージェントで、求人の紹介と応募書類の添削を受ける方法が有効です。</p>

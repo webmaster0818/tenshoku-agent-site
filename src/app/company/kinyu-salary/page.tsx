@@ -225,7 +225,7 @@ export default function ItConsultantSalaryRanking() {
 
         <h2>金融業界の転職で活用したい転職エージェント</h2>
         <p className="text-sm text-text-muted mb-4">
-          金融は非公開求人が多く、専門性の見せ方が選考を左右します。複数の転職エージェントに登録し、求人と情報を幅広く集めることをおすすめします。
+          公式採用ページの確認に加えて、複数の転職エージェントに登録すると、求人と情報を幅広く集めやすくなります。
         </p>
         <div className="space-y-4 mb-8">
           {[

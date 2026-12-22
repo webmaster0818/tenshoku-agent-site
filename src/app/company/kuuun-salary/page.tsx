@@ -213,7 +213,7 @@ export default function KuuunSalaryRanking() {
 
         <h2>航空会社への転職で活用したい転職エージェント</h2>
         <p className="text-sm text-text-muted mb-4">
-          航空会社の総合職は募集が絞られやすく、非公開求人・スカウト経由の比率も高い領域です。複数のエージェントに登録し、求人と情報を幅広く集めることをおすすめします。
+          公式採用ページの確認に加えて、複数の転職エージェントに登録すると、求人と情報を幅広く集めやすくなります。
         </p>
         <div className="space-y-4 mb-8">
           {[

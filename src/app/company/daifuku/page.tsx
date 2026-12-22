@@ -227,7 +227,7 @@ export default function DaifukuCareer() {
         {/* おすすめ転職エージェント */}
         <h2 id="s7">ダイフク転職で活用したい転職エージェント</h2>
         <p className="text-sm text-text-muted mb-4">
-          BtoBメーカーの技術・エンジニアリング職は非公開求人が多いため、複数の転職エージェントに登録して求人情報を広く集めるのが有効です。
+          公式採用ページの確認に加えて、複数の転職エージェントに登録すると、求人情報を広く集めて比較検討しやすくなります。
         </p>
         <div className="space-y-4 mb-8">
           {[
@@ -265,7 +265,7 @@ export default function DaifukuCareer() {
             ダイフク転職を成功させるために
           </h2>
           <p className="text-white/70 text-sm mb-6">
-            非公開求人の多い専門職では、転職エージェントの活用が有効です。まずは情報収集から始めることをおすすめします。
+            公式採用ページの確認とあわせて、転職エージェントを活用する方法があります。まずは情報収集から始めることをおすすめします。
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/" className="btn-accent px-8 py-3">

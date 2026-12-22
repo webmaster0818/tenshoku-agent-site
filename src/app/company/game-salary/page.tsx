@@ -146,7 +146,7 @@ export default function GameSalaryRanking() {
 
         <h2>ゲーム業界転職で活用したい転職エージェント</h2>
         <p className="text-sm text-text-muted mb-4">
-          ゲーム開発職は非公開求人が多く、ポートフォリオの見せ方も選考を左右します。複数の転職エージェントに登録し、求人と情報を幅広く集めることをおすすめします。
+          公式採用ページの確認に加えて、複数の転職エージェントに登録すると、求人と情報を幅広く集めやすくなります。
         </p>
         <div className="space-y-4 mb-8">
           {[

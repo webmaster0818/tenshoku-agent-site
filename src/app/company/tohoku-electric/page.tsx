@@ -22,7 +22,7 @@ const faqData = [
   },
   {
     q: "東北電力は中途採用を行っていますか？",
-    a: "はい。公式採用サイト（saiyou.tohoku-epco.co.jp/）でキャリア採用の情報を確認できます（2026年9月14日確認）。",
+    a: "はい。公式のキャリア採用の求人一覧（hrmos.co/pages/tohoku-epco）に、東北電力・東北電力ネットワークの求人が23件掲載されています（2026年12月22日確認）。",
   },
   {
     q: "東北電力はどんな会社ですか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "東北電力への転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-09-06",
+  dateModified: "2026-12-22",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/tohoku-electric/" },
@@ -95,7 +95,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約872万円（8,725,434円、2026年3月期・有価証券報告書、EDINETで2026年10月21日確認）。提出会社単体の全従業員の平均値です。</li>
             <li>779万円（2024年3月期）→832万円（2025年3月期）→872万円（2026年3月期）と推移しています（2年連続で上昇、計93万円）。</li>
-            <li>キャリア採用の情報は公式採用サイトで確認できます（2026年9月14日確認）。</li>
+            <li>キャリア採用の求人は公式の求人一覧に23件掲載されています（2026年12月22日確認）。</li>
             <li>全従業員平均であり、職種・配属による差があります。</li>
           </ul>
         </div>
@@ -128,10 +128,10 @@ export default function CompanyCareer() {
 
         <h2 id="s3">東北電力の中途採用の状況</h2>
         <div className="glass-card p-6 mb-8">
-          <p className="text-sm text-text-secondary mb-4">2026年9月14日時点で、<a href="https://saiyou.tohoku-epco.co.jp/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式採用サイト</a>を確認できます。</p>
+          <p className="text-sm text-text-secondary mb-4">キャリア採用の情報は、<a href="https://hrmos.co/pages/tohoku-epco/jobs" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式のキャリア採用求人一覧</a>で確認できます（2026年12月22日確認）。</p>
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li>採用専用サイトで新卒・キャリア採用の情報を公開しています。</li>
-            <li>技術系(電気・機械・土木・情報)と事務系の採用があります。</li>
+            <li>東北電力と東北電力ネットワークの求人をまとめて掲載しており、件数は23件です。新卒採用サイトとは別の窓口です。</li>
+            <li>国籍や年齢等の制限は設けていないと案内されています。</li>
             <li>※募集状況は変動するため、最新の情報は公式採用サイトでご確認ください。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-4">20代・第二新卒で東北電力のような大手企業を目指す場合は、<FelmatTextLink slug="agent-navi" text="転職AGENT Navi(PR)" />などの若手特化エージェントで、求人の紹介と応募書類の添削を受ける方法があります。</p>

@@ -46,7 +46,7 @@ const faqData = [
   },
   {
     q: "ゼネコン大手の中途採用はどこに応募すればいいですか？",
-    a: "9社とも公式サイトに採用ページがあります(2026年9月12日確認)。大成建設は採用専用サイト(taisei.co.jp/saiyo/)、熊谷組は採用トップページ(saiyoutop)を設けるなど、入口はいずれも公式サイトから辿れます。専門職・管理職は非公開求人も多いため、建設業界に強いエージェントやスカウト型サービスの併用が有効です。",
+    a: "9社とも公式サイトにキャリア採用(経験者採用)の案内があります(2026年12月22日確認)。確認時点の求人一覧の件数は、鹿島建設19件(正社員のほか、有期雇用が原則の契約社員の求人を含む)・戸田建設46件・五洋建設32件(外国籍の新卒募集を含む)・熊谷組16件でした。大成建設・大林組・西松建設・清水建設・長谷工コーポレーションも、キャリア採用のページに募集要項や求人一覧への入口を設けています。清水建設は新卒・キャリアの通年採用を案内しています。件数は日々変動します。あわせて転職エージェントやスカウト型サービスで募集状況を確認する方法もあります。",
   },
 ];
 
@@ -54,7 +54,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "建設ゼネコンの年収ランキング【有価証券報告書準拠】",
-  dateModified: "2026-12-17",
+  dateModified: "2026-12-22",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/kensetsu-salary/" },
@@ -187,7 +187,7 @@ export default function KensetsuSalaryRanking() {
 
         <h2>建設業界の転職で活用したいエージェント</h2>
         <p className="text-sm text-text-muted mb-4">
-          ゼネコンは施工管理・設計の専門職採用が中心で、非公開求人も多い業界です。複数のエージェントに登録し、求人と情報を幅広く集めることをおすすめします。
+          公式採用ページの確認に加えて、複数の転職エージェントに登録すると、求人と情報を幅広く集めやすくなります。
         </p>
         <div className="space-y-4 mb-8">
           {[

@@ -22,7 +22,7 @@ const faqData = [
   },
   {
     q: "鹿島建設は中途採用を行っていますか？",
-    a: "はい。公式採用情報ページ（www.kajima.co.jp/prof/recruit/）でキャリア採用の情報を確認できます（2026年9月12日確認）。",
+    a: "はい。公式採用情報ページ（www.kajima.co.jp/recruit/index-j.html）からキャリア採用サイトに進めます。確認時点の求人は19件で、正社員のほか、有期雇用が原則の契約社員の求人が含まれます（2026年12月22日確認）。",
   },
   {
     q: "鹿島建設はどんな会社ですか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "鹿島建設への転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-12-12",
+  dateModified: "2026-12-22",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/kajima/" },
@@ -95,7 +95,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約1,245万円（12,454,406円、2026年3月期・有価証券報告書、EDINETで2026年10月26日確認）。提出会社単体の全従業員の平均値です。</li>
             <li>1,177万円（2024年3月期）→1,184万円（2025年3月期）→1,245万円（2026年3月期）と推移しています（3期連続で上昇しています。2026年3月期の平均年間給与は、当サイトが収録するゼネコン9社の中で最も高い値です。各社の2026年3月期の有価証券報告書の原本で2026年12月12日確認）。</li>
-            <li>キャリア採用の情報は公式採用情報ページで確認できます（2026年9月12日確認）。</li>
+            <li>キャリア採用の求人は公式のキャリア採用サイトに19件掲載されています（2026年12月22日確認）。</li>
             <li>全従業員平均であり、施工管理・設計・本社部門などで水準は異なります。現場配属の場合は勤務地が全国・海外に及ぶ点もご確認ください。</li>
           </ul>
         </div>
@@ -128,10 +128,10 @@ export default function CompanyCareer() {
 
         <h2 id="s3">鹿島の中途採用の状況</h2>
         <div className="glass-card p-6 mb-8">
-          <p className="text-sm text-text-secondary mb-4">2026年9月12日時点で、<a href="https://www.kajima.co.jp/prof/recruit/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式採用情報ページ</a>を確認できます。</p>
+          <p className="text-sm text-text-secondary mb-4">キャリア採用の情報は、<a href="https://www.kajima.co.jp/recruit/index-j.html" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式採用情報ページ</a>で確認できます（2026年12月22日確認）。</p>
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li>公式サイトの採用情報ページから新卒・キャリア採用の窓口を確認できます。</li>
-            <li>建築・土木の技術系を中心に、事務系・デジタル系の採用もあります。</li>
+            <li>求人の区分は、土木系・建築技術系・意匠設計系・建築設備系・設備設計系・エンジニアリング系・機械電気系・先端IT系などです。</li>
+            <li>契約社員の求人は有期雇用が原則で、正社員への登用も行っていると案内されています。正社員の施工管理は、一級の国家資格と実務経験5年以上などが条件です。</li>
             <li>※募集状況は変動するため、最新の情報は公式採用ページでご確認ください。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-4">20代・第二新卒で鹿島建設のような大手企業を目指す場合は、<FelmatTextLink slug="agent-navi" text="転職AGENT Navi(PR)" />などの若手特化エージェントで、求人の紹介と応募書類の添削を受ける方法があります。</p>

@@ -28,7 +28,7 @@ const ranking = [
   { rank: 8, slug: "fujifilm", name: "富士フイルムHD", salary: "約1,085万円", term: "2026年3月期", note: "持株会社（富士フイルムホールディングス）単体の数値です。ヘルスケア・マテリアルズ等を束ねる本社機能中心の平均であり、事業会社の富士フイルム(株)とは別の数値です。", hd: true, field: "ヘルスケア・素材" },
   { rank: 9, slug: "screen-hd", name: "SCREEN HD", salary: "約1,080万円", term: "2026年3月期", note: "半導体洗浄装置の世界大手です。持株会社単体(653名・本社機能中心)の数値であり、製造・開発はSCREENセミコンダクターソリューションズ等の事業会社が担っています。", hd: true, field: "半導体製造装置(洗浄)" },
   { rank: 10, slug: "mitsubishi-heavy", name: "三菱重工業", salary: "約1,072万円", term: "2026年3月期", note: "エナジー・防衛宇宙・プラントを手がける総合重工最大手です。918万→965万→1,017万→1,072万円（2023〜2026年3月期）と3年連続で上昇し、重工3社で最高の水準です。", hd: false, field: "総合重工" },
-  { rank: 11, slug: "takara-tomy", name: "タカラトミー", salary: "約1,038万円", term: "2026年3月期", note: "前期の約920万円から約118万円上昇しています。トミカ・プラレール等の定番IPに加え、トレーディングカード・海外展開が業績を牽引しています。", hd: false, field: "玩具" },
+  { rank: 11, slug: "takara-tomy", name: "タカラトミー", salary: "約1,038万円", term: "2026年3月期", note: "前期の約920万円から約118万円上昇しています。有価証券報告書は、主な要因として人事制度の改定と業績連動賞与の増加を挙げています。", hd: false, field: "玩具" },
   { rank: 12, slug: "toyota", name: "トヨタ自動車", salary: "約1,006万円", term: "2026年3月期", note: "平均年齢40.5歳・平均勤続15.1年の全社員平均です。国内製造業の最大手であり、技術系・事務系とも採用規模が大きい企業です。", hd: false, field: "自動車" },
   { rank: 13, slug: "olympus", name: "オリンパス", salary: "約1,005万円", term: "2026年3月期", note: "消化器内視鏡で世界シェア首位級のメーカーです。映像（カメラ）事業は2021年に譲渡済みで、ヘルスケア専業となっています。平均年齢44.1歳の構成です。", hd: false, field: "医療機器（内視鏡）" },
   { rank: 14, slug: "ihi", name: "IHI", salary: "約1,000万円", term: "2026年3月期", note: "航空エンジン・ターボチャージャを手がける総合重工です。最新期に187万円の大幅上昇で1,000万円に到達しました。", hd: false, field: "重工(航空エンジン)" },
@@ -108,7 +108,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "メーカー年収ランキング2026【有価証券報告書】大手61社の平均年収",
-  dateModified: "2026-12-21",
+  dateModified: "2026-12-22",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/maker-salary/" },
@@ -223,13 +223,13 @@ export default function MakerSalaryRanking() {
           </div>
           <div className="card-hover p-5">
             <h3 className="font-bold text-navy mb-2 text-sm">決算期・業績連動で変動</h3>
-            <p className="text-xs text-text-secondary leading-relaxed">タカラトミーのように業績好調で平均給与が上昇する例があり、決算期の併記をご確認ください。61社の決算期は同一ではありません。</p>
+            <p className="text-xs text-text-secondary leading-relaxed">タカラトミーのように、人事制度の改定や業績連動賞与の増加で平均給与が上昇する例があります。決算期の併記をご確認ください。61社の決算期は同一ではありません。</p>
           </div>
         </div>
 
         <h2>メーカー転職で活用したい転職エージェント</h2>
         <p className="text-sm text-text-muted mb-4">
-          メーカーの技術系は非公開求人が多く、専門性の見せ方が選考を左右します。複数のエージェントに登録し、求人と情報を幅広く集めることをおすすめします。
+          公式採用ページの確認に加えて、複数の転職エージェントに登録すると、求人と情報を幅広く集めやすくなります。
         </p>
         <div className="space-y-4 mb-8">
           {[
