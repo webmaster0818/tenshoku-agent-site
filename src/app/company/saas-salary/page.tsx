@@ -101,6 +101,7 @@ export default function SaasSalaryRanking() {
       ctaHeading="SaaS企業への転職を考えたら"
       related={[
         { href: "/company/it-consultant-salary/", label: "ITコンサル・SIerの年収ランキングも見る" },
+        { href: "/knowledge/gyokai-nenshu-ranking/", label: "年収が高い業界ランキング" },
         { href: "/company/jinzai-salary/", label: "人材業界の年収ランキングも見る" },
       ]}
     >

@@ -65,6 +65,7 @@ const faq = [
 const related: [string, string][] = [
   ["Amazonの転職・面接の流れ", "/company/amazon/"],
   ["Googleに転職するには", "/company/google/"],
+  ["セールスフォースに第二新卒で入れるか", "/knowledge/salesforce-dai2-shinsotsu/"],
   ["第二新卒で大手企業に転職できるか", "/knowledge/dai2-shinsotsu-ote/"],
   ["楽天に第二新卒で入れるか", "/knowledge/rakuten-dai2-shinsotsu/"],
   ["ソニーミュージックに第二新卒で入れるか", "/knowledge/sonymusic-dai2-shinsotsu/"],

@@ -341,6 +341,7 @@ export default function Page() {
         <ul className="mb-10">
           <li><Link href="/area/fukuoka/" className={link}>福岡でおすすめの転職エージェント</Link></li>
           <li><Link href="/knowledge/kumamoto-heikin-nenshu/" className={link}>熊本県の平均年収</Link></li>
+          <li><Link href="/company/osaka-salary/" className={link}>大阪の企業 年収ランキング</Link></li>
           <li><Link href="/company/kyoto-salary/" className={link}>京都の企業 年収ランキング</Link></li>
           <li><Link href="/company/tetsudo-salary/" className={link}>鉄道会社の年収ランキング</Link></li>
           <li><Link href="/company/denryoku-gas-salary/" className={link}>電力・ガス会社の年収ランキング</Link></li>

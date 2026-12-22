@@ -270,6 +270,7 @@ export default function Page() {
           <li><Link href="/type/women/" className={link}>女性におすすめの転職エージェント</Link></li>
           <li><Link href="/review/realme-career/" className={link}>リアルミーキャリアの口コミ・評判（時短正社員の転職）</Link></li>
           <li><Link href="/knowledge/30dai-josei-tenshoku/" className={link}>30代女性の転職</Link></li>
+          <li><Link href="/knowledge/kinzoku-nensu-ranking/" className={link}>平均勤続年数ランキング</Link></li>
           <li><Link href="/knowledge/nitori-white/" className={link}>ニトリの残業時間・休日（ホワイト企業かを数値で確認）</Link></li>
           <li><Link href="/knowledge/nenshu-500man-josei/" className={link}>年収500万円の女性の割合</Link></li>
           <li><Link href="/knowledge/ninkatsu-tenshoku/" className={link}>妊活中の転職</Link></li>

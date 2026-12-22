@@ -291,6 +291,7 @@ export default function Page() {
 
         <h2>関連ページ</h2>
         <ul className="mb-10">
+          <li><Link href="/company/osaka-salary/" className={link}>大阪の企業 年収ランキング</Link></li>
           <li><Link href="/company/fukuoka-salary/" className={link}>福岡の企業 年収ランキング</Link></li>
           <li><Link href="/area/osaka/" className={link}>大阪でおすすめの転職エージェント（関西の求人事情）</Link></li>
           <li><Link href="/company/maker-salary/" className={link}>メーカーの年収ランキング</Link></li>

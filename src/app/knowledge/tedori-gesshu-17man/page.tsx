@@ -80,6 +80,7 @@ export default function Page() {
       }
       faq={faq}
       related={[
+        { href: "/knowledge/tedori-gesshu-15man/", label: "手取り15万円の額面と年収" },
         { href: "/knowledge/tedori-gesshu-18man/", label: "手取り18万円の額面" },
         { href: "/knowledge/tedori-300man/", label: "年収300万円の手取り" },
         { href: "/knowledge/tedori-350man/", label: "年収350万円の手取り" },

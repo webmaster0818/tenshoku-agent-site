@@ -273,6 +273,7 @@ export default function Page() {
         <h2>関連ページ</h2>
         <ul className="mb-10">
           <li><Link href="/knowledge/tedori-19man-yachin/" className="text-teal font-bold hover:underline">手取り19万円の家賃の目安</Link></li>
+          <li><Link href="/knowledge/tedori-gesshu-15man/" className="text-teal font-bold hover:underline">手取り15万円の額面と年収</Link></li>
           <li><Link href="/knowledge/tedori-gesshu-17man/" className="text-teal font-bold hover:underline">手取り17万円の額面</Link></li>
           <li><Link href="/knowledge/gesshu-19man-tedori/" className="text-teal font-bold hover:underline">月給19万円の手取り</Link></li>
           <li><Link href="/knowledge/tedori-hayamihyo/" className="text-teal font-bold hover:underline">手取りの早見表</Link></li>

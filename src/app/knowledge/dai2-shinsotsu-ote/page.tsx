@@ -247,6 +247,7 @@ export default function Page() {
         <ul className="mb-10">
           <li><Link href="/knowledge/revenge-tenshoku/" className="text-teal font-bold hover:underline">リベンジ転職とは</Link></li>
           <li><Link href="/knowledge/dai2-shinsotsu-itsumade/" className="text-teal font-bold hover:underline">第二新卒はいつまで</Link></li>
+          <li><Link href="/knowledge/salesforce-dai2-shinsotsu/" className="text-teal font-bold hover:underline">セールスフォースに第二新卒で入れるか</Link></li>
           <li><Link href="/type/second-new-grad/" className="text-teal font-bold hover:underline">第二新卒におすすめの転職エージェント</Link></li>
           <li><Link href="/age/20s/" className="text-teal font-bold hover:underline">20代におすすめの転職エージェント</Link></li>
           <li><Link href="/knowledge/salary-25sai/" className="text-teal font-bold hover:underline">25歳の平均年収</Link></li>

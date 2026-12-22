@@ -229,6 +229,8 @@ export default function Page() {
         <h2>関連ページ</h2>
         <ul className="mb-10">
           <li><Link href="/knowledge/nenshu-1000man-shokugyo/" className="text-teal font-bold hover:underline">平均年収1000万円を超える職業</Link></li>
+          <li><Link href="/knowledge/gyokai-nenshu-ranking/" className="text-teal font-bold hover:underline">年収が高い業界ランキング</Link></li>
+          <li><Link href="/knowledge/kinzoku-nensu-ranking/" className="text-teal font-bold hover:underline">平均勤続年数ランキング</Link></li>
           <li><Link href="/knowledge/20dai-nenshu-500man/" className="text-teal font-bold hover:underline">20代で年収500万円の水準</Link></li>
           <li><Link href="/knowledge/salary-45sai/" className="text-teal font-bold hover:underline">45歳の平均年収</Link></li>
           <li><Link href="/knowledge/programmer-nenshu/" className="text-teal font-bold hover:underline">プログラマーの平均年収</Link></li>
