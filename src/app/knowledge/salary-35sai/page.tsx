@@ -251,6 +251,7 @@ export default function Page() {
 
         <h2>関連ページ</h2>
         <ul className="mb-10">
+          <li><Link href="/knowledge/35sai-tenshoku-nenshu/" className="text-teal font-bold hover:underline">35歳の転職で年収は上がるか（35〜39歳の統計）</Link></li>
           <li><Link href="/knowledge/salary-30sai/" className="text-teal font-bold hover:underline">30歳の平均年収</Link></li>
           <li><Link href="/age/30s/" className="text-teal font-bold hover:underline">30代におすすめの転職エージェント</Link></li>
           <li><Link href="/knowledge/daisotsu-nenshu/" className="text-teal font-bold hover:underline">大卒の平均年収</Link></li>

@@ -233,6 +233,7 @@ export default function Page() {
 
         <h2>関連ページ</h2>
         <ul className="mb-10">
+          <li><Link href="/knowledge/tenshoku-site-koshinbi/" className="text-teal font-bold hover:underline">転職サイトの更新日一覧（曜日・掲載期間）</Link></li>
           <li><Link href="/review/bizreach/" className={link}>ビズリーチの評判</Link></li>
           <li><Link href="/review/recruit-direct-scout/" className={link}>リクルートダイレクトスカウトの評判</Link></li>
           <li><Link href="/knowledge/yakuzaishi-tenshoku-site-erabikata/" className={link}>薬剤師の転職サイトの選び方（転職サイトの確認項目）</Link></li>

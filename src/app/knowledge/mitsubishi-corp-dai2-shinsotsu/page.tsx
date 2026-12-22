@@ -251,6 +251,7 @@ export default function Page() {
 
         <h2>関連ページ</h2>
         <ul className="mb-10">
+          <li><Link href="/knowledge/itochu-dai2-shinsotsu/" className="text-teal font-bold hover:underline">伊藤忠商事に第二新卒で入れるか</Link></li>
           <li><Link href="/company/mitsubishi-corp/" className={link}>三菱商事への転職は難しい？中途採用・平均年収</Link></li>
           <li><Link href="/company/shosha-salary/" className={link}>総合商社の年収比較</Link></li>
           <li><Link href="/knowledge/marubeni-dai2-shinsotsu/" className={link}>丸紅に第二新卒で入れるか</Link></li>

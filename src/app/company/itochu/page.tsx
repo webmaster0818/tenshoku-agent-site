@@ -230,6 +230,7 @@ export default function CompanyCareer() {
             <Link href="/company/sumitomo-corp/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">住友商事転職ガイド</Link>
             <Link href="/company/marubeni/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">丸紅転職ガイド</Link>
             <Link href="/company/itochu-enex/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">伊藤忠エネクスの平均年収</Link>
+            <Link href="/knowledge/itochu-dai2-shinsotsu/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">伊藤忠商事に第二新卒で入れるか</Link>
           </div>
         </div>
       </article>

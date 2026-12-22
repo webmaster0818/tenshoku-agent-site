@@ -117,6 +117,7 @@ export default function Page() {
       }
       faq={faq}
       related={[
+        { href: "/knowledge/tedori-gesshu-29man/", label: "手取り29万円の年収（賞与の月数別）" },
         { href: "/knowledge/tedori-gesshu-26man/", label: "手取り26万円の額面" },
         { href: "/knowledge/tedori-gesshu-30man/", label: "手取り30万円の額面" },
         { href: "/knowledge/gesshu-27man-tedori/", label: "月給27万円の手取り" },

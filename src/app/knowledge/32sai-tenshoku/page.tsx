@@ -417,6 +417,7 @@ export default function Page() {
 
         <h2>関連ページ</h2>
         <ul className="mb-10">
+          <li><Link href="/knowledge/35sai-tenshoku-nenshu/" className="text-teal font-bold hover:underline">35歳の転職で年収は上がるか（35〜39歳の統計）</Link></li>
           <li><Link href="/age/30s/" className={link}>30代におすすめの転職エージェント</Link></li>
           <li><Link href="/knowledge/30dai-josei-tenshoku/" className={link}>30代女性の転職</Link></li>
           <li><Link href="/knowledge/keisatsukan-tenshoku/" className={link}>警察官の転職で確認すること</Link></li>
