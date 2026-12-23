@@ -147,7 +147,7 @@ export default function Page() {
               dodaの詳細
             </Link>
             <Link href="/review/saasfield/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
-              SaaSfieldの詳細
+              SaaSfieldの口コミ・評判
             </Link>
             <Link href="/knowledge/how-to-choose/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               エージェントの選び方
