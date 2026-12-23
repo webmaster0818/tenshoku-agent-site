@@ -196,7 +196,7 @@ export default function CompanyCareer() {
         <div className="space-y-4 mb-8">
           {[
             { name: 'レバテックキャリア', href: '/review/levtech/', desc: 'ITエンジニアに特化した転職エージェントです。ITコンサル・SIの専門性を評価されやすく、非公開求人も多く扱っています。' },
-            { name: 'リクルートエージェント', href: '/review/recruit-agent/', desc: '業界最大級の求人数を有する転職エージェントです。大手IT・コンサルから幅広い求人を扱っています。' },
+            { name: 'リクルートエージェント', href: '/review/recruit-agent/', desc: '公開求人と非公開求人の両方を扱う総合型の転職エージェントです。大手IT・コンサルから幅広い求人を扱っています。' },
             { name: 'doda', href: '/review/doda/', desc: 'エージェントサービスと求人サイトの両方を利用できます。同業比較・年収レンジの把握がしやすい点が特長です。' },
             { name: 'ビズリーチ', href: '/review/bizreach/', desc: 'スカウト型のサービスです。ハイクラスのコンサル・IT求人が多く集まります。' },
           ].map((agent) => (

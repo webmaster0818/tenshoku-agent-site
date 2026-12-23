@@ -192,7 +192,7 @@ export default function DenryokuGasSalaryRanking() {
         </p>
         <div className="space-y-4 mb-8">
           {[
-            { name: "リクルートエージェント", href: "/review/recruit-agent/", desc: "業界最大級の求人数を有する転職エージェントです。電力・ガスの技術職から本社機能まで幅広い求人を扱っています。" },
+            { name: "リクルートエージェント", href: "/review/recruit-agent/", desc: "公開求人と非公開求人の両方を扱う総合型の転職エージェントです。電力・ガスの技術職から本社機能まで幅広い求人を扱っています。" },
             { name: "doda", href: "/review/doda/", desc: "エージェントサービスと求人サイトの両方を利用できます。インフラ業界の同業比較・年収レンジ把握がしやすい点が特長です。" },
             { name: "ビズリーチ", href: "/review/bizreach/", desc: "スカウト型のサービスです。再エネ開発・新規事業などハイクラス職の市場価値の把握に適しています。" },
             { name: "JACリクルートメント", href: "/review/jac/", desc: "ハイクラスに強みがあります。海外エネルギー事業・プラント系のスペシャリストや管理職の転職に適しています。" },

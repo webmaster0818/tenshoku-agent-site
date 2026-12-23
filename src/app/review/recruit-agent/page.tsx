@@ -8,11 +8,11 @@ export const metadata: Metadata = {
   alternates: { canonical: "/review/recruit-agent/" },
   title: "リクルートエージェントの評判・口コミは？ITエンジニア転職での強みも解説",
   description:
-    "リクルートエージェントの評判・口コミを調査しました。業界最大級の求人数を保有し、IT・エンジニア転職にも強いサービスです。ITでの評判の実態、利用の流れ、メリット・デメリット、よくある質問をまとめました。登録は無料です。",
+    "リクルートエージェントの評判・口コミを調査しました。公開求人と非公開求人の両方を扱う総合型で、IT職種の求人も検索できます。ITでの評判の実態、利用の流れ、メリット・デメリット、よくある質問をまとめました。登録は無料です。",
   openGraph: {
     images: ["/opengraph-image.jpg"],
     title: "リクルートエージェントの評判・口コミは？ITエンジニア転職での強みも解説",
-    description: "リクルートエージェントの業界最大級の求人数と、IT転職での評判を解説します。",
+    description: "リクルートエージェントの求人数の公式表示と、IT転職での評判を解説します。",
   },
 };
 
@@ -65,8 +65,8 @@ export default function RecruitAgentReview() {
             </h1>
           </div>
           <p className="text-text-secondary leading-relaxed">
-            リクルートエージェントは、株式会社インディードリクルートパートナーズ（リクルートグループ）が運営する業界最大級の転職エージェントです。
-            公開・非公開を合わせた業界最大級の求人数を保有し、全国の幅広い業界・職種の転職をサポートしています。
+            リクルートエージェントは、株式会社インディードリクルートパートナーズ（リクルートグループ）が運営する総合型の転職エージェントです。
+            公式サイトの表示では公開求人が{RECRUIT_JOBS.publicCount}、非公開求人が{RECRUIT_JOBS.privateCount}で（{RECRUIT_JOBS.asOf}時点・採用予定数）、全国の幅広い業界・職種の転職をサポートしています。
             転職支援実績も豊富で、初めての転職から経験者のキャリアアップまで対応可能です。
           </p>
         </div>
@@ -80,11 +80,11 @@ export default function RecruitAgentReview() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
-              <span><strong>求人数は業界最大級で、最初の登録先として定番の総合型</strong>です。公開・非公開ともに豊富で、全年代・全国・幅広い業界をカバーします。</span>
+              <span><strong>公開求人と非公開求人の両方を扱う総合型</strong>です。公開・非公開ともに豊富で、全年代・全国・幅広い業界をカバーします。</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
-              <span><strong>IT・エンジニア転職にも強みがあります</strong>。IT専門部門があり、リモート案件や年収交渉に定評があります。技術特化の相談には、IT特化エージェントとの併用が有効です。</span>
+              <span><strong>IT・エンジニア転職にも強みがあります</strong>。公式サイトにIT職種の求人ページがあり、「在宅勤務（リモートワーク）OK」の条件で絞り込めます。技術特化の相談には、IT特化エージェントとの併用が有効です。</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
@@ -100,7 +100,7 @@ export default function RecruitAgentReview() {
         {/* Summary Stats */}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-10">
           {[
-            { label: "求人数", value: "業界最大級" },
+            { label: "公開求人数（公式表示）", value: RECRUIT_JOBS.publicCount },
             { label: "サポート期間", value: "約3か月" },
             { label: "対応エリア", value: "全国" },
             { label: "対応年代", value: "全年代" },
@@ -118,7 +118,7 @@ export default function RecruitAgentReview() {
           <table className="w-full text-sm border-collapse">
             <tbody>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">運営会社</th><td className="px-3 py-2 border-b">株式会社インディードリクルートパートナーズ（2025年4月1日に株式会社リクルートから分割）</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">求人数</th><td className="px-3 py-2 border-b">公開 {RECRUIT_JOBS.publicCount}／非公開 {RECRUIT_JOBS.privateCount}（公式・{RECRUIT_JOBS.asOf}時点。表示件数は採用予定数）＝業界最大級</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">求人数</th><td className="px-3 py-2 border-b">公開 {RECRUIT_JOBS.publicCount}／非公開 {RECRUIT_JOBS.privateCount}（公式・{RECRUIT_JOBS.asOf}時点。表示件数は採用予定数）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">料金</th><td className="px-3 py-2 border-b">求職者は無料（公式サイトに「ご利用頂く転職者様からは一切料金を頂いておりません」と記載）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">対応年代</th><td className="px-3 py-2 border-b">総合型。公式サイトに第二新卒（社会人歴1〜3年）向けの案内と、20代・30代の転職成功事例を掲載しています</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">IT・エンジニア</th><td className="px-3 py-2 border-b">IT職種の求人ページ（r-agent.com/it_engineer/）があり、「在宅勤務（リモートワーク）OK」の条件で絞り込めます</td></tr>
@@ -222,7 +222,7 @@ export default function RecruitAgentReview() {
             <h3 className="font-bold text-teal mb-3">メリット</h3>
             <ul className="space-y-2">
               {[
-                "業界最大級の求人数で選択肢が豊富です",
+                "公開求人・非公開求人ともに件数が多く、選択肢を広げやすいです",
                 "多数の非公開求人にアクセスできます",
                 "全国に拠点があり、地方転職にも対応しています",
                 "転職支援実績が豊富で安心感があります",
@@ -279,7 +279,7 @@ export default function RecruitAgentReview() {
             リクルートエージェントの無料登録について
           </h2>
           <p className="text-white/70 text-sm mb-6">
-            業界最大級の求人数の中から、キャリアの選択肢を検討できます。登録は無料です。
+            公開求人と非公開求人の中から、キャリアの選択肢を検討できます。登録は無料です。
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a

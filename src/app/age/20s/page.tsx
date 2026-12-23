@@ -80,7 +80,7 @@ export default function Age20sPage() {
             {
               rank: 3,
               name: "リクルートエージェント",
-              desc: "業界最大級の求人数を誇り、選択肢が広い点が特徴です。全国対応で地方の20代にもおすすめです。",
+              desc: "公開求人と非公開求人の両方を扱う総合型で、選択肢を広げやすい点が特徴です。全国対応で地方の20代にもおすすめです。",
               href: "/review/recruit-agent/",
             },
           ].map((agent) => (

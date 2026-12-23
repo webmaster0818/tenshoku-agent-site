@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { BIZREACH_JOBS } from "@/data/stats";
 import Breadcrumb from "@/components/Breadcrumb";
 import AgentHero from "@/components/AgentHero";
 import AgentClients from "@/components/AgentClients";
@@ -117,7 +118,7 @@ export default function BizreachReview() {
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
-              <span>手厚い伴走を求める人は、外資・グローバルに強い<Link href="/review/jac/" className="text-teal underline">JACリクルートメント</Link>や求人数No.1級の<Link href="/review/recruit-agent/" className="text-teal underline">リクルートエージェント</Link>との<strong>併用</strong>が有効です。</span>
+              <span>手厚い伴走を求める人は、外資・グローバルに強い<Link href="/review/jac/" className="text-teal underline">JACリクルートメント</Link>や総合型の<Link href="/review/recruit-agent/" className="text-teal underline">リクルートエージェント</Link>との<strong>併用</strong>が有効です。</span>
             </li>
           </ul>
         </div>
@@ -144,7 +145,7 @@ export default function BizreachReview() {
             <tbody>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">運営会社</th><td className="px-3 py-2 border-b">株式会社ビズリーチ（Visionalグループ）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">サービス形態</th><td className="px-3 py-2 border-b">ハイクラス向けスカウト型転職サービス（登録後に独自の基準で審査あり。公式FAQ記載）</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">求人数</th><td className="px-3 py-2 border-b">ハイクラス領域として業界最大級（具体的な件数は時期により変動するため、公式サイトの最新表示をご確認ください）</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">求人数</th><td className="px-3 py-2 border-b">{BIZREACH_JOBS.count}（公式の求人検索の掲載件数・当サイトが{BIZREACH_JOBS.checkedAt}に確認。件数は時期により変動します）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">料金</th><td className="px-3 py-2 border-b">登録無料。無料プラン「スタンダードステージ」と有料プラン「プレミアムステージ」（Web決済の場合5,478円（税込）/30日）があります（最新の料金・提供範囲は公式サイトをご確認ください）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">主な対象</th><td className="px-3 py-2 border-b">管理職・スペシャリスト・グローバル人材（公式FAQ）。掲載求人のうち年収1,000万円以上が5割以上（公式・2026年1月末時点）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">対応エリア</th><td className="px-3 py-2 border-b">日本国内向けサービス（公式FAQ）。勤務地は全国の都道府県から検索でき、海外勤務の求人もあります</td></tr>

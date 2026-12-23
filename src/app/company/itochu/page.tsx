@@ -22,7 +22,7 @@ const faqData = [
   },
   {
     q: "伊藤忠商事は中途採用を行っていますか？",
-    a: "はい。公式キャリア採用サイト（career.itochu.co.jp/career/）でキャリア採用の情報を確認できます（2026年9月5日確認）。",
+    a: "はい。採用サイトの「キャリア採用」から、キャリア登録ページで氏名や経歴などを登録する方式です。登録すると、経験を活かせるポジションやイベントがある際に連絡が届くと案内されています。募集中のポジションの一覧は掲載されていません（2026年12月23日確認）。",
   },
   {
     q: "伊藤忠商事はどんな会社ですか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "伊藤忠商事への転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-09-05",
+  dateModified: "2026-12-23",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/itochu/" },
@@ -95,7 +95,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約1,991万円（19,911,534円、2026年3月期・有価証券報告書、EDINETで2026年10月27日確認）。提出会社単体の平均値で、休職者及び定年後再雇用等の有期雇用従業員は算定対象に含まれていません。</li>
             <li>1,753万円（2024年3月期）→1,804万円（2025年3月期）→1,991万円（2026年3月期）と推移しています（最新期に187万円の大幅上昇）。</li>
-            <li>キャリア採用の情報は公式キャリア採用サイトで確認できます（2026年9月5日確認）。</li>
+            <li>キャリア採用は登録制です。キャリア登録をすると、適したポジションがある際に連絡が届きます（2026年12月23日確認）。</li>
             <li>最新期に187万円の大幅な上昇となりました。賞与及び従業員持株会制度の特別奨励金を含む値です。</li>
           </ul>
         </div>
@@ -128,11 +128,11 @@ export default function CompanyCareer() {
 
         <h2 id="s3">伊藤忠の中途採用の状況</h2>
         <div className="glass-card p-6 mb-8">
-          <p className="text-sm text-text-secondary mb-4">2026年9月5日時点で、<a href="https://career.itochu.co.jp/career/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式キャリア採用サイト</a>を確認できます。</p>
+          <p className="text-sm text-text-secondary mb-4">2026年12月23日時点で、採用サイトの「キャリア採用」のリンク先は、<a href="https://career-user.blm.co.jp/registration/itochu" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">キャリア登録ページ</a>（株式会社Bloomの「Bloomキャリア登録」を利用）です。</p>
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li>キャリア採用専用サイトがあり、募集ポジションを確認できます。</li>
-            <li>事業カンパニー別のポジション採用が中心です。</li>
-            <li>※募集状況は変動するため、最新情報は公式採用サイトにてご確認ください。</li>
+            <li>募集中のポジションの一覧は掲載されておらず、キャリア登録をした方に、経験を活かせるポジションやイベントがある際に連絡が届く仕組みです。</li>
+            <li>キャリア採用の人数は、2025年度が26人で、採用全体の15%です（公式のESGデータ）。応募条件は<Link href="/knowledge/itochu-dai2-shinsotsu/" className="text-teal underline">伊藤忠商事に第二新卒で入れるか</Link>で整理しています。</li>
+            <li>※募集状況は変動するため、最新情報は公式の採用サイトでご確認ください。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-4">20代・第二新卒で伊藤忠商事などの大手企業を目指す場合は、<FelmatTextLink slug="agent-navi" text="転職AGENT Navi(PR)" />などの若手特化型の転職エージェントで、求人の紹介と応募書類の添削を受ける方法が有効です。</p>
         </div>
@@ -158,7 +158,7 @@ export default function CompanyCareer() {
         <p className="text-sm text-text-muted mb-4">※職種ごとの詳細な選考フローは応募先の募集要項で案内されます。以下は中途採用における一般的な選考の流れの一例です。職種・時期により異なります。</p>
         <div className="space-y-5 mb-8">
           {[
-            { step: 1, title: "採用ページからエントリー", desc: "公式採用ページで求人を確認し、希望ポジションにエントリーします。" },
+            { step: 1, title: "キャリア登録", desc: "採用サイトの「キャリア採用」からキャリア登録ページに進み、経歴などを登録します。適したポジションがある際に連絡が届きます。" },
             { step: 2, title: "書類選考", desc: "履歴書・職務経歴書を基に、応募求人の要件との適合性が確認されます。" },
             { step: 3, title: "面接（複数回）", desc: "現場マネージャー・部門責任者等による面接が行われます。主に実務経験と応募職種との適合性が確認されます。" },
             { step: 4, title: "内定・条件提示", desc: "選考を通過すると内定となります。経験・能力を考慮した条件が提示されます。" },
@@ -188,9 +188,9 @@ export default function CompanyCareer() {
         <p className="text-sm text-text-muted mb-4">公式採用ページへの直接応募に加えて、転職エージェント経由で求人情報を広く集めると比較検討がしやすくなります。</p>
         <div className="space-y-4 mb-8">
           {[
-            { name: "リクルートエージェント", href: "/review/recruit-agent/", desc: "業界最大級の求人数を有する転職エージェントです。大手からベンチャーまで幅広い求人を扱っています。" },
+            { name: "リクルートエージェント", href: "/review/recruit-agent/", desc: "公開求人と非公開求人の両方を扱う総合型の転職エージェントです。大手からベンチャーまで幅広い求人を扱っています。" },
             { name: "doda", href: "/review/doda/", desc: "エージェントサービスと求人サイトの両方を利用できます。同業他社も含めて比較検討しやすい点が強みです。" },
-            { name: "JACリクルートメント", href: "/review/jac/", desc: "ミドル・ハイクラスや専門職に強みがあります。年収レンジの高いポジションの紹介に定評があります。" },
+            { name: "JACリクルートメント", href: "/review/jac/", desc: "ミドル・ハイクラスや専門職に強みがあります。公式サイトでは「ハイクラス・エグゼクティブに特化した転職エージェント」と案内しています。" },
             { name: "ビズリーチ", href: "/review/bizreach/", desc: "スカウト型のサービスです。市場価値の把握や、管理職・専門職の情報収集に適しています。" },
           ].map((agent) => (
             <div key={agent.name} className="card-hover p-5">
@@ -215,7 +215,7 @@ export default function CompanyCareer() {
 
         <div className="bg-navy rounded-2xl p-6 sm:p-8 text-center">
           <h2 className="text-xl font-extrabold text-white mb-3 border-none pb-0 mt-0">伊藤忠転職を成功させるために</h2>
-          <p className="text-white/70 text-sm mb-6">ポジションごとの詳細は、公式採用ページと転職エージェントの両方でご確認ください。</p>
+          <p className="text-white/70 text-sm mb-6">募集中のポジションは公式サイトに一覧で掲載されていないため、キャリア登録と転職エージェントの両方で情報を集める方法があります。</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/" className="btn-accent px-8 py-3">転職エージェントおすすめランキングを見る</Link>
           </div>

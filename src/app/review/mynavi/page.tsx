@@ -91,7 +91,7 @@ export default function MynaviReview() {
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
-              <span>求人数No.1級の<Link href="/review/recruit-agent/" className="text-teal underline">リクルートエージェント</Link>や一体型の<Link href="/review/doda/" className="text-teal underline">doda</Link>と<strong>併用</strong>すると、求人の取りこぼしを減らせます。</span>
+              <span>総合型の<Link href="/review/recruit-agent/" className="text-teal underline">リクルートエージェント</Link>や一体型の<Link href="/review/doda/" className="text-teal underline">doda</Link>と<strong>併用</strong>すると、求人の取りこぼしを減らせます。</span>
             </li>
           </ul>
         </div>

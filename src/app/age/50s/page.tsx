@@ -79,7 +79,7 @@ export default function Age50sPage() {
             {
               rank: 3,
               name: "リクルートエージェント",
-              desc: "業界最大級の求人数で、50代でも応募できる求人を幅広く扱っています。全国対応で地方の求人も豊富です。",
+              desc: "公開求人と非公開求人の両方を扱う総合型です。全国対応で地方の求人も豊富です。",
               href: "/review/recruit-agent/",
             },
           ].map((agent) => (

@@ -34,7 +34,7 @@ const comparisonItems = [
   { item: "公開求人数", mynavi: `${MYNAVI_JOBS.publicCount}（公式の公開求人検索の表示・${MYNAVI_JOBS.checkedAt}確認）`, recruit: `${RECRUIT_JOBS.publicCount}（${RECRUIT_JOBS.asOf}時点）` },
   { item: "非公開求人", mynavi: "あり", recruit: `${RECRUIT_JOBS.privateCount}（${RECRUIT_JOBS.asOf}時点）` },
   { item: "得意な年代", mynavi: "20代・第二新卒・30代前半", recruit: "全年代" },
-  { item: "強み", mynavi: "手厚いサポート・20代の転職支援", recruit: "求人数No.1・提案スピード" },
+  { item: "強み", mynavi: "手厚いサポート・20代の転職支援", recruit: "公開求人・非公開求人の多さ・提案スピード" },
   { item: "対応エリア", mynavi: "全国（主要都市中心）", recruit: "全国＋海外" },
   { item: "面談方法", mynavi: "対面・オンライン・電話", recruit: "対面・オンライン・電話" },
   { item: "書類添削", mynavi: "あり（丁寧と評判）", recruit: "あり" },

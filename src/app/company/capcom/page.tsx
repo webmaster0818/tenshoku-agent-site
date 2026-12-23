@@ -231,7 +231,7 @@ export default function CapcomCareer() {
         </p>
         <div className="space-y-4 mb-8">
           {[
-            { name: "リクルートエージェント", href: "/review/recruit-agent/", desc: "求人数業界最大級で、ゲーム・IT業界の求人も豊富です。人気企業への推薦力があり、非公開求人の紹介も期待できます。" },
+            { name: "リクルートエージェント", href: "/review/recruit-agent/", desc: "総合型のエージェントで、ゲーム・IT業界の求人も扱っています。人気企業への推薦力があり、非公開求人の紹介も期待できます。" },
             { name: "doda", href: "/review/doda/", desc: "IT・Web・ゲーム業界の求人が充実しています。エージェントと求人サイトの両方を使え、同業他社も含めて比較できます。" },
             { name: "ビズリーチ", href: "/review/bizreach/", desc: "ハイクラス向けのスカウト型サービスです。リードクラスやマネジメントのポジションの情報収集に向いています。" },
             { name: "マイナビ転職エージェント", href: "/review/mynavi/", desc: "20代〜30代の転職に強みがあります。ゲーム・IT業界のアドバイザーが在籍し、初めての業界転職でも相談しやすい体制です。" },

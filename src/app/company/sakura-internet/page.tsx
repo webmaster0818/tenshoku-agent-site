@@ -196,7 +196,7 @@ export default function CompanyCareer() {
           {[
             { name: "レバテックキャリア", href: "/review/levtech/", desc: "ITエンジニアに特化したエージェントです。インフラ・SRE系ポジションの要件読み解きと選考対策に強みがあります。" },
             { name: "doda", href: "/review/doda/", desc: "エージェントサービスと求人サイトの両方を利用できます。クラウド・インフラ系の同業比較がしやすい点が強みです。" },
-            { name: "リクルートエージェント", href: "/review/recruit-agent/", desc: "業界最大級の求人数を有するエージェントです。大阪・関西圏の勤務地条件でも求人を探しやすい点が特長です。" },
+            { name: "リクルートエージェント", href: "/review/recruit-agent/", desc: "公開求人と非公開求人の両方を扱う総合型の転職エージェントです。大阪・関西圏の勤務地条件でも求人を探しやすい点が特長です。" },
             { name: "ビズリーチ", href: "/review/bizreach/", desc: "スカウト型のサービスです。インフラ専門職・マネジメント職の市場価値の把握に向いています。" },
           ].map((agent) => (
             <div key={agent.name} className="card-hover p-5">

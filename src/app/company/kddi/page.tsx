@@ -194,7 +194,7 @@ export default function CompanyCareer() {
         <p className="text-sm text-text-muted mb-4">公式採用ページへの直接応募に加えて、転職エージェント経由で求人情報を広く集めると比較検討がしやすくなります。</p>
         <div className="space-y-4 mb-8">
           {[
-            { name: "リクルートエージェント", href: "/review/recruit-agent/", desc: "業界最大級の求人数を有するエージェントです。通信大手・ITサービスの求人も幅広く扱っています。" },
+            { name: "リクルートエージェント", href: "/review/recruit-agent/", desc: "公開求人と非公開求人の両方を扱う総合型の転職エージェントです。通信大手・ITサービスの求人も幅広く扱っています。" },
             { name: "doda", href: "/review/doda/", desc: "エージェントサービスと求人サイトの両方を利用できます。NTTグループ・ソフトバンク等の同業も含めて比較しやすい点が強みです。" },
             { name: "レバテックキャリア", href: "/review/levtech/", desc: "ITエンジニアに特化したエージェントです。クラウド・データ・AI系ポジションの要件読み解きに強みがあります。" },
             { name: "ビズリーチ", href: "/review/bizreach/", desc: "スカウト型のサービスです。通信×ITの管理職・専門職クラスの市場価値の把握に向いています。" },

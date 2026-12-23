@@ -133,7 +133,7 @@ export default function HowToChoosePage() {
         <h2>おすすめの転職エージェント</h2>
         <div className="grid sm:grid-cols-2 gap-4 mb-8">
           {[
-            { name: "リクルートエージェント", href: "/review/recruit-agent/", feature: "求人数業界最大級・全業界対応" },
+            { name: "リクルートエージェント", href: "/review/recruit-agent/", feature: "総合型・公開求人と非公開求人の両方を紹介" },
             { name: "doda", href: "/review/doda/", feature: "エージェント＋サイト一体型" },
             { name: "マイナビ転職エージェント", href: "/review/mynavi/", feature: "20代・30代の転職に強い" },
             { name: "ビズリーチ", href: "/review/bizreach/", feature: "ハイクラス・スカウト型" },

@@ -179,9 +179,9 @@ export default function SemiconductorSalaryRanking() {
         </p>
         <div className="space-y-4 mb-8">
           {[
-            { name: "リクルートエージェント", href: "/review/recruit-agent/", desc: "業界最大級の求人数を有するエージェントです。装置メーカーからデバイス・部品メーカーまで幅広い求人を扱っており、技術系・事務系の両方に強みがあります。" },
+            { name: "リクルートエージェント", href: "/review/recruit-agent/", desc: "公開求人と非公開求人の両方を扱う総合型の転職エージェントです。装置メーカーからデバイス・部品メーカーまで幅広い求人を扱っており、技術系・事務系の両方に強みがあります。" },
             { name: "doda", href: "/review/doda/", desc: "エージェントサービスと求人サイトの両方を利用できます。半導体関連の同業比較・年収レンジ把握がしやすい点が特長です。" },
-            { name: "JACリクルートメント", href: "/review/jac/", desc: "ミドル・ハイクラスや専門職に強みがあります。年収レンジの高い装置メーカーのポジション紹介に定評があります。" },
+            { name: "JACリクルートメント", href: "/review/jac/", desc: "ミドル・ハイクラスや専門職に強みがあります。公式サイトでは「ハイクラス・エグゼクティブに特化した転職エージェント」と案内しています。" },
             { name: "ビズリーチ", href: "/review/bizreach/", desc: "スカウト型のサービスです。管理職・高度専門職クラスの市場価値の把握に適しています。ハイクラスのメーカー求人が多く集まります。" },
           ].map((agent) => (
             <div key={agent.name} className="card-hover p-5">

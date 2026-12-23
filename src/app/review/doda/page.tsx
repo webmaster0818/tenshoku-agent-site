@@ -140,7 +140,7 @@ export default function DodaReview() {
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
-              <span>求人数No.1級の<Link href="/review/recruit-agent/" className="text-teal underline">リクルートエージェント</Link>と<strong>併用</strong>すると、求人網羅性とミスマッチ回避の両面で有利です。</span>
+              <span>総合型の<Link href="/review/recruit-agent/" className="text-teal underline">リクルートエージェント</Link>と<strong>併用</strong>すると、求人網羅性とミスマッチ回避の両面で有利です。</span>
             </li>
           </ul>
         </div>

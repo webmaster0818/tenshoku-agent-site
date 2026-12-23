@@ -229,7 +229,7 @@ export default function ItConsultantSalaryRanking() {
         </p>
         <div className="space-y-4 mb-8">
           {[
-            { name: "リクルートエージェント", href: "/review/recruit-agent/", desc: "業界最大級の求人数を有するエージェントです。メガバンクから地銀・保険・証券まで幅広い求人を扱っています。" },
+            { name: "リクルートエージェント", href: "/review/recruit-agent/", desc: "公開求人と非公開求人の両方を扱う総合型の転職エージェントです。メガバンクから地銀・保険・証券まで幅広い求人を扱っています。" },
             { name: "doda", href: "/review/doda/", desc: "エージェントサービスと求人サイトの両方を利用できます。金融の同業比較・年収レンジ把握がしやすい点が特長です。" },
             { name: "ビズリーチ", href: "/review/bizreach/", desc: "スカウト型のサービスです。管理職・高度専門職クラスの市場価値の把握に適しています。金融ハイクラス求人が多く集まります。" },
             { name: "JACリクルートメント", href: "/review/jac/", desc: "ハイクラス・金融専門職に強みがあります。銀行・証券・保険のミドル〜ハイクラス層の転職に適しています。" },

@@ -144,7 +144,7 @@ export default function LevtechReview() {
             <tbody>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">運営会社</th><td className="px-3 py-2 border-b">レバテック株式会社</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">サービス形態</th><td className="px-3 py-2 border-b">ITエンジニア・Webデザイナーの転職に特化した転職エージェント（公式：「50種類のIT専門職をサポート」）</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">求人数</th><td className="px-3 py-2 border-b">IT特化型として業界最大級（具体的件数は時期により変動するため、公式サイトの最新表示をご確認ください）</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">求人数</th><td className="px-3 py-2 border-b">件数は時期により変動するため、公式サイトの最新表示をご確認ください</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">料金</th><td className="px-3 py-2 border-b">求職者は無料（公式サイトに「登録から企業のご紹介、そして実際のご入社までレバテックキャリアのサービスは全て無料」と記載）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">対象</th><td className="px-3 py-2 border-b">ITエンジニア・Webデザイナーなど、IT・Web系の職種で転職を考えている方</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">対応エリア</th><td className="px-3 py-2 border-b">全国（公式の登録画面で関東・北海道・東北・中部・近畿・中国・四国・九州・沖縄から希望勤務地を選択できます。リモート可の求人もあります）</td></tr>
@@ -276,7 +276,7 @@ export default function LevtechReview() {
                 "使用言語・開発環境を踏まえた求人紹介を受けられます",
                 "専門性を評価した年収交渉が期待できます",
                 "企業の技術スタック・開発体制まで詳しく知ることができます",
-                "IT特化型として業界最大級の求人を保有しています",
+                "IT職種に特化した求人を扱っています",
                 "求職者は無料で利用できます",
               ].map((m, i) => (
                 <li key={i} className="text-sm text-text-secondary flex items-start gap-2">

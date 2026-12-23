@@ -196,8 +196,8 @@ export default function CompanyCareer() {
         <div className="space-y-4 mb-8">
           {[
             { name: 'ビズリーチ', href: '/review/bizreach/', desc: 'スカウト型のサービスです。総合コンサルのハイクラス求人を豊富に扱っています。' },
-            { name: 'リクルートエージェント', href: '/review/recruit-agent/', desc: '最大級の求人数を有するエージェントです。コンサル各社の求人を幅広く扱っています。' },
-            { name: 'JACリクルートメント', href: '/review/jac/', desc: 'ミドル・ハイクラスや専門職に強みがあります。コンサルの高年収帯の求人に定評があります。' },
+            { name: 'リクルートエージェント', href: '/review/recruit-agent/', desc: '公開求人と非公開求人の両方を扱う総合型の転職エージェントです。コンサル各社の求人を幅広く扱っています。' },
+            { name: 'JACリクルートメント', href: '/review/jac/', desc: 'ミドル・ハイクラスや専門職に強みがあります。公式サイトでは「ハイクラス・エグゼクティブに特化した転職エージェント」と案内しています。' },
             { name: 'レバテックキャリア', href: '/review/levtech/', desc: 'IT・DXコンサル系の技術職に強みがあります。' },
           ].map((agent) => (
             <div key={agent.name} className="card-hover p-5">

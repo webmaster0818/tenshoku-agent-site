@@ -195,7 +195,7 @@ export default function CompanyCareer() {
         <div className="space-y-4 mb-8">
           {[
             { name: "レバテックキャリア", href: "/review/levtech/", desc: "ITエンジニアに特化したエージェントです。大規模Web系ポジションの技術要件の読み解きと選考対策に強みがあります。" },
-            { name: "リクルートエージェント", href: "/review/recruit-agent/", desc: "業界最大級の求人数を有するエージェントです。メガベンチャー・IT大手の求人も幅広く扱っています。" },
+            { name: "リクルートエージェント", href: "/review/recruit-agent/", desc: "公開求人と非公開求人の両方を扱う総合型の転職エージェントです。メガベンチャー・IT大手の求人も幅広く扱っています。" },
             { name: "doda", href: "/review/doda/", desc: "エージェントサービスと求人サイトの両方を利用できます。同業他社も含めた比較検討がしやすい点が強みです。" },
             { name: "ビズリーチ", href: "/review/bizreach/", desc: "スカウト型のサービスです。ハイクラス・専門職の市場価値の把握と情報収集に向いています。" },
           ].map((agent) => (

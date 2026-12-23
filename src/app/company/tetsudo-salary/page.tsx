@@ -190,7 +190,7 @@ export default function TetsudoSalaryRanking() {
         </p>
         <div className="space-y-4 mb-8">
           {[
-            { name: "リクルートエージェント", href: "/review/recruit-agent/", desc: "業界最大級の求人数を有するエージェントです。鉄道各社の技術職から本社系まで幅広い求人を扱っています。" },
+            { name: "リクルートエージェント", href: "/review/recruit-agent/", desc: "公開求人と非公開求人の両方を扱う総合型の転職エージェントです。鉄道各社の技術職から本社系まで幅広い求人を扱っています。" },
             { name: "doda", href: "/review/doda/", desc: "エージェントサービスと求人サイトの両方を利用できます。インフラ系の同業比較がしやすい点が特長です。" },
             { name: "ビズリーチ", href: "/review/bizreach/", desc: "スカウト型のサービスです。不動産開発・DX・経営企画などハイクラス職の市場価値の把握に適しています。" },
             { name: "JACリクルートメント", href: "/review/jac/", desc: "ハイクラスに強みがあります。鉄道グループの不動産・ホテル・国際物流ポジションにも対応しています。" },

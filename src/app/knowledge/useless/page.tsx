@@ -140,7 +140,7 @@ export default function UselessPage() {
             </thead>
             <tbody>
               {[
-                { name: "リクルートエージェント", count: `公開${RECRUIT_JOBS.publicCount}＋非公開${RECRUIT_JOBS.privateCount}（${RECRUIT_JOBS.asOf}時点）`, strength: "求人数No.1、全業界対応", target: "幅広く求人を見たい人" },
+                { name: "リクルートエージェント", count: `公開${RECRUIT_JOBS.publicCount}＋非公開${RECRUIT_JOBS.privateCount}（${RECRUIT_JOBS.asOf}時点）`, strength: "公開求人・非公開求人ともに多い総合型", target: "幅広く求人を見たい人" },
                 { name: "doda", count: `${DODA_JOBS.count}（非公開求人を含む・${DODA_JOBS.updatedAt}更新）`, strength: "サイト＋エージェント一体型", target: "自分でも求人を探したい人" },
                 { name: "マイナビ転職エージェント", count: `公開${MYNAVI_JOBS.publicCount}（公式の公開求人検索の表示・${MYNAVI_JOBS.checkedAt}確認）`, strength: "20代・30代の初転職サポート", target: "初めての転職の人" },
                 { name: "ビズリーチ", count: `${BIZREACH_JOBS.count}（公式の求人検索の掲載件数・${BIZREACH_JOBS.checkedAt}確認）`, strength: "スカウト型・ハイクラス特化", target: "年収600万以上の人" },
@@ -178,7 +178,7 @@ export default function UselessPage() {
         <h2>おすすめの転職エージェント</h2>
         <div className="grid sm:grid-cols-2 gap-4 mb-8">
           {[
-            { name: "リクルートエージェント", href: "/review/recruit-agent/", feature: "求人数業界最大級・全業界対応" },
+            { name: "リクルートエージェント", href: "/review/recruit-agent/", feature: "総合型・公開求人と非公開求人の両方を紹介" },
             { name: "ビズリーチ", href: "/review/bizreach/", feature: "ハイクラス・スカウト型" },
             { name: "doda", href: "/review/doda/", feature: "エージェント＋サイト一体型" },
             { name: "マイナビ転職エージェント", href: "/review/mynavi/", feature: "20代・30代の転職に強い" },

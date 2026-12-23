@@ -4,7 +4,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
   {
     title: "総合型・大手",
     items: [
-      { href: "/review/recruit-agent/", name: "リクルートエージェント", tag: "求人数最大級" },
+      { href: "/review/recruit-agent/", name: "リクルートエージェント", tag: "総合型・全業種" },
       { href: "/review/doda/", name: "doda", tag: "サイト一体型" },
       { href: "/review/mynavi/", name: "マイナビ転職エージェント", tag: "20-30代" },
       { href: "/review/type-agent/", name: "type転職エージェント", tag: "首都圏・老舗" },

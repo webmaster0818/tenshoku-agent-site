@@ -22,7 +22,7 @@ const faqData = [
   },
   {
     q: "三菱商事は中途採用を行っていますか？",
-    a: "はい。公式キャリア採用サイト（www.career-mc.com/career/）でキャリア採用の情報を確認できます（2026年9月5日確認）。",
+    a: "はい。公式キャリア採用サイト（www.career-mc.com/career/）で選考プロセスを確認できます。総合職の春選考・秋選考と第二新卒採用があり、2026年12月23日時点ではいずれも「募集終了」と表示されています。",
   },
   {
     q: "三菱商事はどんな会社ですか？",
@@ -38,7 +38,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "三菱商事への転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-09-05",
+  dateModified: "2026-12-23",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/mitsubishi-corp/" },
@@ -95,7 +95,7 @@ export default function CompanyCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約2,112万円（21,125,472円、2026年3月期・有価証券報告書、EDINETで2026年10月27日確認）。提出会社単体の全従業員の平均値です。</li>
             <li>2,090万円（2024年3月期）→2,033万円（2025年3月期）→2,112万円（2026年3月期）と、2,000万円台で推移しています。</li>
-            <li>キャリア採用の情報は公式キャリア採用サイトで確認できます（2026年9月5日確認）。</li>
+            <li>キャリア採用には総合職の春選考・秋選考と第二新卒採用があり、2026年12月23日時点ではいずれも募集を終了しています。</li>
             <li>平均2,112万円は、当サイト掲載企業の中ではキーエンス（約2,178万円・2026年3月期）に次ぐ水準です（2026年11月19日時点）。総合職・一般職を含む全従業員平均であり、賞与・時間外手当を含みます。</li>
           </ul>
         </div>
@@ -128,10 +128,10 @@ export default function CompanyCareer() {
 
         <h2 id="s3">三菱商事の中途採用の状況</h2>
         <div className="glass-card p-6 mb-8">
-          <p className="text-sm text-text-secondary mb-4">2026年9月5日時点で、<a href="https://www.career-mc.com/career/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式キャリア採用サイト</a>を確認できます。</p>
+          <p className="text-sm text-text-secondary mb-4">2026年12月23日時点で、<a href="https://www.career-mc.com/career/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式キャリア採用サイト</a>を確認できます。</p>
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li>キャリア採用専用サイトがあり、募集ポジション一覧を確認できます。</li>
-            <li>事業領域別・職種別のポジション採用が中心です。</li>
+            <li>キャリア採用専用サイトに、総合職の春選考（受付 3月4日〜3月26日）・秋選考（10月9日〜11月5日）と、第二新卒採用（6月19日〜7月10日）の選考プロセスが掲載されています。いずれも「募集終了」と表示されています。</li>
+            <li>春選考・秋選考はポジションごとに求める専門性・スキルを示して募集し、応募時に希望案件を複数選べます。第二新卒採用は、選考実施年の3月末時点で勤続年数が3年以内の方が対象です。</li>
             <li>※募集状況は変動するため、最新情報は公式採用サイトでご確認ください。</li>
           </ul>
           <p className="text-sm text-text-secondary mt-4">20代・第二新卒で三菱商事のような大手企業を目指す場合は、<FelmatTextLink slug="agent-navi" text="転職AGENT Navi(PR)" />などの若手特化エージェントで、求人の紹介と応募書類の添削を受ける方法があります。</p>
@@ -158,7 +158,7 @@ export default function CompanyCareer() {
         <p className="text-sm text-text-muted mb-4">※職種ごとの詳細な選考フローは応募先の募集要項で案内されます。以下は中途採用における一般的な選考の流れの一例です。職種・時期により異なります。</p>
         <div className="space-y-5 mb-8">
           {[
-            { step: 1, title: "採用ページからエントリー", desc: "公式採用ページで求人を確認し、希望ポジションにエントリーします。" },
+            { step: 1, title: "採用ページからエントリー", desc: "公式のキャリア採用サイトで募集時期と案件を確認し、受付期間中にマイページからエントリーします。" },
             { step: 2, title: "書類選考", desc: "履歴書・職務経歴書を基に、応募求人の要件との適合性が確認されます。" },
             { step: 3, title: "面接（複数回）", desc: "現場マネージャー・部門責任者等による面接が行われます。主に実務経験と応募職種との適合性が確認されます。" },
             { step: 4, title: "内定・条件提示", desc: "選考を通過すると内定となります。経験・能力を考慮した条件が提示されます。" },
@@ -188,9 +188,9 @@ export default function CompanyCareer() {
         <p className="text-sm text-text-muted mb-4">公式採用ページへの直接応募に加えて、エージェント経由で求人情報を広く集めると比較検討がしやすくなります。</p>
         <div className="space-y-4 mb-8">
           {[
-            { name: "リクルートエージェント", href: "/review/recruit-agent/", desc: "業界最大級の求人数を有するエージェントです。大手からベンチャーまで幅広い求人を扱っています。" },
+            { name: "リクルートエージェント", href: "/review/recruit-agent/", desc: "公開求人と非公開求人の両方を扱う総合型の転職エージェントです。大手からベンチャーまで幅広い求人を扱っています。" },
             { name: "doda", href: "/review/doda/", desc: "エージェントサービスと求人サイトの両方を利用できます。同業他社も含めて比較検討しやすい点が強みです。" },
-            { name: "JACリクルートメント", href: "/review/jac/", desc: "ミドル・ハイクラスや専門職に強みがあります。年収レンジの高いポジションの紹介に定評があります。" },
+            { name: "JACリクルートメント", href: "/review/jac/", desc: "ミドル・ハイクラスや専門職に強みがあります。公式サイトでは「ハイクラス・エグゼクティブに特化した転職エージェント」と案内しています。" },
             { name: "ビズリーチ", href: "/review/bizreach/", desc: "スカウト型のサービスです。市場価値の把握や、管理職・専門職の情報収集に適しています。" },
           ].map((agent) => (
             <div key={agent.name} className="card-hover p-5">

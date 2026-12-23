@@ -153,8 +153,8 @@ export default function MultiplePage() {
           <div className="card-hover p-5">
             <h3 className="font-bold text-navy mb-2">パターン1：幅広く求人を探したい方</h3>
             <p className="text-sm text-text-secondary">
-              <strong>リクルートエージェント</strong>（求人数最大級）＋ <strong>doda</strong>（サイト機能も活用）の組み合わせです。
-              両方に登録することで、公開・非公開合わせて最大級の求人にアクセスできます。
+              <strong>リクルートエージェント</strong>（総合型・公開と非公開の求人を紹介）＋ <strong>doda</strong>（サイト機能も活用）の組み合わせです。
+              両方に登録することで、公開求人と非公開求人の両方を比較できます。
             </p>
           </div>
           <div className="card-hover p-5">

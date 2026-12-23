@@ -150,7 +150,7 @@ export default function GameSalaryRanking() {
         </p>
         <div className="space-y-4 mb-8">
           {[
-            { name: "リクルートエージェント", href: "/review/recruit-agent/", desc: "業界最大級の求人数を有するエージェントです。大手ゲーム会社から中堅デベロッパーまで幅広い求人を扱っています。" },
+            { name: "リクルートエージェント", href: "/review/recruit-agent/", desc: "公開求人と非公開求人の両方を扱う総合型の転職エージェントです。大手ゲーム会社から中堅デベロッパーまで幅広い求人を扱っています。" },
             { name: "レバテックキャリア", href: "/review/levtech/", desc: "ITエンジニアに特化したエージェントです。ゲームプログラマー等の技術職の専門性を評価されやすい点が特長です。" },
             { name: "doda", href: "/review/doda/", desc: "エージェントサービスと求人サイトの両方を利用できます。ゲーム業界の同業比較がしやすい点が特長です。" },
             { name: "ビズリーチ", href: "/review/bizreach/", desc: "スカウト型のサービスです。リードクラス・マネジメント層の市場価値の把握に適しています。" },
