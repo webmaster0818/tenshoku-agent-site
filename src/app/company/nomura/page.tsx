@@ -226,6 +226,7 @@ export default function CompanyCareer() {
           <div className="flex flex-col sm:flex-row gap-3 flex-wrap">
             <Link href="/company/kinyu-salary/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">金融 年収ランキング</Link>
             <Link href="/company/daiwa/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">大和証券グループ転職ガイド</Link>
+            <Link href="/knowledge/nomura-dai2-shinsotsu/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">野村證券に第二新卒で入れるか</Link>
             <Link href="/company/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">企業別転職ガイド一覧</Link>
             <Link href="/company/smfg/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">三井住友FG転職ガイド</Link>
           </div>

@@ -215,6 +215,7 @@ export default function Page() {
           <h3 className="font-bold text-navy mb-4">関連ページ</h3>
           <div className="flex flex-col sm:flex-row gap-3 flex-wrap">
             <Link href="/company/smfg/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">三井住友FG転職ガイド</Link>
+            <Link href="/knowledge/smbc-dai2-shinsotsu/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">三井住友銀行に第二新卒で入れるか</Link>
             <Link href="/company/tokio-marine-nichido/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">東京海上日動の平均年収</Link>
             <Link href="/company/kinyu-salary/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">金融 年収ランキング</Link>
             <Link href="/company/mufg/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">三菱UFJ FG転職ガイド</Link>

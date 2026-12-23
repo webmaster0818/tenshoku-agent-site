@@ -41,6 +41,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/levtech/", name: "レバテックキャリア", tag: "IT特化大手" },
       { href: "/review/levtech-direct/", name: "レバテックダイレクト", tag: "ITエンジニア向けスカウト型" },
       { href: "/review/lapras/", name: "LAPRAS(ラプラス)", tag: "ITエンジニア向けスカウト型・ポートフォリオ" },
+      { href: "/review/job-draft/", name: "転職ドラフト", tag: "ITエンジニア向け・年収つき指名" },
       { href: "/review/geekly/", name: "ギークリー", tag: "IT・Web・ゲーム" },
       { href: "/review/meitec-next/", name: "メイテックネクスト", tag: "メーカー・技術職" },
       { href: "/review/techclips/", name: "TechClipsエージェント", tag: "SIer/SES脱出" },

@@ -84,6 +84,7 @@ const faq = [
 const related: [string, string][] = [
   ["レバテックダイレクトはどんな転職サイト？", "/review/levtech-direct/"],
   ["Green（グリーン）の評判", "/review/green/"],
+  ["転職ドラフトの評判（年収つき指名）", "/review/job-draft/"],
   ["レバテックキャリアの評判", "/review/levtech/"],
   ["ITエンジニア向け転職エージェント", "/type/it-engineer/"],
   ["転職サービス解説一覧", "/review/"],

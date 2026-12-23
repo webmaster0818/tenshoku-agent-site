@@ -210,6 +210,7 @@ export default function Page() {
         月収45万円は、勤め先の規模や学歴によって到達する年齢が15〜20年異なる水準といえます。転職で月収を上げたい場合の進め方は
         <Link href="/knowledge/how-to-choose/" className="text-teal font-bold hover:underline">転職エージェントの選び方</Link>、年収アップの実績を公表している転職エージェントは
         <Link href="/compare/salary-up/" className="text-teal font-bold hover:underline">年収アップ実績の比較</Link>にまとめています。
+        手取り45万円で住める家賃の目安は<Link href="/knowledge/tedori-45man-yachin/" className="text-teal font-bold hover:underline">手取り45万円の家賃の目安</Link>に掲載しています。
       </p>
 
       <h3>入社1年目と2年目の手取りの違い</h3>
