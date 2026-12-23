@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
+import { AGENTS } from "@/data/agents";
 import AgentHero from "@/components/AgentHero";
 
 export const metadata: Metadata = {
@@ -291,7 +292,7 @@ export default function MynaviReview() {
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="#"
+              href={AGENTS["mynavi"].official}
               className="btn-accent px-8 py-3"
               rel="noopener noreferrer nofollow"
               target="_blank"

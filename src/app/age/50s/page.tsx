@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
+import { AGENTS } from "@/data/agents";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/age/50s/" },
@@ -148,7 +149,7 @@ export default function Age50sPage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="#"
+              href={AGENTS["jac"].official}
               className="btn-accent px-8 py-3"
               rel="noopener noreferrer nofollow"
               target="_blank"

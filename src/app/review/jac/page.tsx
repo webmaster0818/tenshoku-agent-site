@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
+import { AGENTS } from "@/data/agents";
 import AgentHero from "@/components/AgentHero";
 import AgentClients from "@/components/AgentClients";
 
@@ -347,7 +348,7 @@ export default function JacReview() {
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="#"
+              href={AGENTS["jac"].official}
               className="btn-accent px-8 py-3"
               rel="noopener noreferrer nofollow"
               target="_blank"

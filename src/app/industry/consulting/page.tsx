@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
+import { AGENTS } from "@/data/agents";
 import FelmatCta, { FelmatTextLink } from "@/components/FelmatCta";
 import A8Cta from "@/components/A8Cta";
 
@@ -215,7 +216,7 @@ export default function ConsultingPage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="#"
+              href={AGENTS["jac"].official}
               className="btn-accent px-8 py-3"
               rel="noopener noreferrer nofollow"
               target="_blank"
