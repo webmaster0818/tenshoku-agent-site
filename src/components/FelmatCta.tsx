@@ -41,6 +41,9 @@ const FELMAT_TAGS: Record<string, string> = {
     '<a href="https://t.felmat.net/fmcl?ak=T108678.1.H151264F.J1389963" target="_blank" rel="nofollow noopener">にしまファーマ公式サイトで無料相談する</a>',
   "be-marketer-career":
     '<a href="https://t.felmat.net/fmcl?ak=N12194M.1.A168684U.J1389963" target="_blank" rel="nofollow noopener"><img src="https://t.felmat.net/fmimg/N12194M.A168684U.J1389963" width="300" height="300" alt="" border="0" /></a>',
+  // 2026-12-23 追加（施主 mi26rock 支給バナーそのまま・msg 1585095004815360122）
+  saasfield:
+    '<a href="https://t.felmat.net/fmcl?ak=B10772C.1.11520723.J1389963" target="_blank" rel="nofollow noopener"><img src="https://t.felmat.net/fmimg/B10772C.11520723.J1389963" width="300" height="250" alt="" border="0" /></a>',
   // 2026-12-15 追加（12/14申請分・支給バナーそのまま）
   "oshigoto-lab":
     '<a href="https://t.felmat.net/fmcl?ak=V9977R.1.A1437288.J1389963" target="_blank" rel="nofollow noopener"><img src="https://t.felmat.net/fmimg/V9977R.A1437288.J1389963" width="300" height="250" alt="" border="0" /></a>',

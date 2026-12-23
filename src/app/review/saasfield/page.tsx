@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
+import FelmatCta from "@/components/FelmatCta";
 
 export const metadata: Metadata = {
   title: "SaaSfieldの特徴と公式データ｜SaaS業界特化の転職エージェントを解説【2026年】",
@@ -86,6 +87,8 @@ export default function Page() {
         </div>
         <p className="text-xs text-text-muted mb-8">出典：SaaSfield公式サイト(amic.capoo.jp/lp/saasfield)、2026年12月22日確認。当サイトでは口コミ・数値の創作は行っていません。なお、2026年11月16日に当サイトで調査した範囲では、口コミサイト「みん評」(サイト内検索)(「SaaSfield」「サースフィールド」で検索)と「コエテコキャリア」(サービス一覧全20ページ)のいずれにもSaaSfieldのページを確認できませんでした。サービス名と公式ドメイン名でのWeb検索でも、第三者の口コミサイトに評判のページを確認できませんでした。利用者による第三者の評判を確認できなかったため、当ページでは公式サイトの公表データをもとに特徴を整理しています。</p>
 
+        <FelmatCta slug="saasfield" heading="SaaSfieldの無料相談はこちら" note="SaaS業界への転職相談は無料です（公式サイトの表記）。" />
+
         <h2>SaaSfieldの特徴(公式公表ベース)</h2>
         <div className="space-y-4 mb-8">
           <div className="card-hover p-5"><h3 className="font-bold text-navy mb-1 text-sm">SaaS営業のポジション別適性を前提にした支援</h3><p className="text-sm text-text-secondary leading-relaxed">IS・FS・CSはポジションごと、プロダクトごとに求められるスキルや適性が異なるという前提を明示し、準備を整えてから挑戦する支援設計です。</p></div>
@@ -125,6 +128,8 @@ export default function Page() {
 
         <h2>まとめ</h2>
         <p>SaaSfieldは、SaaS営業職への転職を「準備」から支援する業界特化サービスです。ポジション別適性を踏まえたじっくり型の伴走が特徴で、利用は無料です。SaaS転職では営業特化のhape Agentや総合型と併用し、選択肢を広げることをおすすめします。</p>
+
+        <FelmatCta slug="saasfield" heading="SaaSfieldの公式サイトで相談する" />
 
         <div className="mt-10 pt-8 border-t border-border">
           <h3 className="font-bold text-navy mb-4">関連ページ</h3>
