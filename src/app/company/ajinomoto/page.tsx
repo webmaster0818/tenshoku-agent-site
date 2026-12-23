@@ -226,6 +226,7 @@ export default function CompanyCareer() {
           <div className="flex flex-col sm:flex-row gap-3 flex-wrap">
             <Link href="/company/shokuhin-salary/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">食品・飲料 年収ランキング</Link>
             <Link href="/company/meiji-hd/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">明治HD転職ガイド</Link>
+            <Link href="/knowledge/ajinomoto-white/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">味の素の残業・有休・離職率</Link>
             <Link href="/company/asahi-ghd/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">アサヒGHD転職ガイド</Link>
             <Link href="/company/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">企業別転職ガイド一覧</Link>
           </div>

@@ -206,6 +206,7 @@ export default function Page() {
           <li><Link href="/knowledge/bonus-60man-tedori/" className={link}>ボーナス60万円の手取り</Link></li>
           <li><Link href="/knowledge/tedori-360man/" className={link}>年収360万円の手取り</Link></li>
           <li><Link href="/knowledge/shigoto-yamedoki/" className={link}>仕事の辞めどき</Link></li>
+          <li><Link href="/knowledge/kyuryo-yasusugiru/" className={link}>給料が安すぎるかを確かめる方法</Link></li>
           <li><Link href="/knowledge/4shu6kyu/" className={link}>4週6休とは</Link></li>
           <li><Link href="/company/nesic/" className={link}>NECネッツエスアイの平均年収</Link></li>
         </ul>

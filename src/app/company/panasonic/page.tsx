@@ -207,6 +207,7 @@ export default function CompanyCareer() {
           <h3 className="font-bold text-navy mb-4">関連ページ</h3>
           <div className="flex flex-col sm:flex-row gap-3 flex-wrap">
             <Link href="/company/sony/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">ソニーグループ転職ガイド</Link>
+            <Link href="/knowledge/panasonic-dai2-shinsotsu/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">パナソニックの第二新卒採用</Link>
             <Link href="/company/sharp/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">シャープ転職ガイド</Link>
             <Link href="/company/denso/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">デンソー転職ガイド</Link>
             <Link href="/company/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">企業別転職ガイド一覧</Link>

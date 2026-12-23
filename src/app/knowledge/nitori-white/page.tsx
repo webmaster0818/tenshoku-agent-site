@@ -162,6 +162,7 @@ export default function Page() {
           <li><Link href="/knowledge/zangyo-average/" className={link}>残業時間の平均</Link></li>
           <li><Link href="/knowledge/josei-hatarakiyasui-ranking/" className={link}>女性が働きやすい企業ランキング</Link></li>
           <li><Link href="/company/supermarket-salary/" className={link}>スーパーの年収ランキング</Link></li>
+          <li><Link href="/knowledge/ajinomoto-white/" className={link}>味の素の残業時間・有休・離職率</Link></li>
           <li><Link href="/company/muji/" className={link}>良品計画への転職ガイド</Link></li>
         </ul>
 

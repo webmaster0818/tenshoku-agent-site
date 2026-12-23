@@ -219,6 +219,7 @@ export default function MultiplePage() {
             <Link href="/review/deaeru-agent/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               3社を紹介する出会えるエージェント
             </Link>
+            <Link href="/knowledge/tenshoku-obosu/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">転職の応募数の目安</Link>
             <Link href="/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               ランキングTOPへ
             </Link>

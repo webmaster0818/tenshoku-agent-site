@@ -251,6 +251,8 @@ export default function Page() {
           <li><Link href="/knowledge/smbc-dai2-shinsotsu/" className="text-teal font-bold hover:underline">三井住友銀行に第二新卒で入れるか</Link></li>
           <li><Link href="/knowledge/nomura-dai2-shinsotsu/" className="text-teal font-bold hover:underline">野村證券に第二新卒で入れるか</Link></li>
           <li><Link href="/knowledge/kikkoman-dai2-shinsotsu/" className="text-teal font-bold hover:underline">キッコーマンに第二新卒で入れるか</Link></li>
+          <li><Link href="/knowledge/jr-east-dai2-shinsotsu/" className="text-teal font-bold hover:underline">JR東日本に第二新卒で入れるか</Link></li>
+          <li><Link href="/knowledge/panasonic-dai2-shinsotsu/" className="text-teal font-bold hover:underline">パナソニックに第二新卒で入れるか</Link></li>
           <li><Link href="/type/second-new-grad/" className="text-teal font-bold hover:underline">第二新卒におすすめの転職エージェント</Link></li>
           <li><Link href="/age/20s/" className="text-teal font-bold hover:underline">20代におすすめの転職エージェント</Link></li>
           <li><Link href="/knowledge/salary-25sai/" className="text-teal font-bold hover:underline">25歳の平均年収</Link></li>

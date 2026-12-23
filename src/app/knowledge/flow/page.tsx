@@ -259,6 +259,7 @@ export default function FlowPage() {
             <Link href="/knowledge/multiple/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               複数エージェントの活用法
             </Link>
+            <Link href="/knowledge/tenshoku-obosu/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">転職の応募数の目安</Link>
             <Link href="/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               ランキングTOPへ
             </Link>

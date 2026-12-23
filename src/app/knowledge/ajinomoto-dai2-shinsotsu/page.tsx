@@ -229,6 +229,7 @@ export default function Page() {
         <h2>関連ページ</h2>
         <ul className="mb-10">
           <li><Link href="/company/ajinomoto/" className={link}>味の素への転職ガイド</Link></li>
+          <li><Link href="/knowledge/ajinomoto-white/" className={link}>味の素の残業時間・有休・離職率</Link></li>
           <li><Link href="/company/shokuhin-salary/" className={link}>食品・飲料業界の年収ランキング</Link></li>
           <li><Link href="/knowledge/kddi-dai2-shinsotsu/" className={link}>KDDIに第二新卒で入れるか</Link></li>
           <li><Link href="/knowledge/mitsubishi-estate-dai2-shinsotsu/" className={link}>三菱地所に第二新卒で入れるか</Link></li>
