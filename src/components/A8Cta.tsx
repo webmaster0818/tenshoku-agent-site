@@ -11,7 +11,13 @@ const A8_TAGS: Record<string, string> = {
   // 2026-12-15 追加（12/14申請分・支給バナーそのまま）
   "security-work":
     '<a href="https://px.a8.net/svt/ejp?a8mat=4BIQIA+RZXI2+58IO+HW2Q9" rel="nofollow"> <img border="0" width="300" height="250" alt="" src="https://www28.a8.net/svt/bgt?aid=261214642047&wid=026&eno=01&mid=s00000024432003005000&mc=1"></a> <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BIQIA+RZXI2+58IO+HW2Q9" alt="">',
+  // 2026-12-23 追加（承認分・tomomi-2 発行のテキストリンクそのまま）
+  "axis-agent":
+    '<a href="https://px.a8.net/svt/ejp?a8mat=4BIQI9+G9V3BU+4G96+5YRHE" rel="nofollow">【AXIS Agent（アクシスエージェント）】</a> <img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BIQI9+G9V3BU+4G96+5YRHE" alt="">',
 };
+
+// テキストリンクのタグ（リンク文字の装飾をラッパー側のCSSで付ける。タグ文字列は変えない）
+const A8_TEXT_SLUGS = new Set(["axis-agent"]);
 
 export default function A8Cta({ slug, heading, note }: { slug: string; heading?: string; note?: string }) {
   const tag = A8_TAGS[slug];
@@ -19,7 +25,10 @@ export default function A8Cta({ slug, heading, note }: { slug: string; heading?:
   return (
     <div className="my-8 rounded-2xl border border-teal/20 bg-teal/5 p-5 sm:p-6 text-center">
       {heading && <p className="font-bold text-navy mb-3">{heading}</p>}
-      <div className="flex justify-center" dangerouslySetInnerHTML={{ __html: tag }} />
+      <div
+        className={A8_TEXT_SLUGS.has(slug) ? "font-bold [&_a]:text-teal [&_a]:underline" : "flex justify-center"}
+        dangerouslySetInnerHTML={{ __html: tag }}
+      />
       {note && <p className="text-xs text-text-muted mt-3">{note}</p>}
       <p className="text-xs text-text-muted mt-2">※本リンクはプロモーション（PR）です。</p>
     </div>

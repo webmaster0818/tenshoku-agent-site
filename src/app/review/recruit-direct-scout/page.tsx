@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
+import TcsCta from "@/components/TcsCta";
 
 const TITLE = "リクルートダイレクトスカウトの評判は？公式データとApp Storeの評価で確認【2026年11月】";
 
@@ -197,6 +198,8 @@ export default function Page() {
           出典：リクルートダイレクトスカウト 公式サイト・会員規約・公式ヘルプ、株式会社インディードリクルートパートナーズ 会社概要・事業許可内容について、厚生労働省 人材サービス総合サイト（令和8年11月1日現在の表示）、App Store。
         </p>
 
+        <TcsCta slug="recruit-direct-scout" heading="リクルートダイレクトスカウトの公式サイト" />
+
         <h2>App Storeでの評価</h2>
         <p>
           App Storeの公式アプリ「リクルートのハイクラス転職ならリクルートダイレクトスカウト」（販売元 INDEED RECRUIT PARTNERS, CO., LTD.）の評価は、5点満点中4.4（4.40648・評価件数1,235件）です（{CHECKED}にiTunes Search APIで取得）。
@@ -361,6 +364,8 @@ export default function Page() {
           リクルートダイレクトスカウトは、インディードリクルートパートナーズが運営する完全無料の転職スカウトサービスで、App Storeの評価は4.4（1,235件）です。公開求人の64.4%が年収600万円以上でした。
           スカウトの受信を停止できないこと、応募できるのはスカウトを受けた求人のみであること、ブロック設定に例外があることを確認したうえでご利用ください。担当者からの紹介も受けたい場合は、<Link href="/compare/agent-vs-site/" className="text-teal underline">エージェントと転職サイトの比較</Link>もあわせてご覧ください。
         </p>
+
+        <TcsCta slug="recruit-direct-scout" heading="リクルートダイレクトスカウトの公式サイト" />
 
         <h2>出典</h2>
         <p className="text-sm text-text-secondary">いずれも{CHECKED}に当サイトで内容を確認しています。</p>

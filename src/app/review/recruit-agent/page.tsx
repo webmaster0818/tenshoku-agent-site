@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { RECRUIT_JOBS } from "@/data/stats";
 import Breadcrumb from "@/components/Breadcrumb";
+import TcsCta from "@/components/TcsCta";
 import { AGENTS } from "@/data/agents";
 import AgentHero from "@/components/AgentHero";
 
@@ -129,6 +130,8 @@ export default function RecruitAgentReview() {
         <p className="text-xs text-text-muted mb-8">出典：リクルートエージェント公式（r-agent.com）。求人数（公開{RECRUIT_JOBS.publicCount}／非公開{RECRUIT_JOBS.privateCount}・{RECRUIT_JOBS.asOf}時点の表示）は{RECRUIT_JOBS.checkedAt}確認、運営会社は同サイトの「会社概要」リンク先（indeedrecruit-partners.co.jp/about/profile/）とサービス一覧（同 /service/）、その他の項目は2026年11月20日に公式サイトで確認しています。求人数は時期により変動します。</p>
 
         {/* IT・口コミ（検索意図対応） */}
+        <TcsCta slug="recruit-agent" heading="リクルートエージェントの公式サイト" />
+
         <h2>ITエンジニア転職におけるリクルートエージェントの評判</h2>
         <p>
           リクルートエージェントはIT専門部門「<strong>リクルートエージェントIT</strong>」を持ち、IT業界出身のアドバイザーが対応します。テック企業・SIer・社内SEまで求人が幅広く、<strong>リモート案件の多さ・年収交渉のスムーズさ</strong>が高く評価されています。
@@ -293,6 +296,8 @@ export default function RecruitAgentReview() {
             </a>
           </div>
         </div>
+
+        <TcsCta slug="recruit-agent" heading="リクルートエージェントの公式サイト" />
 
         {/* Internal Links */}
         <div className="mt-10 pt-8 border-t border-border">
