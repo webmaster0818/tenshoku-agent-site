@@ -3,12 +3,12 @@ import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import TcsCta from "@/components/TcsCta";
 
-const TITLE = "リクルートダイレクトスカウトの評判は？公式データとApp Storeの評価で確認【2026年11月】";
+const TITLE = "リクルートダイレクトスカウトの評判・口コミは？App Storeのレビュー42件を集計【2026年12月】";
 
 export const metadata: Metadata = {
   title: TITLE,
   description:
-    "リクルートダイレクトスカウトの評判を、App Storeの評価（4.4・1,235件）、会員規約・公式ヘルプ、厚生労働省の人材サービス総合サイト、公式の求人検索の件数で確認しました。運営会社・許可番号・費用・年収帯別の求人件数・スカウトの仕組みと注意点をまとめています（2026年11月27日確認）。",
+    "リクルートダイレクトスカウトの評判・口コミを、App Storeの評価4.4（1,264件）と文章つきレビュー42件の集計で確認しました。スカウトの量や質への不満、使いやすさの評価、年収帯別の求人件数、費用、登録前の注意点をまとめています（2026年12月24日確認）。",
   alternates: { canonical: "/review/recruit-direct-scout/" },
   openGraph: {
     images: ["/opengraph-image.jpg"],
@@ -19,28 +19,30 @@ export const metadata: Metadata = {
 };
 
 const CHECKED = "2026年11月27日";
+// App Storeの評価・レビューと、公式の求人検索の件数を取り直した日
+const UPDATED = "2026年12月24日";
 
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: TITLE,
-  dateModified: "2026-11-27",
+  dateModified: "2026-12-24",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/recruit-direct-scout/" },
   inLanguage: "ja",
 };
 
-// 公式の求人検索（年収別の求人一覧）に表示された件数。2026年11月27日に当サイトが確認
-const TOTAL_200 = 642023;
+// 公式の求人検索（年収別の求人一覧）に表示された件数。2026年12月24日に当サイトが確認
+const TOTAL_200 = 615502;
 const incomeBands = [
-  { label: "200万円以上", v: 642023 },
-  { label: "400万円以上", v: 597999 },
-  { label: "600万円以上", v: 413301 },
-  { label: "800万円以上", v: 255046 },
-  { label: "1,000万円以上", v: 124270 },
-  { label: "1,400万円以上", v: 49543 },
-  { label: "2,000万円以上", v: 9448 },
+  { label: "200万円以上", v: 615502 },
+  { label: "400万円以上", v: 574831 },
+  { label: "600万円以上", v: 399069 },
+  { label: "800万円以上", v: 247589 },
+  { label: "1,000万円以上", v: 121945 },
+  { label: "1,400万円以上", v: 47829 },
+  { label: "2,000万円以上", v: 9364 },
 ];
 
 // 公式ヘルプのトップに表示された「よくあるご質問」のビュー数（2026年11月27日確認）
@@ -54,10 +56,18 @@ const helpViews = [
   { t: "登録情報を変更したい", v: 31628 },
 ];
 
+// App Storeの文章つきレビュー42件（2024-05-02〜2026-12-17・2026-12-24に取得）を当サイトが分類
+const appReviews = [
+  { k: "アプリの使いにくさ・不具合", v: 23, d: "求人や新着の絞り込みが弱い、辞退した求人が一覧に残る、更新を繰り返し求められる" },
+  { k: "スカウトが多すぎる・希望に合わない", v: 16, d: "希望と違う職種のスカウトが届く、量が多く必要なやり取りが埋もれる" },
+  { k: "企業からの直接のスカウトが少ない", v: 7, d: "届くスカウトの多くが転職エージェントからで、企業からは少ない" },
+  { k: "操作のしやすさ・見やすさを評価", v: 4, d: "担当者とのやり取りがしやすい、画面が見やすい、辞退や応募の操作が簡単" },
+];
+
 const faqData = [
   {
     q: "リクルートダイレクトスカウトの評判は良いですか？",
-    a: "当サイトでは、出典を確認できない口コミの集計は掲載していません。客観的に確認できる数値として、App Storeの公式アプリの評価は5点満点中4.4（4.40648・評価件数1,235件、2026年11月27日にiTunes Search APIで取得）です。これはアプリへの評価であり、紹介される求人や転職エージェントの対応への評価ではありません。",
+    a: "App Storeの公式アプリの評価は5点満点中4.4（1,264件・2026年12月24日取得）です。一方、文章つきのレビュー42件（2024年5月〜2026年12月）に限ると平均1.9で、1点が27件ありました（当サイト集計）。不満はスカウトの量の多さと希望に合わない内容、アプリの使いにくさに集まり、評価する声は画面の見やすさややり取りのしやすさが中心です。",
   },
   {
     q: "リクルートダイレクトスカウトは無料ですか？有料プランはありますか？",
@@ -136,9 +146,9 @@ export default function Page() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">{TITLE}</h1>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 my-6">
             {[
-              { v: "4.4", l: "App Storeの評価（5点満点・1,235件）" },
+              { v: "4.4", l: "App Storeの評価（5点満点・1,264件）" },
               { v: "完全無料", l: "求職者の料金なし（公式ヘルプ）" },
-              { v: "64.4%", l: "公開求人のうち年収600万円以上の割合（当サイト集計）" },
+              { v: "64.8%", l: "公開求人のうち年収600万円以上の割合（当サイト集計）" },
               { v: "13-ユ-317880", l: "有料職業紹介事業の許可番号（厚生労働省）" },
             ].map((x) => (
               <div key={x.l} className="glass-card p-4 text-center">
@@ -149,11 +159,11 @@ export default function Page() {
           </div>
           <p className="text-text-secondary leading-relaxed">
             リクルートダイレクトスカウトは、レジュメを登録すると<strong>企業や転職エージェントからスカウトが届く会員制の転職スカウトサービス</strong>です。
-            App Storeの公式アプリの評価は5点満点中4.4（1,235件）で、求職者の利用は完全無料です。
+            App Storeの公式アプリの評価は5点満点中4.4（1,264件）ですが、文章つきのレビュー42件に限ると平均1.9で、<strong>スカウトの多さや希望に合わない内容への不満</strong>が目立ちます（当サイト集計）。求職者の利用は完全無料です。
             一方で、会員規約上<strong>スカウトの受信は停止できない</strong>こと、<strong>応募できるのはスカウトを受けた求人のみ</strong>であることなど、登録前に確認しておきたい仕様があります。
             当サイトでは、公式の求人検索で年収帯別の件数を数え、掲載求人の年収の分布も確認しました。
           </p>
-          <p className="text-xs text-text-muted mt-3">数値は{CHECKED}に公式サイト・会員規約・公式ヘルプ・運営会社のサイト・App Store・厚生労働省の人材サービス総合サイトで当サイトが確認した値です。当サイトでは口コミ・数値の創作は行っていません。</p>
+          <p className="text-xs text-text-muted mt-3">数値は{CHECKED}に公式サイト・会員規約・公式ヘルプ・運営会社のサイト・App Store・厚生労働省の人材サービス総合サイトで当サイトが確認した値です（App Storeの評価・レビューと求人件数は{UPDATED}に取り直しました）。当サイトでは口コミ・数値の創作は行っていません。</p>
         </div>
 
         <div className="bg-teal/5 rounded-2xl p-5 sm:p-6 mb-10 border border-teal/15">
@@ -161,7 +171,7 @@ export default function Page() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
-              <span>App Storeの評価は<strong>4.4（1,235件）</strong>です。アプリへの評価であり、求人やエージェントの対応への評価ではありません。</span>
+              <span>App Storeの評価は<strong>4.4（1,264件）</strong>、文章つきのレビュー42件の平均は<strong>1.9</strong>です。不満はスカウトの多さ・希望とのずれ（16件）と、アプリの使いにくさ・不具合（23件）に集まっています。</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
@@ -169,7 +179,7 @@ export default function Page() {
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
-              <span>公開求人のうち年収600万円以上は<strong>64.4%</strong>、1,000万円以上は<strong>19.4%</strong>でした（当サイトが公式の求人検索で集計）。</span>
+              <span>公開求人のうち年収600万円以上は<strong>64.8%</strong>、1,000万円以上は<strong>19.8%</strong>でした（当サイトが公式の求人検索で集計）。</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
@@ -187,7 +197,7 @@ export default function Page() {
               <tr><th className={th}>許可番号</th><td className={td}>有料職業紹介事業 13-ユ-317880（許可年月日 令和7年4月1日・取扱職種 全職種・取扱地域 国内・職業紹介優良事業者）</td></tr>
               <tr><th className={th}>料金</th><td className={td}>求職者は完全無料（公式ヘルプ）。紹介手数料は求人者の負担で、標準は求職者の年間賃金の35%（運営会社の手数料表）</td></tr>
               <tr><th className={th}>主な機能</th><td className={td}>企業・転職エージェントからのスカウト受信、求人検索、チャットでのやりとり（会員規約第3条）</td></tr>
-              <tr><th className={th}>公開求人数</th><td className={td}>年収200万円以上で検索した件数は642,023件（当サイトが公式の求人検索で確認）</td></tr>
+              <tr><th className={th}>公開求人数</th><td className={td}>年収200万円以上で検索した件数は615,502件（{UPDATED}に当サイトが公式の求人検索で確認）</td></tr>
               <tr><th className={th}>会員数</th><td className={td}>公式サイト・サービス紹介・公式ヘルプに会員数やヘッドハンター数の記載は確認できませんでした</td></tr>
               <tr><th className={th}>利用できない人</th><td className={td}>日本以外に居住している人（長期の海外出張を含む）、年齢の基準に満たない人（会員規約第8条）</td></tr>
               <tr><th className={th}>アプリ</th><td className={td}>iOS版は2024年4月公開・最新バージョン1.21.0（2026年11月16日公開）。Android版もあります</td></tr>
@@ -200,12 +210,37 @@ export default function Page() {
 
         <TcsCta slug="recruit-direct-scout" heading="リクルートダイレクトスカウトの公式サイト" />
 
-        <h2>App Storeでの評価</h2>
+        <h2>リクルートダイレクトスカウトの口コミ（App Storeのレビュー42件の集計）</h2>
         <p>
-          App Storeの公式アプリ「リクルートのハイクラス転職ならリクルートダイレクトスカウト」（販売元 INDEED RECRUIT PARTNERS, CO., LTD.）の評価は、5点満点中4.4（4.40648・評価件数1,235件）です（{CHECKED}にiTunes Search APIで取得）。
+          App Storeの公式アプリ「リクルートのハイクラス転職ならリクルートダイレクトスカウト」（販売元 INDEED RECRUIT PARTNERS, CO., LTD.）の評価は、5点満点中4.4（評価件数1,264件）です（{UPDATED}に取得）。
+          このうち、文章つきのレビューとして取得できた42件（2024年5月2日〜2026年12月17日）を当サイトで1件ずつ読み、内容を分類しました。点数の内訳は、5点4件・4点3件・3点5件・2点3件・1点27件で、平均は1.9です。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr className="bg-navy text-white">
+                <th className="p-3 text-left rounded-tl-lg">内容</th>
+                <th className="p-3 text-right">件数</th>
+                <th className="p-3 text-left rounded-tr-lg">主な内容</th>
+              </tr>
+            </thead>
+            <tbody>
+              {appReviews.map((x) => (
+                <tr key={x.k} className="border-b border-gray-100">
+                  <td className="p-3">{x.k}</td>
+                  <td className="p-3 text-right whitespace-nowrap">{x.v}件</td>
+                  <td className="p-3">{x.d}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="mb-4">
+          点数だけの評価を含む全体（4.4）と、文章つきのレビュー（1.9）には大きな差があります。文章を書くのは不満を感じた人に偏りやすいため、どちらか一方で判断せず、不満の内容が自分の使い方に当てはまるかどうかで見るとよいでしょう。
+          スカウトが多すぎると感じた場合は、メールの配信設定と、企業・エージェントごとのブロック設定で減らせます（スカウトの受信そのものは停止できません）。
         </p>
         <p className="text-xs text-text-muted mb-10">
-          ※これはアプリの使い勝手などへの評価で、届くスカウトの質や転職エージェントの対応、転職の結果を評価したものではありません。口コミサイト・比較サイトの独自アンケートは回答者数や集計方法を確認できないため、当サイトでは根拠にしていません。
+          ※1件に複数の内容があるため、件数の合計は42件になりません。分類は当サイトが行ったもので、App Storeの公式の集計ではありません。4.4という評価は主にアプリへの評価で、転職の結果を評価したものではありません。口コミサイト・比較サイトの独自アンケートは回答者数や集計方法を確認できないため、当サイトでは根拠にしていません。
         </p>
 
         <h2>公開求人の年収の分布（当サイト集計）</h2>
@@ -233,10 +268,10 @@ export default function Page() {
           </table>
         </div>
         <p className="mb-2">
-          年収600万円以上の求人が6割強を占める一方、600万円未満の求人も約23万件（200万円以上の件数から600万円以上の件数を差し引いた値）あります。1,000万円以上は約5件に1件です。
+          年収600万円以上の求人が6割強を占める一方、600万円未満の求人も約22万件（200万円以上の件数から600万円以上の件数を差し引いた値）あります。1,000万円以上は約5件に1件です。
         </p>
         <p className="text-xs text-text-muted mb-10">
-          ※{CHECKED}に当サイトが確認した値で、件数は日々変動します。公開求人の件数であり、非公開求人やスカウトで届く求人は含みません。年収は求人に記載された想定年収の範囲によって判定されているとみられ、検索条件の判定方法は公式に説明されていないため、割合は目安としてご覧ください。
+          ※{UPDATED}に当サイトが確認した値で、件数は日々変動します（2026年11月27日の確認では、200万円以上が642,023件、600万円以上の割合は64.4%でした）。公開求人の件数であり、非公開求人やスカウトで届く求人は含みません。年収は求人に記載された想定年収の範囲によって判定されているとみられ、検索条件の判定方法は公式に説明されていないため、割合は目安としてご覧ください。
         </p>
 
         <h2>公式ヘルプで多く読まれている質問</h2>
@@ -361,14 +396,14 @@ export default function Page() {
 
         <h2>まとめ</h2>
         <p className="mb-10">
-          リクルートダイレクトスカウトは、インディードリクルートパートナーズが運営する完全無料の転職スカウトサービスで、App Storeの評価は4.4（1,235件）です。公開求人の64.4%が年収600万円以上でした。
+          リクルートダイレクトスカウトは、インディードリクルートパートナーズが運営する完全無料の転職スカウトサービスで、App Storeの評価は4.4（1,264件）、文章つきのレビュー42件の平均は1.9です。公開求人の64.8%が年収600万円以上でした。
           スカウトの受信を停止できないこと、応募できるのはスカウトを受けた求人のみであること、ブロック設定に例外があることを確認したうえでご利用ください。担当者からの紹介も受けたい場合は、<Link href="/compare/agent-vs-site/" className="text-teal underline">エージェントと転職サイトの比較</Link>もあわせてご覧ください。
         </p>
 
         <TcsCta slug="recruit-direct-scout" heading="リクルートダイレクトスカウトの公式サイト" />
 
         <h2>出典</h2>
-        <p className="text-sm text-text-secondary">いずれも{CHECKED}に当サイトで内容を確認しています。</p>
+        <p className="text-sm text-text-secondary">{CHECKED}に当サイトで内容を確認しています。App Storeの評価・レビューと公式の求人検索の件数は{UPDATED}に取り直しました。</p>
         <ul className="text-xs text-text-muted space-y-1">
           {sources.map((s) => (
             <li key={s.url}><a href={s.url} target="_blank" rel="nofollow noopener noreferrer" className="hover:underline">{s.label}</a></li>

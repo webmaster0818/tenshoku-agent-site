@@ -4,18 +4,25 @@ import Breadcrumb from "@/components/Breadcrumb";
 import A8Cta from "@/components/A8Cta";
 
 export const metadata: Metadata = {
-  title: "アクシスコンサルティングの評判は？厚労省の就職者数653人・6か月以内の離職7人と入社決定727人を一次情報で確認【2026年12月】",
+  title: "アクシスコンサルティングの評判・口コミは？みん評11件の内訳と厚労省の就職者数653人【2026年12月】",
   description:
-    "コンサル転職・ポストコンサル向けの転職エージェント「アクシスコンサルティング（AXIS Agent）」を、厚生労働省の人材サービス総合サイト・有価証券報告書・決算説明資料で確認しました。就職者数と6か月以内の離職、入社決定人数、許可番号、料金を掲載しています。",
+    "アクシスコンサルティング（AXIS Agent）の評判・口コミを、みん評の11件の内訳と厚生労働省のデータで確認しました。2023年以降の投稿は1〜2点が中心で、応募を急かされたという不満があります。就職者数653人、6か月以内の離職、入社決定人数も掲載しています。",
   alternates: { canonical: "/review/axis-consulting/" },
   openGraph: {
     images: ["/opengraph-image.jpg"],
-    title: "アクシスコンサルティングの評判は？厚労省の就職者数と有報の入社決定人数で確認【2026年12月】",
+    title: "アクシスコンサルティングの評判・口コミは？みん評11件の内訳と厚労省の就職者数653人【2026年12月】",
     description: "アクシスコンサルティング株式会社（東証グロース 9344）の転職エージェントを一次情報で確認しています。",
   },
 };
 
 const CHECKED = "2026年12月8日";
+const REVIEW_CHECKED = "2026年12月24日";
+
+// みん評（minhyo.jp/axis-consulting）の口コミ11件を 2026-12-24 に全件読み、投稿時期で分けたもの
+const REVIEWS = [
+  { k: "2018〜2019年", c: 6, s: "5点4件・4点2件", d: "履歴書や面接への助言が具体的、キャリアプランに沿った提案があった、内定まで支援が続いた" },
+  { k: "2023〜2026年", c: 5, s: "2点2件・1点3件", d: "応募を急かされる、希望と合わない求人を勧められる、求人の紹介がなかった、ケース面接の対策や書類の添削が受けられなかった、連絡が多い" },
+];
 const link = "text-teal font-bold hover:underline";
 const n = (v: number) => v.toLocaleString("ja-JP");
 
@@ -40,7 +47,7 @@ const DECIDED = [
 const faqData = [
   {
     q: "アクシスコンサルティングの評判は良いですか、悪いですか？",
-    a: "当サイトでは、出典を確認できない口コミの集計は掲載していません。客観的に確認できる事実として、厚生労働省の人材サービス総合サイトでは、令和7年度の就職者数は653人、そのうち無期雇用で就職後6か月以内に離職した人は7人（当サイト計算で約1.1%）と掲載されています。令和2年度から令和7年度まで、この割合は0.6〜1.7%で推移しています。",
+    a: "口コミサイト「みん評」では11件の口コミがあり、表示されている評価は5点満点中2.72です（2026年12月24日確認）。2018〜2019年の6件は4〜5点、2023〜2026年の5件は1〜2点で、投稿時期によって評価が分かれています。件数が少ないため、傾向としてご覧ください。また、厚生労働省の人材サービス総合サイトでは、令和7年度の就職者数は653人、そのうち無期雇用で就職後6か月以内に離職した人は7人（当サイト計算で約1.1%）と掲載されています。令和2年度から令和7年度まで、この割合は0.6〜1.7%で推移しています。",
   },
   {
     q: "アクシスコンサルティングはどんな人向けですか？",
@@ -67,6 +74,7 @@ const faqJsonLd = {
 };
 
 const sources = [
+  { label: "みん評 アクシスコンサルティングの口コミ・評判（11件・2026年12月24日確認）", url: "https://minhyo.jp/axis-consulting" },
   { label: "アクシスコンサルティング 公式サイト トップページ（非公開求人の割合・キャリアプラン）", url: "https://www.axc.ne.jp/" },
   { label: "アクシスコンサルティング 選ばれる理由（支援実績・支援期間）", url: "https://www.axc.ne.jp/value/" },
   { label: "アクシスコンサルティング よくある質問（料金）", url: "https://www.axc.ne.jp/faq/" },
@@ -90,7 +98,7 @@ export default function Page() {
       <article className="prose-custom max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <div className="bg-warm-gray rounded-2xl p-6 sm:p-8 mb-8">
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
-            アクシスコンサルティングの評判は？厚労省の就職者数653人・6か月以内の離職7人と入社決定727人を一次情報で確認【2026年12月】
+            アクシスコンサルティングの評判・口コミは？みん評11件の内訳と厚労省の就職者数653人【2026年12月】
           </h1>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 my-6">
             {[
@@ -109,9 +117,10 @@ export default function Page() {
             アクシスコンサルティングは、<strong>東証グロース上場のアクシスコンサルティング株式会社（証券コード9344）が運営する、コンサル転職・ポストコンサル転職に強い転職エージェント</strong>です（サービス名 AXIS Agent）。
             厚生労働省の人材サービス総合サイトでは、令和7年度の就職者数が<strong>653人</strong>、無期雇用で就職後6か月以内に離職した人が7人と掲載されており、当サイトで計算した割合は約1.1%です。
             有価証券報告書では、2026年6月期の入社決定人数は727人（前期比25.3%増）でした。
+            口コミは「みん評」に11件あり、2018〜2019年の投稿は4〜5点、<strong>2023年以降の投稿は1〜2点</strong>と、時期によって評価が分かれています。
           </p>
           <p className="text-xs text-text-muted mt-3">
-            {CHECKED}に、公式サイト・会社サイト・有価証券報告書・決算説明資料・厚生労働省の人材サービス総合サイトで確認した内容です。当サイトでは口コミ・評価点の創作や、出典のない体験談の掲載はしていません。
+            {CHECKED}に、公式サイト・会社サイト・有価証券報告書・決算説明資料・厚生労働省の人材サービス総合サイトで確認した内容です（口コミは{REVIEW_CHECKED}に確認）。当サイトでは口コミ・評価点の創作や、出典のない体験談の掲載はしていません。
           </p>
         </div>
 
@@ -134,6 +143,39 @@ export default function Page() {
         </p>
 
         <A8Cta slug="axis-agent" heading="アクシスコンサルティング（AXIS Agent）の公式サイト" />
+
+        <h2>アクシスコンサルティングの口コミ（みん評11件の内訳）</h2>
+        <p>
+          口コミサイト「みん評」に掲載されている11件をすべて読み、投稿の時期で分けました。みん評に表示されている評価は5点満点中2.72です（{REVIEW_CHECKED}確認）。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr className="bg-navy text-white">
+                <th className="p-3 text-left rounded-tl-lg whitespace-nowrap">投稿時期</th>
+                <th className={`${thc} whitespace-nowrap`}>件数</th>
+                <th className="p-3 text-left whitespace-nowrap">点数</th>
+                <th className="p-3 text-left rounded-tr-lg">主な内容</th>
+              </tr>
+            </thead>
+            <tbody>
+              {REVIEWS.map((x) => (
+                <tr key={x.k} className="border-b border-gray-100">
+                  <td className="p-3 whitespace-nowrap">{x.k}</td>
+                  <td className={`${thc} whitespace-nowrap`}>{x.c}件</td>
+                  <td className="p-3 whitespace-nowrap">{x.s.split("・").map((v) => <span key={v} className="block">{v}</span>)}</td>
+                  <td className="p-3">{x.d}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="mb-4">
+          2023年以降の不満は、担当者の進め方に集まっています。登録する場合は、最初の面談で「応募する社数の上限」「希望しない仕事内容」「連絡してよい時間帯」を伝え、ケース面接の対策を受けられるかを確認しておくと、行き違いを減らせます。担当者と合わないと感じたときは、変更を申し出るか、<Link href="/review/myvision/" className={link}>MyVision</Link>など別のコンサル系エージェントと並行して比べる方法があります。
+        </p>
+        <p className="text-xs text-text-muted mb-10">
+          ※分類は当サイトによるものです。みん評は「サイトの性質上、厳しい声は多くなります」と案内しており、件数も11件と少ないため、サービス全体の評価を示すものではありません。
+        </p>
 
         <h2>厚生労働省のデータで見る就職者数と6か月以内の離職</h2>
         <p>
@@ -270,7 +312,7 @@ export default function Page() {
         </ul>
 
         <h2>出典</h2>
-        <p className="text-sm text-text-secondary">いずれも{CHECKED}に当サイトで内容を確認しています。</p>
+        <p className="text-sm text-text-secondary">{CHECKED}に当サイトで内容を確認しています（みん評は{REVIEW_CHECKED}）。</p>
         <ul className="text-xs text-text-muted space-y-1">
           {sources.map((s) => (
             <li key={s.url}><a href={s.url} target="_blank" rel="nofollow noopener noreferrer" className="hover:underline">{s.label}</a></li>
