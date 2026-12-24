@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 
-const TITLE = "レバウェル介護（旧きらケア）の評判は？厚労省の就職者数・離職者数と公式情報で確認【2026年11月】";
+const TITLE = "レバウェル介護（旧きらケア）の評判は？厚労省の就職者数・離職者数と公式情報で確認【2026年12月】";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/review/levwell-kaigo/" },
