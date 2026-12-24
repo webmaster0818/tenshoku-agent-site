@@ -292,6 +292,7 @@ export default function Page() {
           <li><Link href="/knowledge/tedori-800man/" className={link}>年収800万円の手取り</Link></li>
           <li><Link href="/knowledge/nenshu-700man-shokugyo/" className={link}>年収700万円の職業</Link></li>
           <li><Link href="/knowledge/nenshu-1000man-shokugyo/" className={link}>平均年収1000万円を超える職業</Link></li>
+          <li><Link href="/knowledge/nenshu-900man-shokugyo/" className={link}>年収900万円の職業（50代・大企業の値）</Link></li>
           <li><Link href="/knowledge/shokugyo-nenshu-ranking/" className={link}>職業別の年収ランキング</Link></li>
           <li><Link href="/knowledge/tedori-gesshu-55man/" className={link}>手取り55万円の額面</Link></li>
           <li><Link href="/knowledge/stress-nai-shigoto/" className={link}>ストレスの少ない仕事（職種・業種別の割合）</Link></li>

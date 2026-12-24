@@ -260,6 +260,7 @@ export default function CompanyCareer() {
           <h3 className="font-bold text-navy mb-4">関連ページ</h3>
           <div className="flex flex-col sm:flex-row gap-3 flex-wrap">
             <Link href="/company/shosha-salary/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">総合商社 年収ランキング</Link>
+            <Link href="/knowledge/sumitomo-corp-dai2-shinsotsu/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">住友商事の第二新卒採用</Link>
             <Link href="/company/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">企業別転職ガイド一覧</Link>
             <Link href="/company/mitsubishi-corp/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">三菱商事転職ガイド</Link>
             <Link href="/company/mitsui-bussan/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">三井物産転職ガイド</Link>

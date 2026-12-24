@@ -227,6 +227,7 @@ export default function CompanyCareer() {
             <Link href="/company/tetsudo-salary/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">鉄道 年収ランキング</Link>
             <Link href="/company/jr-east/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">JR東日本転職ガイド</Link>
             <Link href="/company/jr-west/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">JR西日本転職ガイド</Link>
+            <Link href="/knowledge/jr-central-dai2-shinsotsu/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">JR東海の第二新卒採用</Link>
             <Link href="/company/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">企業別転職ガイド一覧</Link>
           </div>
         </div>
