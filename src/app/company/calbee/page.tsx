@@ -229,6 +229,7 @@ export default function CompanyCareer() {
             <Link href="/company/yakult/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">ヤクルト本社転職ガイド</Link>
             <Link href="/company/pigeon/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">ピジョン転職ガイド</Link>
             <Link href="/company/muji/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">良品計画転職ガイド</Link>
+            <Link href="/knowledge/calbee-dai2-shinsotsu/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">カルビーの第二新卒採用</Link>
             <Link href="/company/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">企業別転職ガイド一覧</Link>
           </div>
         </div>

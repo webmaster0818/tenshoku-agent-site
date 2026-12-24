@@ -228,6 +228,7 @@ export default function CompanyCareer() {
             <Link href="/company/it-consultant-salary/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">ITコンサル・SIer年収ランキング</Link>
             <Link href="/company/nssol/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">日鉄ソリューションズ転職ガイド</Link>
             <Link href="/company/tis/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">TIS転職ガイド</Link>
+            <Link href="/knowledge/scsk-dai2-shinsotsu/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">SCSKの第二新卒採用</Link>
             <Link href="/company/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">企業別転職ガイド一覧</Link>
           </div>
         </div>

@@ -256,6 +256,11 @@ export default function Page() {
           <li><Link href="/knowledge/jr-central-dai2-shinsotsu/" className="text-teal font-bold hover:underline">JR東海に第二新卒で入れるか</Link></li>
           <li><Link href="/knowledge/sumitomo-corp-dai2-shinsotsu/" className="text-teal font-bold hover:underline">住友商事に第二新卒で入れるか</Link></li>
           <li><Link href="/knowledge/uniqlo-dai2-shinsotsu/" className="text-teal font-bold hover:underline">ユニクロに第二新卒で入れるか</Link></li>
+          <li><Link href="/knowledge/denso-dai2-shinsotsu/" className="text-teal font-bold hover:underline">デンソーに第二新卒で入れるか</Link></li>
+          <li><Link href="/knowledge/mitsubishi-electric-dai2-shinsotsu/" className="text-teal font-bold hover:underline">三菱電機に第二新卒で入れるか</Link></li>
+          <li><Link href="/knowledge/murata-dai2-shinsotsu/" className="text-teal font-bold hover:underline">村田製作所に第二新卒で入れるか</Link></li>
+          <li><Link href="/knowledge/scsk-dai2-shinsotsu/" className="text-teal font-bold hover:underline">SCSKに第二新卒で入れるか</Link></li>
+          <li><Link href="/knowledge/calbee-dai2-shinsotsu/" className="text-teal font-bold hover:underline">カルビーに第二新卒で入れるか</Link></li>
           <li><Link href="/knowledge/shueisha-dai2-shinsotsu/" className="text-teal font-bold hover:underline">集英社に第二新卒で入れるか</Link></li>
           <li><Link href="/type/second-new-grad/" className="text-teal font-bold hover:underline">第二新卒におすすめの転職エージェント</Link></li>
           <li><Link href="/age/20s/" className="text-teal font-bold hover:underline">20代におすすめの転職エージェント</Link></li>
