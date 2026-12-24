@@ -163,6 +163,7 @@ const dataGuides = [
   { href: "/knowledge/nenshu-900man-shokugyo/", title: "年収900万円の職業", desc: "平均年収900万円以上は144職種中7職種。50〜54歳で11職種・55〜59歳で14職種、1,000人以上の企業の値も算出" },
   { href: "/knowledge/jr-central-dai2-shinsotsu/", title: "JR東海に第二新卒で入れるか", desc: "キャリア採用のポテンシャル採用は社会人経験があれば職歴不問。4系統の業務・想定年収560万〜800万円・中途採用51人" },
   { href: "/knowledge/sumitomo-corp-dai2-shinsotsu/", title: "住友商事に第二新卒で入れるか", desc: "新卒採用は就労経験がないことが条件。キャリア採用13件の必須経験・英語力を集計、キャリア採用は2025年度52人" },
+  { href: "/knowledge/shueisha-dai2-shinsotsu/", title: "集英社に第二新卒で入れるか", desc: "2028年度定期採用は2002年4月2日以降生まれなら在職中でも応募可。締切・選考日程・採用人数の推移" },
   { href: "/knowledge/uniqlo-dai2-shinsotsu/", title: "ユニクロに第二新卒で入れるか", desc: "新卒採用は卒業後3年以内（目安）が対象の通年採用。グローバルリーダー候補と地域正社員の初任給・入社日" },
   { href: "/knowledge/tenshoku-obosu/", title: "転職の応募数の目安", desc: "中途入社した正社員の応募数は平均9.6件・3件以内で決まった人が58.3%。内定1社あたり4〜6件" },
   { href: "/knowledge/kyuryo-yasusugiru/", title: "給料が安すぎるかを確かめる方法", desc: "月給の下位10%の境目は199,900円。最低賃金の月給換算と年齢・企業規模別の平均" },

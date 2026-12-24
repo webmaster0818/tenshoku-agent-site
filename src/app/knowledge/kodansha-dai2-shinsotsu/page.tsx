@@ -216,6 +216,7 @@ export default function Page() {
           <li><Link href="/knowledge/dai2-shinsotsu-ote/" className={link}>第二新卒で大手企業に入る方法</Link></li>
           <li><Link href="/knowledge/shakaijin-2nenme-tenshoku/" className={link}>社会人2年目の転職</Link></li>
           <li><Link href="/knowledge/kao-dai2-shinsotsu/" className={link}>花王に第二新卒で入れるか</Link></li>
+          <li><Link href="/knowledge/shueisha-dai2-shinsotsu/" className={link}>集英社に第二新卒で入れるか</Link></li>
           <li><Link href="/knowledge/dentsu-dai2-shinsotsu/" className={link}>電通に第二新卒で入れるか</Link></li>
           <li><Link href="/type/second-new-grad/" className={link}>第二新卒向けの転職エージェント</Link></li>
           <li><Link href="/company/game-uriage/" className={link}>ゲーム会社の売上高ランキング</Link></li>
