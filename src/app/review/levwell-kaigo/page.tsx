@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/review/levwell-kaigo/" },
   title: TITLE,
   description:
-    "レバウェル介護（レバウェル株式会社運営・旧きらケア）の評判を、厚生労働省「人材サービス総合サイト」に登録された就職者数と6か月以内の離職者数、公式サイトの求人数・No.1表記の注記、App Storeの評価で確認しています（2026年11月27日確認）。当サイトでは出典を確認できない口コミの集計は掲載していません。",
+    "レバウェル介護（レバウェル株式会社運営・旧きらケア）の評判を、厚生労働省に登録された就職者数と6か月以内の離職者数、運営会社が公表する求人数、GMO顧客満足度ランキングなどNo.1表記の調査概要で確認しています（2026年12月24日確認）。",
   openGraph: {
     images: ["/opengraph-image.jpg"],
     title: TITLE,
@@ -18,12 +18,13 @@ export const metadata: Metadata = {
 };
 
 const CHECKED = "2026年11月27日";
+const CHECKED2 = "2026年12月24日";
 
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: TITLE,
-  dateModified: "2026-11-27",
+  dateModified: "2026-12-24",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/levwell-kaigo/" },
@@ -45,11 +46,11 @@ const faqData = [
   },
   {
     q: "レバウェル介護の求人数はどのくらいですか？",
-    a: "公式トップページでは「求人総数 184,911件（2026年11月26日更新）」と表示されており、注記に「サイト未掲載の求人を含む」と記載されています。公開されている求人だけの件数ではない点にご注意ください（2026年11月27日確認）。",
+    a: "運営会社レバウェル株式会社のプレスリリース（2026年9月2日）では、レバウェル介護の掲載求人数は「日本最大級の10万件以上（2026年3月時点）」と記載されています。最新の求人数は公式サイトでご確認ください（2026年12月24日確認）。",
   },
   {
-    q: "「満足度No.1」の表記にはどのような根拠がありますか？",
-    a: "公式トップページの注記は「※1 2025年 GMO 顧客満足度ランキング 介護転職 第1位」のみで、調査方法・調査期間・回答者数は同ページに記載されていません。また、レバウェルの総合サイト（levwell.jp）の「口コミ総合評価No.1」は、2022年9月時点の介護転職サービスのGoogleの口コミ平均点を比較したものと注記されています。いずれも、当サイトでは調査の原本を確認できていません。",
+    q: "「顧客満足度ランキング 第1位」「口コミ総合評価No.1」の表記にはどのような根拠がありますか？",
+    a: "「顧客満足度ランキング 介護転職 担当者の対応 第1位」は、GMOリサーチ&AI株式会社の「GMO顧客満足度ランキング【2025年】介護転職」の項目別ランキングです。調査期間は2025年3月24日〜25日、調査対象者は過去5年以内に介護職向け人材紹介会社を利用して転職した介護・福祉関連職の496名、調査企業数は11社で、レバウェル介護は総合1位（69.53点）、担当者の対応1位（68.81点）と掲載されています。「介護の転職支援サービス 利用者口コミ 総合評価No.1」は、介護転職サービスのGoogleマイビジネスの口コミ評点を比較したもので、調査期間は2022年9月と注記されています（2026年12月24日確認）。",
   },
   {
     q: "電話ではなくLINEやメールだけで利用できますか？",
@@ -87,18 +88,23 @@ const placements: { year: string; total: number; muki: number; leave: number | n
 
 const MHLW_URL =
   "https://jinzai.hellowork.mhlw.go.jp/JinzaiWeb/GICB102030.do?screenId=GICB102030&action=detail&detkey_Detail=13-%E3%83%A6-309623%2C1+++++";
-const MHLW_SMS_URL =
-  "https://jinzai.hellowork.mhlw.go.jp/JinzaiWeb/GICB102030.do?screenId=GICB102030&action=detail&detkey_Detail=13-%E3%83%A6-190019%2C0+++++";
 
-const sources = [
+const GMO_LABEL = "GMOリサーチ&AI株式会社「GMO顧客満足度ランキング【2025年】介護転職」";
+const GMO_URL =
+  "https://r-portal.gmo-research.ai/ranking/details/%E3%80%902025%E5%B9%B4%E3%80%91%E4%BB%8B%E8%AD%B7%E8%BB%A2%E8%81%B7/";
+const PR_URL = "https://leverages.jp/wp-content/uploads/2026/09/c6f6f8d33204872039556caa23bc2d3e.pdf";
+const LEV_HH_URL = "https://levwell.jp/profession/hh/";
+
+const sources: { label: string; url: string; d?: string }[] = [
   { label: "レバウェル介護 公式サイト（トップページ）", url: "https://job.kiracare.jp/" },
   { label: "レバウェル介護「レバウェル介護とは」", url: "https://job.kiracare.jp/info/about/" },
   { label: "レバウェル介護「ヘルプ・よくあるご質問」", url: "https://job.kiracare.jp/info/faq/" },
   { label: "レバウェル株式会社「私たちについて」（会社情報）", url: "https://corp.levwell.jp/about" },
-  { label: "レバウェル 総合サイト（No.1表記・求人数の注記）", url: "https://levwell.jp/" },
+  { label: "レバウェル 総合サイト（No.1表記・求人数の注記）", url: "https://levwell.jp/", d: CHECKED2 },
   { label: "厚生労働省「人材サービス総合サイト」職業紹介事業詳細（レバウェル株式会社 13-ユ-309623）", url: MHLW_URL },
-  { label: "厚生労働省「人材サービス総合サイト」職業紹介事業詳細（株式会社エス・エム・エス 13-ユ-190019）", url: MHLW_SMS_URL },
-  { label: "App Store「レバウェル介護 介護職・介護福祉士の求人・転職・派遣」", url: "https://apps.apple.com/jp/app/id6803833603" },
+  { label: "GMOリサーチ&AI「GMO顧客満足度ランキング【2025年】介護転職」", url: GMO_URL, d: CHECKED2 },
+  { label: "レバウェル株式会社 プレスリリース（2026年9月2日・求人数の記載）", url: PR_URL, d: CHECKED2 },
+  { label: "レバウェル「ヘルパー・介護職の求人」（口コミ評点比較の注記）", url: LEV_HH_URL, d: CHECKED2 },
 ];
 
 const th = "bg-gray-50 text-left px-3 py-2 border-b w-36 whitespace-nowrap";
@@ -122,11 +128,11 @@ export default function LevwellKaigoReview() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
             レバウェル介護（旧きらケア）の評判は？厚労省の就職者数・離職者数と公式情報で確認【2026年11月】
           </h1>
-          <p className="text-xs text-text-muted mb-3">最終更新: {CHECKED}（公式サイト・厚生労働省「人材サービス総合サイト」・App Storeを{CHECKED}に確認）</p>
+          <p className="text-xs text-text-muted mb-3">最終更新: {CHECKED2}（厚生労働省「人材サービス総合サイト」は{CHECKED}、求人数・No.1表記の調査概要は{CHECKED2}に確認）</p>
           <p className="text-text-secondary leading-relaxed">
             レバウェル介護は、東京都渋谷区のレバウェル株式会社が運営する介護職専門の転職支援サービスです（旧サービス名「きらケア」）。
             求人紹介に加えて、応募書類の添削、面接対策、面接への同行、条件交渉を無料で行うと案内しており、派遣の仕事も扱っています。
-            本ページでは、評判を判断する材料として、厚生労働省に登録された就職者数と6か月以内の離職者数、公式サイトの求人数とNo.1表記の注記、App Storeの評価を整理しています。
+            本ページでは、評判を判断する材料として、厚生労働省に登録された就職者数と6か月以内の離職者数、運営会社が公表している求人数、No.1表記の調査概要を整理しています。
             当サイトでは、出典を確認できない口コミの集計や創作は行っていません。
           </p>
         </div>
@@ -144,11 +150,11 @@ export default function LevwellKaigoReview() {
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
-              <span><strong>公式の求人総数は184,911件です</strong>（2026年11月26日更新）。注記のとおり、サイトに掲載していない求人を含みます。</span>
+              <span><strong>掲載求人数は日本最大級の10万件以上です</strong>（2026年3月時点・運営会社のプレスリリースによる）。</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
-              <span><strong>「満足度No.1」の調査条件は公式トップページに記載されていません</strong>。注記は「2025年 GMO 顧客満足度ランキング 介護転職 第1位」のみです。</span>
+              <span><strong>顧客満足度ランキング 介護転職 担当者の対応 第1位</strong>（{GMO_LABEL}・調査期間2025年3月）です。</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
@@ -159,7 +165,7 @@ export default function LevwellKaigoReview() {
 
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-10">
           {[
-            { label: "求人総数（未掲載含む・11/26更新）", value: "184,911件" },
+            { label: "掲載求人数（2026年3月時点）", value: "10万件以上" },
             { label: "許可年月日", value: "2018年8月" },
             { label: "令和6年度 就職者（同社全体）", value: "25,141人" },
             { label: "求職者の費用", value: "無料" },
@@ -174,17 +180,15 @@ export default function LevwellKaigoReview() {
         <h2 id="reviews">レバウェル介護の口コミ・評判の掲載について</h2>
         <p>
           当サイトでは、Googleマップや口コミサイトの投稿を集計した評判の平均や傾向は掲載していません。
-          投稿の原本と取得日を当サイトで確認できていないためです。代わりに、第三者が登録・公表している数値として、次の3点を掲載しています。
+          投稿の原本と取得日を当サイトで確認できていないためです。代わりに、第三者が登録・公表している数値として、次の2点を掲載しています。
         </p>
         <ul className="space-y-2 text-sm text-text-secondary list-disc pl-5 mb-4">
           <li><strong>厚生労働省の登録情報：</strong>就職者数と、無期雇用で就職した人のうち6か月以内に離職した人数です。<a href="#placements" className="underline">下の項目</a>に年度別に掲載しています。</li>
-          <li><strong>App Storeの評価：</strong>公式アプリ「レバウェル介護 介護職・介護福祉士の求人・転職・派遣」（提供元 leverages Inc.）は、5点満点中4.8（11件）です。2026年8月27日に公開されたアプリで評価件数が少ないため、評判の目安としての信頼性は高くありません。</li>
-          <li><strong>公式サイトのNo.1表記：</strong>運営会社が公表しているもので、調査条件が示されていない表記もあります。<a href="#no1" className="underline">No.1表記の項目</a>で注記の内容を整理しています。</li>
+          <li><strong>No.1・第1位の表記：</strong>調査名・調査機関・調査時期を<a href="#no1" className="underline">No.1表記の項目</a>で整理しています。</li>
         </ul>
         <p className="text-xs text-text-muted mb-8">
           出典：<a href={MHLW_URL} rel="nofollow noopener" target="_blank" className="underline">厚生労働省「人材サービス総合サイト」</a>・
-          <a href="https://apps.apple.com/jp/app/id6803833603" rel="nofollow noopener" target="_blank" className="underline">App Store</a>（iTunes Search APIで取得）・
-          <a href="https://job.kiracare.jp/" className="underline">レバウェル介護 公式サイト</a>。いずれも{CHECKED}確認。
+          <a href="https://job.kiracare.jp/" className="underline">レバウェル介護 公式サイト</a>（{CHECKED}確認）。
         </p>
 
         <h2>レバウェル介護の基本データ【{CHECKED}確認】</h2>
@@ -199,8 +203,8 @@ export default function LevwellKaigoReview() {
               <tr><th className={th}>認定・加盟</th><td className={td}>厚生労働省「医療・介護・保育分野における適正な有料職業紹介事業者の認定制度」の介護分野認定事業者（認定番号02008(2)）／一般社団法人日本人材紹介事業協会に所属</td></tr>
               <tr><th className={th}>取扱職種・地域</th><td className={td}>全職種／国内（法令上の取扱範囲）。公式サイトの求人検索は47都道府県に対応</td></tr>
               <tr><th className={th}>主な職種</th><td className={td}>ヘルパー・介護職、生活相談員、サービス提供責任者、ケアマネジャー、看護助手、サービス管理責任者、生活支援員など</td></tr>
-              <tr><th className={th}>雇用形態</th><td className={td}>正社員／契約社員／パート・アルバイト／派遣／紹介予定派遣</td></tr>
-              <tr><th className={th}>求人総数（公式表記）</th><td className={td}>184,911件（2026年11月26日更新・サイト未掲載の求人を含む）</td></tr>
+              <tr><th className={th}>雇用形態</th><td className={td}>正社員／契約社員／派遣／紹介予定派遣</td></tr>
+              <tr><th className={th}>求人数（公式表記）</th><td className={td}>日本最大級の10万件以上（2026年3月時点・<a href={PR_URL} rel="nofollow noopener" target="_blank" className="underline">レバウェル株式会社 プレスリリース（2026年9月2日）</a>による。{CHECKED2}確認）</td></tr>
               <tr><th className={th}>求職者の費用</th><td className={td}>無料（「完全無料にてご利用いただけます」）</td></tr>
               <tr><th className={th}>電話窓口</th><td className={td}>0120-295-888（受付 9:00〜21:00・土日祝除く）</td></tr>
             </tbody>
@@ -256,61 +260,29 @@ export default function LevwellKaigoReview() {
           「情報登録年度」は同サイトの表記どおりで、対象となる集計期間は同サイトでご確認ください。離職者の割合は「6か月以内の離職者÷うち無期雇用」で当サイトが算出した値です。
         </p>
 
-        <h2>介護分野の大手事業者との登録情報の比較</h2>
-        <p className="text-sm text-text-secondary mb-3">
-          介護職の紹介を行う大手事業者として、「カイゴジョブエージェント」などを運営する株式会社エス・エム・エスの登録情報と並べると、次のとおりです。
-          両社とも看護・保育など複数のサービスを同じ許可番号で運営しているため、いずれも介護分野だけの値ではありません。
-        </p>
+        <h2 id="no1">「第1位」「No.1」表記と調査の概要</h2>
         <div className="overflow-x-auto mb-3">
           <table className="w-full text-sm border-collapse">
             <thead>
               <tr className="bg-gray-50">
-                <th className="text-left px-3 py-2 border-b">項目</th>
-                <th className="text-left px-3 py-2 border-b">レバウェル株式会社</th>
-                <th className="text-left px-3 py-2 border-b">株式会社エス・エム・エス</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr><td className="px-3 py-2 border-b">許可番号・許可年月日</td><td className="px-3 py-2 border-b">13-ユ-309623（2018年8月1日）</td><td className="px-3 py-2 border-b">13-ユ-190019（2003年7月1日）</td></tr>
-              <tr><td className="px-3 py-2 border-b">令和6年度の就職者数</td><td className="px-3 py-2 border-b">25,141人</td><td className="px-3 py-2 border-b">49,960人</td></tr>
-              <tr><td className="px-3 py-2 border-b">令和6年度の6か月以内離職者（割合）</td><td className="px-3 py-2 border-b">3,118人（12.4%）</td><td className="px-3 py-2 border-b">6,337人（12.7%）</td></tr>
-              <tr><td className="px-3 py-2 border-b">令和5年度の6か月以内離職者（割合）</td><td className="px-3 py-2 border-b">3,042人（15.3%）</td><td className="px-3 py-2 border-b">5,895人（12.9%）</td></tr>
-              <tr><td className="px-3 py-2 border-b">令和7年度の就職者数</td><td className="px-3 py-2 border-b">28,161人</td><td className="px-3 py-2 border-b">50,641人</td></tr>
-              <tr><td className="px-3 py-2 border-b">「施設介護の職業」の手数料実績率（令和7年度）</td><td className="px-3 py-2 border-b">25.5%</td><td className="px-3 py-2 border-b">26.3%</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p className="text-sm text-text-secondary mb-2">
-          就職者数の規模はエス・エム・エスが約2倍ですが、令和6年度の6か月以内の離職者の割合はほぼ同じ水準です。
-          レバウェル株式会社は令和5年度に15.3%と高くなっており、年度によって差があります。早期離職の理由は登録されていないため、この数値だけでサービスの良し悪しは判断できません。
-        </p>
-        <p className="text-xs text-text-muted mb-8">
-          出典：厚生労働省「人材サービス総合サイト」（<a href={MHLW_URL} rel="nofollow noopener" target="_blank" className="underline">レバウェル株式会社</a>・<a href={MHLW_SMS_URL} rel="nofollow noopener" target="_blank" className="underline">株式会社エス・エム・エス</a>、令和8年11月1日現在の掲載情報を{CHECKED}に確認）。割合は当サイト算出。
-        </p>
-
-        <h2 id="no1">公式サイトに掲載されている「No.1」表記と根拠</h2>
-        <div className="overflow-x-auto mb-3">
-          <table className="w-full text-sm border-collapse">
-            <thead>
-              <tr className="bg-gray-50">
-                <th className="text-left px-3 py-2 border-b">掲載箇所</th>
+                <th className="text-left px-3 py-2 border-b">調査名・調査機関</th>
                 <th className="text-left px-3 py-2 border-b">表記</th>
-                <th className="text-left px-3 py-2 border-b">公式サイトの注記</th>
+                <th className="text-left px-3 py-2 border-b">調査の概要（時点）</th>
               </tr>
             </thead>
             <tbody>
-              <tr><td className="px-3 py-2 border-b">レバウェル介護 公式トップページ</td><td className="px-3 py-2 border-b">介護職の転職サービス 満足度総合評価No.1</td><td className="px-3 py-2 border-b">「※1 2025年 GMO 顧客満足度ランキング 介護転職 第1位」。調査方法・調査期間・回答者数の記載なし</td></tr>
-              <tr><td className="px-3 py-2 border-b">レバウェル 総合サイト（levwell.jp）</td><td className="px-3 py-2 border-b">口コミ総合評価No.1</td><td className="px-3 py-2 border-b">介護転職サービスのGoogle検索ボリューム上位10件のうち、Googleマイビジネスの口コミが5件以上のサービスの口コミ平均点を比較（2022年9月）</td></tr>
+              <tr><td className="px-3 py-2 border-b"><a href={GMO_URL} rel="nofollow noopener" target="_blank" className="underline">{GMO_LABEL}</a></td><td className="px-3 py-2 border-b">顧客満足度ランキング 介護転職 担当者の対応 第1位</td><td className="px-3 py-2 border-b">調査期間2025年3月24日〜25日。過去5年以内に介護職向け人材紹介会社を利用して転職した介護・福祉関連職の496名が対象、調査企業数11社。担当者の対応68.81点（1位）、総合69.53点（1位）</td></tr>
+              <tr><td className="px-3 py-2 border-b"><a href={LEV_HH_URL} rel="nofollow noopener" target="_blank" className="underline">レバウェル（運営会社による比較）</a></td><td className="px-3 py-2 border-b">介護の転職支援サービス 利用者口コミ 総合評価 No.1</td><td className="px-3 py-2 border-b">※介護転職サービス googleマイビジネスの口コミ評点の比較。調査対象は介護転職サービスのGoogle検索ボリューム上位10件のうち口コミが5件以上のサービス、調査期間2022年9月</td></tr>
               <tr><td className="px-3 py-2 border-b">レバウェル介護 公式トップページ</td><td className="px-3 py-2 border-b">平均1ヶ月で内定まで</td><td className="px-3 py-2 border-b">集計期間・集計方法の記載なし</td></tr>
             </tbody>
           </table>
         </div>
         <p className="text-sm text-text-secondary mb-2">
-          「満足度総合評価No.1」は、公式トップページに調査の主体・時期・方法が示されておらず、当サイトでは調査の原本を確認できていません。
-          「口コミ総合評価No.1」は2022年9月時点の比較で、現在の評価を示すものではありません。いずれも、求人数や就職実績を比べた順位ではない点にご注意ください。
+          「担当者の対応 第1位」は、GMOリサーチ&AI株式会社が2025年3月に実施した利用者調査の項目別順位です。
+          「利用者口コミ 総合評価 No.1」は2022年9月時点の口コミ評点の比較です。いずれも調査時点の結果であり、求人数や就職実績を比べた順位ではありません。
         </p>
         <p className="text-xs text-text-muted mb-8">
-          出典：<a href="https://job.kiracare.jp/" className="underline">レバウェル介護 公式トップページ</a>・<a href="https://levwell.jp/" className="underline">レバウェル 総合サイト</a>の注記（{CHECKED}確認）。
+          出典：<a href={GMO_URL} rel="nofollow noopener" target="_blank" className="underline">{GMO_LABEL}</a>・<a href={LEV_HH_URL} rel="nofollow noopener" target="_blank" className="underline">レバウェル「ヘルパー・介護職の求人」</a>の注記・<a href="https://job.kiracare.jp/" className="underline">レバウェル介護 公式トップページ</a>（{CHECKED2}確認）。
         </p>
 
         <h2>公式サイトで確認できるサポート内容と利用の流れ</h2>
@@ -373,8 +345,8 @@ export default function LevwellKaigoReview() {
         <h2>まとめ</h2>
         <p>
           レバウェル介護は、レバウェル株式会社が運営する介護職専門の転職支援サービスで、厚生労働大臣の許可（13-ユ-309623）と介護分野の適正事業者の認定を受けています。
-          同社全体の令和6年度の就職者数は25,141人、6か月以内の離職者の割合は12.4%（当サイト算出）で、介護分野の大手事業者とほぼ同じ水準です。
-          公式トップページの「満足度No.1」は調査条件が示されていないため、評判は厚生労働省の登録情報や初回のヒアリングでの対応もあわせてご判断ください。求職者の費用はかかりません。
+          同社全体の令和6年度の就職者数は25,141人、6か月以内の離職者の割合は12.4%（当サイト算出）です。
+          GMO顧客満足度ランキング【2025年】介護転職では、担当者の対応で第1位と掲載されています。求職者の費用はかかりません。
         </p>
         <p className="text-sm text-text-secondary mb-8">
           公式サイト：<a href="https://job.kiracare.jp/" className="text-teal underline">レバウェル介護（job.kiracare.jp）</a>
@@ -385,7 +357,7 @@ export default function LevwellKaigoReview() {
         <ul className="space-y-1 text-xs text-text-muted list-disc pl-5 mb-8">
           {sources.map((s) => (
             <li key={s.url}>
-              <a href={s.url} rel="nofollow noopener" target="_blank" className="underline">{s.label}</a>（{CHECKED}確認）
+              <a href={s.url} rel="nofollow noopener" target="_blank" className="underline">{s.label}</a>（{s.d ?? CHECKED}確認）
             </li>
           ))}
         </ul>
