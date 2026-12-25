@@ -266,6 +266,9 @@ export default function Page() {
           <li><Link href="/knowledge/fujisoft-dai2-shinsotsu/" className="text-teal font-bold hover:underline">富士ソフトに第二新卒で入れるか</Link></li>
           <li><Link href="/knowledge/ponycanyon-dai2-shinsotsu/" className="text-teal font-bold hover:underline">ポニーキャニオンに第二新卒で入れるか</Link></li>
           <li><Link href="/knowledge/magazinehouse-dai2-shinsotsu/" className="text-teal font-bold hover:underline">マガジンハウスに第二新卒で入れるか</Link></li>
+          <li><Link href="/knowledge/apple-dai2-shinsotsu/" className="text-teal font-bold hover:underline">Appleに第二新卒で入れるか</Link></li>
+          <li><Link href="/knowledge/microsoft-dai2-shinsotsu/" className="text-teal font-bold hover:underline">日本マイクロソフトに第二新卒で入れるか</Link></li>
+          <li><Link href="/knowledge/tokyo-electron-dai2-shinsotsu/" className="text-teal font-bold hover:underline">東京エレクトロンに第二新卒で入れるか</Link></li>
           <li><Link href="/knowledge/shueisha-dai2-shinsotsu/" className="text-teal font-bold hover:underline">集英社に第二新卒で入れるか</Link></li>
           <li><Link href="/type/second-new-grad/" className="text-teal font-bold hover:underline">第二新卒におすすめの転職エージェント</Link></li>
           <li><Link href="/age/20s/" className="text-teal font-bold hover:underline">20代におすすめの転職エージェント</Link></li>

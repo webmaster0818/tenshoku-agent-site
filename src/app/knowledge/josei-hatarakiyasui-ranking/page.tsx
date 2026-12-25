@@ -275,6 +275,7 @@ export default function Page() {
           <li><Link href="/knowledge/nenshu-500man-josei/" className={link}>年収500万円の女性の割合</Link></li>
           <li><Link href="/knowledge/ninkatsu-tenshoku/" className={link}>妊活中の転職</Link></li>
           <li><Link href="/knowledge/nenshu-ageru-houhou/" className={link}>年収を上げる方法</Link></li>
+          <li><Link href="/knowledge/yuryo-kigyo-list/" className="text-teal font-bold hover:underline">優良企業リスト（国の上位認定を両方持つ56社）</Link></li>
         </ul>
 
         <h2>出典</h2>

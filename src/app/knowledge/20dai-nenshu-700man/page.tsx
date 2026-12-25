@@ -246,6 +246,7 @@ export default function Page() {
         <h2>関連ページ</h2>
         <ul className="mb-10">
           <li><Link href="/knowledge/20dai-nenshu-500man/" className="text-teal font-bold hover:underline">20代で年収500万円の水準</Link></li>
+          <li><Link href="/knowledge/20dai-nenshu-300man/" className="text-teal font-bold hover:underline">20代で年収300万円の割合</Link></li>
           <li><Link href="/knowledge/salary-25sai/" className="text-teal font-bold hover:underline">25歳の平均年収</Link></li>
           <li><Link href="/knowledge/salary-30sai/" className="text-teal font-bold hover:underline">30歳の平均年収</Link></li>
           <li><Link href="/knowledge/tedori-700man/" className="text-teal font-bold hover:underline">年収700万円の手取り</Link></li>
