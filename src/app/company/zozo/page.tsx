@@ -233,6 +233,7 @@ export default function CompanyCareer() {
             <Link href="/company/mercari/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">メルカリ転職ガイド</Link>
             <Link href="/company/dena/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">DeNA転職ガイド</Link>
             <Link href="/company/mixi/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">MIXI転職ガイド</Link>
+            <Link href="/knowledge/zozo-dai2-shinsotsu/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">ZOZOの第二新卒採用</Link>
             <Link href="/company/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">企業別転職ガイド一覧</Link>
           </div>
         </div>

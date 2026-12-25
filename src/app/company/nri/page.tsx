@@ -235,6 +235,7 @@ export default function CompanyCareer() {
             <Link href="/company/baycurrent/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">ベイカレント転職ガイド</Link>
             <Link href="/company/dentsu-soken/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">電通総研転職ガイド</Link>
             <Link href="/company/it-consultant-salary/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">ITコンサル年収ランキング</Link>
+            <Link href="/knowledge/nri-dai2-shinsotsu/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">野村総合研究所の第二新卒採用</Link>
             <Link href="/company/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">企業別転職ガイド一覧</Link>
           </div>
         </div>
