@@ -12,6 +12,10 @@ export const metadata: Metadata = {
 
 const faqData = [
   {
+    "q": "キャリコンは国家資格の「キャリアコンサルタント」と関係がありますか？",
+    "a": "名称は似ていますが、別のものです。このページの「キャリコン」は、Crown Cat株式会社が運営する20代向けの転職エージェント紹介サービスです。資格の略称としての「キャリコン」は、職業能力開発促進法にもとづく登録制の名称独占資格「キャリアコンサルタント」を指します。公式サイトの案内では、面談の担当者がこの資格を持っているかどうかは確認できませんでした(2026年12月26日確認)。"
+  },
+  {
     "q": "キャリコンの利用に費用はかかりますか？",
     "a": "無料で利用できます。紹介先の転職エージェントの利用も求職者は無料です。"
   },
@@ -71,6 +75,20 @@ export default function Page() {
             <li className="flex items-start gap-2"><span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span><span><strong>紹介後は各エージェントの無料サポートを利用</strong>する流れです。</span></li>
           </ul>
         </div>
+
+        <h2>「キャリコン」の口コミを調べるときの見分け方</h2>
+        <p>「キャリコン」で検索すると、資格の情報や、名称の似た別の会社の評判も表示されます。口コミを読む前に、どの「キャリコン」についての投稿かを確認してください。</p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead><tr><th className="bg-gray-50 text-left px-3 py-2 border-b">名称</th><th className="bg-gray-50 text-left px-3 py-2 border-b">内容</th><th className="bg-gray-50 text-left px-3 py-2 border-b">見分け方</th></tr></thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">キャリコン（このページ）</td><td className="px-3 py-2 border-b">20代向けの転職エージェント紹介サービス</td><td className="px-3 py-2 border-b">運営会社がCrown Cat株式会社、公式サイトがcareecon.online</td></tr>
+              <tr><td className="px-3 py-2 border-b">キャリコン（資格の略称）</td><td className="px-3 py-2 border-b">登録制の名称独占資格「キャリアコンサルタント」。登録は5年ごとの更新制</td><td className="px-3 py-2 border-b">試験・講座・実務経験の話題が中心</td></tr>
+              <tr><td className="px-3 py-2 border-b">株式会社キャリコン</td><td className="px-3 py-2 border-b">名称が同じ別の会社</td><td className="px-3 py-2 border-b">働いた人による、勤務先としての評判が中心</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">出典：<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/career_consulting.html" target="_blank" rel="nofollow noopener noreferrer" className="text-teal underline">厚生労働省「キャリアコンサルティング・キャリアコンサルタント」</a>、キャリコン公式サイト（2026年12月26日確認）。同名の会社は、2026年12月16日の検索結果で確認しました。</p>
 
         <h2>キャリコンの基本データ【2026年12月15日確認】</h2>
         <div className="overflow-x-auto mb-6">
