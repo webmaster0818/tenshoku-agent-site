@@ -17,12 +17,12 @@ export const metadata: Metadata = {
 // 年収は各社ページ掲載の有価証券報告書で検証した数値（決算期付き）。各社ページと必ず一致させること。
 const ranking = [
   { rank: 1, slug: "daiwa", name: "大和証券グループ本社", salary: "約1,793万円", term: "2026年3月期", note: "2年で+494万円の急上昇です。市況・業績連動の性格が強い持株会社単体の値です。", hd: true, field: "証券" },
-  { rank: 2, slug: "tokio-marine", name: "東京海上HD", salary: "約1,487万円", term: "2026年3月期", note: "国内最大級の損保グループです。直近3期は約1,390万〜1,535万円の範囲です。", hd: true, field: "損害保険" },
-  { rank: 3, slug: "nomura", name: "野村HD", salary: "約1,420万円", term: "2026年3月期", note: "国内最大手の証券グループです。持株会社単体の従業員は204人、平均勤続年数は4年4ヶ月で、野村證券などとの兼務者690人は含みません。", hd: true, field: "証券" },
+  { rank: 2, slug: "tokio-marine", name: "東京海上HD", salary: "約1,487万円", term: "2026年3月期", note: "東京海上日動火災保険を中核とする保険グループです。直近3期は約1,390万〜1,535万円の範囲です。", hd: true, field: "損害保険" },
+  { rank: 3, slug: "nomura", name: "野村HD", salary: "約1,420万円", term: "2026年3月期", note: "野村證券を中核とする証券グループです。持株会社単体の従業員は204人、平均勤続年数は4年4ヶ月で、野村證券などとの兼務者690人は含みません。", hd: true, field: "証券" },
   { rank: 4, slug: "sompo", name: "SOMPO HD", salary: "約1,259万円", term: "2026年3月期", note: "損保ジャパンと介護のSOMPOケアを展開しています。2024年3月期の約1,455万円から2025年3月期に約1,218万円へ下がり、直近2期は1,200万円台です。", hd: true, field: "損害保険" },
   { rank: 5, slug: "ms-ad", name: "MS&ADインシュアランスGHD", salary: "約1,237万円", term: "2026年3月期", note: "三井住友海上・あいおいの2大損保を擁するグループです。平均勤続21.7年の長期就業型です。", hd: true, field: "損害保険" },
   { rank: 6, slug: "smfg", name: "三井住友FG", salary: "約1,180万円", term: "2026年3月期", note: "3メガバンクで最高値です。2年連続で上昇しています。", hd: true, field: "銀行" },
-  { rank: 7, slug: "mufg", name: "三菱UFJ FG", salary: "約1,170万円", term: "2026年3月期", note: "国内最大の金融グループです。2年で+123万円上昇しています。", hd: true, field: "銀行" },
+  { rank: 7, slug: "mufg", name: "三菱UFJ FG", salary: "約1,170万円", term: "2026年3月期", note: "三菱UFJ銀行を中核とする金融グループです。2年で+123万円上昇しています。", hd: true, field: "銀行" },
   { rank: 8, slug: "mizuho-fg", name: "みずほFG", salary: "約1,166万円", term: "2026年3月期", note: "銀信証一体運営を進めています。2年連続で上昇しています。2026年3月期から海外勤務者を算定対象から除いており、同じ基準での対前事業年度増減率は4.9%です。", hd: true, field: "銀行" },
 ];
 

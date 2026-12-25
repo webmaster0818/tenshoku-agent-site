@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 
 // 年収は各社ページ掲載の有価証券報告書で検証した数値（決算期付き）。各社ページと必ず一致させること。
 const ranking = [
-  { rank: 1, slug: "mitsubishi-corp", name: "三菱商事", salary: "約2,112万円", term: "2026年3月期", note: "日本最大級の総合商社です。当サイト収録企業の中でも最高値です。直近3期は約2,090万円→約2,033万円→約2,112万円と、2,000万円台で推移しています。", hd: false, field: "総合商社" },
+  { rank: 1, slug: "mitsubishi-corp", name: "三菱商事", salary: "約2,112万円", term: "2026年3月期", note: "総合商社です。当サイト収録企業の中でも最高値です。直近3期は約2,090万円→約2,033万円→約2,112万円と、2,000万円台で推移しています。", hd: false, field: "総合商社" },
   { rank: 2, slug: "mitsui-bussan", name: "三井物産", salary: "約2,058万円", term: "2026年3月期", note: "資源分野に強みがあります。2年連続で上昇し、2,000万円台に到達しました。", hd: false, field: "総合商社" },
   { rank: 3, slug: "itochu", name: "伊藤忠商事", salary: "約1,991万円", term: "2026年3月期", note: "非資源・生活消費に強みがあります。最新期に187万円の大幅上昇となりました。", hd: false, field: "総合商社" },
   { rank: 4, slug: "sumitomo-corp", name: "住友商事", salary: "約1,840万円", term: "2026年3月期", note: "金属・輸送機・インフラのバランス型で、平均勤続18年3ヶ月の長期就業型です。", hd: false, field: "総合商社" },
@@ -24,7 +24,7 @@ const ranking = [
   { rank: 6, slug: "toyota-tsusho", name: "豊田通商", salary: "約1,421万円", term: "2026年3月期", note: "トヨタグループの商社で、自動車バリューチェーンとアフリカ事業を展開しています。2年で計159万円上昇しました。", hd: false, field: "総合商社" },
   { rank: 7, slug: "sojitz", name: "双日", salary: "約1,257万円", term: "2026年3月期", note: "7大商社で最も若い構成です(平均40.5歳)。航空・自動車に強みがあります。", hd: false, field: "総合商社" },
   { rank: 8, slug: "kanematsu", name: "兼松", salary: "約1,201万円", term: "2026年3月期", note: "電子・デバイスと食料の老舗専門商社です。平均37.7歳の若い構成で、2年間に計192万円の大幅上昇となりました。", hd: false, field: "専門商社" },
-  { rank: 9, slug: "hanwa", name: "阪和興業", salary: "約997万円", term: "2026年3月期", note: "鉄鋼流通の独立系最大手です。平均37.4歳の最年少構成で、2年間に計148万円上昇し、1,000万円に迫る水準です。", hd: false, field: "専門商社" },
+  { rank: 9, slug: "hanwa", name: "阪和興業", salary: "約997万円", term: "2026年3月期", note: "鉄鋼を主力とする独立系の商社です。平均37.4歳の最年少構成で、2年間に計148万円上昇し、1,000万円に迫る水準です。", hd: false, field: "専門商社" },
 ];
 
 const faqData = [

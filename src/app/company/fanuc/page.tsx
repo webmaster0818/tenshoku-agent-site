@@ -76,7 +76,7 @@ export default function CompanyCareer() {
         <p className="text-xs text-text-muted mb-6">ファナック 公式サイトのスクリーンショット(2026年9月16日取得)。最新の情報は公式サイトをご確認ください。</p>
         <div className="bg-warm-gray rounded-2xl p-6 sm:p-8 mb-8">
           <p className="text-text-secondary leading-relaxed">
-            ファナック（証券コード6954）は、工作機械用CNC（数値制御装置）や産業用ロボット、ロボマシンを手がける、FA・ロボットで世界トップクラスのメーカーです。山梨県忍野村の広大な拠点と高収益体質で知られます。
+            ファナック（証券コード6954）は、工作機械用CNC（数値制御装置）や産業用ロボット、ロボマシンを手がけるメーカーです。本社は山梨県忍野村にあります。
             本記事では、有価証券報告書などの公開一次データをもとに、平均年収・中途採用の状況・選考の考え方を客観的に整理します。
           </p>
         </div>
@@ -98,7 +98,7 @@ export default function CompanyCareer() {
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>平均年間給与は約1,144万円です（2026年3月期・有価証券報告書・単体）。製造業として高い水準です。</li>
-            <li>CNC・産業用ロボットで世界トップクラスのメーカーです。高収益体質で知られています。</li>
+            <li>工作機械用CNC・産業用ロボット・ロボマシンを手がけるメーカーです。</li>
             <li>平均年齢は40.0歳、平均勤続年数は15.3年です。忍野村の拠点を軸にした独自の企業文化があります。</li>
             <li>制御・ソフト・機械設計・サービスエンジニアなどの技術職が中心です。</li>
           </ul>

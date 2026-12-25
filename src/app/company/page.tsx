@@ -74,7 +74,7 @@ export default function CompanyIndexPage() {
             <li><Link href="/company/osaka-salary/" className="text-navy underline">大阪の企業 年収ランキング【有価証券報告書準拠】資本金100億円以上の上場企業81社</Link></li>
             <li><Link href="/company/supermarket-salary/" className="text-navy underline">スーパーの売上高ランキング【有価証券報告書準拠】上場12社の平均年収つき</Link></li>
             <li><Link href="/review/levtech/" className="text-navy underline">レバテックキャリアの評判（IT・エンジニア特化）</Link></li>
-            <li><Link href="/review/recruit-agent/" className="text-navy underline">リクルートエージェントの評判（求人数最大級）</Link></li>
+            <li><Link href="/review/recruit-agent/" className="text-navy underline">リクルートエージェントの評判（みん評310件の集計）</Link></li>
             <li><Link href="/review/jac/" className="text-navy underline">JACリクルートメントの評判（ハイクラス）</Link></li>
             <li><Link href="/knowledge/resume/" className="text-navy underline">職務経歴書の書き方・職務要約の例文</Link></li>
           </ul>

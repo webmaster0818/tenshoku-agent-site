@@ -16,8 +16,8 @@ export const metadata: Metadata = {
 
 // 年収は各社ページ掲載の有価証券報告書で検証した数値（決算期付き）。各社ページと必ず一致させること。
 const ranking = [
-  { rank: 1, slug: "mitsubishi-chemical", name: "三菱ケミカルグループ", salary: "約1,188万円", term: "2026年3月期", note: "国内最大の総合化学メーカーです。HD単体は平均50.2歳・勤続24.3年と年齢構成が高い点にご留意ください。", hd: true, field: "総合化学" },
-  { rank: 2, slug: "resonac", name: "レゾナックHD", salary: "約1,131万円", term: "2025年12月期", note: "旧昭和電工と旧日立化成を母体とする会社です。半導体後工程材料で世界トップクラスです。", hd: true, field: "半導体材料" },
+  { rank: 1, slug: "mitsubishi-chemical", name: "三菱ケミカルグループ", salary: "約1,188万円", term: "2026年3月期", note: "総合化学メーカーの持株会社です。HD単体は平均50.2歳・勤続24.3年と年齢構成が高い点にご留意ください。", hd: true, field: "総合化学" },
+  { rank: 2, slug: "resonac", name: "レゾナックHD", salary: "約1,131万円", term: "2025年12月期", note: "旧昭和電工と旧日立化成を母体とする会社です。半導体後工程材料などを手がけています。", hd: true, field: "半導体材料" },
   { rank: 3, slug: "sumitomo-chemical", name: "住友化学", salary: "約958万円", term: "2026年3月期", note: "直近期に+140万円と大幅に回復しています。経験者採用の専用サイトがあります。", hd: false, field: "総合化学" },
   { rank: 4, slug: "shin-etsu", name: "信越化学工業", salary: "約898万円", term: "2026年3月期", note: "塩ビ・半導体シリコンで世界トップです。営業利益率は化学業界で最高水準です。", hd: false, field: "塩ビ・半導体材料" },
   { rank: 5, slug: "mitsui-chemicals", name: "三井化学", salary: "約871万円", term: "2026年3月期", note: "メガネレンズ材料の世界大手です。平均40.0歳と若い年齢構成です。", hd: false, field: "総合化学" },

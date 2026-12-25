@@ -76,7 +76,7 @@ export default function CompanyCareer() {
         <p className="text-xs text-text-muted mb-6">日立製作所 公式サイトのスクリーンショット(2026年9月16日取得)。最新の情報は公式サイトをご確認ください。</p>
         <div className="bg-warm-gray rounded-2xl p-6 sm:p-8 mb-8">
           <p className="text-text-secondary leading-relaxed">
-            日立製作所（証券コード6501）は、Lumadaを軸に社会インフラとITを掛け合わせる日本最大級のコングロマリットです。ジョブ型人材マネジメントの国内先行企業で、キャリア採用比率を高めています。
+            日立製作所（証券コード6501）は、Lumadaを軸に社会インフラとITを掛け合わせる事業を展開しています。ジョブ型人材マネジメントを導入し、キャリア採用も行っています。
             本記事では、有価証券報告書などの公開一次データをもとに、平均年収・中途採用の状況・選考の考え方を客観的に整理します。
           </p>
         </div>
