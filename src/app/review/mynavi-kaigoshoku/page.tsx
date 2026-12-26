@@ -5,12 +5,12 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/review/mynavi-kaigoshoku/" },
-  title: "マイナビ介護職の評判は？公開求人を職種・資格・施設・給与条件で集計、正社員7.7万件・年収500万円以上は1,647件【2026年12月】",
+  title: "マイナビ介護職はどんな転職サービス？公開求人を職種・資格・施設・給与条件で集計、正社員7.7万件・年収500万円以上は1,647件【2026年12月】",
   description:
-    "マイナビ介護職の評判を確かめるために、公式サイトに表示された公開求人の件数を職種・資格・雇用形態・サービス種別・給与条件別に集計しました。無資格OK・夜勤専従・日勤のみの件数、年収条件の分布、非公開求人の割合を解説します。",
+    "マイナビ介護職の特徴を確かめるために、公式サイトに表示された公開求人の件数を職種・資格・雇用形態・サービス種別・給与条件別に集計しました。無資格OK・夜勤専従・日勤のみの件数、年収条件の分布、非公開求人の割合を解説します。",
   openGraph: {
     images: ["/opengraph-image.jpg"],
-    title: "マイナビ介護職の評判は？公開求人の内訳を集計",
+    title: "マイナビ介護職はどんな転職サービス？公開求人の内訳を集計",
     description: "公式サイトの公開求人を職種・資格・施設・給与条件別に集計し、選び方の注意点を確認しています。",
   },
 };
@@ -127,10 +127,10 @@ export default function Page() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <Breadcrumb items={[{ name: "転職サービス解説", href: "/review/" }, { name: "マイナビ介護職の評判" }]} />
+      <Breadcrumb items={[{ name: "転職サービス解説", href: "/review/" }, { name: "マイナビ介護職" }]} />
       <article className="prose-custom max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <div className="bg-warm-gray rounded-2xl p-6 sm:p-8 mb-10">
-          <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">マイナビ介護職の評判は？公開求人を職種・資格・施設・給与条件で集計、正社員7.7万件・年収500万円以上は1,647件</h1>
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">マイナビ介護職はどんな転職サービス？公開求人を職種・資格・施設・給与条件で集計、正社員7.7万件・年収500万円以上は1,647件</h1>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 my-6">
             {[
               { v: "76,977件", l: "正社員（正職員）の公開求人" },

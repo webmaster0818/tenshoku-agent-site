@@ -5,12 +5,12 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/review/agaroot-career/" },
-  title: "アガルートキャリアの評判は？公開求人3,331件を職種・地域・年収条件で集計、弁護士479件・経理財務784件【2026年12月】",
+  title: "アガルートキャリアはどんな転職エージェント？公開求人3,331件を職種・地域・年収条件で集計、弁護士479件・経理財務784件【2026年12月】",
   description:
-    "アガルートキャリアの評判を確かめるために、公式サイトの公開求人3,331件を職種別・勤務地別・条件別に集計しました。弁護士・法務・士業・管理部門の求人の内訳、東京都の割合、年収1,000万円以上やリモート可の件数、運営会社（株式会社ファンオブライフ）と許可番号、年収アップ実績の条件を解説します。",
+    "アガルートキャリアの特徴を確かめるために、公式サイトの公開求人3,331件を職種別・勤務地別・条件別に集計しました。弁護士・法務・士業・管理部門の求人の内訳、東京都の割合、年収1,000万円以上やリモート可の件数、運営会社（株式会社ファンオブライフ）と許可番号、年収アップ実績の条件を解説します。",
   openGraph: {
     images: ["/opengraph-image.jpg"],
-    title: "アガルートキャリアの評判は？公開求人3,331件を集計",
+    title: "アガルートキャリアはどんな転職エージェント？公開求人3,331件を集計",
     description: "公式サイトの公開求人を職種・地域・条件別に集計し、運営会社と実績の条件を確認しています。",
   },
 };
@@ -112,10 +112,10 @@ export default function Page() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <Breadcrumb items={[{ name: "転職サービス解説", href: "/review/" }, { name: "アガルートキャリアの評判" }]} />
+      <Breadcrumb items={[{ name: "転職サービス解説", href: "/review/" }, { name: "アガルートキャリア" }]} />
       <article className="prose-custom max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <div className="bg-warm-gray rounded-2xl p-6 sm:p-8 mb-10">
-          <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">アガルートキャリアの評判は？公開求人3,331件を職種・地域・年収条件で集計、弁護士479件・経理財務784件</h1>
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">アガルートキャリアはどんな転職エージェント？公開求人3,331件を職種・地域・年収条件で集計、弁護士479件・経理財務784件</h1>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 my-6">
             {[
               { v: "3,331件", l: "公開求人の総数" },

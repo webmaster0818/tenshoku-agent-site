@@ -5,12 +5,12 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/review/findy-freelance/" },
-  title: "Findy Freelanceの評判は？公開案件522件の単価・リモート・稼働日数を集計、月100万円以上は214件【2026年12月】",
+  title: "Findy Freelanceはどんなフリーランスエージェント？公開案件522件の単価・リモート・稼働日数を集計、月100万円以上は214件【2026年12月】",
   description:
-    "Findy Freelanceの評判を確かめるために、公式サイトの公開案件522件を当サイトで全件集計しました。月額単価の上限、リモートの区分、週の稼働日数、職種・言語の内訳と、公式の実績値の条件を解説します。",
+    "Findy Freelanceの特徴を確かめるために、公式サイトの公開案件522件を当サイトで全件集計しました。月額単価の上限、リモートの区分、週の稼働日数、職種・言語の内訳と、公式の実績値の条件を解説します。",
   openGraph: {
     images: ["/opengraph-image.jpg"],
-    title: "Findy Freelanceの評判は？公開案件522件を集計",
+    title: "Findy Freelanceはどんなフリーランスエージェント？公開案件522件を集計",
     description: "公式サイトの公開案件を全件集計し、単価・リモート・稼働日数の実態と公式の実績値の条件を確認しています。",
   },
 };
@@ -115,10 +115,10 @@ export default function Page() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <Breadcrumb items={[{ name: "転職サービス解説", href: "/review/" }, { name: "Findy Freelanceの評判" }]} />
+      <Breadcrumb items={[{ name: "転職サービス解説", href: "/review/" }, { name: "Findy Freelance" }]} />
       <article className="prose-custom max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <div className="bg-warm-gray rounded-2xl p-6 sm:p-8 mb-10">
-          <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">Findy Freelanceの評判は？公開案件522件の単価・リモート・稼働日数を集計、月100万円以上は214件</h1>
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">Findy Freelanceはどんなフリーランスエージェント？公開案件522件の単価・リモート・稼働日数を集計、月100万円以上は214件</h1>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 my-6">
             {[
               { v: "522件", l: "公開案件の総数（196社）" },

@@ -5,12 +5,12 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/review/mynavi-kaikeishi/" },
-  title: "マイナビ会計士（マイナビ転職 会計士）の評判は？公開求人1,553件を業種・資格・地域で集計【2026年12月】",
+  title: "マイナビ会計士（マイナビ転職 会計士）はどんな転職サービス？公開求人1,553件を業種・資格・地域で集計【2026年12月】",
   description:
-    "マイナビ会計士（現在の名称はマイナビ転職 会計士）の評判を確かめるために、公開求人1,553件を業種・資格・勤務地・条件別に集計しました。監査法人・税理士法人・コンサルの内訳、東京都の割合、年収条件の件数の違い、名称変更の時期を解説します。",
+    "マイナビ会計士（現在の名称はマイナビ転職 会計士）の特徴を確かめるために、公開求人1,553件を業種・資格・勤務地・条件別に集計しました。監査法人・税理士法人・コンサルの内訳、東京都の割合、年収条件の件数の違い、名称変更の時期を解説します。",
   openGraph: {
     images: ["/opengraph-image.jpg"],
-    title: "マイナビ会計士（マイナビ転職 会計士）の評判は？公開求人1,553件を集計",
+    title: "マイナビ会計士（マイナビ転職 会計士）はどんな転職サービス？公開求人1,553件を集計",
     description: "公開求人を業種・資格・勤務地・条件別に集計し、名称変更の時期と年収条件の読み方を確認しています。",
   },
 };
@@ -113,10 +113,10 @@ export default function Page() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <Breadcrumb items={[{ name: "転職サービス解説", href: "/review/" }, { name: "マイナビ会計士（マイナビ転職 会計士）の評判" }]} />
+      <Breadcrumb items={[{ name: "転職サービス解説", href: "/review/" }, { name: "マイナビ会計士（マイナビ転職 会計士）" }]} />
       <article className="prose-custom max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <div className="bg-warm-gray rounded-2xl p-6 sm:p-8 mb-10">
-          <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">マイナビ会計士（マイナビ転職 会計士）の評判は？公開求人1,553件を業種・資格・地域で集計</h1>
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">マイナビ会計士（マイナビ転職 会計士）はどんな転職サービス？公開求人1,553件を業種・資格・地域で集計</h1>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 my-6">
             {[
               { v: "1,553件", l: "公開求人の総数" },
