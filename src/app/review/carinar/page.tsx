@@ -22,7 +22,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: TITLE,
-  dateModified: "2026-12-14",
+  dateModified: "2026-12-27",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/carinar/" },
@@ -48,7 +48,7 @@ const faqData = [
   },
   {
     q: "相談をリクエストすれば必ず相談できますか？",
-    a: "必ずとは限りません。公式サイトの「相談までの流れ」には「エージェントの状況やタイミングにより、すべてのリクエストにお応えできない場合があります」と記載されています。複数のエージェントに同時にリクエストを送ることはできます。また、利用規約では、会員登録は運営会社の審査・承認をもって完了すると定めています（2026年11月27日確認）。",
+    a: "必ずとは限りません。App Storeのアプリ説明には「エージェントの状況やタイミングにより、すべてのリクエストにお応えできない場合があります」と記載されています。公式トップページでも「あなたが、担当を選ぶ。担当も、あなたを選ぶ。」と、エージェント側も相談を引き受けるかを判断する仕組みであることを示しています。複数のエージェントに同時にリクエストを送ることはできます。また、利用規約第3条では、会員登録は運営会社の審査・承認をもって完了すると定めています（2026年12月27日確認）。",
   },
   {
     q: "今の勤務先に知られずに利用できますか？",
@@ -60,7 +60,7 @@ const faqData = [
   },
   {
     q: "CARINARの求人数や登録者数は公開されていますか？",
-    a: "2026年11月27日時点で、公式サイトに求人数・登録者数・在籍エージェント数の記載は見当たりません。当サイトでは、確認できない数値は掲載していません。客観的な指標として、運営会社が厚生労働省に登録している就職者数を本ページに掲載しています。",
+    a: "2026年12月27日時点で、公式サイトに求人数・登録者数・在籍エージェント数の記載は見当たりません。ただし、公式サイトではエージェント39名のプロフィールページが公開されていました（当サイト調べ）。当サイトでは、確認できない数値は掲載していません。客観的な指標として、運営会社が厚生労働省に登録している就職者数を本ページに掲載しています。",
   },
   {
     q: "CARINAR（キャリナー）の口コミ・評判はどうですか？",
@@ -138,7 +138,7 @@ export default function CarinarReview() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
             CARINAR（キャリナー）の評判・口コミは？特徴・料金・対応領域を公式情報で確認【2026年11月】
           </h1>
-          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月14日（公式サイト・利用規約・App Storeを12月14日に再確認。運営会社の会社概要・Googleマップ・厚生労働省「人材サービス総合サイト」は11月27日に確認）</p>
+          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月27日（公式トップページの作り替えに合わせて出典を更新し、エージェント39名の所属を集計。利用規約・App Storeは12月27日に再確認。運営会社の会社概要・Googleマップ・厚生労働省「人材サービス総合サイト」は11月27日に確認）</p>
           <p className="text-text-secondary leading-relaxed">
             CARINAR（キャリナー）は、ヤマトヒューマンキャピタル株式会社が運営する転職サービスです。
             相談したい転職エージェントを、アプリ上で経歴・支援事例・本人の動画を見て自分で選び、相談をリクエストする仕組みです。
@@ -218,7 +218,7 @@ export default function CarinarReview() {
 
         <h2>CARINARの仕組み：一般的な転職エージェントとの違い</h2>
         <p className="text-sm text-text-secondary mb-3">
-          公式サイトでは、既存の転職サービスとの違いを次の3点で説明しています。当サイトが公式の記載を整理したものです。
+          2026年11月27日時点の公式サイト（「WHY CARINAR」の節）では、既存の転職サービスとの違いを次のように説明していました。当サイトが公式の記載を整理したものです。この節は、2026年12月27日時点の公式トップページには掲載されていません。
         </p>
         <div className="overflow-x-auto mb-3">
           <table className="w-full text-sm border-collapse">
@@ -232,17 +232,21 @@ export default function CarinarReview() {
             <tbody>
               <tr><td className="px-3 py-2 border-b">担当者の決まり方</td><td className="px-3 py-2 border-b">転職エージェントに申し込むと、誰が担当になるかは選べない</td><td className="px-3 py-2 border-b">経歴・実績・動画を見て、求職者がエージェントを指名する</td></tr>
               <tr><td className="px-3 py-2 border-b">キャリア相談の中身</td><td className="px-3 py-2 border-b">一般論と求人票の説明で終わることがある</td><td className="px-3 py-2 border-b">志望する業界で働いていたエージェント本人に相談できる</td></tr>
-              <tr><td className="px-3 py-2 border-b">スカウト</td><td className="px-3 py-2 border-b">スカウトサイトでは定型のスカウトが大量に届く</td><td className="px-3 py-2 border-b">経歴に合ったスカウトだけが届く</td></tr>
             </tbody>
           </table>
         </div>
+        <p className="text-sm text-text-secondary mb-3">
+          2026年12月27日時点の公式トップページは「指名転職」を掲げ、「本当に行きたい会社は、スカウトを送ってこない」として、志望する会社の社長に推薦できるエージェントを指名する仕組みと説明しています。
+          掲載するエージェントは審査を通った人に限るとし、基準として「紹介する業界にエージェント本人が身を置いていた」「企業の社長と直接話し、経営を担う人を紹介してきた実績がある」「経歴・本人動画・支援事例を相談する前に見比べられる」の3点を示しています。審査の具体的な方法は公開されていません。
+          また、「あなたが、担当を選ぶ。担当も、あなたを選ぶ。」と、エージェント側も相談を引き受けるかを判断すると案内しています。
+        </p>
         <p className="text-sm text-text-secondary mb-3">
           利用規約では、CARINARに登録する「ヘッドハンター」を「人材を紹介または求職者に企業を紹介することを業としている、本サービスに登録を行う法人もしくは個人」と定義しています。
           つまり、CARINARで相談する相手は運営会社の社員とは限らず、外部の人材紹介会社やヘッドハンターである場合があります。
           相談するエージェントが決まったら、そのエージェントの所属会社と有料職業紹介事業の許可番号を、厚生労働省「人材サービス総合サイト」で確認することをおすすめします。
         </p>
         <p className="text-xs text-text-muted mb-8">
-          出典：<a href={OFFICIAL_URL} className="underline">CARINAR公式サイト「WHY CARINAR」</a>・<a href="https://carinar.com/terms" className="underline">利用規約 第1条</a>（2026年11月27日確認）。
+          出典：<a href={OFFICIAL_URL} className="underline">CARINAR公式サイト</a>（表は2026年11月27日時点の「WHY CARINAR」、表の後の説明は12月27日確認）・<a href="https://carinar.com/terms" className="underline">利用規約 第1条</a>（2026年12月27日確認）。
         </p>
 
         <h2>相談までの流れ</h2>
@@ -251,19 +255,20 @@ export default function CarinarReview() {
           <li><strong>アプリで相談したいエージェントを選ぶ：</strong>全エージェントの経歴・支援事例・動画を見て、リクエストを送ります。複数のエージェントに同時に送ることができます。</li>
           <li><strong>エージェント本人が承諾する：</strong>承諾後はチャットで直接やり取りし、日程を調整します。エージェントの状況やタイミングにより、すべてのリクエストに応じられない場合があると記載されています。</li>
           <li><strong>オンラインで相談する：</strong>費用はかかりません。転職の時期が決まっていない段階や、市場価値を知るための相談でも構わないと案内しています。</li>
+          <li><strong>必要に応じて転職活動へ進む：</strong>公式トップページでは「無理な転職斡旋なし」と案内しています。</li>
         </ol>
         <p className="text-sm text-text-secondary mb-3">
           勤務先を指定してプロフィールを非表示にする機能があり、会員登録後に設定できます。
           エージェントからの承諾や返信は、アプリのプッシュ通知で届くと案内されています。
         </p>
         <p className="text-xs text-text-muted mb-8">
-          出典：<a href={OFFICIAL_URL} className="underline">CARINAR公式サイト「相談までの流れ」「よくある質問」</a>・<a href="https://carinar.com/terms" className="underline">利用規約 第3条</a>（2026年11月27日確認）。上記は公式の案内であり、当サイトがサービスを利用して確かめた内容ではありません。
+          出典：<a href={OFFICIAL_URL} className="underline">CARINAR公式トップページ</a>・<a href="https://apps.apple.com/jp/app/id6760984116" className="underline">App Store「転職 キャリナー」アプリ説明</a>・<a href="https://carinar.com/terms" className="underline">利用規約 第3条</a>（2026年12月27日確認）。チャットでの日程調整、プッシュ通知、すべてのリクエストに応じられない場合がある旨は、App Storeのアプリ説明に記載されています。上記は公式の案内であり、当サイトがサービスを利用して確かめた内容ではありません。
         </p>
 
         <h2>公式サイトに掲載されているエージェントの例</h2>
         <p className="text-sm text-text-secondary mb-3">
           2026年12月14日時点の公式トップページには、{agentTotal}名のエージェントの氏名と一言紹介（前職や実績）が表示されています。
-          一言紹介の種類で当サイトが分類すると、次のとおりです。所属先の会社は、詳しく紹介されている一部の方を除いてトップページには書かれていません。
+          一言紹介の種類で当サイトが分類すると、次のとおりです。各エージェントの所属会社は、公式サイトのプロフィールページに記載されています（後述の集計をご覧ください）。
         </p>
         <div className="overflow-x-auto mb-3">
           <table className="w-full text-sm border-collapse">
@@ -287,12 +292,12 @@ export default function CarinarReview() {
         </div>
         <p className="text-sm text-text-secondary mb-3">
           コンサルティングファームと金融（証券・投資銀行・M&amp;A仲介）の出身者が{agentTotal}名中11名で、公式が案内する対象領域（M&amp;A・投資銀行・PEファンド・コンサルなど）と一致しています。
-          事業会社の出身者は3名で、マーケティングや営業職などでの転職を考えている方は、アプリで希望領域のエージェントが在籍しているかを先に確認することをおすすめします。
+          事業会社の出身者は3名で、マーケティング職やエンジニア職などでの転職を考えている方は、希望領域のエージェントが在籍しているかを先に確認することをおすすめします。
           表示される顔ぶれは変わる可能性があり、アプリには上記以外のエージェントが掲載されている場合もあります。
         </p>
         <p className="text-xs text-text-muted mb-4">出典：<a href={OFFICIAL_URL} className="underline">CARINAR公式トップページ</a>（2026年12月14日確認）。分類と集計は当サイトによるものです。</p>
         <p className="text-sm text-text-secondary mb-3">
-          このうち次の4名は、公式トップページで「トップ転職エージェント」として経歴つきで紹介されています。経歴と得意領域は、いずれも公式サイトの紹介文にもとづきます。
+          このうち次の5名は、公式トップページで経歴つきで紹介されています（2026年12月27日確認）。経歴と得意領域は、いずれも公式サイトの紹介文にもとづきます。
         </p>
         <div className="overflow-x-auto mb-3">
           <table className="w-full text-sm border-collapse">
@@ -308,15 +313,34 @@ export default function CarinarReview() {
               <tr><td className="px-3 py-2 border-b whitespace-nowrap">高野 秀敏</td><td className="px-3 py-2 border-b">インテリジェンス（現パーソルキャリア）、エージェントセブン創業を経て、キープレイヤーズ 代表取締役</td><td className="px-3 py-2 border-b">CxO・経営幹部／ファンド投資先社長／CTO・VPoE候補</td></tr>
               <tr><td className="px-3 py-2 border-b whitespace-nowrap">佐藤 鉄平</td><td className="px-3 py-2 border-b">監査法人トーマツ、リクルートエグゼクティブエージェント、KPMGコンサルティングを経て、バッテリー・コンサルティング</td><td className="px-3 py-2 border-b">戦略コンサル／総合コンサル／投資銀行・M&amp;A</td></tr>
               <tr><td className="px-3 py-2 border-b whitespace-nowrap">三原 卓也</td><td className="px-3 py-2 border-b">三井物産、ゴールドマン・サックス、ベイン・アンド・カンパニーを経て、ANDONE 代表取締役</td><td className="px-3 py-2 border-b">戦略コンサル／総合コンサル／PEファンド</td></tr>
+              <tr><td className="px-3 py-2 border-b whitespace-nowrap">堀江 大介</td><td className="px-3 py-2 border-b">元野村證券。ヤマトヒューマンキャピタル 代表取締役（運営会社）</td><td className="px-3 py-2 border-b">公式トップでは、ファンド業界への転職支援の事例とともに紹介</td></tr>
             </tbody>
           </table>
         </div>
         <p className="text-sm text-text-secondary mb-2">
-          掲載されている4名の所属先は、いずれも運営会社のヤマトヒューマンキャピタル株式会社とは別の会社です。
-          この点からも、CARINARは運営会社の社員だけでなく、外部のエージェントに相談するための場であることが分かります。
+          掲載されている5名のうち4名は、運営会社のヤマトヒューマンキャピタル株式会社とは別の会社に所属しており、1名は運営会社の代表取締役です。
+          CARINARは、運営会社の社員だけでなく外部のエージェントにも相談できる場であることが分かります。
           掲載内容は随時変わる可能性があるため、最新の在籍状況はアプリでご確認ください。
         </p>
-        <p className="text-xs text-text-muted mb-8">出典：<a href={OFFICIAL_URL} className="underline">CARINAR公式トップページ</a>（2026年11月27日確認。4名の掲載は12月14日にも確認）。</p>
+        <p className="text-xs text-text-muted mb-8">出典：<a href={OFFICIAL_URL} className="underline">CARINAR公式トップページ</a>（2026年11月27日確認。5名の掲載は12月27日に確認）。</p>
+
+        <h2 id="agents-all">プロフィールが公開されているエージェント39名の所属（当サイト集計）</h2>
+        <p className="text-sm text-text-secondary mb-3">
+          公式サイトでは、エージェントごとのプロフィールページ（所属会社・得意領域・支援事例の一部）が公開されています。2026年12月27日時点で公開されていた39名分の所属会社を当サイトで集計しました。
+        </p>
+        <div className="overflow-x-auto mb-3">
+          <table className="w-full text-sm border-collapse">
+            <thead><tr className="bg-gray-50"><th className="text-left px-3 py-2 border-b">所属</th><th className="text-right px-3 py-2 border-b">人数</th><th className="text-left px-3 py-2 border-b">補足</th></tr></thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">運営会社（ヤマトヒューマンキャピタル株式会社）</td><td className="text-right px-3 py-2 border-b">17名</td><td className="px-3 py-2 border-b">39名の約44%</td></tr>
+              <tr><td className="px-3 py-2 border-b">運営会社以外の人材紹介会社など</td><td className="text-right px-3 py-2 border-b">22名</td><td className="px-3 py-2 border-b">20社（bloom株式会社・タイグロンパートナーズ株式会社が各2名、ほかは1社1名）</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-text-secondary mb-3">
+          運営会社以外に所属するエージェントが半数を超えており、相談相手によって職業紹介を行う事業者が異なります。指名する前に、プロフィールで所属会社を確認し、必要に応じて厚生労働省「人材サービス総合サイト」でその会社の許可番号を確認することをおすすめします。
+        </p>
+        <p className="text-xs text-text-muted mb-8">出典：CARINAR公式サイトのエージェントプロフィールページ（39名分、2026年12月27日確認）。集計は当サイトによるもので、プロフィールは随時追加・変更されます。</p>
 
         <h2 id="cases">公式サイトに掲載されている支援事例6件（当サイト集計）</h2>
         <p className="text-sm text-text-secondary mb-3">
@@ -433,7 +457,7 @@ export default function CarinarReview() {
             <tbody>
               <tr>
                 <td className="px-3 py-2 border-b">App Store「転職 キャリナー」（提供元 YAMATO HUMAN CAPITAL, Inc.）</td>
-                <td className="px-3 py-2 border-b">平均4.6・評価9件（12月14日も同じ件数。本文付きの投稿4件：★5が1件・★4が2件・★3が1件、2026年4月8日〜5月20日）</td>
+                <td className="px-3 py-2 border-b">平均4.6・評価9件（12月14日も同じ件数。本文付きの投稿4件：★5が1件・★4が2件・★3が1件、2026年4月9日〜5月20日）</td>
                 <td className="px-3 py-2 border-b">「会社ごとの裏話」や業界の情勢、専門的な内容の解説が情報収集・勉強に役立つ（2件）、動画が止まらずに再生できる（1件）、見やすい（1件）。改善点として、メッセージがたまる一方で整理しにくいという指摘が1件ありました。転職サービスとしてはまだ利用していないと明記した投稿もあり、エージェントへの相談結果に触れた投稿はありませんでした。</td>
               </tr>
               <tr>

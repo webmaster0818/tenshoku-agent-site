@@ -22,7 +22,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: TITLE,
-  dateModified: "2026-12-14",
+  dateModified: "2026-12-27",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/be-marketer-career/" },
@@ -52,7 +52,7 @@ const faqData = [
   },
   {
     q: "マーケティング職が未経験でも登録できますか？",
-    a: "登録時の質問「マーケティングの実務経験は？」には「未経験」の選択肢があり、未経験でも登録はできます。ただし、公式サイトに掲載されている求人例10件のうち、応募条件に職種・業界不問と記載されたものは1件で、他はマーケティングや関連業務の実務経験を求めています。未経験の方が紹介を受けられる求人がどの程度あるかは、面談でご確認ください（2026年11月27日確認）。",
+    a: "公式サイトのよくある質問では、マーケティング未経験でも利用でき、未経験OKの求人もあると案内しています。2026年12月27日時点で公式の求人一覧に公開されている555件のうち、職種未経験OKとされている求人は201件でした（当サイト集計）。一方で、経験によっては紹介できる求人が限られる場合があり、合う求人がないときはその旨を伝えるとしています。公式のランディングページに掲載されている求人例10件では、応募条件に業界・職種不問と記載された求人は1件でした（2026年12月27日確認）。",
   },
   {
     q: "厚生労働省に登録された就職実績はありますか？",
@@ -71,8 +71,20 @@ const faqData = [
     a: "公式サイトのよくある質問では、求人の紹介を受けるには経験と希望を伺う面談（60分・オンライン）が必要で、平日夜・土曜も可能と案内しています。会員登録後は、担当者から面談の案内が届きます。条件に合う求人がない場合は、その旨を伝えるとしています（2026年12月14日確認）。",
   },
   {
+    q: "登録後、どのくらいで連絡が来ますか？電話はかかってきますか？",
+    a: "公式サイトのよくある質問では、登録したメールアドレスに翌営業日までに初回面談の案内を送り、必要に応じて電話をする場合もあると案内しています。履歴書と職務経歴書は面談までに用意すると支援が円滑に進みますが、用意がない場合は面談で一緒に作成できるとしています（2026年12月27日確認）。",
+  },
+  {
+    q: "スクール「Be Marketer School」の受講者でなくても利用できますか？",
+    a: "Be Marketer Careerは、同じ運営会社のスクール（Be Marketer School）とは別のサービスです。Careerの公式サイトのよくある質問と登録画面には、スクールの受講を利用の条件とする記載は見当たりませんでした。スクールの公式ページでは、卒業後の進み方の一つとしてCareerへの相談を案内しています。Web上の「Be Marketer」の口コミ・評判の多くはスクールについてのもので、転職支援の評価ではない点にご注意ください（2026年12月27日確認）。",
+  },
+  {
+    q: "公式サイトに載っている求人がすべてですか？",
+    a: "いいえ。公式サイトのよくある質問では、サイトに公開しているのは一部の求人で、そのほかの求人は会員登録と面談のあとに経験や希望に合わせて紹介すると案内しています。「募集終了」と表示された求人は年収や条件の参考として残しているもので、応募はできないとしています（2026年12月27日確認）。",
+  },
+  {
     q: "地方在住やリモート勤務を希望していても利用できますか？",
-    a: "公式サイトのよくある質問では、首都圏近郊の求人が最も多いものの、日本全国の求人があり、地方での就職と地方から首都圏への就職の両方が可能と案内しています。リモート可の求人もありますが、すべての求人がリモート可ではないと記載されています。公式サイトに掲載されている求人例10件の勤務地は、すべて東京です（2026年12月14日確認）。",
+    a: "公式サイトのよくある質問では、首都圏近郊の求人が最も多いものの、日本全国の求人があり、地方での就職と地方から首都圏への就職の両方が可能と案内しています。リモート可の求人もありますが、すべての求人がリモート可ではないと記載されています。公式の求人一覧で公開中の555件のうち、勤務地に東京都を含む求人は464件、東京都を含まない求人は91件でした（2026年12月27日確認・当サイト集計）。",
   },
   {
     q: "在職中の会社に知られずに利用できますか？",
@@ -129,6 +141,10 @@ const maxHigh = Math.max(...jobs.map((j) => j.max));
 const MHLW_URL =
   "https://jinzai.hellowork.mhlw.go.jp/JinzaiWeb/GICB102030.do?screenId=GICB102030&action=detail&detkey_Detail=13-%E3%83%A6-320110%2C1+++++";
 const OFFICIAL_URL = "https://be-marketer.com/career";
+const LP_URL = "https://be-marketer.com/career/002aa";
+const FAQ_URL = "https://be-marketer.com/career/faq";
+const JOBS_URL = "https://be-marketer.com/career/jobs";
+const SCOPE_URL = "https://be-marketer.com/career/scope";
 const NEWS_URL =
   "https://lifreed.com/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E8%81%B7%E7%89%B9%E5%8C%96%E3%81%AE%E8%BB%A2%E8%81%B7%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%82%B5%E3%83%BC%E3%83%93";
 
@@ -150,11 +166,11 @@ export default function BeMarketerCareerReview() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
             Be Marketer Career（ビーマーケターキャリア）の評判・口コミは？特徴・料金・対応職種を公式情報で確認【2026年11月】
           </h1>
-          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月14日（公式サイトを12月14日に再確認。運営会社の会社概要と発表・厚生労働省「人材サービス総合サイト」は11月27日に確認）</p>
+          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月27日（公式の求人一覧・よくある質問・取扱職種の範囲等を12月27日に確認。運営会社の会社概要と発表・厚生労働省「人材サービス総合サイト」は11月27日に確認）</p>
           <p className="text-text-secondary leading-relaxed">
             Be Marketer Career（ビーマーケターキャリア）は、東京都渋谷区のリフリード株式会社が運営するマーケティング職専門の転職エージェントです。
             2026年10月にサービスを開始しました。
-            本ページでは、運営会社・許可番号・求職者の費用・対応職種を公式サイトで確認し、公式サイトに掲載されている求人例10件の年収・勤務地を当サイトで集計しています。
+            本ページでは、運営会社・許可番号・求職者の費用・対応職種を公式サイトで確認し、公式の求人一覧で公開中の求人555件（2026年12月27日確認）の勤務地・年収・働き方を当サイトで集計しています。
           </p>
         </div>
 
@@ -175,7 +191,7 @@ export default function BeMarketerCareerReview() {
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
-              <span><strong>公式サイトの求人例10件は、すべて東京の求人です</strong>。年収の下限の中央値は{minMedian}万円、上限の中央値は{maxMedian}万円でした（当サイト集計）。</span>
+              <span><strong>公式の求人一覧で555件（268社）が公開されています</strong>。勤務地に東京都を含む求人が464件で、年収の下限の中央値は450万円、上限の中央値は700万円でした（2026年12月27日確認・当サイト集計）。</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
@@ -212,7 +228,7 @@ export default function BeMarketerCareerReview() {
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">有料職業紹介事業許可番号</th><td className="px-3 py-2 border-b">13-ユ-320110（許可年月日 令和8年10月1日）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">取扱職種・地域</th><td className="px-3 py-2 border-b">全職種／国内（法令上の取扱範囲）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">サービス開始日</th><td className="px-3 py-2 border-b">2026年10月6日</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">公式が案内する対象職種</th><td className="px-3 py-2 border-b">広告運用／SEO・コンテンツ／SNS／CRM・MA・データ分析／マーケティング企画・ブランド／EC・D2C／Webディレクター など</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">公式が案内する対象職種</th><td className="px-3 py-2 border-b">広告運用／SEO・コンテンツ／SNS／CRM・MA・データ分析／マーケティング企画・ブランド／EC・D2C／Webディレクター など。CMO・マネージャー・責任者候補の求人や、マーケティング企業のクリエイター・営業職（インサイドセールス・カスタマーサクセスなど）の求人もあると案内（2026年12月27日確認）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">求人の種類</th><td className="px-3 py-2 border-b">事業会社（インハウス）と広告代理店・マーケティング支援会社</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">求人数（公式表記）</th><td className="px-3 py-2 border-b">マーケティング職の求人票 1,800件（2026年10月現在、自社表記）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">求職者の費用</th><td className="px-3 py-2 border-b">無料（会員登録から入社まで）</td></tr>
@@ -230,7 +246,7 @@ export default function BeMarketerCareerReview() {
 
         <h2>公式サイトの求人例10件の集計（当サイト調べ）</h2>
         <p className="text-sm text-text-secondary mb-3">
-          公式サイトには「実際の求人をもとに、企業名を伏せて掲載」した求人例が10件掲載されています。当サイトで年収・勤務地・企業の種類を集計しました。
+          公式のランディングページには「実際の求人をもとに、企業名を伏せて掲載」した求人例が10件掲載されています（公式の求人一覧では企業名を公開しています）。当サイトで年収・勤務地・企業の種類を集計しました。
         </p>
         <div className="overflow-x-auto mb-3">
           <table className="w-full text-sm border-collapse">
@@ -263,7 +279,32 @@ export default function BeMarketerCareerReview() {
           <li><strong>応募条件：</strong>「社会人経験1年以上（業界・職種不問）」とする求人が1件あり、他の9件はマーケティングや関連業務の実務経験を求めています。</li>
         </ul>
         <p className="text-xs text-text-muted mb-8">
-          出典：<a href={OFFICIAL_URL} className="underline">Be Marketer Career 公式サイト「ご紹介している求人の例」</a>（2026年11月27日確認）。集計は当サイトによるもので、10件は公式が選んで掲載した例です。保有求人全体の傾向を示すものではありません。
+          出典：<a href={LP_URL} className="underline">Be Marketer Career 公式サイト「ご紹介している求人の例」</a>（2026年11月27日確認。12月27日に同じ10件の掲載を確認）。集計は当サイトによるもので、10件は公式が選んで掲載した例です。保有求人全体の傾向を示すものではありません。
+        </p>
+
+        <h2>公式の求人一覧で公開中の求人555件の集計（当サイト調べ）</h2>
+        <p className="text-sm text-text-secondary mb-3">
+          公式サイトの求人一覧では、2026年12月時点で555件（268社）の求人が企業名つきで公開されています。公式サイトは、サイトに載せている求人は一部で、そのほかの求人は会員登録と面談のあとに紹介すると案内しています。当サイトで公開中の555件を集計しました。
+        </p>
+        <div className="overflow-x-auto mb-3">
+          <table className="w-full text-sm border-collapse">
+            <tbody>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">公開中の求人</th><td className="px-3 py-2 border-b">555件・268社（募集終了の263件は参考として別に掲載）</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">企業の種類</th><td className="px-3 py-2 border-b">支援会社347件（約63％）・事業会社208件（約37％）</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">勤務地</th><td className="px-3 py-2 border-b">東京都を含む求人464件（約84％）、東京都を含まない求人91件。大阪府37件、愛知県15件、神奈川県14件など</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">年収</th><td className="px-3 py-2 border-b">下限の中央値450万円・上限の中央値700万円。上限が1,000万円以上の求人は127件</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">働き方</th><td className="px-3 py-2 border-b">リモートの記載あり237件（うちフルリモート8件）、フレックスの記載あり181件</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">職種未経験OK</th><td className="px-3 py-2 border-b">201件（約36％）</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">雇用形態</th><td className="px-3 py-2 border-b">正社員541件・契約社員14件</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">職種（件数上位）</th><td className="px-3 py-2 border-b">Web広告運用・SEO 161件、マーケティングコンサルタント85件、マーケティングディレクター・CMO 67件、販促企画・営業企画61件</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-text-secondary mb-3">
+          公式サイトは保有する求人票全体について「事業会社と広告代理店をほぼ半々」としていますが、公開中の求人では支援会社が約6割でした。勤務地は東京都が中心ですが、東京都以外の求人も公開されています。リモート・未経験OKなどは公式サイトの区分にもとづくもので、条件の詳細は求人ごとに異なります。
+        </p>
+        <p className="text-xs text-text-muted mb-8">
+          出典：<a href={JOBS_URL} className="underline">Be Marketer Career「マーケティング職の転職・求人一覧」</a>（2026年12月27日確認）。集計は当サイトによるもので、公開されている求人のみが対象です。非公開の求人は含みません。年収の中央値は、下限の記載がある549件・上限の記載がある553件で計算しています。
         </p>
 
         <h2>公式サイトに掲載されている数値の読み方</h2>
@@ -281,6 +322,7 @@ export default function BeMarketerCareerReview() {
             <tbody>
               <tr><td className="px-3 py-2 border-b">サービス登録者 7,130名</td><td className="px-3 py-2 border-b">Be Marketer全体（スクール・副業支援を含む）、2026年10月現在</td></tr>
               <tr><td className="px-3 py-2 border-b">マーケティング職の求人票 1,800件</td><td className="px-3 py-2 border-b">事業会社・広告代理店、2026年10月現在</td></tr>
+              <tr><td className="px-3 py-2 border-b">公開中の求人 555件・268社</td><td className="px-3 py-2 border-b">公式の求人一覧で公開している求人（2026年12月時点）。上記の求人票1,800件には非公開の求人も含まれます</td></tr>
               <tr><td className="px-3 py-2 border-b">お会いしたマーケター 1,800人以上</td><td className="px-3 py-2 border-b">Be Marketerサービス全体の累計（運営会社の発表ではスクールと副業支援の2事業で延べ1,815名）</td></tr>
             </tbody>
           </table>
@@ -289,6 +331,7 @@ export default function BeMarketerCareerReview() {
           登録者数と面談人数は、転職エージェントを開始する前のスクール・副業支援の実績を含む数値で、転職支援の実績ではありません。
           転職支援の実績を示す公的な数値として、厚生労働省「人材サービス総合サイト」には就職者数と6か月以内の離職者数が登録されますが、
           2026年11月27日時点でリフリード株式会社の欄は令和2年度から令和7年度まですべて「-」で、手数料・返戻金制度の欄も「未」表示です。許可から日が浅いため、実績が登録される前の段階です。
+          なお、運営会社は自社サイトの「取扱職種の範囲等」で、求人企業向けの返戻金制度（入社1か月以内の自己都合退職で紹介手数料の50％、3か月以内で30％を返金するなど）と、紹介手数料の上限（就職後1年間の賃金の50％、消費税別）を掲載しています（<a href={SCOPE_URL} className="underline">2026年12月27日確認</a>）。
         </p>
         <p className="text-xs text-text-muted mb-8">
           出典：<a href={OFFICIAL_URL} className="underline">Be Marketer Career 公式サイト</a>・<a href={NEWS_URL} className="underline">リフリード株式会社のお知らせ（2026年10月7日）</a>・<a href={MHLW_URL} rel="nofollow noopener" target="_blank" className="underline">厚生労働省「人材サービス総合サイト」</a>（令和8年11月1日現在の掲載情報）。いずれも2026年11月27日確認。
@@ -314,12 +357,14 @@ export default function BeMarketerCareerReview() {
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">リモート</th><td className="px-3 py-2 border-b">フルリモート可や週2日出社などの求人はあるが、すべての求人がリモート可ではない。出社条件は求人ごとに面談で伝える</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">在職中の利用</th><td className="px-3 py-2 border-b">本人の同意なく利用の事実を開示せず、許可なく在籍中の企業を含む求人企業へ経歴や個人情報を渡さない</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">併用・退会</th><td className="px-3 py-2 border-b">他の転職エージェントとの併用は可能。退会・配信停止はメールやチャットツールでいつでも連絡できる</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">登録後の連絡</th><td className="px-3 py-2 border-b">翌営業日までにメールで初回面談を案内。必要に応じて電話の場合もある。履歴書・職務経歴書がなくても面談で一緒に作成できる（2026年12月27日確認）</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">個人情報・苦情</th><td className="px-3 py-2 border-b">本人の請求があれば登録情報を開示し、事実と異なる内容は訂正（削除を含む）する。苦情の申出先は職業紹介責任者（03-4455-4758）（2026年12月27日確認）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">担当アドバイザー</th><td className="px-3 py-2 border-b">氏名は非公開。公式サイトでは「マーケティング歴10年以上」「フリーランス・転職支援サービスで5,000名以上の職務経歴書の添削とカウンセリングを実施」などの経験を持つアドバイザーが担当すると案内</td></tr>
             </tbody>
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          出典：<a href={OFFICIAL_URL} className="underline">Be Marketer Career 公式サイト「ご登録から入社までの流れ」「カウンセリングを担当するアドバイザー」「よくある質問」</a>（流れは2026年11月27日、表の内容は12月14日に確認）。上記は公式の案内であり、当サイトがサービスを利用して確かめた内容ではありません。
+          出典：<a href={LP_URL} className="underline">Be Marketer Career 公式サイト「ご登録から入社までの流れ」「カウンセリングを担当するアドバイザー」</a>・<a href={FAQ_URL} className="underline">「よくある質問」</a>・<a href={SCOPE_URL} className="underline">「取扱職種の範囲等」</a>（流れは2026年11月27日、表の内容は12月14日・27日に確認）。上記は公式の案内であり、当サイトがサービスを利用して確かめた内容ではありません。
         </p>
 
         <h2>同じマーケティング職特化のデジレカとの比較</h2>
@@ -402,11 +447,11 @@ export default function BeMarketerCareerReview() {
         </p>
         <ul className="space-y-1 text-sm text-text-secondary list-disc pl-5 mb-3">
           <li>紹介できる求人のうち、事業会社と広告代理店・支援会社の割合（公式は全体で「ほぼ半々」と案内）</li>
-          <li>希望する地域・リモート条件の求人が何件あるか（公式は全国に求人があると案内していますが、公式の求人例10件はすべて東京です）</li>
+          <li>希望する地域・リモート条件の求人が何件あるか（公開中の求人555件のうち、東京都を含まない求人は91件でした）</li>
           <li>担当者のマーケティング実務の経験と、スクール・副業支援との関係（転職支援だけを受けられるか）</li>
         </ul>
         <p className="text-xs text-text-muted mb-8">
-          出典：<a href="https://www.itreview.jp/products/be-marketer" rel="nofollow noopener" target="_blank" className="underline">ITreview「Be Marketer」</a>・<a href={MHLW_URL} rel="nofollow noopener" target="_blank" className="underline">厚生労働省「人材サービス総合サイト」</a>（2026年11月27日確認）・<a href={OFFICIAL_URL} className="underline">Be Marketer Career 公式サイト「相談した方の声」</a>（2026年12月14日確認）。口コミが確認でき次第、本ページに追記します。
+          出典：<a href="https://www.itreview.jp/products/be-marketer" rel="nofollow noopener" target="_blank" className="underline">ITreview「Be Marketer」</a>・<a href={MHLW_URL} rel="nofollow noopener" target="_blank" className="underline">厚生労働省「人材サービス総合サイト」</a>（2026年11月27日確認）・<a href={LP_URL} className="underline">Be Marketer Career 公式サイト「相談した方の声」</a>（2026年12月14日確認）。口コミが確認でき次第、本ページに追記します。
         </p>
 
         <h2>Be Marketer Careerが向いている人・他サービスと併用したい人</h2>
@@ -416,7 +461,7 @@ export default function BeMarketerCareerReview() {
             <ul className="space-y-1 text-sm text-text-secondary list-disc pl-4">
               <li>広告運用・SEO・SNS・CRMなどの実務経験があり、マーケティング職で転職したい人</li>
               <li>事業会社（インハウス）と広告代理店・支援会社の求人を比べたい人</li>
-              <li>東京の求人を中心に転職先を探している人（公式の求人例10件はすべて東京です）</li>
+              <li>東京の求人を中心に転職先を探している人（公開中の求人555件のうち464件が東京都を含みます）</li>
               <li>副業・業務委託も含めて働き方を相談したい人（同じBe Marketerの案件紹介サービスがあります）</li>
             </ul>
           </div>

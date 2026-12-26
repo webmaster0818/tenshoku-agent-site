@@ -34,7 +34,7 @@ const faqData = [
   },
   {
     q: "アサインはどんな人が対象ですか？",
-    a: "20代〜30代前半の若手ハイエンド層が中心です。職種としてはITエンジニア・営業・経理・コンサルティング経験者などが中心とされています。公式サイトでは30代〜40代を担当する「ミドル支援事業」の責任者も紹介されています(2026年12月15日確認)。35歳を超える方や、未経験からの転職を希望する方は、求人数の多い総合型エージェントとの併用をおすすめします。",
+    a: "公式サイトでは「20代・30代ハイエンド層に特化した転職エージェント」と案内しています。職種別の案内ページとして、コンサル転職・ITエンジニア転職などのページがあります。公式サイトでは30代〜40代を担当する「ミドル支援事業」の責任者も紹介されています(2026年12月27日確認)。40代以上の方や、未経験からの転職を希望する方は、求人数の多い総合型エージェントとの併用をおすすめします。",
   },
   {
     q: "コンサル業界志望でなくても利用できますか？",
@@ -42,11 +42,19 @@ const faqData = [
   },
   {
     q: "選考対策はどのように行われますか？",
-    a: "DiSC認定資格に基づく行動特性分析をもとに、一人ひとりに合わせたオーダーメイドの選考対策資料を作成し、模擬面接を複数回実施するとされています。テンプレート的な対策ではなく、本人の行動特性に沿った準備を重ねたい方に向いた進め方です。",
+    a: "公式サイトでは、応募者ごとに選考対策資料を作成し、その資料をもとに担当者が平均3回以上の面接対策を行うと案内しています。コンサル転職の案内ページでは、ケース面接を含めて平均3回以上の模擬面接を行うとしています(2026年12月27日確認)。",
   },
   {
     q: "アサインはどんな人に向いていますか？",
-    a: "「求人を紹介されるより先に、自分の価値観やキャリアの方向性を整理したい」という20代〜30代前半の方に向いています。転職ありきではなくキャリア支援として伴走してもらえるため、転職すべきかどうかの段階から相談したい方にも適しています。逆に、今すぐ大量の求人を比較したい方や未経験転職の方は、リクルートエージェントやdodaなど総合型の併用が現実的です。",
+    a: "「求人を紹介されるより先に、自分の価値観やキャリアの方向性を整理したい」という20代・30代の方に向いています。転職ありきではなくキャリア支援として伴走してもらえるため、転職すべきかどうかの段階から相談したい方にも適しています。逆に、今すぐ大量の求人を比較したい方や未経験転職の方は、リクルートエージェントやdodaなど総合型の併用が現実的です。",
+  },
+  {
+    q: "アサインの退会方法は？",
+    a: "転職サイト「ASSIGN」の利用規約第5条では、会員登録の解除を希望する場合は、同社所定の方法で申し出ると定めています(2026年12月27日確認)。具体的な手順は公式サイトで確認できなかったため、担当者または公式サイトの問い合わせ窓口でご確認ください。",
+  },
+  {
+    q: "転職エージェント「ASSIGN AGENT」と転職サイト「ASSIGN」は何が違いますか？",
+    a: "公式サイトでは、ASSIGN AGENTを担当者がキャリアプランを提案する転職エージェント、ASSIGNをキャリアに活きる強みを診断する転職サイト・アプリとして案内しています。App Storeの評価は、ASSIGN AGENTの利用者向けアプリが10件・平均4.4、転職サイトのアプリが1,327件・平均4.0です(2026年12月27日確認)。",
   },
 ];
 
@@ -84,12 +92,13 @@ export default function AssignReview() {
             アサイン(ASSIGN)の評判・口コミ｜第三者の口コミ6件の内容と面談の流れ
           </h1>
           <p className="text-text-secondary leading-relaxed">
-            ASSIGN AGENT(アサイン)は、株式会社アサインが運営する20代〜30代前半の若手ハイエンド層向け転職エージェントです。
+            ASSIGN AGENT(アサイン)は、株式会社アサインが運営する20代・30代のハイエンド層向け転職エージェントです。
             最大の特徴は、<strong>初回面談で求人紹介をしない</strong>点です。経験・価値観・目指す将来像を丁寧にヒアリングし、
             価値観を軸にしたキャリアプランを提案したうえで、本人が納得してから案件選定に進みます。
             第三者の口コミサイトの口コミは6件・平均3.4点で、キャリアプランの提案を評価する声と、
             紹介先の偏りや不合格後の支援を気にする声の両方があります（2026年12月15日確認）。
           </p>
+          <p className="text-xs text-text-muted mt-3">最終更新: 2026年12月27日（対象年代・選考対策・受賞・入社後の支援を公式サイトで再確認）</p>
         </div>
 
         <AgentHero slug="assign" />
@@ -109,11 +118,15 @@ export default function AssignReview() {
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
-              <span><strong>対象は20代〜30代前半の経験者</strong>(若手ハイエンド層)です。ITエンジニア・営業・経理・コンサル経験者が中心です。</span>
+              <span><strong>対象は20代・30代のハイエンド層</strong>(公式表記)です。コンサル転職・ITエンジニア転職などの職種別の案内があります。</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
               <span><strong>求職者の利用は無料です</strong>。有料職業紹介(企業側成功報酬モデル)の許可を受けた正規事業者です。</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
+              <span><strong>初回からすぐに多くの求人を比べたい方には向きません</strong>。初回面談はキャリアプランの提案が中心のため、求人数の多い総合型エージェントとの併用をおすすめします。</span>
             </li>
           </ul>
         </div>
@@ -121,7 +134,7 @@ export default function AssignReview() {
         {/* Summary Stats */}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-10">
           {[
-            { label: "対象年代", value: "20代〜30代前半" },
+            { label: "対象年代", value: "20代・30代" },
             { label: "サービス形態", value: "エージェント型" },
             { label: "料金", value: "無料" },
             { label: "支援スタイル", value: "キャリア支援型" },
@@ -143,22 +156,22 @@ export default function AssignReview() {
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">設立</th><td className="px-3 py-2 border-b">2016年12月27日(資本金1,000万円・従業員数250人)</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">所在地</th><td className="px-3 py-2 border-b">東京本社：東京都千代田区霞が関3丁目2-5／大阪支社：大阪府大阪市北区梅田3丁目2-123</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">許可番号</th><td className="px-3 py-2 border-b">有料職業紹介事業 13-ユ-308560</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">対象</th><td className="px-3 py-2 border-b">20代〜30代前半の若手ハイエンド層(ITエンジニア・営業・経理・コンサル経験者が中心)</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">対象</th><td className="px-3 py-2 border-b">20代・30代のハイエンド層(公式表記)。30代〜40代を担当するミドル支援事業の責任者も公式サイトで紹介されています</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">料金</th><td className="px-3 py-2 border-b">求職者は無料(企業側成功報酬モデルが標準)</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">特徴</th><td className="px-3 py-2 border-b">初回面談は求人紹介なし・価値観を軸としたキャリアプラン提案・DiSC認定資格に基づくオーダーメイド選考対策</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">特徴</th><td className="px-3 py-2 border-b">初回面談は求人紹介なし・価値観を軸としたキャリアプラン提案・個別の選考対策資料と平均3回以上の面接対策・担当者が企業と求職者の双方を担当する両面型</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">公表実績</th><td className="px-3 py-2 border-b">キャリアプランの累計提供実績57,543人・登録者数100万人突破(いずれも同社公表)</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">関連事業</th><td className="px-3 py-2 border-b">ASSIGN(転職サイト)／ASSIGN AGENT／ASSIGN新卒／ASSIGN ACADEMY(コーチング)／ASSIGN MEDIA</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">面談形式</th><td className="px-3 py-2 border-b">初回30分〜1時間・二回目1時間。公式のサービス案内にはオンライン・来社の区別の記載がないため、予約時にご確認ください</td></tr>
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-text-muted mb-8">出典：株式会社アサイン公式「企業概要」「エージェント」(会社名・設立・資本金・従業員数・所在地・面談時間・累計提供実績は2026年12月15日確認、許可番号・選考対策の認定資格などその他の項目は2026年7月20日確認)。</p>
+        <p className="text-xs text-text-muted mb-8">出典：株式会社アサイン公式「企業概要」「エージェント」(会社名・設立・資本金・従業員数・所在地・面談時間・累計提供実績は2026年12月15日、対象・特徴・許可番号は2026年12月27日に確認)。</p>
 
         {/* 3大特徴 */}
         <h2>アサインの3大特徴「転職支援ではなくキャリア支援」</h2>
         <p>
           ASSIGN AGENTが多くの転職エージェントと異なるのは、支援の起点が「求人」ではなく<strong>「キャリアプラン」</strong>にあることです。
-          公式・提携プログラム資料で示されている特徴は次の3点です。
+          公式サイトで示されている特徴は次の3点です。
         </p>
         <div className="space-y-4 mb-8">
           <div className="card-hover p-5">
@@ -178,11 +191,10 @@ export default function AssignReview() {
             </p>
           </div>
           <div className="card-hover p-5">
-            <h3 className="font-bold text-navy mb-1">3. DiSC認定資格に基づくオーダーメイド選考対策</h3>
+            <h3 className="font-bold text-navy mb-1">3. 個別の選考対策資料と平均3回以上の面接対策</h3>
             <p className="text-sm text-text-secondary leading-relaxed">
-              DiSC認定資格に基づく行動特性分析を用いて、一人ひとりに合わせた<strong>オーダーメイドの選考対策資料</strong>を作成します。
-              模擬面接も複数回実施されます。汎用的な面接テクニックではなく、
-              自分の行動特性を踏まえた選考準備を重ねられる点が強みです。
+              公式サイトでは、応募者ごとに<strong>選考対策資料</strong>を作成し、その資料をもとに担当者が平均3回以上の面接対策を行うと案内しています。
+              コンサル転職の案内ページでは、ケース面接を含めて平均3回以上の模擬面接を行うとしています（2026年12月27日確認）。
             </p>
           </div>
         </div>
@@ -191,16 +203,18 @@ export default function AssignReview() {
         <h2>アサインの受賞歴(いずれも同社公称)</h2>
         <p>
           株式会社アサインは、以下の受賞歴・実績を公称しています。
-          受賞歴は同社の公表情報の範囲で紹介します。第三者の口コミサイトでの評価は、次の節に取得日とあわせて掲載しています。2025年・2026年の受賞は2026年12月15日、2021年以前の受賞は2026年7月20日に確認しました。
+          受賞歴は同社の公表情報の範囲で紹介します。第三者の口コミサイトでの評価は、次の節に取得日とあわせて掲載しています。2024年以降の受賞は2026年12月15日・27日、2021年以前の受賞は2026年7月20日に確認しました（2021年以前の受賞は、2026年12月27日時点の公式の「エージェント」ページとトップページには記載がありません）。
         </p>
         <ul className="mb-8">
           <li>2025年・2026年 JAPAN HEADHUNTER AWARDS 会員満足度部門MVP(所属エージェント1名の受賞・公称)</li>
           <li>2026年 EYストラテジー・アンド・コンサルティング Most Successful Placement Agency部門 最優秀企業賞(公称)</li>
           <li>2025年・2026年 ベイカレント・コンサルティング MOST VALUABLE AGENT(公称)</li>
           <li>2025年 ノースサンド RECRUITER AWARDS キャリア採用部門 第一位(公称)</li>
+          <li>2024年 日立製作所 HITACHI TOP10 AGENTS(公称)</li>
+          <li>人材紹介コンサルティング会社100選 選出(公称・公式トップページ)</li>
           <li>2021年 Bizreach 全部門総合MVP(公称)</li>
           <li>2020年 Bizreach コンサルティング部門MVP(公称)</li>
-          <li>外資系転職Liiga 転職支援実績No.1(公称)</li>
+          <li>外資系転職Liiga 最優秀エージェント(公称・公式トップページの現行表記)</li>
           <li>マイナビ Matching of The Year 2019(公称)</li>
         </ul>
 
@@ -255,6 +269,36 @@ export default function AssignReview() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">出典：<a href="https://assign-inc.com/agent/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">ASSIGN AGENT公式サイト</a>(2026年12月15日確認)。公式の8段階の案内と支援内容の説明を、当サイトで7段階にまとめています。</p>
+        <p className="text-sm text-text-secondary mb-8">
+          入社後の支援として、公式サイトでは、希望に応じた3ヶ月ごとの定期キャリア面談のほか、職種別の勉強会・交流会を年間50回以上開催し、上場企業の役員が登壇する限定のキャリア講演に招待すると案内しています（<a href="https://assign-inc.com/agent/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式・2026年12月27日確認</a>）。
+        </p>
+
+        <h2>ASSIGN AGENTと転職サイト・アプリ「ASSIGN」の違い</h2>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead><tr className="bg-gray-50 text-left"><th className="px-3 py-2 border-b">項目</th><th className="px-3 py-2 border-b">ASSIGN AGENT（転職エージェント）</th><th className="px-3 py-2 border-b">ASSIGN（転職サイト・アプリ）</th></tr></thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">公式の案内</td><td className="px-3 py-2 border-b">担当者との面談でキャリアプランの提案を受ける</td><td className="px-3 py-2 border-b">キャリアに活きる強みを診断し、求人を探す</td></tr>
+              <tr><td className="px-3 py-2 border-b">App Storeの評価</td><td className="px-3 py-2 border-b">利用者向けアプリ：10件・平均4.4</td><td className="px-3 py-2 border-b">アプリ：1,327件・平均4.0</td></tr>
+              <tr><td className="px-3 py-2 border-b">料金</td><td className="px-3 py-2 border-b">無料</td><td className="px-3 py-2 border-b">無料</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">出典：<a href="https://assign-inc.com/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">株式会社アサイン公式サイト</a>、App Store「<a href="https://apps.apple.com/jp/app/id6759761617" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">アサインエージェント - ご利用者様向けアプリケーション -</a>」「<a href="https://apps.apple.com/jp/app/id1450608857" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">アサイン - 若手ハイエンドのキャリアプラットフォーム</a>」（いずれも2026年12月27日確認）。App Storeの評価は件数と平均のみで、エージェントの利用者全体の評価を示すものではありません。Web上の「アサイン 評判」の検索結果には、社員の口コミサイト（OpenWorkなど）も表示されますが、これらは同社で働く社員の評価で、転職サービスの利用者の評価ではありません。</p>
+
+        <h2>アサインとハイクラス向けサービスの違い</h2>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead><tr className="bg-gray-50 text-left"><th className="px-3 py-2 border-b">サービス</th><th className="px-3 py-2 border-b">形態</th><th className="px-3 py-2 border-b">主な対象</th></tr></thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">ASSIGN AGENT</td><td className="px-3 py-2 border-b">両面型の転職エージェント（担当者が企業と求職者の双方を担当）</td><td className="px-3 py-2 border-b">20代・30代のハイエンド層</td></tr>
+              <tr><td className="px-3 py-2 border-b"><Link href="/review/jac/" className="text-teal underline">JACリクルートメント</Link></td><td className="px-3 py-2 border-b">コンサルタント型の転職エージェント（一人のコンサルタントが企業と転職希望者の双方を担当）</td><td className="px-3 py-2 border-b">職務経験のあるハイクラス層</td></tr>
+              <tr><td className="px-3 py-2 border-b"><Link href="/review/bizreach/" className="text-teal underline">ビズリーチ</Link></td><td className="px-3 py-2 border-b">スカウト型の転職サービス（登録後に審査あり）</td><td className="px-3 py-2 border-b">管理職・スペシャリスト・グローバル人材</td></tr>
+              <tr><td className="px-3 py-2 border-b"><Link href="/review/myvision/" className="text-teal underline">MyVision</Link></td><td className="px-3 py-2 border-b">コンサル業界特化の転職エージェント</td><td className="px-3 py-2 border-b">コンサルティングファームへの転職希望者</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">出典：ASSIGN AGENTは同社公式サイト（2026年12月27日確認）。JACリクルートメント・ビズリーチ・MyVisionは当サイトの各解説ページの基本データ（各社公式サイトで確認した内容）です。</p>
 
         {/* 向いている人・向いていない人 */}
         <h2>アサインが向いている人・向いていない人</h2>
@@ -262,17 +306,17 @@ export default function AssignReview() {
           <div className="card-hover p-5">
             <h3 className="font-bold text-navy mb-2">アサインが向いている人</h3>
             <ul className="space-y-1 text-sm text-text-secondary list-disc pl-4">
-              <li>20代〜30代前半で、ITエンジニア・営業・経理・コンサルなどの実務経験がある方</li>
+              <li>20代・30代で、コンサル・ITエンジニアなどの実務経験があり、ハイクラスの転職を考えている方</li>
               <li>求人を見る前に、自分の価値観やキャリアの方向性を整理したい方</li>
               <li>「転職すべきかどうか」の段階から伴走してほしい方</li>
-              <li>行動特性分析に基づく個別の選考対策・模擬面接を重ねたい方</li>
+              <li>個別の選考対策資料をもとに、面接対策を複数回受けたい方</li>
               <li>コンサル的な思考でキャリアプランのアドバイスを受けたい方</li>
             </ul>
           </div>
           <div className="card-hover p-5">
             <h3 className="font-bold text-navy mb-2">他サービスの方が合う人</h3>
             <ul className="space-y-1 text-sm text-text-secondary list-disc pl-4">
-              <li>35歳を超える方は、希望に合う求人があるかを予約時にご確認ください(対象は20代〜30代前半が中心ですが、公式サイトでは30代〜40代を担当する「ミドル支援事業」の責任者も紹介されています)</li>
+              <li>40代以上の方は、希望に合う求人があるかを予約時にご確認ください(対象は20代・30代が中心ですが、公式サイトでは30代〜40代を担当する「ミドル支援事業」の責任者も紹介されています)</li>
               <li>未経験からの転職を希望する方には、未経験向けサービスの利用をおすすめします</li>
               <li>できるだけ多くの求人を比較検討したい方 →<Link href="/review/recruit-agent/" className="text-teal underline">リクルートエージェント</Link>や<Link href="/review/doda/" className="text-teal underline">doda</Link>の併用をおすすめします</li>
               <li>マーケティング職特化の支援を受けたい方 →<Link href="/review/digireka/" className="text-teal underline">デジレカ</Link>が候補です</li>
@@ -302,8 +346,8 @@ export default function AssignReview() {
         <p>
           ASSIGN AGENT(アサイン)は、初回面談で求人を紹介せず、経験・価値観・目指す将来像から
           キャリアプランを描くことを起点にした<strong>「転職支援ではなくキャリア支援」</strong>のサービスです。
-          創業メンバー全員がコンサルティングファーム出身で、DiSC認定資格に基づくオーダーメイドの選考対策も受けられます。
-          対象は20代〜30代前半の若手ハイエンド層が中心のため、該当する方は無料相談から、
+          創業メンバー全員がコンサルティングファーム出身で、個別の選考対策資料をもとにした平均3回以上の面接対策も受けられます。
+          対象は20代・30代のハイエンド層が中心のため、該当する方は無料相談から、
           該当しない方は総合型エージェントとの併用から始めるのが現実的です。
         </p>
 
