@@ -95,6 +95,7 @@ const faq = [
 const related: [string, string][] = [
   ["レバウェル介護の評判", "/review/levwell-kaigo/"],
   ["ジョブソエルの評判", "/review/jobsoelu/"],
+  ["マイナビ介護職の評判", "/review/mynavi-kaigoshoku/"],
   ["看護roo!転職の評判", "/review/kangoroo/"],
   ["転職エージェントの選び方", "/knowledge/how-to-choose/"],
   ["転職サイトGreenの評判", "/review/green/"],

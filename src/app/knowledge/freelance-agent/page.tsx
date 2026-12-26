@@ -245,6 +245,7 @@ export default function Page() {
           <li><Link href="/review/pe-bank/" className={link}>PE-BANKの評判（手数料と公開案件の内訳）</Link></li>
           <li><Link href="/review/eba-freelance/" className={link}>EBAフリーランス</Link></li>
           <li><Link href="/review/midworks/" className={link}>Midworksの新着案件200件の単価と報酬保障の条件</Link></li>
+          <li><Link href="/review/findy-freelance/" className={link}>Findy Freelanceの評判（公開案件522件の単価・リモート・稼働日数）</Link></li>
           <li><Link href="/review/webfree/" className={link}>ウェブフリの評判・料金（Web未経験者向けの有料フリーランス育成スクール）</Link></li>
         </ul>
 
