@@ -19,11 +19,11 @@ const ranking = [
   { rank: 1, slug: "jpower", name: "電源開発(J-POWER)", salary: "約1,188万円", term: "2026年3月期", note: "収録9社でトップです。全国区の卸電力(水力・石炭火力)と海外発電を手がけています。", field: "卸電力" },
   { rank: 2, slug: "chubu-electric", name: "中部電力", salary: "約945万円", term: "2026年3月期", note: "旧一般電気事業者で最高水準です。火力事業はJERAに統合されています。", field: "電力" },
   { rank: 3, slug: "kepco", name: "関西電力", salary: "約938万円", term: "2026年3月期", note: "原子力比率が高い会社です。前期973万円からは▼35万円となりました。", field: "電力" },
-  { rank: 4, slug: "tepco", name: "東京電力HD", salary: "約882万円", term: "2026年3月期", note: "国内最大のグループです。HD単体は平均45.1歳・勤続22.1年と年齢構成が高い点にご留意ください。", hd: true, field: "電力" },
+  { rank: 4, slug: "tepco", name: "東京電力HD", salary: "約882万円", term: "2026年3月期", note: "東京電力グループの持株会社です。HD単体は平均45.1歳・勤続22.1年と年齢構成が高い点にご留意ください。", hd: true, field: "電力" },
   { rank: 5, slug: "tohoku-electric", name: "東北電力", salary: "約872万円", term: "2026年3月期", note: "東北6県と新潟を基盤とする広域事業者です。2年で+93万円上昇しました。", field: "電力" },
-  { rank: 6, slug: "osaka-gas", name: "大阪ガス", salary: "約845万円", term: "2026年3月期", note: "直近期に+107万円上昇し、都市ガスで首位となりました。Daigasグループの中核企業です。", field: "都市ガス" },
+  { rank: 6, slug: "osaka-gas", name: "大阪ガス", salary: "約845万円", term: "2026年3月期", note: "直近期に+107万円上昇し、収録した都市ガス3社で最も高くなりました。Daigasグループの中核企業です。", field: "都市ガス" },
   { rank: 7, slug: "kyuden", name: "九州電力", salary: "約842万円", term: "2026年3月期", note: "原子力発電所の再稼働が先行しています。2年で+90万円上昇しました。", field: "電力" },
-  { rank: 8, slug: "tokyo-gas", name: "東京ガス", salary: "約784万円", term: "2026年3月期", note: "都市ガス最大手です。電力小売・海外LNGも展開しています。", field: "都市ガス" },
+  { rank: 8, slug: "tokyo-gas", name: "東京ガス", salary: "約784万円", term: "2026年3月期", note: "首都圏を中心に都市ガスを供給する会社です。電力小売・海外LNGも展開しています。", field: "都市ガス" },
   { rank: 9, slug: "toho-gas", name: "東邦ガス", salary: "約733万円", term: "2026年3月期", note: "2年で+143万円と伸びていますが、2026年3月期から再雇用者を算出対象から除いており、同じ基準で再算出した対前期増減率は4.4%です（有価証券報告書、2026年10月19日確認）。平均年齢は41.4歳と若い構成です。", field: "都市ガス" },
 ];
 

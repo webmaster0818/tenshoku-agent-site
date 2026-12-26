@@ -65,7 +65,7 @@ export default function CompanyCareer() {
         <p className="text-xs text-text-muted mb-6">野村総合研究所（NRI） 公式サイトのスクリーンショット(2026年9月16日取得)。最新の情報は公式サイトをご確認ください。</p>
         <div className="bg-warm-gray rounded-2xl p-6 sm:p-8 mb-8">
           <p className="text-text-secondary leading-relaxed">
-            野村総合研究所（NRI）（証券コード4307・東証プライム）は、コンサルティングとシステム開発（SI）を一体で提供する、国内最大手級のシンクタンク／IT企業です。金融・流通・公共など幅広い産業のDXを担っています。
+            野村総合研究所（NRI）（証券コード4307・東証プライム）は、コンサルティングとシステム開発（SI）を一体で提供する、シンクタンク／IT企業です。金融・流通・公共など幅広い産業のDXを担っています。
             本記事では、有価証券報告書などの公開一次データをもとに、平均年収・中途採用の状況・選考の考え方を客観的に整理します。
           </p>
         </div>
@@ -101,7 +101,7 @@ export default function CompanyCareer() {
                 { label: "社名", value: '野村総合研究所（NRI）' },
                 { label: "証券コード", value: '4307（東証プライム）' },
                 { label: "本社", value: '東京都千代田区' },
-                { label: "事業内容", value: 'コンサルティングとITソリューションを両輪とする国内最大手級のシンクタンク／SIer' },
+                { label: "事業内容", value: 'コンサルティングとITソリューションを両輪とするシンクタンク／SIer' },
                 { label: "平均年間給与", value: "約1,332万円（2026年3月期・有価証券報告書／提出会社）" },
                 { label: "平均年齢", value: "約39.7歳（同・提出会社）" },
                 { label: "平均勤続年数", value: "約13.7年（同・提出会社）" },

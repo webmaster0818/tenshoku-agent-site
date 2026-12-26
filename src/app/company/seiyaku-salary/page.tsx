@@ -17,12 +17,12 @@ export const metadata: Metadata = {
 // 年収は各社ページ掲載の有価証券報告書で検証した数値（決算期付き）。各社ページと必ず一致させること。
 const ranking = [
   { rank: 1, slug: "chugai", name: "中外製薬", salary: "約1,350万円", term: "2025年12月期", note: "直近期に+143万円の大幅上昇となり、製薬収録8社でトップです。ロシュ傘下で、抗体医薬に強みがあります。", hd: false, field: "バイオ・抗体" },
-  { rank: 2, slug: "takeda", name: "武田薬品工業", salary: "約1,144万円", term: "2026年3月期", note: "国内最大手のグローバル製薬企業です。2年連続で上昇しています。", hd: false, field: "総合・グローバル" },
+  { rank: 2, slug: "takeda", name: "武田薬品工業", salary: "約1,144万円", term: "2026年3月期", note: "世界各国で事業を展開する製薬企業です。2年連続で上昇しています。", hd: false, field: "総合・グローバル" },
   { rank: 3, slug: "astellas", name: "アステラス製薬", salary: "約1,131万円", term: "2026年3月期", note: "がん・泌尿器に強みを持ち、遺伝子治療など新規モダリティに投資しています。", hd: false, field: "総合" },
   { rank: 4, slug: "eisai", name: "エーザイ", salary: "約1,123万円", term: "2026年3月期", note: "認知症薬レカネマブが事業の柱です。平均勤続18.5年の長期就業型です。", hd: false, field: "神経・がん" },
   { rank: 5, slug: "daiichisankyo", name: "第一三共", salary: "約1,097万円", term: "2026年3月期", note: "ADC(エンハーツ)でがん領域が急伸しています。平均勤続19.9年は収録8社で最長です。", hd: false, field: "がん・ADC" },
   { rank: 6, slug: "ono-yakuhin", name: "小野薬品工業", salary: "約1,093万円", term: "2026年3月期", note: "オプジーボによるがん免疫領域が主力です。なお、有価証券報告書の注記によると、2026年3月期から基準外賃金を含めて算出されているため、前期以前の値との単純な比較はできません。", hd: false, field: "がん免疫" },
-  { rank: 7, slug: "shionogi", name: "塩野義製薬", salary: "約1,030万円", term: "2026年3月期", note: "感染症のリーディングカンパニーです。2025年3月期から法定外福利厚生を含む値に変わっているため、2024年3月期以前との単純な比較はできません。", hd: false, field: "感染症" },
+  { rank: 7, slug: "shionogi", name: "塩野義製薬", salary: "約1,030万円", term: "2026年3月期", note: "感染症領域の医薬品を主力の一つとする会社です。2025年3月期から法定外福利厚生を含む値に変わっているため、2024年3月期以前との単純な比較はできません。", hd: false, field: "感染症" },
   { rank: 8, slug: "otsuka-hd", name: "大塚ホールディングス", salary: "約1,000万円", term: "2025年12月期", note: "大塚製薬・大鵬薬品等の持株会社です。HD単体は少数精鋭の本社機能の数値です。", hd: true, field: "医薬+NC" },
 ];
 

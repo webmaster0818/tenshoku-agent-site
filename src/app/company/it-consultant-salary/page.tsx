@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 
 // 年収は各社ページ掲載の有価証券報告書で検証した数値（決算期付き）。各社ページと必ず一致させること。
 const ranking = [
-  { rank: 1, slug: "nri", name: "野村総合研究所（NRI）", salary: "約1,332万円", term: "2026年3月期", note: "コンサル＋SIの国内最大手級です。単体7,982名と母集団が大きく、代表性の高い値です。", hd: false, field: "コンサル・SI" },
+  { rank: 1, slug: "nri", name: "野村総合研究所（NRI）", salary: "約1,332万円", term: "2026年3月期", note: "コンサルティングとシステム開発を一体で手がける会社です。単体7,982名と母集団が大きく、代表性の高い値です。", hd: false, field: "コンサル・SI" },
   { rank: 2, slug: "baycurrent", name: "ベイカレント", salary: "約1,331万円", term: "2026年2月期", note: "総合コンサルで、平均31.3歳でこの水準です。持株会社化により単体の母集団が変動している点にご留意ください。", hd: true, field: "総合コンサル" },
   { rank: 3, slug: "obic", name: "オービック", salary: "約1,129万円", term: "2026年3月期", note: "業務ソフト「OBIC7」の開発・導入を手がける、高収益で知られるSIerです。", hd: false, field: "SI・業務ソフト" },
   { rank: 4, slug: "dentsu-soken", name: "電通総研", salary: "約1,125万円", term: "2025年12月期", note: "旧・電通国際情報サービスです。コンサルとシステム開発を手がけています。", hd: false, field: "コンサル・SI" },

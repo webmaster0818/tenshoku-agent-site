@@ -22,7 +22,7 @@ const ranking = [
   { rank: 4, slug: "tokyo-metro", name: "東京メトロ", salary: "約836万円", term: "2026年3月期", note: "2024年10月に上場しました。地下鉄9路線を運営し、平均勤続18.1年の安定した構成です。", hd: false, field: "地下鉄" },
   { rank: 5, slug: "odakyu", name: "小田急電鉄", salary: "約827万円", term: "2026年3月期", note: "平均勤続22.0年は収録8社で最長であり、長期就業型の構成です。", hd: false, field: "私鉄(関東)" },
   { rank: 6, slug: "kintetsu-ghd", name: "近鉄グループHD", salary: "約822万円", term: "2026年3月期", note: "日本最長の私鉄路線網に加え、国際物流(近鉄エクスプレス)も展開しています。", hd: true, field: "私鉄(関西)" },
-  { rank: 7, slug: "jr-east", name: "JR東日本", salary: "約819万円", term: "2026年3月期", note: "国内最大の鉄道会社です。Suica経済圏を拡大中で、2年で+94万円上昇しています。", hd: false, field: "JR" },
+  { rank: 7, slug: "jr-east", name: "JR東日本", salary: "約819万円", term: "2026年3月期", note: "東日本エリアの在来線・新幹線を運営する会社です。Suica経済圏を拡大中で、2年で+94万円上昇しています。", hd: false, field: "JR" },
   { rank: 8, slug: "jr-west", name: "JR西日本", salary: "約727万円", term: "2026年3月期", note: "山陽新幹線と関西都市圏を担います。平均37.4歳の若い構成で、2年連続で上昇しています。", hd: false, field: "JR" },
 ];
 

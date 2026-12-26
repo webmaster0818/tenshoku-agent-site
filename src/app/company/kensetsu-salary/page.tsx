@@ -23,7 +23,7 @@ const ranking = [
   { rank: 5, slug: "shimizu", name: "清水建設", salary: "約1,043万円", term: "2026年3月期", note: "スーパーゼネコンの一つで、3年連続で上昇しています。", field: "スーパーゼネコン" },
   { rank: 6, slug: "haseko", name: "長谷工コーポレーション", salary: "約1,039万円", term: "2026年3月期", note: "マンション建設に特化しています。平均年齢39.4歳は収録9社で最年少です。", field: "マンション特化" },
   { rank: 7, slug: "toda", name: "戸田建設", salary: "約1,038万円", term: "2026年3月期", note: "2年で+197万円上昇しました。医療・教育建築の実績で知られています。", field: "準大手" },
-  { rank: 8, slug: "penta-ocean", name: "五洋建設", salary: "約935万円", term: "2026年3月期", note: "港湾・海洋土木(マリコン)の国内最大手で、洋上風力に強みがあります。", field: "マリコン" },
+  { rank: 8, slug: "penta-ocean", name: "五洋建設", salary: "約935万円", term: "2026年3月期", note: "港湾・海洋土木(マリコン)を主力とする会社で、洋上風力に強みがあります。", field: "マリコン" },
   { rank: 9, slug: "kumagai", name: "熊谷組", salary: "約917万円", term: "2026年3月期", note: "山岳土木の伝統を持つ会社で、住友林業と資本業務提携しています。", field: "準大手" },
 ];
 

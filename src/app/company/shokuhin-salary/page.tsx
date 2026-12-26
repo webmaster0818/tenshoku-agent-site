@@ -20,11 +20,11 @@ const ranking = [
   { rank: 2, slug: "suntory-bf", name: "サントリー食品インターナショナル", salary: "約1,170万円", term: "2025年12月期", note: "天然水・BOSSの清涼飲料大手です。2年連続で上昇しています。", hd: false, field: "清涼飲料" },
   { rank: 3, slug: "ajinomoto", name: "味の素", salary: "約1,061万円", term: "2026年3月期", note: "食品×バイオ×半導体材料(ABF)を展開しています。平均勤続18.9年の長期就業型です。", hd: false, field: "食品・バイオ" },
   { rank: 4, slug: "kirin-hd", name: "キリンHD", salary: "約998万円", term: "2025年12月期", note: "ビール・飲料に加え医薬(協和キリン)を持ち、食から医へ事業を広げる持株会社です。", hd: true, field: "酒類・飲料・医薬" },
-  { rank: 5, slug: "meiji-hd", name: "明治HD", salary: "約938万円", term: "2026年3月期", note: "ヨーグルト・チョコ最大手の食品事業と、医薬事業の2本柱です。", hd: true, field: "乳製品・菓子・医薬" },
+  { rank: 5, slug: "meiji-hd", name: "明治HD", salary: "約938万円", term: "2026年3月期", note: "ヨーグルト・チョコレートなどの食品事業と、医薬事業の2本柱です。", hd: true, field: "乳製品・菓子・医薬" },
   { rank: 6, slug: "yakult", name: "ヤクルト本社", salary: "約854万円", term: "2026年3月期", note: "乳酸菌研究を核に、日本のほか海外39の国と地域で事業を展開しています(有価証券報告書)。", hd: false, field: "乳酸菌飲料" },
   { rank: 7, slug: "nissin-hd", name: "日清食品HD", salary: "約842万円", term: "2026年3月期", note: "平均39.5歳・勤続8.7年(HD単体)と、食品大手では珍しい流動型の構成です。", hd: true, field: "即席麺" },
   { rank: 8, slug: "toyo-suisan", name: "東洋水産（マルちゃん）", salary: "約698万円", term: "2026年3月期", note: "即席麺・水産の大手です。米国・メキシコの海外即席麺事業が最大のセグメントで、2026年3月期は売上高2,481億円(前期比6.1%増)でした(有価証券報告書)。", hd: false, field: "即席麺・水産" },
-  { rank: 9, slug: "calbee", name: "カルビー", salary: "約685万円", term: "2026年3月期", note: "スナック最大手です。2026年3月期から無期転換社員1,338名を従業員数に含めており、前期819万円とは算定範囲が異なります。有価証券報告書に記載の対前事業年度増減率は+0.6%です。", hd: false, field: "スナック菓子" },
+  { rank: 9, slug: "calbee", name: "カルビー", salary: "約685万円", term: "2026年3月期", note: "ポテトチップスなどのスナック菓子を主力とする会社です。2026年3月期から無期転換社員1,338名を従業員数に含めており、前期819万円とは算定範囲が異なります。有価証券報告書に記載の対前事業年度増減率は+0.6%です。", hd: false, field: "スナック菓子" },
 ];
 
 const faqData = [
