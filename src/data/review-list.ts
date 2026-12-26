@@ -12,7 +12,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/randstad/", name: "ランスタッド", tag: "外資系・ハイクラス" },
       { href: "/review/pasona-career/", name: "パソナキャリア", tag: "ハイクラス・30-45歳" },
       { href: "/review/bizreach/", name: "ビズリーチ", tag: "スカウト型" },
-      { href: "/review/recruit-direct-scout/", name: "リクルートダイレクトスカウト", tag: "スカウト型・完全無料" },
+      { href: "/review/recruit-direct-scout/", name: "リクルートダイレクトスカウト", tag: "スカウト型・無料" },
       { href: "/review/doda-x/", name: "doda X(デューダエックス)", tag: "スカウト型・旧iX転職" },
       { href: "/review/nikkei-tenshoku/", name: "日経転職版", tag: "スカウト型・日経HR運営" },
       { href: "/review/wantedly/", name: "Wantedly(ウォンテッドリー)", tag: "共感型・会社訪問" },
