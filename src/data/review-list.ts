@@ -86,6 +86,8 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/re-shukatsu/", name: "Re就活", tag: "20代向け転職サイト" },
       { href: "/review/dym-shushoku/", name: "DYM就職(現ミーツカンパニー)", tag: "既卒・フリーター" },
       { href: "/review/gaishishukatsu/", name: "外資就活ドットコム", tag: "新卒就活・外資/日系大手" },
+      { href: "/review/20tensyoku/", name: "20代の転職相談所", tag: "第二新卒・既卒・三大都市圏" },
+      { href: "/review/careerstart/", name: "キャリアスタート", tag: "20代・第二新卒・既卒" },
     ],
   },
   {
@@ -148,6 +150,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/susucari/", name: "サスキャリ", tag: "ESG・サステナ" },
       { href: "/review/security-work/", name: "セキュリティーワーク", tag: "警備員" },
       { href: "/review/realestate-works/", name: "リアルエステートWORKS", tag: "不動産" },
+      { href: "/review/startupclass/", name: "スタクラ(旧アマテラス)", tag: "スタートアップ・副業" },
     ],
   },
   {
@@ -161,6 +164,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/webfree/", name: "ウェブフリ", tag: "有料スクール・フリーランス育成" },
       { href: "/review/techcamp/", name: "テックキャンプ", tag: "有料スクール・給付金対象" },
       { href: "/review/samurai-engineer/", name: "侍エンジニア", tag: "有料スクール・マンツーマン" },
+      { href: "/review/majicari/", name: "マジキャリ", tag: "有料キャリアコーチング" },
     ],
   },
 ];

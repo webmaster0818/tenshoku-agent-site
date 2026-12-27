@@ -145,6 +145,12 @@ export default function Page() {
             <Link href="/review/career-ticket-tenshoku/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               キャリアチケット転職の詳細
             </Link>
+            <Link href="/review/20tensyoku/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
+              20代の転職相談所の詳細
+            </Link>
+            <Link href="/review/careerstart/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
+              キャリアスタートの詳細
+            </Link>
             <Link href="/type/second-new-grad/" className="btn-primary text-sm px-5 py-2.5 bg-navy-light">
               第二新卒向けエージェントまとめ
             </Link>
