@@ -239,6 +239,7 @@ export default function Page() {
         <ul className="mb-10">
           <li><Link href="/knowledge/bengoshi-agent/" className={link}>弁護士の転職エージェント</Link></li>
           <li><Link href="/review/doda/" className={link}>dodaの評判</Link></li>
+          <li><Link href="/review/beet-agent/" className={link}>BEET-AGENT（管理部門特化）の募集中求人の集計</Link></li>
           <li><Link href="/review/jac/" className={link}>JACリクルートメントの評判</Link></li>
           <li><Link href="/review/recruit-agent/" className={link}>リクルートエージェントの評判</Link></li>
           <li><Link href="/type/high-class/" className={link}>ハイクラス転職エージェントの比較</Link></li>

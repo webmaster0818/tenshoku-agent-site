@@ -174,6 +174,7 @@ export default function Page() {
         <ul className="mb-10">
                     <li><Link href="/review/kujilabo/" className={link}>クジラボの特徴と公式データ</Link></li>
           <li><Link href="/review/axis-consulting/" className={link}>アクシスコンサルティングの評判</Link></li>
+          <li><Link href="/review/careerspi/" className={link}>キャリスピ（キャリアスクール ミズカラ）の料金と終了予定</Link></li>
           <li><Link href="/review/" className={link}>転職エージェント・サービスの評判一覧</Link></li>
         </ul>
 

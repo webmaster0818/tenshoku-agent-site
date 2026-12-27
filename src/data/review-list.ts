@@ -59,6 +59,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/itpropartners/", name: "ITプロパートナーズ", tag: "週2〜3日・リモート案件" },
       { href: "/review/pe-bank/", name: "PE-BANK", tag: "ITフリーランス案件・手数料公開" },
       { href: "/review/midworks/", name: "Midworks", tag: "ITフリーランス・報酬保障" },
+      { href: "/review/techstars-agent/", name: "TechStars Agent", tag: "ITエンジニア・Midworksと同グループ" },
     ],
   },
   {
@@ -112,6 +113,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/hupro/", name: "ヒュープロ", tag: "士業・管理部門" },
       { href: "/review/agaroot-career/", name: "アガルートキャリア", tag: "弁護士・法務・管理部門" },
       { href: "/review/keiri-jobs/", name: "経理Jobs", tag: "経理特化" },
+      { href: "/review/beet-agent/", name: "BEET-AGENT", tag: "管理部門特化・経験者向け" },
       { href: "/review/rex-advisors/", name: "レックスアドバイザーズ", tag: "会計士・税理士" },
       { href: "/review/mynavi-kaikeishi/", name: "マイナビ転職 会計士(旧マイナビ会計士)", tag: "会計士・試験合格者・USCPA" },
       { href: "/review/randstad-challenged/", name: "ランスタッド(障がい者転職)", tag: "障がい者雇用" },
@@ -165,6 +167,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/techcamp/", name: "テックキャンプ", tag: "有料スクール・給付金対象" },
       { href: "/review/samurai-engineer/", name: "侍エンジニア", tag: "有料スクール・マンツーマン" },
       { href: "/review/majicari/", name: "マジキャリ", tag: "有料キャリアコーチング" },
+      { href: "/review/careerspi/", name: "キャリスピ（キャリアスクール ミズカラ）", tag: "有料コーチング・2027年4月終了予定" },
     ],
   },
 ];

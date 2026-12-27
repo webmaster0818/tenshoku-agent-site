@@ -67,6 +67,7 @@ const related: [string, string][] = [
   ["レバテックフリーランスの評判", "/review/levtech-freelance/"],
   ["PE-BANKの評判（手数料と公開案件の内訳）", "/review/pe-bank/"],
   ["フリーランスから正社員へ", "/type/freelance/"],
+  ["TechStars Agent（同グループの正社員向け転職支援）", "/review/techstars-agent/"],
   ["転職サービス解説一覧", "/review/"],
 ];
 
