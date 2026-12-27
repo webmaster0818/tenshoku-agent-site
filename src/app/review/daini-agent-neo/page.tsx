@@ -30,6 +30,14 @@ const faqData = [
   {
     "q": "他の20代特化エージェントとどう使い分ければいいですか？",
     "a": "学歴・経歴に不安がある場合の幅広い受け入れが第二新卒エージェントneoの特徴です。大手グループ基盤のマイナビジョブ20's、オーダーメイド型のUZUZと2〜3社併用して、求人と担当者の相性を比較するのがおすすめです。"
+  },
+  {
+    "q": "第二新卒エージェントneoを退会するにはどうすればよいですか？",
+    "a": "運営会社の情報サイト「キャリアトラス」によると、面談を受けたことがある場合は面談担当者へのLINE・メール・電話、お問い合わせフォーム、代表番号(0120-934-016)のいずれかで連絡します。面談を受けていない場合は、お問い合わせフォームか代表番号で連絡します。登録情報は本人確認の後に削除されると、公式サイトのよくあるご質問で案内されています(2026年12月27日確認)。"
+  },
+  {
+    "q": "連絡がしつこいと感じたらどうすればよいですか？",
+    "a": "運営会社の記事は、面談の回数に制限がなくやり取りが多くなりやすいため、「連絡はLINEかメールで」など連絡手段や時間帯の希望を担当者に伝えるよう案内しています。利用規約にも、就職活動を続ける意向を確かめるために連絡する場合があると定められています。利用をやめる場合は申し出により終了すると規約に定められています(2026年12月27日確認)。"
   }
 ];
 
@@ -77,7 +85,7 @@ export default function Page() {
           </ul>
         </div>
 
-        <h2>第二新卒エージェントneoの基本データ【2026年12月16日確認】</h2>
+        <h2>第二新卒エージェントneoの基本データ【2026年12月27日確認】</h2>
         <div className="overflow-x-auto mb-6">
           <table className="w-full text-sm border-collapse">
             <tbody>
@@ -85,13 +93,16 @@ export default function Page() {
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">運営会社</th><td className="px-3 py-2 border-b">株式会社ネオキャリア</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">対象</th><td className="px-3 py-2 border-b">20代(第二新卒・既卒・フリーター・高卒・中退者を含む)</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">対象学歴</th><td className="px-3 py-2 border-b">大学・大学院卒/大学中退/高卒/高校中退/中卒(公式サイトの検索区分)</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">受付</th><td className="px-3 py-2 border-b">電話受付 平日9:00〜19:00</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">受付</th><td className="px-3 py-2 border-b">電話受付 0120-934-016(平日9:00〜19:00)</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">許可番号</th><td className="px-3 py-2 border-b">有料職業紹介事業 13-ユ-070309(運営会社の情報サイト「キャリアトラス」の記載)</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">公開求人数</th><td className="px-3 py-2 border-b">779件(公式サイトの求人検索の全件表示。非公開の求人は含みません)</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">拠点</th><td className="px-3 py-2 border-b">東京本社(新宿区西新宿)・大阪支社(北区曽根崎新地)・福岡支社(博多区博多駅中央街)</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">料金</th><td className="px-3 py-2 border-b">求職者は無料</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">公式サイト</th><td className="px-3 py-2 border-b">daini-agent.jp</td></tr>
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-text-muted mb-8">出典：第二新卒エージェントneo公式サイト(daini-agent.jp)、2026年12月16日確認。当サイトでは口コミ・数値の創作は行っていません。</p>
+        <p className="text-xs text-text-muted mb-8">出典：第二新卒エージェントneo公式サイト(<a href="https://www.daini-agent.jp/company" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">会社概要</a>・<a href="https://www.daini-agent.jp/joboffer" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">求人検索</a>)、許可番号は<a href="https://www.neo-career.co.jp/careertrus/tenshoku_dainishinsotsuagentneo_hyoban" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">株式会社ネオキャリア「キャリアトラス」</a>(2026年12月25日更新)。いずれも2026年12月27日確認。求人数は日々変わります。当サイトでは口コミ・数値の創作は行っていません。</p>
 
         <h2>第二新卒エージェントneoの特徴(公式公表ベース)</h2>
         <div className="space-y-4 mb-8">
@@ -158,16 +169,51 @@ export default function Page() {
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-text-muted mb-8">出典：<a href="https://www.neo-career.co.jp/careertrus/tenshoku_dainishinsotsuagentneo_hyoban" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">株式会社ネオキャリア「キャリアトラス」</a>(2026年12月11日更新)、<a href="https://www.daini-agent.jp/faq" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式サイト「よくあるご質問」</a>。いずれも2026年12月16日確認。期間は2024年2月までの実績で、現在の数値とは異なる場合があります。</p>
+        <p className="text-xs text-text-muted mb-8">出典：<a href="https://www.neo-career.co.jp/careertrus/tenshoku_dainishinsotsuagentneo_hyoban" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">株式会社ネオキャリア「キャリアトラス」</a>(2026年12月11日更新)、<a href="https://www.daini-agent.jp/faq" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式サイト「よくあるご質問」</a>。いずれも2026年12月27日確認(キャリアトラスは2026年12月25日更新)。期間は2024年2月までの実績で、現在の数値とは異なる場合があります。</p>
+
+        <h2>公開求人数の比較【2026年12月27日 当サイト調べ】</h2>
+        <p className="text-sm text-text-secondary leading-relaxed mb-3">20代向けの就職・転職支援サービスについて、各社の公式サイトの求人検索に表示された件数を当サイトで確認しました。公開されている求人は一部で、各社とも登録後に非公開の求人を紹介すると案内しています。件数が多いことと、自分に合う求人を紹介されやすいことは同じではありませんので、目安としてご覧ください。</p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead><tr><th className="bg-gray-50 text-left px-3 py-2 border-b">サービス</th><th className="bg-gray-50 text-left px-3 py-2 border-b">公開求人数</th><th className="bg-gray-50 text-left px-3 py-2 border-b">条件・注記</th></tr></thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">第二新卒エージェントneo</td><td className="px-3 py-2 border-b">779件</td><td className="px-3 py-2 border-b">求人検索の全件表示。公式サイトのよくあるご質問では、取引企業は約10,000社と案内されています</td></tr>
+              <tr><td className="px-3 py-2 border-b">ハタラクティブ</td><td className="px-3 py-2 border-b">6,455件</td><td className="px-3 py-2 border-b">求人検索の結果(募集終了を除く)</td></tr>
+              <tr><td className="px-3 py-2 border-b"><a href="/review/mynavi-job20s/" className="text-teal underline">マイナビジョブ20's</a></td><td className="px-3 py-2 border-b">全件は確認できず</td><td className="px-3 py-2 border-b">全件の件数表示がなく、「職種未経験OK」で絞り込んだ検索結果は5,545件でした</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">出典：<a href="https://www.daini-agent.jp/joboffer" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">第二新卒エージェントneo「求人検索」</a>、<a href="https://hataractive.jp/joboffers/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">ハタラクティブ「求人検索」</a>、<a href="https://mynavi-job20s.jp/jobs?cat=job_fea:6" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">マイナビジョブ20's「求人検索(職種未経験OK)」</a>(いずれも2026年12月27日確認)。求人数は日々変わります。</p>
 
         <h2>登録前に確認したい点</h2>
         <ul className="space-y-2 text-sm text-text-secondary list-disc pl-5 mb-3">
-          <li><strong>面談の場所</strong>：公式サイトの予約画面では、来社面談の場所として東京(新宿駅徒歩5分)・大阪(西梅田駅徒歩1分)・名古屋(名古屋駅徒歩5分)・福岡(博多駅直結)が案内されています。一方、運営会社の情報サイトでは、対面の面談は東京・大阪と案内されています。名古屋・福岡で対面の面談を希望する場合は、予約時にご確認ください。WEB面談も選べます。</li>
+          <li><strong>面談の場所</strong>：公式サイトの「就職相談場所」と会社概要には、東京本社(JR新宿駅南口から徒歩5分)・大阪支社(西梅田駅9番出口から徒歩1分)・福岡支社(博多駅直結)の3か所が掲載されています(2026年12月27日確認)。一方、運営会社の情報サイト「キャリアトラス」では、対面の面談は東京・大阪と案内されています。福岡などで対面の面談を希望する場合は、予約時にご確認ください。WEB面談も選べます。</li>
           <li><strong>面談中の会話</strong>：利用規約には、面談中に個人情報が周囲に聞こえる、または見える場合があり、利用者は同意のうえで面談を受けると定められています。持病など周囲に聞かれたくない事情がある場合は、WEB面談や電話での相談をご検討ください。</li>
           <li><strong>提出書類</strong>：提出した履歴書・職務経歴書は返却されず、申し出により削除すると定められています。</li>
           <li><strong>サービスの継続</strong>：規約では、適合する求人の発生が見込まれると判断される限り提供すると定められています。連絡が途切れた場合は、担当者またはお問い合わせ窓口に継続の意向をお伝えください。</li>
         </ul>
-        <p className="text-xs text-text-muted mb-8">出典：<a href="https://www.daini-agent.jp/terms" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">就職・転職支援サービス利用規約</a>、<a href="https://www.daini-agent.jp/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式サイト</a>の予約画面(2026年12月16日確認)。</p>
+        <p className="text-xs text-text-muted mb-8">出典：<a href="https://www.daini-agent.jp/terms" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">就職・転職支援サービス利用規約</a>、<a href="https://www.daini-agent.jp/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式サイト</a>の就職相談場所、<a href="https://www.daini-agent.jp/company" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">会社概要</a>(2026年12月27日確認)。</p>
+
+        <h2>「やばい」「しつこい」と言われる理由と、規約上の扱い</h2>
+        <p className="text-sm text-text-secondary leading-relaxed mb-3">検索では「やばい」「しつこい」という語が一緒に調べられています。当サイトでは、運営会社自身の記事と利用規約で確認できる範囲に限ってご説明します。</p>
+        <ul className="space-y-2 text-sm text-text-secondary list-disc pl-5 mb-3">
+          <li><strong>運営会社の記事が紹介している不満</strong>：運営会社ネオキャリアの情報サイト「キャリアトラス」は、Googleマップの口コミから、選考に進む段階で連絡が途絶えたこと、担当者の態度が高圧的に感じられたこと、面談中に周囲の声が聞こえたことの3点を、悪い評判として紹介しています。件数の記載はなく、全体の傾向を示すものではありません。</li>
+          <li><strong>面談中の声について</strong>：利用規約には、面談中に個人情報が周囲に聞こえる、または見える場合があり、同意のうえで面談を受けると定められています。上の3点のうち、この点は規約でもあらかじめ示されています。</li>
+          <li><strong>連絡の多さについて</strong>：同じ記事は、面談の回数に制限がなく担当者とのやり取りが多くなりやすいため、連絡手段や時間帯の希望を担当者に伝えるよう案内しています。また規約には、就職活動を続ける意向を確かめるために、運営会社から連絡する場合があると定められています。</li>
+          <li><strong>連絡が途絶えた場合</strong>：規約では、適合する求人の発生が見込まれると判断する限りサービスを提供すると定められています。連絡が止まった場合は、担当者またはお問い合わせ窓口に、続ける意向をお伝えください。担当者の変更は、やり取りの中で希望を伝えれば受け付けると、運営会社の記事で案内されています。</li>
+        </ul>
+        <h3 className="font-bold text-navy mt-6 mb-3">退会・利用停止の方法</h3>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead><tr><th className="bg-gray-50 text-left px-3 py-2 border-b">状況</th><th className="bg-gray-50 text-left px-3 py-2 border-b">連絡方法</th></tr></thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">面談を受けたことがある</td><td className="px-3 py-2 border-b">面談担当者へのLINE・メール・電話、お問い合わせフォーム、代表番号(0120-934-016)への電話</td></tr>
+              <tr><td className="px-3 py-2 border-b">面談を受けていない</td><td className="px-3 py-2 border-b">お問い合わせフォーム、代表番号(0120-934-016)への電話</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-text-secondary leading-relaxed mb-3">公式サイトのよくあるご質問では、利用を停止する場合は担当のキャリアアドバイザーに連絡し、本人確認の後に登録情報が削除されると案内されています。</p>
+        <p className="text-xs text-text-muted mb-8">出典：<a href="https://www.neo-career.co.jp/careertrus/tenshoku_dainishinsotsuagentneo_hyoban" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">株式会社ネオキャリア「キャリアトラス」</a>(2026年12月25日更新)、<a href="https://www.daini-agent.jp/terms" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">就職・転職支援サービス利用規約</a>、<a href="https://www.daini-agent.jp/faq" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式サイト「よくあるご質問」</a>(いずれも2026年12月27日確認)。キャリアトラスは運営会社自身の記事です。口コミ本文は転載せず、当サイトで要約しています。</p>
 
         <FelmatCta slug="daini-agent-neo" heading="第二新卒エージェントneo公式サイトで就職・転職の相談をする" note="20代の就職・転職支援サービスです。利用は無料です。" />
 

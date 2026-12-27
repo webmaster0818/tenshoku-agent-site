@@ -18,15 +18,19 @@ const faqData = [
   },
   {
     "q": "どんな転職先が多いですか？",
-    "a": "公式サイトの「利用者の声」10件では、8件がITコンサルタントへの転職です(2026年12月15日確認)。公式サイトは、SIer/SESから事業会社、ITコンサルタントへの転職実績が多数あると案内しています。"
+    "a": "公式サイトの「利用者の声」10件では、8件がITコンサルタントへの転職です(2026年12月27日確認)。公式サイトは、SIer/SESから事業会社、ITコンサルタントへの転職実績が多数あると案内しています。"
   },
   {
     "q": "地方在住でも利用できますか？",
-    "a": "公式サイトに掲載されている求人例は、東京・神奈川・埼玉・千葉のものです。地方の求人の有無とオンライン面談の可否は、申し込み後の電話ヒアリングでご確認ください。"
+    "a": "運営会社ページでは、対象を首都圏（東京・神奈川・埼玉・千葉）と案内しています。当サイトが公開求人677件を集計したところ、勤務地欄は671件が東京都で、求人名に「リモート」を含む求人は11件でした(2026年12月27日確認)。地方の求人の有無とオンライン面談の可否は、申し込み後の電話ヒアリングでご確認ください。"
   },
   {
     "q": "申し込んだあと、どのくらいで連絡が来ますか？",
-    "a": "公式サイトでは、おおよそ1営業日以内にキャリアコンサルタントから連絡があり、電話のヒアリングは15分程度と案内されています(2026年12月15日確認)。"
+    "a": "公式サイトでは、おおよそ1営業日以内にキャリアコンサルタントから連絡があり、電話のヒアリングは15分程度と案内されています(2026年12月27日確認)。"
+  },
+  {
+    "q": "土日や夜間に面談を受けられますか？",
+    "a": "公式サイト（トップページ・ご利用の流れ・利用規約）には、面談の曜日や時間帯についての記載がありません(2026年12月27日確認)。土日・夜間に対応しているとする比較記事もありますが、当サイトでは公式の情報で確認できていません。申し込み後の電話ヒアリングで、希望する曜日と時間帯を伝えてご確認ください。"
   }
 ];
 
@@ -73,12 +77,13 @@ export default function Page() {
           </ul>
         </div>
 
-        <h2>TechClipsエージェントの基本データ【2026年12月15日確認】</h2>
+        <h2>TechClipsエージェントの基本データ【2026年12月27日確認】</h2>
         <div className="overflow-x-auto mb-6">
           <table className="w-full text-sm border-collapse">
             <tbody>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">サービス名</th><td className="px-3 py-2 border-b">TechClipsエージェント(ITエンジニア専門の転職エージェント)</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">運営会社</th><td className="px-3 py-2 border-b">notari株式会社（代表取締役 今城博史・東京都港区南青山3丁目8-40）</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">運営会社</th><td className="px-3 py-2 border-b">notari株式会社（2014年12月設立・代表取締役 今城博史・東京都港区南青山3丁目8-40 青山センタービル2階）</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">許可番号</th><td className="px-3 py-2 border-b">有料職業紹介事業 13-ユ-308393</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">特化領域</th><td className="px-3 py-2 border-b">ITエンジニアの転職(SIer/SESから自社サービス・ITコンサルタントへ等)</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">対象年代</th><td className="px-3 py-2 border-b">20代〜40代(公式サイトに年代別転職ガイドあり)</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32 whitespace-nowrap">料金</th><td className="px-3 py-2 border-b">求職者は無料</td></tr>
@@ -86,7 +91,7 @@ export default function Page() {
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-text-muted mb-8">出典：TechClipsエージェント公式サイト(agent.tech-clips.com)・利用規約、2026年12月15日確認。</p>
+        <p className="text-xs text-text-muted mb-8">出典：TechClipsエージェント公式サイト(agent.tech-clips.com)・利用規約、運営会社notari株式会社の公式サイト（notari.co.jp）、2026年12月27日確認。</p>
 
         <h2>利用者の声10件にみる年収と職種の変化</h2>
         <p>公式サイトの<a href="https://agent.tech-clips.com/voices/" target="_blank" rel="nofollow noopener noreferrer" className="text-teal underline">利用者の声</a>に掲載されている10件を、当サイトで集計しました。10件とも年収が上がっており、増加額は80万〜240万円、中央値は150万円です。転職先は8件がITコンサルタントで、自社サービス企業への転職は10件の中では確認できませんでした。</p>
@@ -107,7 +112,24 @@ export default function Page() {
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-text-muted mb-8">出典：TechClipsエージェント公式サイト「利用者の声」（2026年12月15日確認）。公式サイトが選んで掲載した事例のため、利用者全体の平均を示すものではありません。第三者の口コミは、<a href="https://jobs.qiita.com/tech-clips/" target="_blank" rel="noopener nofollow" className="underline">Qiita Job Changeの記事</a>に8件掲載されています（2026年12月16日確認）。評価する声4件は希望のヒアリング、書類添削・面接対策、求人の探しやすさについて、不満の声4件は求人の少なさ、実務経験がないと使いにくいこと、対応の遅さについての内容です。件数が少ないため、当サイトでは評点を掲載していません。</p>
+        <p className="text-xs text-text-muted mb-8">出典：TechClipsエージェント公式サイト「利用者の声」（2026年12月27日確認）。公式サイトが選んで掲載した事例のため、利用者全体の平均を示すものではありません。</p>
+
+        <h2>第三者の口コミ8件の内容（評価する声・不満の声）</h2>
+        <p>公式サイト以外の口コミとして、<a href="https://jobs.qiita.com/tech-clips/" target="_blank" rel="noopener nofollow" className="text-teal underline">Qiita Job Changeの記事</a>（最終更新日：2026年12月7日）に掲載されている8件を、当サイトで内容別に分類しました（2026年12月27日確認）。件数が少ないため、当サイトでは評点を掲載していません。</p>
+        <h3 className="font-bold text-navy mt-6 mb-2">評価する声（4件）</h3>
+        <ul className="list-disc pl-5 space-y-1 text-sm text-text-secondary mb-4">
+          <li>担当者が状況や希望を丁寧にヒアリングしてくれた（1件）</li>
+          <li>書類の書き方の指導、面接対策、模擬面接が役立った（2件）</li>
+          <li>公式サイトの求人検索が条件で絞り込めて見やすかった（1件）</li>
+        </ul>
+        <h3 className="font-bold text-navy mt-6 mb-2">不満の声（4件）</h3>
+        <ul className="list-disc pl-5 space-y-1 text-sm text-text-secondary mb-4">
+          <li>紹介された求人が期待より少なかった（2件）</li>
+          <li>実務経験やスキルがないと利用しにくい（1件）</li>
+          <li>担当者の対応が遅かった（1件）</li>
+        </ul>
+        <p>求人の少なさを挙げる声については、当サイトで公開求人を集計した結果（後述）でも、勤務地欄が東京都の求人がほぼすべてでした。首都圏以外での転職を希望される方や実務経験が浅い方は、ほかの転職エージェントとの併用をおすすめします。</p>
+        <p className="text-xs text-text-muted mb-8">このほか、キャリ評に3件（利用時期は2015年〜2017年）、Best-Wに4件（投稿は2019年〜2020年）の口コミが掲載されています。いずれも利用・投稿から6年以上が経過しており、現在のサービス内容と異なる可能性があるため、当サイトの分類には含めていません。また、利用者アンケートを実施したとする比較記事もありますが、回答数が記載されていないため引用していません（いずれも2026年12月27日確認）。</p>
 
         <h2>公式サイトの実績表記と確認したい点</h2>
         <div className="overflow-x-auto mb-4">
@@ -116,13 +138,29 @@ export default function Page() {
             <tbody>
               <tr><td className="px-3 py-2 border-b">公開求人</td><td className="px-3 py-2 border-b">677件（求人検索の件数）</td><td className="px-3 py-2 border-b">登録後に非公開求人も紹介すると案内されています。保有求人は「5,000件を超える」と記載されています。</td></tr>
               <tr><td className="px-3 py-2 border-b">紹介できる企業</td><td className="px-3 py-2 border-b">1,000社以上</td><td className="px-3 py-2 border-b">求人例は東京・神奈川・埼玉・千葉のものが掲載されています。</td></tr>
-              <tr><td className="px-3 py-2 border-b">年収</td><td className="px-3 py-2 border-b">年収UP率95%、年収500万円以上の求人のみ</td><td className="px-3 py-2 border-b">利用者の声10件のうち2件は、転職後の年収が500万円未満です（380万円・460万円）。</td></tr>
+              <tr><td className="px-3 py-2 border-b">年収</td><td className="px-3 py-2 border-b">年収UP率95%、年収500万円以上の求人のみ</td><td className="px-3 py-2 border-b">利用者の声10件のうち2件は、転職後の年収が500万円未満です（380万円・460万円）。また、公開求人の一覧には年収の下限額が表示されていないため、一覧からは確認できません（後述）。</td></tr>
               <tr><td className="px-3 py-2 border-b">選考</td><td className="px-3 py-2 border-b">書類通過率80%超、書類通過後の内定率50%以上</td><td className="px-3 py-2 border-b">集計した期間と人数は記載されていません。</td></tr>
-              <tr><td className="px-3 py-2 border-b">入社後</td><td className="px-3 py-2 border-b">転職後1年以内の離職者ゼロ</td><td className="px-3 py-2 border-b">確認の方法と対象人数は記載されていません。</td></tr>
+              <tr><td className="px-3 py-2 border-b">入社後</td><td className="px-3 py-2 border-b">転職後1年以内の離職者ゼロ</td><td className="px-3 py-2 border-b">運営会社ページの企業向けの説明には「2018年7月〜2025年5月 退職者0」と注記されています。2025年6月以降の状況、確認の方法、対象人数は記載されていません。</td></tr>
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-text-muted mb-8">出典：<a href="https://agent.tech-clips.com/" target="_blank" rel="nofollow noopener noreferrer" className="text-teal underline">公式サイト</a>、<a href="https://agent.tech-clips.com/jobs/" target="_blank" rel="nofollow noopener noreferrer" className="text-teal underline">求人情報</a>、<a href="https://agent.tech-clips.com/services/aboutagent/" target="_blank" rel="nofollow noopener noreferrer" className="text-teal underline">TechClips Agentとは</a>、<a href="https://agent.tech-clips.com/services/flow/" target="_blank" rel="nofollow noopener noreferrer" className="text-teal underline">ご利用の流れ</a>（2026年12月15日確認）。</p>
+        <p className="text-xs text-text-muted mb-8">出典：<a href="https://agent.tech-clips.com/" target="_blank" rel="nofollow noopener noreferrer" className="text-teal underline">公式サイト</a>、<a href="https://agent.tech-clips.com/jobs/" target="_blank" rel="nofollow noopener noreferrer" className="text-teal underline">求人情報</a>、<a href="https://agent.tech-clips.com/services/aboutagent/" target="_blank" rel="nofollow noopener noreferrer" className="text-teal underline">TechClips Agentとは</a>、<a href="https://agent.tech-clips.com/services/flow/" target="_blank" rel="nofollow noopener noreferrer" className="text-teal underline">ご利用の流れ</a>、<a href="https://agent.tech-clips.com/company/" target="_blank" rel="nofollow noopener noreferrer" className="text-teal underline">運営会社</a>（2026年12月27日確認）。</p>
+
+        <h2>公開求人677件の勤務地と年収の表示（当サイト集計）</h2>
+        <p>公式サイトの<a href="https://agent.tech-clips.com/jobs/" target="_blank" rel="nofollow noopener noreferrer" className="text-teal underline">求人一覧</a>の全34ページを当サイトで確認し、各求人の勤務地欄と年収欄を集計しました（2026年12月27日確認）。</p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead><tr><th className="bg-gray-50 text-left px-3 py-2 border-b">項目</th><th className="bg-gray-50 text-left px-3 py-2 border-b">件数</th><th className="bg-gray-50 text-left px-3 py-2 border-b">当サイトの補足</th></tr></thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">勤務地欄が東京都</td><td className="px-3 py-2 border-b">671件（ほか6件は空欄）</td><td className="px-3 py-2 border-b">運営会社ページでは、対象を首都圏（東京・神奈川・埼玉・千葉）と案内しています。</td></tr>
+              <tr><td className="px-3 py-2 border-b">求人名に「リモート」を含む</td><td className="px-3 py-2 border-b">11件</td><td className="px-3 py-2 border-b">「日本全国からのフルリモートOK」と記載された求人も1件あります。</td></tr>
+              <tr><td className="px-3 py-2 border-b">求人名に「大阪」を含む</td><td className="px-3 py-2 border-b">6件</td><td className="px-3 py-2 border-b">勤務地欄は東京都の住所になっている求人もあります。詳細は求人ページでご確認ください。</td></tr>
+              <tr><td className="px-3 py-2 border-b">年収欄が「応相談」</td><td className="px-3 py-2 border-b">429件（約63%）</td><td className="px-3 py-2 border-b">金額は面談・応募の段階で確認する必要があります。</td></tr>
+              <tr><td className="px-3 py-2 border-b">年収欄が上限額のみの表示</td><td className="px-3 py-2 border-b">248件（約37%）</td><td className="px-3 py-2 border-b">上限額は500万〜で、中央値は900万円です。下限額を表示した求人はありませんでした。</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-text-muted mb-8">出典：TechClipsエージェント公式サイト「求人情報」（全34ページ、2026年12月27日確認）。公開求人は保有求人の一部で、件数は日々変わります。数値は確認時点の目安としてご覧ください。</p>
 
         <h2>申し込みから入社までの流れ</h2>
         <ol className="list-decimal pl-5 space-y-2 text-sm text-text-secondary mb-4">
