@@ -19,11 +19,11 @@ const ranking = [
   { rank: 1, slug: "mitsubishi-chemical", name: "三菱ケミカルグループ", salary: "約1,188万円", term: "2026年3月期", note: "総合化学メーカーの持株会社です。HD単体は平均50.2歳・勤続24.3年と年齢構成が高い点にご留意ください。", hd: true, field: "総合化学" },
   { rank: 2, slug: "resonac", name: "レゾナックHD", salary: "約1,131万円", term: "2025年12月期", note: "旧昭和電工と旧日立化成を母体とする会社です。半導体後工程材料などを手がけています。", hd: true, field: "半導体材料" },
   { rank: 3, slug: "sumitomo-chemical", name: "住友化学", salary: "約958万円", term: "2026年3月期", note: "直近期に+140万円と大幅に回復しています。経験者採用の専用サイトがあります。", hd: false, field: "総合化学" },
-  { rank: 4, slug: "shin-etsu", name: "信越化学工業", salary: "約898万円", term: "2026年3月期", note: "塩ビ・半導体シリコンで世界トップです。営業利益率は化学業界で最高水準です。", hd: false, field: "塩ビ・半導体材料" },
+  { rank: 4, slug: "shin-etsu", name: "信越化学工業", salary: "約898万円", term: "2026年3月期", note: "塩化ビニル樹脂・半導体シリコン・シリコーンなどを手がけています。平均勤続年数は18.8年です。", hd: false, field: "塩ビ・半導体材料" },
   { rank: 5, slug: "mitsui-chemicals", name: "三井化学", salary: "約871万円", term: "2026年3月期", note: "メガネレンズ材料の世界大手です。平均40.0歳と若い年齢構成です。", hd: false, field: "総合化学" },
   { rank: 6, slug: "asahi-kasei", name: "旭化成", salary: "約848万円", term: "2026年3月期", note: "化学・住宅(ヘーベルハウス)・ヘルスケアの3領域を展開しています。平均年間給与は2年で+96万円上昇しました。", hd: false, field: "総合化学" },
   { rank: 7, slug: "nitto-denko", name: "日東電工", salary: "約843万円", term: "2026年3月期", note: "光学フィルム・半導体材料でニッチトップ戦略をとる、大阪本社の企業です。", hd: false, field: "機能材料" },
-  { rank: 8, slug: "toray", name: "東レ", salary: "約838万円", term: "2026年3月期", note: "炭素繊維で世界トップです。航空機材料・水処理膜も手がけています。", hd: false, field: "繊維・先端材料" },
+  { rank: 8, slug: "toray", name: "東レ", salary: "約838万円", term: "2026年3月期", note: "繊維・フィルム・炭素繊維複合材料・水処理膜などを手がけています。", hd: false, field: "繊維・先端材料" },
   { rank: 9, slug: "tosoh", name: "東ソー", salary: "約828万円", term: "2026年3月期", note: "平均38.5歳で収録9社中最年少です。基礎化学と診断薬を事業の両輪としています。", hd: false, field: "総合化学" },
 ];
 
@@ -54,7 +54,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "化学業界の年収ランキング【有価証券報告書準拠】",
-  dateModified: "2026-12-22",
+  dateModified: "2026-12-27",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/kagaku-salary/" },
