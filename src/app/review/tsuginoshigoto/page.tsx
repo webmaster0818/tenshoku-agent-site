@@ -23,7 +23,7 @@ const articleJsonLd = {
   "@type": "Article",
   headline: TITLE,
   datePublished: "2026-12-04",
-  dateModified: "2026-12-18",
+  dateModified: "2026-12-29",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/tsuginoshigoto/" },
@@ -66,6 +66,14 @@ const faqData = [
   {
     q: "まだ転職するか決めていなくても登録できますか？",
     a: "登録できます。エンジニア向けページのよくある質問で、転職する気がまだ無い場合でも求人紹介の登録ができると回答しています（2026年12月18日確認）。",
+  },
+  {
+    q: "ツギノシゴトの支援はいつまで受けられますか？",
+    a: "利用規約の第4条では、サービス開始の通知から原則3か月間を上限としています。転職活動を続ける意向があり、合う求人が見込まれると運営会社が判断した場合は、延長されることがあります（2026年12月29日確認）。",
+  },
+  {
+    q: "ツギノシゴトの利用を断られることはありますか？",
+    a: "あります。利用規約の第2条に、経験・希望条件・求人の状況などによってサービスの提供を断ることがあり、理由を説明する義務は負わないと定められています（2026年12月29日確認）。",
   },
   {
     q: "転職回数が多くても応募できますか？",
@@ -133,7 +141,7 @@ export default function TsuginoshigotoReview() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
             ツギノシゴトの評判・口コミは？未経験ITエンジニア向けの転職支援を公式情報と厚労省データで確認
           </h1>
-          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月18日（公式サイト・運営会社概要・エンジニア向けページ・公開求人の一覧、Googleマップ、コエテコキャリアを12月18日に確認。厚生労働省「人材サービス総合サイト」は12月4日に確認）</p>
+          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月29日（利用規約の確認結果を追加し、公開求人を再集計）／2026年12月18日（公式サイト・運営会社概要・エンジニア向けページ・公開求人の一覧、Googleマップ、コエテコキャリアを12月18日に確認。厚生労働省「人材サービス総合サイト」は12月4日に確認）</p>
           <p className="text-text-secondary leading-relaxed">
             ツギノシゴトは、株式会社ツギノテが運営する20代・30代向けの転職支援サービスです。このうち「ツギノシゴト【エンジニア】」は、実務未経験・初学者向けのエンジニア求人を紹介するコースです。
             本ページでは、運営会社・許可番号・求人数・対象職種・紹介の流れを公式サイトで確認し、厚生労働省に登録された就職者数とGoogleマップの評価をあわせて整理しています。
@@ -215,9 +223,9 @@ export default function TsuginoshigotoReview() {
           許可年月日は厚生労働省「人材サービス総合サイト」（2026年12月4日確認）。
         </p>
 
-        <h2 id="jobs">公式サイトの公開求人858件の内訳（2026年12月18日 当サイト集計）</h2>
+        <h2 id="jobs">公式サイトの公開求人858件の内訳（2026年12月29日 当サイト集計）</h2>
         <p className="text-sm text-text-secondary mb-4">
-          ツギノシゴトの公式サイトには、誰でも閲覧できる求人ページが掲載されています。当サイトでは、2026年12月18日に公式サイトで公開されている求人858件のタイトルを取得し、含まれる語で数えました。
+          ツギノシゴトの公式サイトには、誰でも閲覧できる求人ページが掲載されています。当サイトでは、公式サイトで公開されている求人858件のタイトルを取得し、含まれる語で数えました（2026年12月18日に集計し、12月29日に同じ方法で取り直した結果も同じ件数でした）。
           公開求人はエンジニア向けコースだけでなく、ツギノシゴト全体の求人です。
         </p>
         <div className="overflow-x-auto mb-4">
@@ -246,12 +254,12 @@ export default function TsuginoshigotoReview() {
         </div>
         <ul className="space-y-1 text-sm text-text-secondary list-disc pl-5 mb-4">
           <li><strong>エンジニア求人の割合：</strong>公開求人のうち、タイトルに「エンジニア」を含むものは約2割でした。エンジニア向けページの「900件以上」は提携先の求人を含む案内で、公開されている求人ページの件数とは一致しません。</li>
-          <li><strong>公式の「常時5,000件超」との差：</strong>トップページでは常時5,000件を超える求人を用意していると案内しています。公開求人は858件のため、残りは非公開の求人や提携先の求人と考えられますが、当サイトでは内訳を確認できていません。</li>
+          <li><strong>公式の「常時5,000件超」との差：</strong>トップページでは常時5,000件を超える求人を用意していると案内しています。公開求人は858件のため、残りは非公開の求人や提携先の求人と考えられますが、当サイトでは内訳を確認できていません。なお、求人一覧のページには「1,000求人以上の非公開求人」とあり、公式サイト内でも求人数の表記は一致していません。</li>
           <li><strong>勤務地：</strong>タイトルに勤務地を書いた求人では東京が最も多く、次いで大阪でした。勤務地をタイトルに書いていない求人も多いため、地域別の件数はおおよその傾向です。</li>
-          <li><strong>掲載時期：</strong>858件のうち619件は2026年7月、154件は8月に掲載されたもので、12月に掲載されたものは51件でした。掲載中でも募集を終えている場合があるため、応募前に面談で確認することをおすすめします。</li>
+          <li><strong>掲載時期：</strong>858件のうち619件は2026年7月、154件は8月に掲載されたもので、12月に掲載されたものは51件でした。タイトルに「2026年1月～4月入社」や「2024年６月14日更新」のように過ぎた時期が残っている求人もあります。掲載中でも募集を終えている場合があるため、応募前に面談で確認することをおすすめします。</li>
         </ul>
         <p className="text-xs text-text-muted mb-8">
-          集計方法：公式サイト（tsugijob.com）の求人情報858件のタイトル・掲載日を2026年12月18日に取得し、当サイトが語の有無で数えました。「エンジニア」には機械設計の技術職や、エンジニア採用の人事職のタイトルも少数含まれます。同じタイトルの求人が複数掲載されている場合は、それぞれ1件として数えています。
+          集計方法：公式サイト（tsugijob.com）の求人情報858件のタイトル・掲載日を2026年12月18日と12月29日に取得し、当サイトが語の有無で数えました。「エンジニア」には機械設計の技術職や、エンジニア採用の人事職のタイトルも少数含まれます。同じタイトルの求人が複数掲載されている場合は、それぞれ1件として数えています。
           出典：<a href={OFFICIAL_URL} className="underline">ツギノシゴト 公式サイト（トップページ・求人一覧）</a>・<a href={LP_URL} className="underline">「ツギノシゴト【エンジニア】」</a>（2026年12月18日確認）。
         </p>
 
@@ -370,6 +378,29 @@ export default function TsuginoshigotoReview() {
         </ul>
         <p className="text-xs text-text-muted mb-8">
           出典：Googleマップ「株式会社ツギノテ」（Google Places APIで2026年12月4日・12月18日に取得。住所は公式サイトの運営会社ページと一致）、コエテコキャリア「ツギノシゴトの評判・口コミ」（https://coeteco.jp/career/job_change/tsugijob、2026年12月18日確認）。要約は当サイトによるもので、投稿者や担当者の個人名は掲載していません。
+        </p>
+
+        <h2 id="terms">ツギノシゴトの利用規約で確認しておきたい点</h2>
+        <p className="text-sm text-text-secondary mb-4">ツギノシゴトの利用規約（2025年3月26日制定・施行）から、登録する方に関わる定めを整理しました。支援の期間に上限がある点と、内定を受けた後の辞退に関する定めは、申し込む前に確認することをおすすめします。</p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">確認したい点</th><th className="bg-gray-50 text-left px-3 py-2 border-b">利用規約の定め（要旨）</th></tr>
+            </thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">支援を受けられる期間</td><td className="px-3 py-2 border-b">サービス開始の通知から原則3か月間が上限です。転職活動を続ける意向があり、合う求人が見込まれると運営会社が判断した場合は延長されることがあります（第4条）</td></tr>
+              <tr><td className="px-3 py-2 border-b">利用を断られる場合</td><td className="px-3 py-2 border-b">経験や希望条件、求人の状況によって、提供を断られることがあります。理由の説明は義務づけられていません（第2条）</td></tr>
+              <tr><td className="px-3 py-2 border-b">面談・面接の欠席と内定後の辞退</td><td className="px-3 py-2 border-b">正当な理由なく、連絡をせずに面談や面接を欠席すること、内定を承諾した後に辞退することは、禁止事項に含まれます（第7条・第8条）</td></tr>
+              <tr><td className="px-3 py-2 border-b">紹介された企業への直接応募</td><td className="px-3 py-2 border-b">運営会社の承諾なく、紹介された企業に直接連絡して選考を受けることや入社することはできません（第7条）</td></tr>
+              <tr><td className="px-3 py-2 border-b">返信が途絶えた場合</td><td className="px-3 py-2 border-b">正当な理由なく相当期間返信がない場合、サービスが停止または終了されることがあります（第8条）</td></tr>
+              <tr><td className="px-3 py-2 border-b">労働条件</td><td className="px-3 py-2 border-b">労働条件は求人企業に直接確認したうえで雇用契約を結ぶ必要があります。運営会社から伝えられた条件は、最終的な内容を保証するものではありません（第6条）</td></tr>
+              <tr><td className="px-3 py-2 border-b">退会の手続き</td><td className="px-3 py-2 border-b">規約に退会の手順は記載されていません。やめる場合は、担当者またはお問い合わせフォームに連絡してください</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-text-secondary mb-4"><strong>当サイトの見方：</strong>公式サイトは転職にかかる期間を平均3〜6か月と案内しており、支援の上限である3か月を超える可能性があります。活動が長引きそうな場合は、最初の面談で延長の条件を確認し、他のエージェントにも登録しておくと安心です。内定は、労働条件を書面で確認してから承諾してください。</p>
+        <p className="text-xs text-text-muted mb-8">
+          出典：<a href={`${OFFICIAL_URL}terms-2`} className="underline">「ツギノシゴト」転職支援サービス利用規約</a>・<a href={`${OFFICIAL_URL}service`} className="underline">「転職支援サービス」</a>（2026年12月29日確認）。条文の要旨を当サイトがまとめたもので、正確な内容は規約の本文をご確認ください。
         </p>
 
         <h2 id="caution">ツギノシゴトを利用する前に確認したい点</h2>

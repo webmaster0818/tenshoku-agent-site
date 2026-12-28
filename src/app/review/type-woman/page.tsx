@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/review/type-woman/" },
   title: "type女性の転職エージェントの評判・口コミは？やばい？都道府県別の求人数と注意点を公式データで検証【2026年11月】",
   description:
-    "type女性の転職エージェント（タイプ女性）の口コミ・評判を、出典を明記した傾向と公式データで検証します。求人総数38,682件（12/15時点）・13都道府県と12職種の求人数（当サイト集計）、運営会社・許可番号、利用の流れ、やばい？等のFAQまで解説します。",
+    "type女性の転職エージェント（タイプ女性）の口コミ・評判を、出典を明記した傾向と公式データで検証します。求人総数38,905件（12/29時点）・13都道府県と12職種の求人数（当サイト集計）、運営会社・許可番号、利用の流れ、やばい？等のFAQまで解説します。",
   openGraph: {
     images: ["/opengraph-image.jpg"],
     title: "type女性の転職エージェントの評判・口コミは？やばい？都道府県別の求人数と注意点を公式データで検証【2026年11月】",
@@ -22,7 +22,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "type女性の転職エージェントの評判・口コミは？やばい？都道府県別の求人数と注意点を公式データで検証【2026年11月】",
-  dateModified: "2026-12-15",
+  dateModified: "2026-12-29",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/type-woman/" },
@@ -36,7 +36,7 @@ const faqData = [
   },
   {
     q: "type女性の転職エージェントで求人を紹介してもらえない・断られることはありますか？",
-    a: "公式サイトのFAQでも、エージェントには「不得意分野がある点には注意が必要」と案内されています。求人は勤務地に偏りがあり、2026年11月11日時点で東京都勤務地の検索結果は公開8,617件・非公開22,933件、大阪府は公開1,173件・非公開2,688件、静岡県は公開89件・非公開138件でした(公式求人検索)。希望の勤務地・職種の求人が少ない場合は紹介が限られる可能性があるため、総合型エージェントとの併用をおすすめします。",
+    a: "公式サイトのFAQでも、エージェントには「不得意分野がある点には注意が必要」と案内されています。求人は勤務地に偏りがあり、2026年12月29日時点で東京都勤務地の検索結果は公開8,703件・非公開23,506件、大阪府は公開1,189件・非公開2,816件、静岡県は公開92件・非公開126件でした(公式求人検索)。希望の勤務地・職種の求人が少ない場合は紹介が限られる可能性があるため、総合型エージェントとの併用をおすすめします。",
   },
   {
     q: "地方在住でも利用できますか？",
@@ -114,7 +114,7 @@ export default function TypeWomanReview() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
             type女性の転職エージェントの評判・口コミは？やばい？都道府県別の求人数と注意点を公式データで検証【2026年11月】
           </h1>
-          <p className="text-xs text-text-muted mb-2">最終更新: 2026年12月15日（12職種別の求人数と公式の転職支援事例15件を当サイトで集計し、求人数・面談時間を更新）／2026年11月28日（求人数・面談方法と時間・満足度調査5項目と集計方法を公式で確認して更新）／2026年11月11日（求人数を更新し、13都道府県の勤務地別求人数を当サイトで集計）</p>
+          <p className="text-xs text-text-muted mb-2">最終更新: 2026年12月29日（求人総数と13都道府県の求人数を取り直し、11月11日からの増減を追加）／2026年12月15日（12職種別の求人数と公式の転職支援事例15件を当サイトで集計し、求人数・面談時間を更新）／2026年11月28日（求人数・面談方法と時間・満足度調査5項目と集計方法を公式で確認して更新）／2026年11月11日（求人数を更新し、13都道府県の勤務地別求人数を当サイトで集計）</p>
           <p className="text-text-secondary leading-relaxed">
             type女性の転職エージェント（「type女性」「タイプ女性の転職エージェント」とも検索されます）は、東証プライム上場の株式会社キャリアデザインセンターが運営する、女性の転職に特化した転職エージェントです。
             転職経験や子育て経験を生かしたキャリアアドバイザーによるサポートを掲げ、年間15,000名以上(2024年実績・公称)のキャリアカウンセリングを行っています。
@@ -134,7 +134,7 @@ export default function TypeWomanReview() {
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
-              <span><strong>キャリアカウンセリングの実績は年間15,000名以上(2024年実績・公称)です</strong>。求人総数38,682件・非公開求人27,273件(約7割、2026年12月15日時点の公式表記)と、女性特化型として大きな求人規模です。ただし求人は東京都勤務地に集中しています。</span>
+              <span><strong>キャリアカウンセリングの実績は年間15,000名以上(2024年実績・公称)です</strong>。求人総数38,905件・非公開求人27,746件(約7割、2026年12月29日時点の公式表記)と、女性特化型として大きな求人規模です。ただし求人は東京都勤務地に集中しています。</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
@@ -163,7 +163,7 @@ export default function TypeWomanReview() {
           ))}
         </div>
 
-        <h2>type女性の転職エージェントの基本データ【2026年12月15日更新】</h2>
+        <h2>type女性の転職エージェントの基本データ【2026年12月29日更新】</h2>
         <div className="overflow-x-auto mb-6">
           <table className="w-full text-sm border-collapse">
             <tbody>
@@ -172,52 +172,52 @@ export default function TypeWomanReview() {
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">所在地</th><td className="px-3 py-2 border-b">東京都港区赤坂3-21-20 赤坂ロングビーチビル</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">設立</th><td className="px-3 py-2 border-b">1993年7月8日</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">有料職業紹介事業許可番号</th><td className="px-3 py-2 border-b">13-ユ-040429</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">求人数</th><td className="px-3 py-2 border-b">求人総数38,682件・非公開求人27,273件(約7割)【2026年12月15日時点の公式表記。10月14日は37,615件・26,786件、11月11日は38,146件・27,359件、11月28日は38,524件・27,775件で、約2か月で総数は1,067件増】</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">勤務地別の求人数</th><td className="px-3 py-2 border-b">東京都: 公開8,617件・非公開22,933件／大阪府: 公開1,173件・非公開2,688件【2026年11月11日の公式求人検索の表示件数。13都道府県の一覧は下の表】</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">求人数</th><td className="px-3 py-2 border-b">求人総数38,905件・非公開求人27,746件(約7割)【2026年12月29日時点の公式表記。10月14日は37,615件・26,786件、11月11日は38,146件・27,359件、11月28日は38,524件・27,775件、12月15日は38,682件・27,273件で、10月14日からの約2か月半で総数は1,290件増】</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">勤務地別の求人数</th><td className="px-3 py-2 border-b">東京都: 公開8,703件・非公開23,506件／大阪府: 公開1,189件・非公開2,816件【2026年12月29日の公式求人検索の表示件数。13都道府県の一覧は下の表】</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">代表者</th><td className="px-3 py-2 border-b">代表取締役社長兼会長 多田 弘實</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">面談方法</th><td className="px-3 py-2 border-b">電話面談またはオンライン面談(来社不要)。平日(一部土曜日)10:00から。最終の開始時刻は、公式「無料転職相談」ページでは19:00、「サービスの流れ」ページでは19:30と記載が分かれています。所要時間は30〜60分(2026年12月15日確認)</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">面談方法</th><td className="px-3 py-2 border-b">電話面談またはオンライン面談(来社不要)。平日(一部土曜日)10:00から。最終の開始時刻は、公式「無料転職相談」ページでは19:00、「サービスの流れ」ページでは19:30と記載が分かれています。所要時間は30〜60分(2026年12月29日確認)</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">対象</th><td className="px-3 py-2 border-b">転職を考える女性(デザイナー・マーケティング・営業・ITエンジニア・コンサルティング等の複数職種)</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">サポート内容</th><td className="px-3 py-2 border-b">電話面談によるキャリアカウンセリング／求人紹介／応募書類の作成支援／応募企業ごとの面接対策／面接日程の調整／入社日などの条件交渉の代行／入社後フォロー／女性管理職比率・産育休取得率などの企業情報の確認</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">料金</th><td className="px-3 py-2 border-b">求職者は無料(企業側の成功報酬モデル)</td></tr>
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-text-muted mb-8">出典：<a href="https://type.woman-agent.jp/" rel="nofollow noopener" target="_blank" className="underline">type女性の転職エージェント公式サイト</a>(求人総数・非公開求人数は2026年12月15日、勤務地別の検索件数は2026年11月11日、サポート内容は10月14日に確認)および<a href="https://type.career-agent.jp/aboutus/" rel="nofollow noopener" target="_blank" className="underline">運営会社について(株式会社キャリアデザインセンター)</a>(所在地・設立・代表者・許可番号)、2026年10月14日確認。勤務地別の件数は複数勤務地の求人が重複して数えられる場合があります。当サイトでは口コミ・数値の創作は行っていません。</p>
+        <p className="text-xs text-text-muted mb-8">出典：<a href="https://type.woman-agent.jp/" rel="nofollow noopener" target="_blank" className="underline">type女性の転職エージェント公式サイト</a>(求人総数・非公開求人数・勤務地別の検索件数は2026年12月29日、サポート内容は10月14日に確認)および<a href="https://type.career-agent.jp/aboutus/" rel="nofollow noopener" target="_blank" className="underline">運営会社について(株式会社キャリアデザインセンター)</a>(所在地・設立・代表者・許可番号)、2026年10月14日確認。勤務地別の件数は複数勤務地の求人が重複して数えられる場合があります。当サイトでは口コミ・数値の創作は行っていません。</p>
 
         <h2>都道府県別の求人数（13都道府県・当サイト集計）</h2>
         <p className="text-sm text-text-secondary mb-4">
-          「地方の求人が少ない」という評判を数字で確かめるため、公式の求人検索で勤務地を1つずつ指定し、表示された件数を記録しました（2026年11月11日）。検索上位の評判記事では東京以外の件数がほとんど示されていないため、当サイトで集計しています。
+          「地方の求人が少ない」という評判を数字で確かめるため、公式の求人検索で勤務地を1つずつ指定し、表示された件数を記録しました（2026年12月29日。前回は11月11日）。検索上位の評判記事では東京以外の件数がほとんど示されていないため、当サイトで集計しています。
         </p>
         <div className="overflow-x-auto mb-4">
           <table className="w-full text-sm border-collapse">
             <thead>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">勤務地</th><th className="bg-gray-50 text-left px-3 py-2 border-b">公開求人</th><th className="bg-gray-50 text-left px-3 py-2 border-b">非公開求人</th><th className="bg-gray-50 text-left px-3 py-2 border-b">合計</th></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">勤務地</th><th className="bg-gray-50 text-left px-3 py-2 border-b">公開求人</th><th className="bg-gray-50 text-left px-3 py-2 border-b">非公開求人</th><th className="bg-gray-50 text-left px-3 py-2 border-b">合計</th><th className="bg-gray-50 text-left px-3 py-2 border-b">11月11日比</th></tr>
             </thead>
             <tbody>
-              <tr><td className="px-3 py-2 border-b">東京都</td><td className="px-3 py-2 border-b">8,617件</td><td className="px-3 py-2 border-b">22,933件</td><td className="px-3 py-2 border-b">31,550件</td></tr>
-              <tr><td className="px-3 py-2 border-b">大阪府</td><td className="px-3 py-2 border-b">1,173件</td><td className="px-3 py-2 border-b">2,688件</td><td className="px-3 py-2 border-b">3,861件</td></tr>
-              <tr><td className="px-3 py-2 border-b">神奈川県</td><td className="px-3 py-2 border-b">841件</td><td className="px-3 py-2 border-b">1,883件</td><td className="px-3 py-2 border-b">2,724件</td></tr>
-              <tr><td className="px-3 py-2 border-b">愛知県</td><td className="px-3 py-2 border-b">551件</td><td className="px-3 py-2 border-b">1,194件</td><td className="px-3 py-2 border-b">1,745件</td></tr>
-              <tr><td className="px-3 py-2 border-b">福岡県</td><td className="px-3 py-2 border-b">326件</td><td className="px-3 py-2 border-b">748件</td><td className="px-3 py-2 border-b">1,074件</td></tr>
-              <tr><td className="px-3 py-2 border-b">千葉県</td><td className="px-3 py-2 border-b">427件</td><td className="px-3 py-2 border-b">560件</td><td className="px-3 py-2 border-b">987件</td></tr>
-              <tr><td className="px-3 py-2 border-b">埼玉県</td><td className="px-3 py-2 border-b">402件</td><td className="px-3 py-2 border-b">491件</td><td className="px-3 py-2 border-b">893件</td></tr>
-              <tr><td className="px-3 py-2 border-b">兵庫県</td><td className="px-3 py-2 border-b">192件</td><td className="px-3 py-2 border-b">276件</td><td className="px-3 py-2 border-b">468件</td></tr>
-              <tr><td className="px-3 py-2 border-b">北海道</td><td className="px-3 py-2 border-b">133件</td><td className="px-3 py-2 border-b">419件</td><td className="px-3 py-2 border-b">552件</td></tr>
-              <tr><td className="px-3 py-2 border-b">広島県</td><td className="px-3 py-2 border-b">151件</td><td className="px-3 py-2 border-b">298件</td><td className="px-3 py-2 border-b">449件</td></tr>
-              <tr><td className="px-3 py-2 border-b">宮城県</td><td className="px-3 py-2 border-b">126件</td><td className="px-3 py-2 border-b">282件</td><td className="px-3 py-2 border-b">408件</td></tr>
-              <tr><td className="px-3 py-2 border-b">京都府</td><td className="px-3 py-2 border-b">140件</td><td className="px-3 py-2 border-b">197件</td><td className="px-3 py-2 border-b">337件</td></tr>
-              <tr><td className="px-3 py-2 border-b">静岡県</td><td className="px-3 py-2 border-b">89件</td><td className="px-3 py-2 border-b">138件</td><td className="px-3 py-2 border-b">227件</td></tr>
+              <tr><td className="px-3 py-2 border-b">東京都</td><td className="px-3 py-2 border-b">8,703件</td><td className="px-3 py-2 border-b">23,506件</td><td className="px-3 py-2 border-b">32,209件</td><td className="px-3 py-2 border-b">+659件</td></tr>
+              <tr><td className="px-3 py-2 border-b">大阪府</td><td className="px-3 py-2 border-b">1,189件</td><td className="px-3 py-2 border-b">2,816件</td><td className="px-3 py-2 border-b">4,005件</td><td className="px-3 py-2 border-b">+144件</td></tr>
+              <tr><td className="px-3 py-2 border-b">神奈川県</td><td className="px-3 py-2 border-b">990件</td><td className="px-3 py-2 border-b">1,722件</td><td className="px-3 py-2 border-b">2,712件</td><td className="px-3 py-2 border-b">−12件</td></tr>
+              <tr><td className="px-3 py-2 border-b">愛知県</td><td className="px-3 py-2 border-b">550件</td><td className="px-3 py-2 border-b">1,220件</td><td className="px-3 py-2 border-b">1,770件</td><td className="px-3 py-2 border-b">+25件</td></tr>
+              <tr><td className="px-3 py-2 border-b">福岡県</td><td className="px-3 py-2 border-b">335件</td><td className="px-3 py-2 border-b">751件</td><td className="px-3 py-2 border-b">1,086件</td><td className="px-3 py-2 border-b">+12件</td></tr>
+              <tr><td className="px-3 py-2 border-b">千葉県</td><td className="px-3 py-2 border-b">393件</td><td className="px-3 py-2 border-b">590件</td><td className="px-3 py-2 border-b">983件</td><td className="px-3 py-2 border-b">−4件</td></tr>
+              <tr><td className="px-3 py-2 border-b">埼玉県</td><td className="px-3 py-2 border-b">369件</td><td className="px-3 py-2 border-b">517件</td><td className="px-3 py-2 border-b">886件</td><td className="px-3 py-2 border-b">−7件</td></tr>
+              <tr><td className="px-3 py-2 border-b">北海道</td><td className="px-3 py-2 border-b">118件</td><td className="px-3 py-2 border-b">424件</td><td className="px-3 py-2 border-b">542件</td><td className="px-3 py-2 border-b">−10件</td></tr>
+              <tr><td className="px-3 py-2 border-b">兵庫県</td><td className="px-3 py-2 border-b">234件</td><td className="px-3 py-2 border-b">239件</td><td className="px-3 py-2 border-b">473件</td><td className="px-3 py-2 border-b">+5件</td></tr>
+              <tr><td className="px-3 py-2 border-b">広島県</td><td className="px-3 py-2 border-b">153件</td><td className="px-3 py-2 border-b">288件</td><td className="px-3 py-2 border-b">441件</td><td className="px-3 py-2 border-b">−8件</td></tr>
+              <tr><td className="px-3 py-2 border-b">宮城県</td><td className="px-3 py-2 border-b">129件</td><td className="px-3 py-2 border-b">263件</td><td className="px-3 py-2 border-b">392件</td><td className="px-3 py-2 border-b">−16件</td></tr>
+              <tr><td className="px-3 py-2 border-b">京都府</td><td className="px-3 py-2 border-b">141件</td><td className="px-3 py-2 border-b">174件</td><td className="px-3 py-2 border-b">315件</td><td className="px-3 py-2 border-b">−22件</td></tr>
+              <tr><td className="px-3 py-2 border-b">静岡県</td><td className="px-3 py-2 border-b">92件</td><td className="px-3 py-2 border-b">126件</td><td className="px-3 py-2 border-b">218件</td><td className="px-3 py-2 border-b">−9件</td></tr>
             </tbody>
           </table>
         </div>
         <p className="text-sm text-text-secondary mb-4">
-          <strong>当サイトの見方：</strong>東京都の合計31,550件は、求人総数38,146件の8割を超えます（勤務地が複数ある求人は各都道府県で重複して数えられるため、目安です）。東京都に次ぐ大阪府・神奈川県でも合計は3,000件前後で、東京都の約10分の1です。
+          <strong>当サイトの見方：</strong>東京都の合計32,209件は、求人総数38,905件の8割を超えます（勤務地が複数ある求人は各都道府県で重複して数えられるため、目安です）。東京都に次ぐ大阪府は4,005件、神奈川県は2,712件で、東京都の8分の1以下です。約1か月半の増減では、東京都が659件、大阪府が144件増えた一方、神奈川県・京都府など8つの道府県では減っています。
           静岡県・京都府・宮城県など、合計が500件に満たない地域もあります。首都圏以外で転職する場合は、面談で希望地域の求人数を確認し、地域の求人に強い総合型エージェントと併用することをおすすめします。
         </p>
         <p className="text-sm text-text-secondary mb-4">
-          なお、比較記事の中には「求人数 約1.1万件」と紹介しているものがあります。公式表記の求人総数38,146件から非公開求人27,359件を引いた公開求人は10,787件（2026年11月11日時点）で、公開求人だけを数えた値とみられます。記事によって求人数が大きく違うのは、非公開求人を含めるかどうかの違いです。
+          なお、比較記事の中には「求人数 約1.1万件」と紹介しているものがあります。公式表記の求人総数38,905件から非公開求人27,746件を引いた公開求人は11,159件（2026年12月29日時点）で、公開求人だけを数えた値とみられます。記事によって求人数が大きく違うのは、非公開求人を含めるかどうかの違いです。
         </p>
-        <p className="text-xs text-text-muted mb-8">出典：type女性の転職エージェント公式サイトの求人検索（勤務地別の検索結果ページ）、2026年11月11日に当サイトが確認。件数は日々変動します。</p>
+        <p className="text-xs text-text-muted mb-8">出典：type女性の転職エージェント公式サイトの求人検索（勤務地別の検索結果ページ）、2026年11月11日と12月29日に当サイトが確認。件数は日々変動します。</p>
 
         <h2>職種別の求人数（12職種・当サイト集計）</h2>
         <p className="text-sm text-text-secondary mb-4">
@@ -245,7 +245,7 @@ export default function TypeWomanReview() {
           </table>
         </div>
         <p className="text-sm text-text-secondary mb-4">
-          <strong>当サイトの見方：</strong>最も多いのはITエンジニア・システムエンジニアの19,166件で、求人総数38,682件の約半分にあたります。一方、事務・オフィスワークは904件で約2%、販売・接客・サービスは580件です。事務職を希望する方は、応募できる求人が限られるため、派遣や総合型の転職エージェントも併せて検討することをおすすめします。営業や企画・マーケティングの経験がある方は、選択肢が比較的多くなります。
+          <strong>当サイトの見方：</strong>最も多いのはITエンジニア・システムエンジニアの19,166件で、同じ日の求人総数38,682件の約半分にあたります。一方、事務・オフィスワークは904件で約2%、販売・接客・サービスは580件です。事務職を希望する方は、応募できる求人が限られるため、派遣や総合型の転職エージェントも併せて検討することをおすすめします。営業や企画・マーケティングの経験がある方は、選択肢が比較的多くなります。
         </p>
         <p className="text-xs text-text-muted mb-8">
           出典：type女性の転職エージェント公式サイトの求人検索（職種別の検索結果ページ）、2026年12月15日に当サイトが確認。複数の職種に該当する求人は重複して数えられるため、合計は求人総数と一致しません。
@@ -293,7 +293,7 @@ export default function TypeWomanReview() {
           <div className="card-hover p-5">
             <h3 className="font-bold text-navy mb-2">悪い評判・注意点になりうる点</h3>
             <ul className="space-y-1 text-sm text-text-secondary list-disc pl-4">
-              <li>求人は東京都勤務地に集中しています(2026年11月11日時点で東京都: 公開8,617件・非公開22,933件、大阪府: 公開1,173件・非公開2,688件)。首都圏以外では紹介求人が少ない可能性があります</li>
+              <li>求人は東京都勤務地に集中しています(2026年12月29日時点で東京都: 公開8,703件・非公開23,506件、大阪府: 公開1,189件・非公開2,816件)。首都圏以外では紹介求人が少ない可能性があります</li>
               <li>公式FAQ自身が「エージェントごとの不得意分野がある」と注意喚起しており、希望条件によっては紹介が限られることがあります</li>
               <li>面談は電話またはオンラインで行うと案内されています（2026年11月28日確認）。来社しての対面相談を希望する人は、申し込み時に確認が必要です</li>
               <li>上記の満足度・年収UP率は自社集計の数値で、第三者の検証値ではありません</li>
@@ -316,9 +316,10 @@ export default function TypeWomanReview() {
           <li><strong>求人紹介</strong>：非公開求人を含めて希望に合う求人を紹介</li>
           <li><strong>応募</strong>：マイページから応募。応募書類の作成もサポート</li>
           <li><strong>面接</strong>：日程調整の代行と応募企業ごとの面接対策</li>
-          <li><strong>内定</strong>：入社日などの条件交渉の代行、入社後のフォロー</li>
+          <li><strong>内定</strong>：入社日などの条件交渉の代行。入社後1〜3か月以内に、提示された条件と違いがないかなどをアンケートで確認すると案内しています</li>
         </ol>
-        <p className="text-xs text-text-muted mb-8">出典：type女性の転職エージェント公式サイト(2026年10月14日確認、登録後の連絡と面談は2026年12月15日確認)。退会方法は公式サイト上のFAQでは確認できなかったため、利用を止めたい場合は担当アドバイザーに連絡してください。</p>
+        <p className="text-sm text-text-secondary mb-3">公式サイトでは、転職エージェントに登録してから入社するまでの期間を、一般的に約3か月と説明しています。入社したい時期が決まっている場合は、逆算して早めに登録すると余裕を持って進められます。</p>
+        <p className="text-xs text-text-muted mb-8">出典：type女性の転職エージェント公式サイト(2026年10月14日確認)、<a href="https://type.woman-agent.jp/service/flow.html" rel="nofollow noopener" target="_blank" className="underline">「転職エージェントの利用の流れ」</a>(登録後の連絡・面談・入社後の確認・期間は2026年12月29日確認)。退会方法は公式サイト上のFAQでは確認できなかったため、利用を止めたい場合は担当アドバイザーに連絡してください。</p>
 
         <h2>type女性の転職エージェントの特徴（公式の公表情報より）</h2>
         <div className="space-y-4 mb-8">
@@ -333,7 +334,7 @@ export default function TypeWomanReview() {
             },
             {
               title: "非公開求人が約7割",
-              desc: "求人総数38,682件のうち約7割(27,273件)が非公開求人と公表されています(2026年12月15日時点)。登録することで一般公開されていない求人に出会えます。",
+              desc: "求人総数38,905件のうち約7割(27,746件)が非公開求人と公表されています(2026年12月29日時点)。登録することで一般公開されていない求人に出会えます。",
             },
             {
               title: "年収UP希望者の約79%が年収アップ(公称)",
