@@ -21,7 +21,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "デジレカの口コミ・評判は？マーケティング職特化の転職エージェントを解説【2026年11月】",
-  dateModified: "2026-12-14",
+  dateModified: "2026-12-28",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/digireka/" },
@@ -40,6 +40,14 @@ const faqData = [
   {
     q: "マーケティング業界未経験でも利用できますか？",
     a: "利用できます。公式サイトのQ&Aでは、未経験の人をマーケティング職に多数紹介してきたこと、業界未経験者には業界構造・職種・キャリアパスについて1時間半ほどの無料講座を実施していることが公表されています。一方で同じQ&Aで「職歴やスキル、年齢などにより少なからず制約があり、すべての方が望みどおりの企業・ポジションに内定したわけではない」とも明記されています。",
+  },
+  {
+    q: "デジレカ（マルニ）を利用した人は、どのような会社に転職していますか？",
+    a: "運営会社サイトに掲載されている転職事例10件では、大手広告代理店が5件、大手広告代理店のグループ会社が3件、デジタル広告会社とコンサルティングファームが各1件でした（2026年12月28日に当サイトが集計）。運営会社が選んで掲載している事例のため、紹介実績全体の割合ではありません。転職前後の年収は10件とも非公開です。",
+  },
+  {
+    q: "デジレカのサイトに載っている企業の記事は求人票ですか？",
+    a: "公式サイトの「求人企業情報」には517件の記事があります（2026年12月28日確認）。掲載されているのは、企業の年収・転職難易度・評判などを解説する記事が中心です。応募できる求人は、無料相談のうえで担当者に確認する流れになります。",
   },
   {
     q: "面談はオンラインでできますか？",
@@ -113,7 +121,7 @@ export default function DigirekaReview() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
             デジレカの口コミ・評判は？マーケティング職特化の転職エージェントを解説【2026年11月】
           </h1>
-          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月14日（公式サイトで面談方法と勤務地の記載を確認しFAQを追加。公式サイト・運営会社サイト・厚生労働省の許可情報の再確認は2026年11月30日、口コミの掲載状況は2026年11月14日の調査結果です）</p>
+          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月28日（運営会社サイトの転職事例10件を集計して追加。2026年12月14日に公式サイトで面談方法と勤務地の記載を確認しFAQを追加。公式サイト・運営会社サイト・厚生労働省の許可情報の再確認は2026年11月30日、口コミの掲載状況は2026年11月14日の調査結果です）</p>
           <p className="text-text-secondary leading-relaxed">
             デジレカは、株式会社マルニが運営するマーケティング領域特化型の転職エージェントです。
             マーケティング領域の職種を対象に、マーケティング経験者（かつ現役）のスタッフがキャリア相談から入社後フォローまで伴走するのが特徴です。
@@ -379,6 +387,40 @@ export default function DigirekaReview() {
         </p>
         <p className="text-xs text-text-muted mb-8">
           出典：厚生労働省 人材サービス総合サイト 職業紹介事業詳細（許可番号13-ユ-312608・令和8年11月1日現在の表示）、株式会社マルニ 運営会社サイト（<a href="https://career.maruni.work/" rel="nofollow noopener" target="_blank" className="underline">career.maruni.work</a>：会社情報・コンサルタント紹介・転職事例）、デジレカ公式サイトのトップページ。いずれも2026年11月30日に確認しました。
+        </p>
+
+        <h3 id="cases" className="font-bold text-navy mb-2">運営会社の転職事例10件の転職先を集計</h3>
+        <p className="text-sm text-text-secondary mb-3">
+          運営会社サイトに掲載されている転職事例10件を、当サイトが2026年12月28日に全件確認しました。
+          <strong>転職先は大手広告代理店が5件、大手広告代理店のグループ会社が3件</strong>、デジタル広告会社とコンサルティングファームが各1件です。
+          10件とも転職前から広告・制作・マーケティングに関わる職種で、事業会社への転職事例や、業界未経験からの転職事例は含まれていません（未経験の事例は、デジレカ公式サイトに1件掲載されています）。
+        </p>
+        <div className="overflow-x-auto mb-3">
+          <table className="w-full min-w-[560px] text-sm border-collapse">
+            <thead>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">転職前の職種</th><th className="bg-gray-50 text-left px-3 py-2 border-b">転職先</th><th className="bg-gray-50 text-left px-3 py-2 border-b">転職後の職種</th></tr>
+            </thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">コピーライター（広告制作会社）</td><td className="px-3 py-2 border-b">大手広告代理店</td><td className="px-3 py-2 border-b">統合プランナー／コピーライター</td></tr>
+              <tr><td className="px-3 py-2 border-b">マーケティング担当（ITベンチャー）</td><td className="px-3 py-2 border-b">大手広告代理店</td><td className="px-3 py-2 border-b">プランナー</td></tr>
+              <tr><td className="px-3 py-2 border-b">クリエイティブ職（イベント制作会社）</td><td className="px-3 py-2 border-b">大手広告代理店</td><td className="px-3 py-2 border-b">デジタル統合プランナー</td></tr>
+              <tr><td className="px-3 py-2 border-b">営業（インフルエンサーに強いPR会社）</td><td className="px-3 py-2 border-b">大手広告代理店</td><td className="px-3 py-2 border-b">PRプランナー</td></tr>
+              <tr><td className="px-3 py-2 border-b">クリエイティブディレクター（D2C特化のデジタル広告代理店）</td><td className="px-3 py-2 border-b">大手広告代理店</td><td className="px-3 py-2 border-b">営業</td></tr>
+              <tr><td className="px-3 py-2 border-b">ウェブディレクター（中堅ウェブ制作会社）</td><td className="px-3 py-2 border-b">大手広告代理店グループのウェブ制作会社</td><td className="px-3 py-2 border-b">ウェブディレクター</td></tr>
+              <tr><td className="px-3 py-2 border-b">プロダクションマネージャー（大手CM制作会社）</td><td className="px-3 py-2 border-b">大手広告代理店グループのメディア企業</td><td className="px-3 py-2 border-b">アカウントプランナー</td></tr>
+              <tr><td className="px-3 py-2 border-b">広告運用職（中小企業向けデジタルマーケティング会社）</td><td className="px-3 py-2 border-b">大手広告代理店グループのデジタル広告代理店</td><td className="px-3 py-2 border-b">ディレクター兼広告運用職</td></tr>
+              <tr><td className="px-3 py-2 border-b">運用型広告コンサルタント（EC専門の広告運用会社）</td><td className="px-3 py-2 border-b">株式会社CARTA MARKETING FIRM</td><td className="px-3 py-2 border-b">デジタルマーケティングコンサルタント</td></tr>
+              <tr><td className="px-3 py-2 border-b">デジタルプランナー（大手総合広告代理店）</td><td className="px-3 py-2 border-b">大手コンサルティングファーム</td><td className="px-3 py-2 border-b">ビジネスコンサルタント</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul className="space-y-1 text-sm text-text-secondary list-disc pl-5 mb-3">
+          <li>「はじめての転職」と書かれた事例が4件あります。年齢の記載がある5件は27〜36歳です。</li>
+          <li>転職前後の年収は、10件とも「非公開」と表示されています。年収の変化を重視する方は、面談で確認することをおすすめします。</li>
+          <li>運営会社が選んで掲載している事例のため、紹介実績全体の割合を示すものではありません。</li>
+        </ul>
+        <p className="text-xs text-text-muted mb-8">
+          出典：<a href="https://career.maruni.work/case/" rel="nofollow noopener" target="_blank" className="underline">マルニキャリア「転職成功事例」</a>（2026年12月28日確認）。職種・転職先の表記は掲載内容にもとづき、集計は当サイトによるものです。
         </p>
 
         {/* 利用の流れ */}
