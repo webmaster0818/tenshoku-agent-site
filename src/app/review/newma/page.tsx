@@ -21,7 +21,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "NewMA(ニューマ)の口コミ・評判は？コンサル・M&A特化の転職エージェントを解説【2026年11月】",
-  dateModified: "2026-12-15",
+  dateModified: "2026-12-28",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/newma/" },
@@ -249,7 +249,7 @@ export default function NewmaReview() {
           <li><strong>許可年月日：</strong>2023年8月1日（令和5年8月1日）。代表の就任時期（2023年8月）と一致しており、令和4年度以前の就職者数は0人です。</li>
           <li><strong>得意とする職種（事業者の登録内容）：</strong>戦略コンサルタント、M&amp;Aコンサルタント、経営企画</li>
           <li><strong>取扱職種・地域：</strong>全職種・国内（法令上の取扱範囲であり、実際の紹介は上記の得意職種が中心です）</li>
-          <li><strong>登録上の事業所所在地：</strong>大阪市北区中之島3-6-32 ダイビル本館16階。公式サイトの現行表記（大阪市中央区淡路町）とは異なります。登録情報の更新時期の違いによるものと考えられます。</li>
+          <li><strong>登録上の事業所所在地：</strong>大阪市中央区淡路町三丁目1番8号 淡路町七福ビル2階D号室（令和8年12月1日現在の登録情報・2026年12月28日確認）。</li>
         </ul>
         <p className="text-sm text-text-secondary mb-2">
           就職者は3年度の合計で23人と少人数ですが、年度ごとに増えており、早期離職者は登録上0人です。
@@ -376,7 +376,7 @@ export default function NewmaReview() {
             <tbody>
               <tr><td className="px-3 py-2 border-b whitespace-nowrap">NewMA</td><td className="px-3 py-2 border-b">NewMA株式会社（大阪市中央区）</td><td className="px-3 py-2 border-b">コンサル（DX・戦略・AI・人事組織）、M&amp;A仲介、FAS、経営企画、PEファンド</td><td className="px-3 py-2 border-b">求人数の掲載なし（トップページに最新求人を掲載）</td></tr>
               <tr><td className="px-3 py-2 border-b whitespace-nowrap"><Link href="/review/myvision/" className="text-teal underline">MyVision</Link></td><td className="px-3 py-2 border-b">株式会社MyVision（東京都港区）</td><td className="px-3 py-2 border-b">コンサルティングファームへの転職（未経験からのコンサル転職を含む）</td><td className="px-3 py-2 border-b">書類選考通過率83%、200社以上のコンサルファームとのつながり（いずれも同社の表記）</td></tr>
-              <tr><td className="px-3 py-2 border-b whitespace-nowrap"><Link href="/review/yamato-hc/" className="text-teal underline">ヤマトヒューマンキャピタル</Link></td><td className="px-3 py-2 border-b">ヤマトヒューマンキャピタル株式会社（東京都千代田区）</td><td className="px-3 py-2 border-b">M&amp;A、PEファンド、VC、投資銀行など</td><td className="px-3 py-2 border-b">求人数6,000件以上、転職から1年後の平均年収アップ率約186%（同社調べ）</td></tr>
+              <tr><td className="px-3 py-2 border-b whitespace-nowrap"><Link href="/review/yamato-hc/" className="text-teal underline">ヤマトヒューマンキャピタル</Link></td><td className="px-3 py-2 border-b">ヤマトヒューマンキャピタル株式会社（東京都千代田区）</td><td className="px-3 py-2 border-b">M&amp;A、PEファンド、VC、投資銀行など</td><td className="px-3 py-2 border-b">求人数12,000件以上・年間28,000名が登録／相談（公式サイトの公称値・2026年12月28日確認）</td></tr>
               <tr><td className="px-3 py-2 border-b whitespace-nowrap"><Link href="/review/kotora/" className="text-teal underline">コトラ</Link></td><td className="px-3 py-2 border-b">株式会社コトラ（東京都港区）</td><td className="px-3 py-2 border-b">金融、コンサル、経営層、IT/DXエンジニア、製造業</td><td className="px-3 py-2 border-b">掲載求人数38,186件（サイト上の最終更新日 2026年12月14日）</td></tr>
               <tr><td className="px-3 py-2 border-b whitespace-nowrap">コンコードエグゼクティブグループ</td><td className="px-3 py-2 border-b">株式会社コンコードエグゼクティブグループ（東京都千代田区・許可番号13-ユ-303354）</td><td className="px-3 py-2 border-b">コンサル転職、コンサル出身者の転職（ポストコンサル）</td><td className="px-3 py-2 border-b">求人数の掲載なし。日本ヘッドハンター大賞 初代MVP受賞と記載</td></tr>
             </tbody>

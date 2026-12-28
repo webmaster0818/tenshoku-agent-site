@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/review/realme-career/" },
   title: "リアルミーキャリアの口コミ・評判は？時短正社員ワーママ向け転職エージェントを解説【2026年11月】",
   description:
-    "リアルミーキャリアの口コミ・評判を、みん評28件の評価の内訳と公式口コミ84件の当サイト集計で整理しています。厚生労働省に登録された就職者数、公開求人115件の勤務地・リモート可否、メールやLINEの返信がない場合の対処、注意点を解説します。",
+    "リアルミーキャリアの口コミ・評判を、みん評28件の評価の内訳と公式口コミ84件の当サイト集計で整理しています。厚生労働省に登録された就職者数、公開求人408件の勤務地・リモート可否、メールやLINEの返信がない場合の対処、注意点を解説します。",
   openGraph: {
     images: ["/opengraph-image.jpg"],
     title: "リアルミーキャリアの口コミ・評判は？時短正社員ワーママ向け転職エージェントを解説【2026年11月】",
@@ -21,7 +21,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "リアルミーキャリアの口コミ・評判は？時短正社員ワーママ向け転職エージェントを解説【2026年11月】",
-  dateModified: "2026-12-17",
+  dateModified: "2026-12-28",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/realme-career/" },
@@ -35,19 +35,19 @@ const faqData = [
   },
   {
     q: "本当に転職直後から時短勤務できますか？",
-    a: "公式FAQでは、紹介求人は基本的に入社時から時短勤務（週5日・1日6〜7時間）が可能な正社員求人と説明されています（2026年12月17日確認）。ただし入社時期・経験・既存メンバーとの業務バランスによっては、企業側が時短勤務者の配置は難しいと判断する場合もあると明記されています。個別の求人条件は面談時にご確認ください。",
+    a: "公式FAQでは、紹介求人は基本的に入社時から時短勤務（週5日・1日6〜7時間）が可能な正社員求人と説明されています（2026年12月28日確認）。ただし入社時期・経験・既存メンバーとの業務バランスによっては、企業側が時短勤務者の配置は難しいと判断する場合もあると明記されています。個別の求人条件は面談時にご確認ください。",
   },
   {
     q: "どんな職種の求人がありますか？",
-    a: "公式サイトの求人カテゴリには、フルリモートOK・営業・エンジニア・デザイナー・WEBマーケティング・経理・労務・採用・法務・管理部門・事務が並んでいます（2026年12月17日確認）。公式FAQではIT・WEB・人材系の中小企業が多めと説明されています。なお週5日フルリモートの求人は営業・エンジニア・WEBマーケティングの一部職種に限られるとされています。",
+    a: "公式サイトの求人カテゴリには、フルリモートOK・営業・エンジニア・デザイナー・WEBマーケティング・経理・労務・採用・法務・管理部門・事務が並んでいます（2026年12月28日確認）。公式FAQではIT・WEB・人材系の中小企業が多めと説明されています。なお週5日フルリモートの求人は営業・エンジニア・WEBマーケティングの一部職種に限られるとされています。",
   },
   {
     q: "パパ（男性）や子どもがいない人でも利用できますか？",
-    a: "利用できます。公式FAQで男性の利用が可能で成約実績もあること、子どもがいない人でも介護との両立を目指す方や将来の出産・育児を見据えて働き方を考える方は利用できることが明記されています（2026年12月17日確認）。",
+    a: "利用できます。公式FAQで男性の利用が可能で成約実績もあること、子どもがいない人でも介護との両立を目指す方や将来の出産・育児を見据えて働き方を考える方は利用できることが明記されています（2026年12月28日確認）。",
   },
   {
     q: "育休中でも相談できますか？",
-    a: "公式FAQでは、子どもの預け先が決まっている（またはほぼ決まる見込みがある）うえで半年以内に入社できる場合は面談可能とされています。預け先が未確定の場合は、転職活動を始めるまでLINEで相談できると案内されています（2026年12月17日確認）。",
+    a: "公式FAQでは、子どもの預け先が決まっている（またはほぼ決まる見込みがある）うえで半年以内に入社できる場合は面談可能とされています。預け先が未確定の場合は、転職活動を始めるまでLINEで相談できると案内されています（2026年12月28日確認）。",
   },
   {
     q: "リアルミーキャリアはやばいのですか？評判が悪いというのは本当ですか？",
@@ -59,7 +59,7 @@ const faqData = [
   },
   {
     q: "希望に合う求人がないと言われたらどうなりますか？",
-    a: "公式FAQには、状況や求人の状況によっては面談や求人の提供が難しい場合があると記載されています（2026年12月17日確認）。対象エリア（東京23区・大阪市内中心）や経験職種が合わないと紹介が止まることもあり得るため、総合型エージェントと併用して選択肢を確保しておくことをおすすめします。",
+    a: "公式FAQには、状況や求人の状況によっては面談や求人の提供が難しい場合があると記載されています（2026年12月28日確認）。対象エリア（東京23区・大阪市内中心）や経験職種が合わないと紹介が止まることもあり得るため、総合型エージェントと併用して選択肢を確保しておくことをおすすめします。",
   },
   {
     q: "新卒向けの「REALME（リアルミー）」と同じサービスですか？",
@@ -67,19 +67,19 @@ const faqData = [
   },
   {
     q: "リアルミーキャリア経由の就職者数はどのくらいですか？",
-    a: "厚生労働省「人材サービス総合サイト」に登録された株式会社リアルミーの就職者数（4か月以上の有期・無期雇用）は、情報登録年度ベースで令和2年度117人、令和3年度160人、令和4年度183人、令和5年度194人、令和6年度284人です。令和6年度の無期雇用230人のうち、就職後6か月以内の離職者は9人と登録されています（令和8年11月1日現在の掲載情報を2026年11月24日に確認）。",
+    a: "厚生労働省「人材サービス総合サイト」に登録された株式会社リアルミーの就職者数（4か月以上の有期・無期雇用）は、情報登録年度ベースで令和2年度117人、令和3年度160人、令和4年度183人、令和5年度194人、令和6年度284人です。令和6年度の無期雇用230人のうち、就職後6か月以内の離職者は9人と登録されています（令和8年12月1日現在の掲載情報を2026年12月28日に確認）。",
   },
   {
     q: "時短ではなくフルタイムで働く求人もありますか？",
-    a: "あります。公式FAQでは、時短勤務が可能な求人にフルタイム勤務で応募することもできると案内されています。すぐに転職する予定がない場合も登録でき、LINEまたはメールで相談できます（2026年12月17日確認）。",
+    a: "あります。公式FAQでは、時短勤務が可能な求人にフルタイム勤務で応募することもできると案内されています。すぐに転職する予定がない場合も登録でき、LINEまたはメールで相談できます（2026年12月28日確認）。",
   },
   {
     q: "連絡がしつこくないですか？退会・配信停止はできますか？",
-    a: "公式FAQによると、連絡手段はLINEかメールのみで、マイページはありません。メール配信は専用フォームから停止でき、退会はLINEまたはメールで希望を伝えると個人情報が削除されると案内されています（2026年12月17日確認）。",
+    a: "公式FAQによると、連絡手段はLINEかメールのみで、マイページはありません。メール配信は専用フォームから停止でき、退会はLINEまたはメールで希望を伝えると個人情報が削除されると案内されています（2026年12月28日確認）。",
   },
   {
     q: "登録後にメールが届かない、LINEの返信がない場合はどうすればよいですか？",
-    a: "公式FAQでは、登録後すぐに support@realme-career.com からメールを送っており、届かない場合は同じアドレスへ連絡するよう案内しています。LINEの返信は平日の営業時間内（9時〜16時）に順次行われます。LINEに登録しても反応がない場合は、転職を考えている旨のメッセージを自分から送ると返信を受けられます。過去に個人情報の削除を依頼したことがある人はLINEのメッセージが確認されないため、メールでの連絡が必要です（2026年12月17日確認）。",
+    a: "公式FAQでは、登録後すぐに support@realme-career.com からメールを送っており、届かない場合は同じアドレスへ連絡するよう案内しています。LINEの返信は平日の営業時間内（9時〜16時）に順次行われます。LINEに登録しても反応がない場合は、転職を考えている旨のメッセージを自分から送ると返信を受けられます。過去に個人情報の削除を依頼したことがある人はLINEのメッセージが確認されないため、メールでの連絡が必要です（2026年12月28日確認）。",
   },
   {
     q: "選考を辞退したいと伝えても引き止められるという口コミは本当ですか？",
@@ -120,7 +120,7 @@ export default function RealmeCareerReview() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
             リアルミーキャリアの口コミ・評判は？時短正社員ワーママ向け転職エージェントを解説【2026年11月】
           </h1>
-          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月17日（公式サイト・公式FAQ・会社概要・みん評を12月17日、厚生労働省「人材サービス総合サイト」を11月24日に確認）</p>
+          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月28日（公式サイト・公式FAQ・会社概要・厚生労働省「人材サービス総合サイト」を12月28日、みん評を12月17日に確認）</p>
           <p className="text-text-secondary leading-relaxed">
             リアルミーキャリアは、株式会社リアルミーが運営する「時短正社員のワーママ向け転職エージェント」です。
             マミートラック・時短期限切れ・小1の壁といった育児と仕事の両立の悩みに対して、
@@ -174,7 +174,7 @@ export default function RealmeCareerReview() {
           ))}
         </div>
 
-        <h2>リアルミーキャリアの基本データ【2026年12月17日確認】</h2>
+        <h2>リアルミーキャリアの基本データ【2026年12月28日確認】</h2>
         <div className="overflow-x-auto mb-6">
           <table className="w-full text-sm border-collapse">
             <tbody>
@@ -195,7 +195,7 @@ export default function RealmeCareerReview() {
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-text-muted mb-8">出典：<a href="https://www.realme-career.com/" rel="nofollow noopener" target="_blank" className="underline">リアルミーキャリア公式サイト</a>・<a href="https://www.realme-career.com/faq" rel="nofollow noopener" target="_blank" className="underline">公式よくある質問</a>・<a href="https://realme.co.jp/about" rel="nofollow noopener" target="_blank" className="underline">株式会社リアルミー会社概要</a>、2026年12月17日確認。「時短正社員の転職支援実績No.1」「登録者数毎月2,000名以上」は公式サイト表記（No.1は「時短正社員向けに職業紹介業を営む事業者の転職支援実績を厚労省が運営する人材サービス総合サイトから収集（当社調べ）」と注記）。当サイトでは口コミ・数値の創作は行っていません。</p>
+        <p className="text-xs text-text-muted mb-8">出典：<a href="https://www.realme-career.com/" rel="nofollow noopener" target="_blank" className="underline">リアルミーキャリア公式サイト</a>・<a href="https://www.realme-career.com/faq" rel="nofollow noopener" target="_blank" className="underline">公式よくある質問</a>・<a href="https://realme.co.jp/about" rel="nofollow noopener" target="_blank" className="underline">株式会社リアルミー会社概要</a>、2026年12月28日確認。「時短正社員の転職支援実績No.1」「登録者数毎月2,000名以上」は公式サイト表記（No.1は「時短正社員向けに職業紹介業を営む事業者の転職支援実績を厚労省が運営する人材サービス総合サイトから収集（当社調べ）」と注記）。当サイトでは口コミ・数値の創作は行っていません。</p>
 
         <h2>リアルミーキャリアの口コミ・評判の傾向（出典明記）</h2>
         <p className="text-sm text-text-secondary mb-4">
@@ -257,7 +257,7 @@ export default function RealmeCareerReview() {
         <h2>公式口コミページ84件を当サイトが集計した結果</h2>
         <p className="text-sm text-text-secondary mb-3">
           リアルミーキャリアは公式サイトに「口コミ・評判」ページ（同ページ表示の更新日は2026年12月10日）を設け、転職した利用者の声を掲載しています。
-          当サイトでは、2026年12月17日時点で同ページに掲載されていた<strong>84件</strong>（2025年10月〜2026年12月の投稿）の属性を集計しました。運営会社が選んで掲載した声であり、第三者の口コミとは性質が異なる点にご留意ください。
+          当サイトでは、2026年12月28日時点で同ページに掲載されていた<strong>84件</strong>（2025年10月〜2026年12月の投稿）の属性を集計しました。運営会社が選んで掲載した声であり、第三者の口コミとは性質が異なる点にご留意ください。
         </p>
         <div className="grid sm:grid-cols-3 gap-4 mb-4">
           <div className="card-hover p-5">
@@ -293,11 +293,11 @@ export default function RealmeCareerReview() {
           </div>
         </div>
         <ul className="space-y-1 text-sm text-text-secondary list-disc pl-5 mb-3">
-          <li>掲載された声の約6割（50件）は東京都・大阪府以外の表記で、神奈川県・千葉県・埼玉県が49件を占めます。都道府県が居住地か勤務地かは記載がありません。公開求人の勤務地が東京23区に集中していること（後述）とあわせると、首都圏から東京23区の企業に転職した例が多い可能性があります。</li>
-          <li>同ページでは「リアルミーキャリアをご利用された95％の方が『ママ友に勧めたい』と回答」と掲げており、注記はアンケート実施時期2020〜2024年・有効回答数762です。</li>
+          <li>掲載された声の約6割（50件）は東京都・大阪府以外の表記で、神奈川県・千葉県・埼玉県が49件を占めます。都道府県が居住地か勤務地かは記載がありません。公開求人の勤務地が東京都に集中していること（後述）とあわせると、首都圏の各県から都内の企業に転職した例が多い可能性があります。</li>
+          <li>同ページでは「リアルミーキャリアをご利用された95％の方が『ママ友に勧めたい』と回答」と掲げており、注記はアンケート実施時期2020〜2024年・有効回答数762です。一方、公式の求人一覧ページでは「ご利用者の88%が『ママ友に勧めたい』と回答」（2020年7月31日〜2026年11月30日、有効回答数973）と記載されています。調査期間が新しく回答数も多いのは、88%の方です。いずれも同社による調査です。</li>
           <li>「改善してほしい点」として、紹介される求人が一度に多い、LINEだけのやり取りで選考の進捗を管理しにくい、書類選考対策を受けたかった、東京23区以外の関東圏の求人も扱ってほしい、という声が掲載されています。運営会社は、書類作成代行・面接対策は希望者に実施していること、取扱い地域の拡大を準備中であることを回答しています。</li>
         </ul>
-        <p className="text-xs text-text-muted mb-10">出典：<a href="https://www.realme-career.com/articles/5711" rel="nofollow noopener" target="_blank" className="underline">リアルミーキャリア公式「口コミ・評判」ページ</a>（2026年12月17日確認）の掲載内容を当サイトが集計。職種の分類は当サイトによるものです。口コミ本文の転載は行っていません。</p>
+        <p className="text-xs text-text-muted mb-10">出典：<a href="https://www.realme-career.com/articles/5711" rel="nofollow noopener" target="_blank" className="underline">リアルミーキャリア公式「口コミ・評判」ページ</a>（2026年12月28日確認）の掲載内容を当サイトが集計。職種の分類は当サイトによるものです。口コミ本文の転載は行っていません。</p>
 
         <h2>厚生労働省に登録された就職者数</h2>
         <p className="text-sm text-text-secondary mb-3">
@@ -324,30 +324,36 @@ export default function RealmeCareerReview() {
         </div>
         <p className="text-sm text-text-secondary mb-2">
           就職者数は5年度で117人から284人に増えています。令和6年度の無期雇用230人に対する6か月以内の離職者9人は、当サイトの計算で約3.9%です。
-          なお、令和7年度の欄は2026年11月24日時点で未登録です。
+          なお、令和7年度の欄は2026年12月28日時点で未登録です。
         </p>
-        <p className="text-xs text-text-muted mb-10">出典：<a href="https://jinzai.hellowork.mhlw.go.jp/JinzaiWeb/GICB101010.do?action=initDisp&screenId=GICB101010" rel="nofollow noopener" target="_blank" className="underline">厚生労働省「人材サービス総合サイト」</a>の職業紹介事業詳細（許可番号13-ユ-308876で検索、令和8年11月1日現在の掲載情報）を2026年11月24日に確認。「情報登録年度」は同サイトの表記どおりで、対象となる集計期間は同サイトでご確認ください。</p>
+        <p className="text-xs text-text-muted mb-10">出典：<a href="https://jinzai.hellowork.mhlw.go.jp/JinzaiWeb/GICB101010.do?action=initDisp&screenId=GICB101010" rel="nofollow noopener" target="_blank" className="underline">厚生労働省「人材サービス総合サイト」</a>の職業紹介事業詳細（許可番号13-ユ-308876で検索、令和8年12月1日現在の掲載情報）を2026年12月28日に確認。「情報登録年度」は同サイトの表記どおりで、対象となる集計期間は同サイトでご確認ください。</p>
 
-        <h2>公式サイトの公開求人115件を当サイトが集計した結果</h2>
+        <h2>公式サイトの公開求人408件を当サイトが集計した結果</h2>
         <p className="text-sm text-text-secondary mb-3">
-          公式サイトの求人一覧と職種別ページ（営業・エンジニア・デザイナー・WEBマーケティング・経理・労務・採用・法務・管理部門・事務・フルリモートOK）に掲載された求人を重複を除いて数えると、<strong>115件</strong>でした（2026年12月17日確認。2026年11月24日の確認時と同じ件数です）。面談後に紹介される非公開の求人は含みません。
+          公式サイトの求人一覧（全21ページ）に掲載された求人のうち、掲載終了の表示がある8件を除いた<strong>408件</strong>を集計しました（2026年12月28日確認）。
+          件数は、公式サイトが同じページで公表している公開求人数と一致しています。面談後に紹介される非公開の求人は含みません。
         </p>
         <div className="overflow-x-auto mb-3">
           <table className="w-full text-sm border-collapse">
             <tbody>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-40">時短勤務</th><td className="px-3 py-2 border-b">115件すべてが「OK」</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">最寄駅の所在地</th><td className="px-3 py-2 border-b">東京23区内の駅 112件／神奈川県（辻堂駅）1件／大阪市内（西梅田駅など）1件／福岡県（下大利駅）1件</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">リモート勤務</th><td className="px-3 py-2 border-b">フルリモート可と明記 11件／週の一部などリモート可 58件／相談可・案件による 13件／不可 33件（うち16件は緊急時のみ相談可）</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">フレックス</th><td className="px-3 py-2 border-b">可 70件／相談可 1件／不可・その他 44件</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">年収の表示</th><td className="px-3 py-2 border-b">下限の中央値411万円（114件）・上限の中央値600万円（114件）。時短勤務時の額かフルタイム換算の額かは一覧に記載がありません</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b w-32">時短勤務</th><td className="px-3 py-2 border-b">408件すべてに「入社時から時短可」の表示</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">勤務地</th><td className="px-3 py-2 border-b">東京都 352件（86.3%）／大阪府 21件／神奈川県 12件／京都府 6件／埼玉県 5件／北海道 5件／千葉県 3件／兵庫県 2件／富山県 1件／愛知県 1件</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">リモート勤務</th><td className="px-3 py-2 border-b">フルリモート可 14件／週の一部などリモート可 252件／原則不可 38件／不可 104件</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">フレックス</th><td className="px-3 py-2 border-b">可 177件（43.4%）／不可 231件</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">小学生以降の時短</th><td className="px-3 py-2 border-b">「小学生以降も時短OK」の表示 125件（30.6%）</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">想定年収</th><td className="px-3 py-2 border-b">下限の中央値450万円・上限の中央値700万円。フルタイム換算の額です</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">雇用形態</th><td className="px-3 py-2 border-b">正社員 392件／「正社員、契約社員」の併記 16件</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">募集が多い職種</th><td className="px-3 py-2 border-b">営業 115件／経理 71件／WEBマーケティング 70件（公式サイトの集計）</td></tr>
             </tbody>
           </table>
         </div>
-        <p className="text-sm text-text-secondary mb-2">
-          公開求人で見る限り、勤務地はほぼ東京23区に集中しています。公式FAQには「東京23区・大阪市内が中心」と案内されていますが、大阪市内の公開求人は115件中1件でした。
-          リモート勤務ができない求人も約3割あるため、在宅勤務を重視する場合は、面談の最初に条件として伝えることをおすすめします。
-        </p>
-        <p className="text-xs text-text-muted mb-10">出典：<a href="https://www.realme-career.com/jobs" rel="nofollow noopener" target="_blank" className="underline">リアルミーキャリア公式「ワーママ向け時短正社員求人」</a>および職種別の求人ページ（2026年12月17日確認）を当サイトが集計。公開求人は随時入れ替わります。</p>
+        <ul className="space-y-1 text-sm text-text-secondary list-disc pl-5 mb-3">
+          <li><strong>勤務地：</strong>9割近くが東京都です。大阪府は21件で、北海道・京都府などの求人も少数あります。東京都・大阪府以外で通勤できる求人を探す場合は、総合型エージェントとの併用をおすすめします。</li>
+          <li><strong>リモート勤務：</strong>「不可」「原則不可」が合わせて142件（34.8%）あります。在宅勤務を重視する場合は、面談の最初に条件として伝えることをおすすめします。</li>
+          <li><strong>年収の見方：</strong>表示額はフルタイム換算です。公式サイトでは、時短勤務の給与は短縮した時間分を按分する企業が多く、1日6時間勤務の場合は想定年収の75%程度が目安と説明しています。中央値の下限450万円に当てはめると約338万円です（当サイト計算）。</li>
+          <li><strong>時短を続けられる期間：</strong>子どもの小学校入学後も時短勤務を続けられると表示された求人は約3割です。長く時短で働きたい場合は、利用できる期限を応募前に確認してください。</li>
+        </ul>
+        <p className="text-xs text-text-muted mb-10">出典：<a href="https://www.realme-career.com/jobs" rel="nofollow noopener" target="_blank" className="underline">リアルミーキャリア公式「ワーママ向け時短正社員求人」</a>（2026年12月28日確認）を当サイトが集計。12月17日に確認した際は115件でしたが、職種別ページを中心に数えた前回とは数え方が異なるため、増減の比較はできません。公開求人は随時入れ替わります。</p>
 
         <h2>リアルミーキャリアの利用の流れと退会方法</h2>
         <ol className="space-y-2 text-sm text-text-secondary list-decimal pl-5 mb-4">
@@ -363,7 +369,7 @@ export default function RealmeCareerReview() {
         <p className="text-sm text-text-secondary mb-2">
           <strong>退会方法：</strong>LINEまたはメールで退会希望を伝えると個人情報が削除されます。メール配信のみ止めたい場合は専用フォームから配信停止できます。
         </p>
-        <p className="text-xs text-text-muted mb-10">出典：リアルミーキャリア公式「よくある質問」（2026年12月17日確認）。</p>
+        <p className="text-xs text-text-muted mb-10">出典：リアルミーキャリア公式「よくある質問」（2026年12月28日確認）。</p>
 
         <div className="rounded-xl border border-border p-4 mb-10 text-sm text-text-secondary">
           <strong>同名サービスに注意：</strong>「リアルミー 口コミ」で検索すると、就活生向けAI面接サービス「REALME（リアルミー）」（株式会社ABABA運営）の口コミが表示されることがあります。転職エージェントのリアルミーキャリア（株式会社リアルミー運営）とは別サービスです。
@@ -379,7 +385,7 @@ export default function RealmeCareerReview() {
           <li><strong>応募の前に、働き方の条件を項目ごとに確認する</strong>：1日の所定労働時間と時短を続けられる期限、時短の場合の給与の計算方法、評価と昇給の扱い、繁忙期の延長の有無、子どもの急な発熱時の在宅勤務や休みの扱いを、求人票とあわせて文面で確認しておくと、入社後の食い違いを防ぎやすくなります。</li>
           <li><strong>連絡はLINEで、面談は平日日中に</strong>：面談は平日9時〜18時30分開始までです。昼休みなどに枠を取れるよう、予定を確保しておくことをおすすめします。</li>
         </ol>
-        <p className="text-xs text-text-muted mb-10">出典：リアルミーキャリア公式「よくある質問」（2026年12月17日確認）。</p>
+        <p className="text-xs text-text-muted mb-10">出典：リアルミーキャリア公式「よくある質問」（2026年12月28日確認）。</p>
 
         <h2>リアルミーキャリアのデメリット・注意点（公式情報から）</h2>
         <ul className="space-y-2 text-sm text-text-secondary list-disc pl-5 mb-10">
@@ -400,7 +406,7 @@ export default function RealmeCareerReview() {
             },
             {
               title: "マミートラック・時短期限・小1の壁への対応",
-              desc: "「マミートラックにはまってしまった」「時短勤務できる期限が切れそう」「小1の壁で両立が不安」といった育児中特有の悩みを入口にしたサービス設計で、公式サイトにはワーママ転職ノウハウ・体験談コンテンツが多数用意されています。",
+              desc: "公式サイトでは、小1の壁や時短勤務の期限で今の働き方を続けにくい人に向けたサービスと案内しています。残業や時短期限などの悩み別の転職事例や、ワーママ向けの転職ノウハウ記事も掲載されています。",
             },
             {
               title: "育児中のアドバイザーがサポート",
