@@ -223,6 +223,8 @@ export default function Page() {
         <h2>関連ページ</h2>
         <ul className="mb-10">
           <li><Link href="/knowledge/nttdata-dai2-shinsotsu/" className={link}>NTTデータに第二新卒で入れるか</Link></li>
+          <li><Link href="/knowledge/rolandberger-dai2-shinsotsu/" className={link}>ローランド・ベルガーに第二新卒で入れるか</Link></li>
+          <li><Link href="/knowledge/kearney-dai2-shinsotsu/" className={link}>A.T. カーニーに第二新卒で入れるか</Link></li>
           <li><Link href="/knowledge/gaishi-agent/" className={link}>外資系に強い転職エージェント</Link></li>
           <li><Link href="/knowledge/dai2-shinsotsu-ote/" className={link}>第二新卒で大手企業に転職できるか</Link></li>
           <li><Link href="/industry/consulting/" className={link}>コンサル業界におすすめの転職エージェント</Link></li>

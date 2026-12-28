@@ -95,6 +95,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
     title: "女性・ライフステージ",
     items: [
       { href: "/review/type-woman/", name: "type女性の転職エージェント", tag: "女性キャリア" },
+      { href: "/review/mynavi-woman/", name: "マイナビ転職 女性のおしごと", tag: "女性向け求人サイト" },
       { href: "/review/realme-career/", name: "リアルミーキャリア", tag: "時短正社員" },
       { href: "/review/tokihana-career/", name: "トキハナキャリア", tag: "結婚・両立" },
       { href: "/review/newma/", name: "NewMA(ニューマ)", tag: "コンサル・M&A" },

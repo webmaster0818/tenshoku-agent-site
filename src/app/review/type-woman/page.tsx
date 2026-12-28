@@ -408,6 +408,7 @@ export default function TypeWomanReview() {
             <FelmatTextLink slug="realme-career" text="リアルミーキャリア" />（PR）という選択肢もあります。
             時短・フレックス・リモート求人に絞った特化型で、キャリアアップ軸のtype女性の転職エージェントとは補完関係にあります。
             詳しくは<Link href="/review/realme-career/" className="text-teal underline">リアルミーキャリアの解説記事</Link>をご覧ください。
+            自分で求人を検索したい場合は、女性向け求人サイトの<Link href="/review/mynavi-woman/" className="text-teal underline">マイナビ転職 女性のおしごと</Link>の掲載件数の内訳も参考になります。
           </p>
         </div>
 

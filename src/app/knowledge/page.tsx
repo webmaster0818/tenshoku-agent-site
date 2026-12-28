@@ -171,6 +171,8 @@ const dataGuides = [
   { href: "/knowledge/calbee-dai2-shinsotsu/", title: "カルビーに第二新卒で入れるか", desc: "新卒採用は職歴のない人が対象・中途は公式サイトに窓口なし。中途採用62人・競争倍率は約150倍" },
   { href: "/knowledge/zozo-dai2-shinsotsu/", title: "ZOZOに第二新卒で入れるか", desc: "新卒採用は2027年4月〜2028年3月の卒業見込みが条件。中途の公開求人は1件・2025年の採用の56％が中途" },
   { href: "/knowledge/nri-dai2-shinsotsu/", title: "野村総合研究所に第二新卒で入れるか", desc: "新卒採用は卒業後3年以内も応募可。キャリア採用187件の必須の経験年数と、中途採用119人の実績" },
+  { href: "/knowledge/rolandberger-dai2-shinsotsu/", title: "ローランド・ベルガーに第二新卒で入れるか", desc: "新卒採用は正社員の職歴がない人が対象。キャリア採用の実務経験は募集要項5年以上・FAQ3年以上で食い違い" },
+  { href: "/knowledge/kearney-dai2-shinsotsu/", title: "A.T. カーニーに第二新卒で入れるか", desc: "「中途採用・第二新卒採用」の区分あり。実務経験1年以上が目安で、FAQでは1年未満も応募可" },
   { href: "/knowledge/fujisoft-dai2-shinsotsu/", title: "富士ソフトに第二新卒で入れるか", desc: "新卒採用は卒業後3年以内・就業経験なしが条件。キャリア採用189件のうち必須年数1〜2年は29件" },
   { href: "/knowledge/ponycanyon-dai2-shinsotsu/", title: "ポニーキャニオンに第二新卒で入れるか", desc: "新卒採用の既卒は職歴なしが条件。2024年度は第二新卒採用を実施・キャリア採用6件の必須条件" },
   { href: "/knowledge/magazinehouse-dai2-shinsotsu/", title: "マガジンハウスに第二新卒で入れるか", desc: "2028年度の新卒採用は既卒・就業中も応募可。2001年4月2日以降生まれが条件・締切は2027年2月15日" },
