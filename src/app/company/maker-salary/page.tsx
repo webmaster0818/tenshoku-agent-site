@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 
 // 年収は各社ページ掲載の有価証券報告書で検証した数値（決算期付き）。各社ページと必ず一致させること。
 const ranking = [
-  { rank: 1, slug: "keyence", name: "キーエンス", salary: "約2,178万円", term: "2026年3月期", note: "センサ・測定器等のFA（ファクトリーオートメーション）機器で高い収益性を持つメーカーです。上場メーカーでも最高水準の平均年収で、平均年齢35.0歳と若く、成果連動の性格が強い点が特徴です。", hd: false, field: "FA機器（センサ）" },
+  { rank: 1, slug: "keyence", name: "キーエンス", salary: "約2,178万円", term: "2026年3月期", note: "センサ・測定器等のFA（ファクトリーオートメーション）機器で高い収益性を持つメーカーです。本ページの掲載企業のなかで平均年収が最も高く、平均年齢は35.0歳です。成果連動の性格が強い点が特徴です。", hd: false, field: "FA機器（センサ）" },
   { rank: 2, slug: "lasertec", name: "レーザーテック", salary: "約1,881万円", term: "2026年6月期", note: "EUVマスク検査装置を手がけるメーカーです。6月決算のため、最新確定値は2026年6月期です(2026年9月24日提出の有価証券報告書)。単体従業員は少数精鋭の構成です。", hd: false, field: "半導体検査装置" },
   { rank: 3, slug: "disco", name: "ディスコ", salary: "約1,879万円", term: "2026年3月期", note: "半導体の切断・研削・研磨に使う精密加工装置（ダイシングソー・グラインダ等）と精密加工ツールのメーカーです。有価証券報告書には、社内通貨で収支を管理する「個人Will会計」の収支が賞与に反映されると記載されています。", hd: false, field: "半導体精密加工装置" },
   { rank: 4, slug: "tokyo-electron", name: "東京エレクトロン", salary: "約1,380万円", term: "2026年3月期", note: "半導体製造装置のメーカーで、世界の半導体投資拡大が追い風となっています。製造・開発は国内子会社が担う事業会社です（純粋持株会社ではありません）。", hd: false, field: "半導体製造装置" },
@@ -52,7 +52,7 @@ const ranking = [
   { rank: 32, slug: "fuji-electric", name: "富士電機", salary: "約840万円", term: "2026年3月期", note: "重電・パワエレ・パワー半導体のメーカーです。786万→810万→840万円と直近2年で計54万円上昇しています。", hd: false, field: "重電・パワー半導体" },
   { rank: 33, slug: "murata", name: "村田製作所", salary: "約838万円", term: "2026年3月期", note: "積層セラミックコンデンサ（MLCC）などの電子部品メーカーで、本社は京都府長岡京市です。2026年3月期はコンデンサが売上収益の51.1%を占めます。", hd: false, field: "電子部品" },
   { rank: 34, slug: "casio", name: "カシオ計算機", salary: "約838万円", term: "2026年3月期", note: "G-SHOCK等の時計・電卓・電子辞書・電子楽器のメーカーです。前期814万円から上昇しています。単体従業員数は2,053名です。", hd: false, field: "時計・電機" },
-  { rank: 35, slug: "zojirushi", name: "象印マホービン", salary: "約835万円", term: "2025年11月期", note: "炊飯ジャー・ステンレスボトルで知られる大阪の生活家電メーカーです。単体527名規模で、家電メーカーとして高めの水準です。", hd: false, field: "家電" },
+  { rank: 35, slug: "zojirushi", name: "象印マホービン", salary: "約835万円", term: "2025年11月期", note: "炊飯ジャー・ステンレスボトルで知られる大阪の生活家電メーカーです。単体の従業員数は527名、平均年齢は39.8歳です。", hd: false, field: "家電" },
   { rank: 36, slug: "yamaha-motor", name: "ヤマハ発動機", salary: "約834万円", term: "2025年12月期", note: "二輪車の世界大手で、12月決算です。楽器・音響のヤマハ(7951)とは別法人である点にご留意ください(資本関係はありますが、上場企業として独立しています)。", hd: false, field: "輸送機器(二輪)" },
   { rank: 37, slug: "tokyo-seimitsu", name: "東京精密", salary: salaryMan("tokyo-seimitsu"), term: "2026年3月期", note: "ウェーハプローバ・ダイシングなど半導体計測/加工装置のメーカーです。平均年間給与は過去12年で最高を更新しました。", hd: false, field: "半導体計測・加工装置" },
   { rank: 38, slug: "pigeon", name: "ピジョン", salary: "約827万円", term: "2025年12月期", note: "哺乳器・育児用品の国内大手です。単体338名と少人数で、製造等はグループ会社が担うため、本社単体（本社機能中心）の平均である点にご留意ください。", hd: false, field: "育児用品" },
@@ -108,7 +108,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "メーカー年収ランキング2026【有価証券報告書】大手61社の平均年収",
-  dateModified: "2026-12-27",
+  dateModified: "2026-12-28",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/maker-salary/" },

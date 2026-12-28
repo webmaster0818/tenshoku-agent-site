@@ -42,7 +42,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "MIXI（ミクシィ）への転職は難しい？中途採用・平均年収・選考【有価証券報告書準拠】",
-  dateModified: "2026-08-19",
+  dateModified: "2026-12-28",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/mixi/" },
@@ -186,7 +186,7 @@ export default function CompanyCareer() {
             <li>約847万円（2026年3月期）は提出会社単体・全従業員1,316名の平均であり、職種・等級で実際の水準は異なります。</li>
             <li>3年連続の上昇傾向ですが、平均年間給与には賞与等の変動要素が含まれます。</li>
             <li>エンジニア職限定の公式な提示レンジは非公表のため、提示額は個別求人やオファー面談で確認することをおすすめします。</li>
-            <li>Web系の中では標準的〜やや高めの水準で、事業の複数柱による安定性も特徴です。</li>
+            <li>平均年齢は38.1歳、平均勤続年数は6.2年です。対前事業年度増減率は+2.0%ですが、当事業年度から算出方法が変更されています（有価証券報告書の注記）。</li>
           </ul>
         </div>
 
