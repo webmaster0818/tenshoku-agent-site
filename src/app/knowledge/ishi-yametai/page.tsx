@@ -266,6 +266,7 @@ export default function Page() {
           <li><Link href="/knowledge/shigoto-yamedoki/" className={link}>仕事の辞めどき</Link></li>
           <li><Link href="/knowledge/zangyo-70jikan/" className={link}>残業70時間は違法か</Link></li>
           <li><Link href="/knowledge/kouninkaikeishi-tenshoku/" className={link}>公認会計士の転職</Link></li>
+          <li><Link href="/review/minkyoku/" className={link}>民間医局の就職者数と6か月以内の離職率（厚労省の公表データ）</Link></li>
           <li><Link href="/knowledge/stress-nai-shigoto/" className={link}>ストレスの少ない仕事</Link></li>
         </ul>
 

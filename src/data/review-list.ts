@@ -60,6 +60,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/pe-bank/", name: "PE-BANK", tag: "ITフリーランス案件・手数料公開" },
       { href: "/review/midworks/", name: "Midworks", tag: "ITフリーランス・報酬保障" },
       { href: "/review/techstars-agent/", name: "TechStars Agent", tag: "ITエンジニア・Midworksと同グループ" },
+      { href: "/review/bizlink/", name: "ビズリンク（Bizlinkフリーランス）", tag: "ITフリーランス・公開案件4,347件" },
     ],
   },
   {
@@ -126,6 +127,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/mynavi-kangoshi/", name: "マイナビ看護師", tag: "看護師" },
       { href: "/review/pharma-staff/", name: "ファルマスタッフ", tag: "薬剤師" },
       { href: "/review/doctor-net/", name: "ドクターネットエージェント", tag: "放射線科" },
+      { href: "/review/minkyoku/", name: "民間医局", tag: "医師の転職・アルバイト" },
     ],
   },
   {
@@ -166,6 +168,7 @@ export const REVIEW_GROUPS: { title: string; items: { href: string; name: string
       { href: "/review/taishoku-jobs/", name: "退職代行Jobs", tag: "労働組合連携" },
       { href: "/review/webfree/", name: "ウェブフリ", tag: "有料スクール・フリーランス育成" },
       { href: "/review/techcamp/", name: "テックキャンプ", tag: "有料スクール・給付金対象" },
+      { href: "/review/dpro/", name: "ディープロ（DPro）", tag: "有料スクール・給付金対象" },
       { href: "/review/samurai-engineer/", name: "侍エンジニア", tag: "有料スクール・マンツーマン" },
       { href: "/review/majicari/", name: "マジキャリ", tag: "有料キャリアコーチング" },
       { href: "/review/careerspi/", name: "キャリスピ（キャリアスクール ミズカラ）", tag: "有料コーチング・2027年4月終了予定" },

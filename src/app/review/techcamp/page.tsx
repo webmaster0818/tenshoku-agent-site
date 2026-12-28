@@ -339,6 +339,7 @@ export default function Page() {
           <li><Link href="/knowledge/mensetsu-tsuyomi-yowami/" className="text-teal font-bold hover:underline">面接の強み・弱みの答え方</Link></li>
           <li><Link href="/knowledge/it-eigyo-agent/" className="text-teal font-bold hover:underline">IT営業の転職エージェント</Link></li>
           <li><Link href="/type/inexperienced/" className="text-teal font-bold hover:underline">未経験向け転職エージェントの比較</Link></li>
+          <li><Link href="/review/dpro/" className="text-teal font-bold hover:underline">ディープロ（DPro）の修了者数・就職者数（厚労省の公表データ）</Link></li>
           <li><Link href="/review/rework/" className="text-teal font-bold hover:underline">Re:WORK（リワーク）エージェントの評判</Link></li>
           <li><Link href="/review/tsuginoshigoto/" className="text-teal font-bold hover:underline">ツギノシゴト（未経験・初学者向けエンジニア転職支援）の評判</Link></li>
           <li><Link href="/type/it-engineer/" className="text-teal font-bold hover:underline">ITエンジニアにおすすめの転職エージェント</Link></li>

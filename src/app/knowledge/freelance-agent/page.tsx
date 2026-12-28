@@ -246,6 +246,7 @@ export default function Page() {
           <li><Link href="/review/eba-freelance/" className={link}>EBAフリーランス</Link></li>
           <li><Link href="/review/midworks/" className={link}>Midworksの新着案件200件の単価と報酬保障の条件</Link></li>
           <li><Link href="/review/findy-freelance/" className={link}>Findy Freelance（公開案件522件の単価・リモート・稼働日数）</Link></li>
+          <li><Link href="/review/bizlink/" className={link}>ビズリンク（Bizlinkフリーランス）の公開案件4,347件のリモート比率と単価帯</Link></li>
           <li><Link href="/review/webfree/" className={link}>ウェブフリの評判・料金（Web未経験者向けの有料フリーランス育成スクール）</Link></li>
         </ul>
 
