@@ -349,6 +349,7 @@ const dataGuides = [
   { href: "/knowledge/shorai-sei-shigoto-ranking/", title: "将来性のある仕事ランキング", desc: "国勢調査で就業者が増えた職業トップ20（ソフトウェア作成者+49.8%）、JILPTの2040年推計、職業別の有効求人倍率" },
   { href: "/knowledge/jutaku-eigyo-yametoke/", title: "住宅営業はやめとけと言われる理由", desc: "持家の新設着工は10年で29.0%減。不動産セールス員を含む営業職の年収、大手ハウスメーカー3社の平均年間給与、離職率" },
   { href: "/knowledge/houmu-agent/", title: "法務の転職エージェント", desc: "法務の求人を扱う6社の公開求人数と許可番号を公式サイトで比較。法務部門の56.7%が中途採用を方針に（経営法友会 第12次調査）" },
+  { href: "/knowledge/bizhou-kentei-tenshoku/", title: "ビジネス実務法務検定と転職", desc: "2級受験者のうち法務部門は14.4%、事務・営業が38.9%。受験者の職種・業種・年齢と試験回別の合格率を東京商工会議所の公表データで整理" },
   { href: "/knowledge/tenshoku-nenshu-agaru/", title: "転職で年収は上がるのか", desc: "雇用動向調査 令和7年で賃金が増加した転職者は40.8%・減少31.0%。年齢別・令和2年からの推移・正社員/正社員以外の違い" },
   { href: "/knowledge/nenshu-ageru-houhou/", title: "年収を上げる方法", desc: "昇給・資格手当・昇進・転職・副業の5つを公的統計で比較。令和8年の昇給は平均月13,926円" },
   { href: "/knowledge/josei-hatarakiyasui-ranking/", title: "女性が働きやすい会社ランキング", desc: "厚労省データベースから5条件を満たす19社を集計。女性管理職比率トップ20と業種別の中央値" },
