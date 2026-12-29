@@ -242,6 +242,7 @@ export default function Page() {
           <li><Link href="/knowledge/dai2-shinsotsu-ote/" className={link}>第二新卒で大手企業に転職できるか</Link></li>
           <li><Link href="/knowledge/ana-dai2-shinsotsu/" className={link}>ANAに第二新卒で入れるか</Link></li>
           <li><Link href="/knowledge/jal-dai2-shinsotsu/" className={link}>JALに第二新卒で入れるか</Link></li>
+          <li><Link href="/knowledge/starbucks-dai2-shinsotsu/" className={link}>スターバックスに第二新卒で入れるか</Link></li>
           <li><Link href="/knowledge/dai2-shinsotsu-itsumade/" className={link}>第二新卒はいつまでか</Link></li>
           <li><Link href="/type/second-new-grad/" className={link}>第二新卒におすすめの転職エージェント</Link></li>
         </ul>
