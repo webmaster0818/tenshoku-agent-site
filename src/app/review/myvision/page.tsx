@@ -74,13 +74,17 @@ const faqData = [
     q: "転職会議やOpenWorkに載っているMyVisionの口コミは、利用者の評判ですか？",
     a: "利用者の評判ではなく、株式会社MyVisionの社員・元社員による勤務先としての口コミです。転職エージェントとしての評判を調べる場合は、Googleマップやコエテコキャリアなど、転職支援を受けた方が投稿する媒体をご確認ください。",
   },
+  {
+    q: "MyVisionの紹介で、実際に何人が転職していますか？",
+    a: "厚生労働省「人材サービス総合サイト」に登録された株式会社MyVisionの就職者数は、情報登録年度ベースで令和5年度244人、令和6年度897人、令和7年度1,931人です。令和7年度の就職者のうち、就職後6か月以内の離職者は58人と登録されています（令和8年12月1日現在の掲載情報を2026年12月29日に確認）。",
+  },
 ];
 
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "MyVision(マイビジョン)の評判・口コミ｜やばい？悪い評判と公式データ・MyVisionコンサルティングへの名称変更【2026年11月】",
-  dateModified: "2026-12-15",
+  dateModified: "2026-12-29",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/myvision/" },
@@ -120,7 +124,7 @@ export default function MyvisionReview() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
             MyVision(マイビジョン)の評判・口コミ｜やばい？悪い評判と公式データ・MyVisionコンサルティングへの名称変更【2026年11月】
           </h1>
-          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月15日（年齢別・入社年別の年収アップ率、転職理由と会社を選んだ基準、社員口コミと利用者口コミの違いを追加し、従業員数を更新）／2026年11月28日（サービス名称の変更・ITコンサル転職者の提示年収データ・ファームからの表彰・「やばい」と言われる理由の節を追加）／2026年11月11日（公式データページの年齢分布・年収帯別の年収アップ率・転職期間、利用規約の確認点、従業員数を更新）</p>
+          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月29日（厚生労働省に登録された就職者数・6か月以内の離職者数・許可年月日と、コンサル転職に使われる3社の比較を追加）／2026年12月15日（年齢別・入社年別の年収アップ率、転職理由と会社を選んだ基準、社員口コミと利用者口コミの違いを追加し、従業員数を更新）／2026年11月28日（サービス名称の変更・ITコンサル転職者の提示年収データ・ファームからの表彰・「やばい」と言われる理由の節を追加）／2026年11月11日（公式データページの年齢分布・年収帯別の年収アップ率・転職期間、利用規約の確認点、従業員数を更新）</p>
           <p className="text-text-secondary leading-relaxed">
             MyVisionは、株式会社MyVisionが運営するコンサルティング業界特化の転職エージェントです。
             利用者の8割がコンサル業界未経験と公表しており、業界説明からケース面接対策までを未経験者前提で支援するのが特徴です。
@@ -145,6 +149,10 @@ export default function MyvisionReview() {
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
               <span><strong>コンサル特化の支援実績数No.1(公称)</strong>を掲げています。出典は厚生労働省 人材サービス総合サイトの2025年度実績数比較と公式に脚注明記されています。</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
+              <span><strong>厚生労働省に登録された令和7年度の就職者数は1,931人です</strong>。令和6年度の897人から約2.2倍に増えています（<a href="#placements" className="text-teal underline">年度別の人数</a>）。</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
@@ -178,7 +186,7 @@ export default function MyvisionReview() {
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">所在地</th><td className="px-3 py-2 border-b">東京都港区虎ノ門4-1-1 神谷町トラストタワー24階</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">代表者</th><td className="px-3 py-2 border-b">代表取締役社長 山口 翔平／代表取締役CEO 岡﨑 健斗</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">資本金・従業員</th><td className="px-3 py-2 border-b">資本金1億円・従業員460名(公式サイト会社概要、2026年12月15日確認)／設立2022年6月</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">有料職業紹介事業許可番号</th><td className="px-3 py-2 border-b">13-ユ-314719</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">有料職業紹介事業許可番号</th><td className="px-3 py-2 border-b">13-ユ-314719（許可年月日は令和4年11月1日。厚生労働省「人材サービス総合サイト」、2026年12月29日確認）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">対象領域</th><td className="px-3 py-2 border-b">戦略コンサル／総合コンサル／ITコンサル／シンクタンク等のコンサルティングファーム</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">サポート内容</th><td className="px-3 py-2 border-b">キャリア相談／業界・個社説明／求人紹介／選考対策(ケース面接・Webテスト対策等)</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">料金</th><td className="px-3 py-2 border-b">求職者は無料(企業側の成功報酬モデル)</td></tr>
@@ -251,8 +259,49 @@ export default function MyvisionReview() {
           「MyVision 口コミ」「MyVision 評判」の検索結果には、転職会議・OpenWork・エン カイシャの評判のページも表示されます。これらは株式会社MyVisionで働く社員・元社員による<strong>勤務先としての評価</strong>で、転職エージェントとして利用した方の評価ではありません。たとえば転職会議の総合評点は3.21ですが（2026年12月15日確認）、公式が掲げるGoogle口コミ★4.8とは評価の対象が異なるため、比べることはできません。
         </p>
         <p className="text-sm text-text-secondary mb-8">
-          なお、株式会社MyVisionは一般社団法人 日本人材紹介事業協会の会員企業検索に掲載されています。得意分野は「コンサルティング領域への転職支援」とされ、従業員379人の全員が人材紹介部門と記載されています（2026年12月15日確認。公式サイトの会社概要は460名で、更新時期の違いとみられます）。
+          なお、株式会社MyVisionは一般社団法人 日本人材紹介事業協会の会員企業検索に掲載されています。得意分野は「コンサルティング領域への転職支援」とされ、従業員379人の全員が人材紹介部門と記載されています（2026年12月29日確認。公式サイトの会社概要は12月15日の確認時点で460名で、更新時期の違いとみられます）。
         </p>
+
+        <h2 id="placements">厚生労働省に登録されたMyVisionの就職者数と離職者数</h2>
+        <p className="text-sm text-text-secondary mb-4">
+          有料職業紹介事業者は、紹介で就職した人数と、無期雇用で就職した人のうち6か月以内に離職した人数を、厚生労働省「人材サービス総合サイト」に登録しています。口コミとは別に実績を確かめられる公的な情報のため、株式会社MyVision（許可番号13-ユ-314719）の内容を整理しました。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">情報登録年度</th><th className="bg-gray-50 text-right px-3 py-2 border-b">就職者数</th><th className="bg-gray-50 text-right px-3 py-2 border-b">6か月以内の離職者</th><th className="bg-gray-50 text-right px-3 py-2 border-b">離職者の割合（当サイト計算）</th></tr>
+            </thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">令和4年度</td><td className="text-right px-3 py-2 border-b">15人</td><td className="text-right px-3 py-2 border-b">0人</td><td className="text-right px-3 py-2 border-b">0%</td></tr>
+              <tr><td className="px-3 py-2 border-b">令和5年度</td><td className="text-right px-3 py-2 border-b">244人</td><td className="text-right px-3 py-2 border-b">1人</td><td className="text-right px-3 py-2 border-b">約0.4%</td></tr>
+              <tr><td className="px-3 py-2 border-b">令和6年度</td><td className="text-right px-3 py-2 border-b">897人</td><td className="text-right px-3 py-2 border-b">30人</td><td className="text-right px-3 py-2 border-b">約3.3%</td></tr>
+              <tr><td className="px-3 py-2 border-b">令和7年度</td><td className="text-right px-3 py-2 border-b">1,931人</td><td className="text-right px-3 py-2 border-b">58人</td><td className="text-right px-3 py-2 border-b">約3.0%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-text-secondary mb-4">
+          就職者は、いずれの年度も全員が無期雇用として登録されています。「離職が判明せず」は各年度とも0人です。返戻金制度は「有」、求人企業から受け取る手数料の実績率（令和7年度）は、経営・金融・保険の専門的職業で45.9%、ソフトウェア開発の技術者で52.7%と登録されています。手数料を負担するのは求人企業で、求職者の費用はかかりません。
+        </p>
+        <h3 className="font-bold text-navy mb-2">コンサル転職で比較されることの多い3社の令和7年度の登録値</h3>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">会社（サービス）</th><th className="bg-gray-50 text-right px-3 py-2 border-b">就職者数</th><th className="bg-gray-50 text-right px-3 py-2 border-b">6か月以内の離職者</th><th className="bg-gray-50 text-right px-3 py-2 border-b">離職者の割合（当サイト計算）</th></tr>
+            </thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">株式会社MyVision</td><td className="text-right px-3 py-2 border-b">1,931人</td><td className="text-right px-3 py-2 border-b">58人</td><td className="text-right px-3 py-2 border-b">約3.0%</td></tr>
+              <tr><td className="px-3 py-2 border-b">株式会社アサイン（<Link href="/review/assign/" className="text-teal underline">ASSIGN</Link>）</td><td className="text-right px-3 py-2 border-b">2,584人</td><td className="text-right px-3 py-2 border-b">104人</td><td className="text-right px-3 py-2 border-b">約4.0%</td></tr>
+              <tr><td className="px-3 py-2 border-b">NewMA株式会社（<Link href="/review/newma/" className="text-teal underline">NewMA</Link>）</td><td className="text-right px-3 py-2 border-b">14人</td><td className="text-right px-3 py-2 border-b">0人</td><td className="text-right px-3 py-2 border-b">0%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-text-secondary mb-4">
+          <strong>当サイトの見方：</strong>就職者数は年々増えており、公表されている従業員数の増加とあわせて、規模を広げている段階の会社といえます。株式会社アサインの就職者数のほうが多いのは、コンサル以外の業界への転職も含むためと考えられます。MyVisionの登録値もコンサル以外の職種を含む会社全体の人数で、コンサルティングファームへ転職した人数ではありません。公式データページの早期定着率98%は、入社後180日以上たった方を対象とする自社集計で、厚生労働省の登録値とは対象が異なるため、直接比べることはできません。
+        </p>
+        <p className="text-xs text-text-muted mb-8">
+          出典：<a href="https://jinzai.hellowork.mhlw.go.jp/JinzaiWeb/GICB101010.do?action=initDisp&amp;screenId=GICB101010" rel="nofollow noopener" target="_blank" className="underline">厚生労働省「人材サービス総合サイト」</a>の職業紹介事業詳細（許可番号13-ユ-314719・13-ユ-308560・27-ユ-304092、いずれも令和8年12月1日現在の掲載情報を2026年12月29日に確認）。就職者数は4か月以上の有期雇用と無期雇用の合計です。株式会社アサインは4つの事業所に同じ人数が登録されているため、会社全体の人数として合算せずに掲載しています。割合は当サイトが計算したもので、厚生労働省が公表している率ではありません。
+        </p>
+
         <h2>MyVision(マイビジョン)は「やばい」？やめとけと言われる理由と、公表データで確かめられること</h2>
         <p className="text-sm text-text-secondary mb-4">
           「マイビジョン やばい」「MyVision やめとけ」と検索される背景には、設立が2022年6月と比較的新しいこと、担当者によって対応に差がある・希望と合わない求人を勧められたといった口コミがあることが考えられます。ここでは、運営会社が公表している事実と、その数値の定義を整理しました（確認日の記載がないものは2026年11月28日に公式サイトで確認）。
@@ -261,7 +310,7 @@ export default function MyvisionReview() {
           <table className="w-full text-sm border-collapse">
             <thead><tr><th className="bg-gray-50 text-left px-3 py-2 border-b">確かめたいこと</th><th className="bg-gray-50 text-left px-3 py-2 border-b">公表されている事実</th><th className="bg-gray-50 text-left px-3 py-2 border-b">読むときの注意</th></tr></thead>
             <tbody>
-              <tr><td className="px-3 py-2 border-b">実在する許可事業者か</td><td className="px-3 py-2 border-b">株式会社MyVision・設立2022年6月・資本金1億円・従業員460名・有料職業紹介事業許可番号13-ユ-314719（会社概要、2026年12月15日確認）</td><td className="px-3 py-2 border-b">許可番号は厚生労働省「人材サービス総合サイト」でも検索できます（当サイトの11/28の確認時は同サイトの検索がエラーで照合できませんでした）</td></tr>
+              <tr><td className="px-3 py-2 border-b">実在する許可事業者か</td><td className="px-3 py-2 border-b">株式会社MyVision・設立2022年6月・資本金1億円・従業員460名・有料職業紹介事業許可番号13-ユ-314719（会社概要、2026年12月15日確認）</td><td className="px-3 py-2 border-b">厚生労働省「人材サービス総合サイト」でも、同じ許可番号・会社名・所在地での登録を確認できました（許可年月日は令和4年11月1日、2026年12月29日確認）</td></tr>
               <tr><td className="px-3 py-2 border-b">サービス名が変わったのはなぜか</td><td className="px-3 py-2 border-b">2026年6月30日にAI転職プラットフォーム「MyVision」を開始し、転職エージェントは「MyVisionコンサルティング」に名称変更（2026年7月9日 お知らせ）</td><td className="px-3 py-2 border-b">古い記事の「MyVision」は、現在のMyVisionコンサルティングを指している場合がほとんどです</td></tr>
               <tr><td className="px-3 py-2 border-b">ファームからの評価</td><td className="px-3 py-2 border-b">ベイカレント「TOP AGENT 2026 / VALUABLE AGENT」（2025年3月〜2026年2月の紹介後採用決定人数が2番目に多いエージェント、2026年7月30日発表）</td><td className="px-3 py-2 border-b">特定ファームでの実績で、すべてのファームでの評価ではありません</td></tr>
               <tr><td className="px-3 py-2 border-b">年収は上がるのか（ITコンサル）</td><td className="px-3 py-2 border-b">ITコンサル転職者の73.2%で提示年収が上昇。上昇した人の平均増加額107.6万円・中央値97.0万円。20代75.7%・30代68.8%。80.6%がコンサル業界未経験（2026年10月22日発表）</td><td className="px-3 py-2 border-b">対象は2023年7月1日〜2026年9月1日入社で、転職前年収と入社時の提示年収を確認できた方。転職後の実支給年収ではありません</td></tr>
@@ -287,7 +336,7 @@ export default function MyvisionReview() {
               <tr><td className="px-3 py-2 border-b">平均年収UP額 156万円</td><td className="px-3 py-2 border-b">2026年1月に内定を承諾し、同社経由で年収アップを実現した方の平均値</td><td className="px-3 py-2 border-b">1か月分の実績で、年収が上がらなかった方は含まれていません。利用者全体の平均ではありません。</td></tr>
               <tr><td className="px-3 py-2 border-b">書類選考通過率 83%</td><td className="px-3 py-2 border-b">脚注なし（対象期間・母数の記載なし）</td><td className="px-3 py-2 border-b">算出方法が公開されていないため、他社の通過率とは比べられません。</td></tr>
               <tr><td className="px-3 py-2 border-b">コンサル未経験 82%</td><td className="px-3 py-2 border-b">同社の支援実績における2025年1月〜12月の統計</td><td className="px-3 py-2 border-b">未経験者の利用が多いことを示す値です。内定者に占める割合ではありません。</td></tr>
-              <tr><td className="px-3 py-2 border-b">コンサル転職支援実績 No.1</td><td className="px-3 py-2 border-b">厚生労働省 人材サービス総合サイトの2025年度（2025年4月〜2026年3月）コンサル特化転職エージェント支援実績数の比較</td><td className="px-3 py-2 border-b">比較した社の範囲と件数は、公式ページに記載がありません。</td></tr>
+              <tr><td className="px-3 py-2 border-b">コンサル転職支援実績 No.1</td><td className="px-3 py-2 border-b">厚生労働省 人材サービス総合サイトの2025年度（2025年4月〜2026年3月）コンサル特化転職エージェント支援実績数の比較</td><td className="px-3 py-2 border-b">比較した社の範囲と件数は、公式ページに記載がありません。同じサイトに登録されたMyVisionの令和7年度の就職者数は<a href="#placements" className="text-teal underline">1,931人</a>です（2026年12月29日確認）。</td></tr>
               <tr><td className="px-3 py-2 border-b">取引ファーム200社以上・ポジション1,000超</td><td className="px-3 py-2 border-b">時点の記載なし。「国内に展開するほぼ全てのコンサルティングファームとネットワークを構築」と説明</td><td className="px-3 py-2 border-b">紹介できる求人は経歴によって変わります。自分が応募できる件数は面談で確認する必要があります。</td></tr>
               <tr><td className="px-3 py-2 border-b">Google口コミ ★4.8</td><td className="px-3 py-2 border-b">2025年9月16日時点</td><td className="px-3 py-2 border-b">1年以上前の値で、件数の記載もありません。</td></tr>
             </tbody>

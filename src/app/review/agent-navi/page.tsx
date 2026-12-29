@@ -21,7 +21,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "転職エージェントナビ（転職AGENT Navi）の評判・口コミ｜悪い評判・仕組み・比較記事の読み方【2026年11月】",
-  dateModified: "2026-12-15",
+  dateModified: "2026-12-29",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/agent-navi/" },
@@ -39,7 +39,7 @@ const faqData = [
   },
   {
     q: "最初の面談の所要時間と予約方法を教えてください。",
-    a: "公式の利用の流れでは、LINE上のカレンダーから都合の良い時間を予約し、転職エージェントナビの担当者が現在の状況や希望を15分程度ヒアリングするとされています。その後、紹介された転職エージェントと改めて面談する流れです。",
+    a: "公式の利用の流れでは、LINE上のカレンダーから都合の良い時間を予約し、転職エージェントナビのカウンセラーが20〜30分ほどの電話で現在の仕事や希望を聞き取るとされています（2026年12月29日確認。12月15日の確認時は15分程度の表記でした）。その後、紹介された転職エージェントと改めて面談する流れです。",
   },
   {
     q: "転職AGENT Naviの利用に費用はかかりますか？",
@@ -63,19 +63,27 @@ const faqData = [
   },
   {
     q: "登録した情報はどこに渡りますか？連絡を止めたいときはどうすればいいですか？",
-    a: "公式LPの「個人情報の取扱いについて」では、利用目的として「本人の承諾・申込みに基づく、本サービスを利用する他の契約者等への個人情報の提供」と、サービスに伴う連絡・お知らせの配信を挙げています。紹介を受けた転職エージェントにも情報が渡る仕組みのため、連絡元が複数になる場合があります。同じ定めでは、本人が個人情報の利用停止・削除・第三者提供の停止を求めることができるとしています。公式LPに退会手続きの案内は見当たらないため、連絡を止めたい場合はLINEの担当者か運営会社（circus株式会社 03-4405-4931）に利用停止を依頼してください（2026年10月22日確認）。",
+    a: "公式LPの「個人情報の取扱いについて」では、利用目的として「本人の承諾・申込みに基づく、本サービスを利用する他の契約者等への個人情報の提供」と、サービスに伴う連絡・お知らせの配信を挙げています。転職エージェントへの提供は、求職者から個別に同意を得たうえで行うとも定めています。紹介を受けた転職エージェントにも情報が渡る仕組みのため、連絡元が複数になる場合があります。同じ定めでは、本人が個人情報の利用停止・削除・第三者提供の停止を求めることができるとしています。公式LPに退会手続きの案内は見当たらないため、連絡を止めたい場合はLINEの担当者か運営会社（circus株式会社 03-4405-4931）に利用停止を依頼してください（2026年12月29日確認）。",
+  },
+  {
+    q: "転職AGENT Naviにアプリはありますか？",
+    a: "公式LPと「担当者の選び方」ページに、アプリの案内は見当たりませんでした（2026年12月29日確認）。申し込みはWebのフォームから行い、面談の日時は公式LINEのカレンダーで予約する流れです。最初の面談は電話で行われます。",
+  },
+  {
+    q: "最初に電話で話したカウンセラーが、そのまま転職を支援してくれますか？",
+    a: "求人の提案や応募のサポートは、紹介先の転職エージェントのアドバイザーが担当します。公式の「担当者の選び方」ページでも、最初の電話の後もナビが引き続き相談に乗ってくれると思っていた利用者がいたと紹介したうえで、最初に話す人と求人を紹介する人は違うと説明しています。紹介後に困ったことがあれば、ナビに相談でき、担当者の変更も依頼できます（2026年12月29日確認）。",
   },
   {
     q: "地方在住でも利用できますか？",
-    a: "公式FAQでは、10万件以上の求人から「ご希望の職種・地域でご紹介が可能」と案内しています。エントリーフォームの希望勤務地は、東京23区・首都圏・大阪・名古屋・札幌・福岡・広島・仙台・静岡・その他から選べます（2026年10月22日確認）。最初の面談はLINE通話のため、居住地にかかわらず相談できます。地方の求人数は紹介先のエージェントによって差があるため、面談で希望地域の求人の有無を確認することをおすすめします。",
+    a: "公式FAQでは、10万件以上の求人から「ご希望の職種・地域でご紹介が可能」と案内しています。エントリーフォームの希望勤務地は、東京23区・首都圏・大阪・名古屋・札幌・福岡・広島・仙台・静岡・その他から選べます（2026年10月22日確認）。最初の面談は電話のため、居住地にかかわらず相談できます。地方の求人数は紹介先のエージェントによって差があるため、面談で希望地域の求人の有無を確認することをおすすめします。",
   },
   {
     q: "面談は何回ありますか？",
-    a: "公式FAQ（2026年12月15日確認）では、面談は2回と案内されています。1回目は転職エージェントナビの担当者が15分程度で現在の状況や希望を確認し、2回目に紹介された転職エージェントと転職活動の進め方を相談します。求人の紹介は2回目の面談以降になるため、すぐに求人を見たい方は総合型の転職エージェントとの併用をご検討ください。",
+    a: "公式FAQ（2026年12月29日確認）では、面談は2回と案内されています。1回目は転職エージェントナビのカウンセラーが20〜30分ほどの電話で仕事や希望を確認し、2回目に紹介先の担当者と具体的な求人や応募について相談します。求人の紹介は2回目の面談以降になるため、すぐに求人を見たい方は総合型の転職エージェントとの併用をご検討ください。",
   },
   {
     q: "利用の流れを教えてください。",
-    a: "公式案内では、①エントリー・LINEで面談予約②ナビ担当と面談(15分程度)③紹介されたエージェントと面談④転職支援スタート(職務経歴書・面接対策・応募)⑤内定、という流れです。困りごとがあれば転職エージェントナビが間に入ってサポートすると案内されています。",
+    a: "公式案内では、①エントリー・LINEで面談予約②ナビのカウンセラーと電話面談(20〜30分ほど)③紹介されたエージェントと面談④転職支援スタート(職務経歴書・面接対策・応募)⑤内定、という流れです。困りごとがあれば転職エージェントナビが間に入ってサポートすると案内されています。",
   },
 ];
 
@@ -117,7 +125,7 @@ export default function AgentNaviReview() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
             転職エージェントナビ（転職AGENT Navi）の評判・口コミ｜悪い評判・仕組み・比較記事の読み方【2026年11月】
           </h1>
-          <p className="text-xs text-text-muted mb-2">最終更新: 2026年12月15日（公式LPに掲載された年収の変化・Googleマップ口コミ5件の内容・紹介される担当者のタイプ例・面談の回数を追加し、No.1表記の調査期間を現在の公式表記に更新）／2026年11月28日（公式の掲載メディア一覧と比較記事の関係・No.1表記の調査期間の記載・公式LPの数値を再確認）／2026年11月11日（運営会社が公表するマッチングの仕組み・同名の別サービスとの見分け方・従業員数を追加）</p>
+          <p className="text-xs text-text-muted mb-2">最終更新: 2026年12月29日（公式が公開した担当者の選定基準・利用者の面談記録の集計と、厚生労働省の登録情報を追加し、最初の面談の時間と従業員数を現在の公式表記に更新）／2026年12月15日（公式LPに掲載された年収の変化・Googleマップ口コミ5件の内容・紹介される担当者のタイプ例・面談の回数を追加し、No.1表記の調査期間を現在の公式表記に更新）／2026年11月28日（公式の掲載メディア一覧と比較記事の関係・No.1表記の調査期間の記載・公式LPの数値を再確認）／2026年11月11日（運営会社が公表するマッチングの仕組み・同名の別サービスとの見分け方・従業員数を追加）</p>
           <p className="text-text-secondary leading-relaxed">
             転職AGENT Navi（転職エージェントナビ）は、circus株式会社が運営する「求職者と転職エージェントのマッチングサービス」です。
             自分で複数のエージェントに登録して比較する代わりに、面談を通じて300名以上のアドバイザーから相性の良い担当者を紹介してもらう仕組みで、
@@ -142,7 +150,7 @@ export default function AgentNaviReview() {
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
-              <span><strong>10万件以上の求人(公称・公式LPに時点の記載なし、2026年11月28日確認)</strong>を母数に、紹介されたエージェント経由で提案を受けられます。</span>
+              <span><strong>10万件以上の求人(公称・公式LPに時点の記載なし、2026年12月29日確認)</strong>を母数に、紹介されたエージェント経由で提案を受けられます。</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
@@ -167,7 +175,7 @@ export default function AgentNaviReview() {
           ))}
         </div>
 
-        <h2>転職AGENT Navi（転職エージェントナビ）の基本データ【2026年10月14日確認・11月28日に公式LPの数値を再確認】</h2>
+        <h2>転職AGENT Navi（転職エージェントナビ）の基本データ【公式LP・会社概要は2026年12月29日確認】</h2>
         <div className="overflow-x-auto mb-6">
           <table className="w-full text-sm border-collapse">
             <tbody>
@@ -175,16 +183,16 @@ export default function AgentNaviReview() {
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">運営会社</th><td className="px-3 py-2 border-b">circus株式会社</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">所在地</th><td className="px-3 py-2 border-b">東京都中央区京橋1-13-1 WORK VILLA KYOBASHI 9F</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">代表者</th><td className="px-3 py-2 border-b">代表取締役 矢部 貴志</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">設立</th><td className="px-3 py-2 border-b">2017年7月（従業員130名・2026年6月1日時点、運営会社の会社概要）</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">設立</th><td className="px-3 py-2 border-b">2017年7月（従業員214名、うち正社員144名・2026年10月時点、運営会社の会社概要）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">資本金</th><td className="px-3 py-2 border-b">29,560,000円（資本準備金含む）</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">有料職業紹介許可番号</th><td className="px-3 py-2 border-b">13-ユ-317371（運営会社の会社概要に記載）</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">有料職業紹介許可番号</th><td className="px-3 py-2 border-b">13-ユ-317371（公式LPのFAQと運営会社の会社概要に記載。厚生労働省の登録では許可年月日は令和6年11月1日）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">サービス開始</th><td className="px-3 py-2 border-b">2024年4月1日（運営会社のプレスリリースより）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">LINE友だち数</th><td className="px-3 py-2 border-b">サービス開始から1年で1万人突破、2026年7月に2万人突破と発表（いずれも運営会社発表）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">サービス形態</th><td className="px-3 py-2 border-b">求職者と転職エージェント(担当アドバイザー)のマッチングプラットフォーム</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">規模(公称)</th><td className="px-3 py-2 border-b">東京・大阪・名古屋・福岡など全国の、様々な会社に所属する転職アドバイザー300名以上／求人10万件以上（2026年10月17日時点の公式表記）。担当変更可能で「見つかるまで無料でマッチング」と記載</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">最初の面談</th><td className="px-3 py-2 border-b">コンシェルジュとLINE通話（公式LPは15分程度、プレスリリースは15分〜30分程度と記載）</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">規模(公称)</th><td className="px-3 py-2 border-b">東京・大阪・名古屋・福岡など全国の、様々な会社に所属する転職アドバイザー300名以上／求人10万件以上（2026年12月29日時点の公式表記）。担当変更可能で「見つかるまで無料でマッチング」と記載</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">最初の面談</th><td className="px-3 py-2 border-b">カウンセラーと電話（公式LPは20〜30分ほどと記載。2026年12月29日確認）。予約は公式LINEのカレンダーから行う</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">主な対象</th><td className="px-3 py-2 border-b">20代の既卒・第二新卒・フリーター・ニート</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">利用の流れ</th><td className="px-3 py-2 border-b">エントリー・LINEで面談予約→ナビ担当と面談(15分程度)→紹介エージェントと面談→転職支援スタート→内定</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">利用の流れ</th><td className="px-3 py-2 border-b">エントリー・LINEで面談予約→ナビのカウンセラーと電話面談(20〜30分ほど)→紹介エージェントと面談→転職支援スタート→内定</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">希望勤務地の選択肢</th><td className="px-3 py-2 border-b">東京23区／首都圏(東京・神奈川・千葉・埼玉)／大阪／名古屋／札幌／福岡／広島／仙台／静岡／その他（公式エントリーフォームの選択肢）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">料金</th><td className="px-3 py-2 border-b">求職者は無料（費用は紹介先企業がまかなう仕組みと公式FAQで案内）</td></tr>
             </tbody>
@@ -195,7 +203,7 @@ export default function AgentNaviReview() {
           <a href="https://service.circus-group.jp/circus/agentnavi/" rel="nofollow noopener" target="_blank" className="underline">転職AGENT Navi公式LP</a>
           ・
           <a href="https://www.circus-group.jp/company" rel="nofollow noopener" target="_blank" className="underline">circus株式会社 会社概要</a>
-          ・運営会社プレスリリース（LINE友だち1万人突破／2万人突破の発表、VOIX掲載）（いずれも2026年10月14日確認）。許可番号はLP内には記載がなく、運営会社の会社概要ページの記載を掲載しています。当サイトでは口コミ・数値の創作は行っていません。
+          ・運営会社プレスリリース（LINE友だち1万人突破／2万人突破の発表、VOIX掲載）（公式LPと会社概要は2026年12月29日、プレスリリースは2026年10月14日に確認）。許可年月日は厚生労働省「人材サービス総合サイト」の掲載情報です。当サイトでは口コミ・数値の創作は行っていません。
         </p>
 
         <h2>転職AGENT Navi（転職エージェントナビ）の口コミ・評判（出典を明記した傾向）</h2>
@@ -298,21 +306,68 @@ export default function AgentNaviReview() {
             <tbody>
               <tr><td className="px-3 py-2 border-b">運営会社の本業</td><td className="px-3 py-2 border-b">人事・人材業界向けSaaS／プラットフォームの開発・提供。主力の「circusAGENT」は、企業と人材紹介会社の取引をつなぐ人材紹介のBtoBプラットフォーム</td><td className="px-3 py-2 border-b">転職エージェントナビは、人材紹介会社向けの事業を持つ会社が、求職者向けに始めたサービスです。求人を自社で持たず、紹介先のエージェントが求人を提案する形になるのはこのためです。</td></tr>
               <tr><td className="px-3 py-2 border-b">エージェントのデータベース</td><td className="px-3 py-2 border-b">3,000名を超えるエージェントデータベースを保有</td><td className="px-3 py-2 border-b">公式LPの「300名以上」は、紹介対象として案内しているアドバイザー数です。データベース全体(3,000名超)とは数え方が異なります。</td></tr>
-              <tr><td className="px-3 py-2 border-b">紹介の根拠</td><td className="px-3 py-2 border-b">「どのエージェントが、どのような求職者を、どの企業に紹介したか」という紹介履歴データが数十万件あり、紹介実績や評価データをもとにマッチングする</td><td className="px-3 py-2 border-b">担当者の選び方を、面談の印象だけでなく過去の紹介実績で行うと説明しています。ただし、評価データの中身や基準は公開されていません。</td></tr>
-              <tr><td className="px-3 py-2 border-b">最初の面談</td><td className="px-3 py-2 border-b">コンシェルジュによる15分のオンライン面談のみ</td><td className="px-3 py-2 border-b">公式LP(15分程度)と同じです。プレスリリースでは15分〜30分程度とされています。</td></tr>
+              <tr><td className="px-3 py-2 border-b">紹介の根拠</td><td className="px-3 py-2 border-b">「どのエージェントが、どのような求職者を、どの企業に紹介したか」という紹介履歴データが数十万件あり、紹介実績や評価データをもとにマッチングする</td><td className="px-3 py-2 border-b">担当者の選び方を、面談の印象だけでなく過去の紹介実績で行うと説明しています。確認する項目は、下の「担当者を選ぶときに確かめる3つのこと」で公開されています。</td></tr>
+              <tr><td className="px-3 py-2 border-b">最初の面談</td><td className="px-3 py-2 border-b">コンシェルジュによる15分のオンライン面談のみ</td><td className="px-3 py-2 border-b">求職者向けの公式LPでは20〜30分ほどの電話と案内されています（2026年12月29日確認）。予約の際は30分を見込んでおくと安心です。</td></tr>
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-text-muted mb-8">出典：circus株式会社 サービス紹介ページ（転職AGENT Navi／circusAGENT）・会社概要、2026年11月11日確認。</p>
+        <p className="text-xs text-text-muted mb-8">出典：circus株式会社 サービス紹介ページ（転職AGENT Navi／circusAGENT）・会社概要、2026年11月11日確認（転職AGENT Naviのページと会社概要は12月29日に再確認）。</p>
+
+        <h3 className="font-bold text-navy mb-2">担当者を選ぶときに確かめる3つのこと（公式の説明）</h3>
+        <p className="text-sm text-text-secondary mb-4">
+          転職AGENT Naviは「担当者の選び方」ページ（2026年12月20日更新）で、カウンセラーが紹介する担当者を決める際の確認項目を公開しています。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">確認項目</th><th className="bg-gray-50 text-left px-3 py-2 border-b">公式の説明（要約）</th></tr>
+            </thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">これまでに紹介した方の転職先</td><td className="px-3 py-2 border-b">ナビからその担当者を紹介した方の経歴と転職先を照らし合わせ、どのような転職を支援してきたかを確認する</td></tr>
+              <tr><td className="px-3 py-2 border-b">似た経歴の方を支援した実績</td><td className="px-3 py-2 border-b">人材紹介会社向けデータベース「circusAGENT」で、転職が決まった件数や、似た経歴の方の転職先・職種・年収を担当者ごとに調べる</td></tr>
+              <tr><td className="px-3 py-2 border-b">面談を受けた方の感想</td><td className="px-3 py-2 border-b">面談後のアンケートを読み、相談者の悩みに合う担当者かどうかを判断する</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-text-secondary mb-4">
+          紹介の際は、その担当者を勧める理由も説明するとされています。紹介は1人とは限らず、今の職種を続けるか迷っている方には、タイプの異なる2人を紹介する場合もあると説明されています。理由の説明が簡単に終わった場合は、「自分と似た経歴の人を支援した実績があるか」を具体的に確認することをおすすめします。
+        </p>
+
+        <h2>利用者の面談記録の集計と、厚生労働省の登録情報</h2>
+        <p className="text-sm text-text-secondary mb-4">
+          口コミの件数が少ないため、運営会社が公開した利用記録の集計と、公的な登録情報を確認しました（いずれも2026年12月29日確認）。
+        </p>
+        <div className="overflow-x-auto mb-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">確認できた数値</th><th className="bg-gray-50 text-left px-3 py-2 border-b">内容</th><th className="bg-gray-50 text-left px-3 py-2 border-b">読むときの注意</th></tr>
+            </thead>
+            <tbody>
+              <tr><td className="px-3 py-2 border-b">2,584名中1,466名（56.7%）</td><td className="px-3 py-2 border-b">紹介された担当者と面談した方のうち、別の紹介会社の担当者とも面談した方</td><td className="px-3 py-2 border-b">東京23区または大阪都心での勤務を希望する20〜29歳が対象。希望条件に回答した翌日から28日間の記録</td></tr>
+              <tr><td className="px-3 py-2 border-b">1,466名中524名（35.7%）</td><td className="px-3 py-2 border-b">最初の面談と同じ日に、別の紹介会社とも面談した方。別の紹介会社との面談までの日数の中央値は1日</td><td className="px-3 py-2 border-b">28日以内の面談に限った集計のため、間隔が長い例は含まれにくい</td></tr>
+              <tr><td className="px-3 py-2 border-b">411名中108名（26.3%）</td><td className="px-3 py-2 border-b">営業経験があり次も営業職を希望した方のうち、未経験の別職種も希望した方</td><td className="px-3 py-2 border-b">25〜29歳の希望職種の集計で、実際に転職した割合ではない</td></tr>
+              <tr><td className="px-3 py-2 border-b">就職者数0人（令和6年度・令和7年度）</td><td className="px-3 py-2 border-b">厚生労働省「人材サービス総合サイト」に登録された、circus株式会社の職業紹介による就職者数</td><td className="px-3 py-2 border-b">令和5年度以前は登録なし。手数料と返戻金制度はいずれも「有」</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-text-secondary mb-4">
+          <strong>当サイトの見方：</strong>面談した方の半数以上が複数の紹介会社と話しており、比較しながら進める使い方が一般的です。一方で、公式ページには、4〜5社と話して電話やメールが増えた方や、面談を断りづらくほぼ毎日面談していた方の振り返りも載っています。面談の予定は、届いた求人を読み比べる時間を残して入れることをおすすめします。
+        </p>
+        <p className="text-sm text-text-secondary mb-4">
+          就職者数が0人と登録されているのは、求人の紹介と応募の支援を紹介先の会社が行い、就職の実績も紹介先の会社に計上されるためとみられます（当サイトの推測で、公式の説明はありません）。ナビの利用者のうち何人が転職したかは、公的な登録情報からは確認できません。実績を確かめたい場合は、紹介先の会社名を聞き、その会社の就職者数を同じサイトで調べる方法があります。
+        </p>
+        <p className="text-xs text-text-muted mb-8">
+          出典：<a href="https://service.circus-group.jp/circus/agentnavi/agent-erabikata/" rel="nofollow noopener" target="_blank" className="underline">転職AGENT Navi「担当者の選び方」</a>（自社集計は2026年12月17日時点。利用記録にもとづく集計で、転職者全体を代表するものではないと注記されています）、<a href="https://jinzai.hellowork.mhlw.go.jp/JinzaiWeb/GICB101010.do?action=initDisp&amp;screenId=GICB101010" rel="nofollow noopener" target="_blank" className="underline">厚生労働省「人材サービス総合サイト」</a>の職業紹介事業詳細（許可番号13-ユ-317371、令和8年12月1日現在の掲載情報）。
+        </p>
 
         <div className="rounded-xl border border-border p-4 mb-8 text-sm text-text-secondary">
           <strong>同じ名前の別サービスに注意：</strong>「転職エージェントナビ」で検索すると、複数の転職エージェントを比較して一括登録するサイトとして説明し、運営会社をcircus株式会社以外の会社としている比較記事も表示されます（2026年11月11日確認）。
-          circus株式会社の転職AGENT Naviは、一括登録サイトではなく、LINEの面談を経て担当者を1人ずつ紹介する仕組みです。口コミや評判を読むときは、記事に書かれている運営会社名と仕組みが一致しているかを確認してください。
+          circus株式会社の転職AGENT Naviは、一括登録サイトではなく、LINEで予約した電話面談を経て、合う担当者を紹介する仕組みです。口コミや評判を読むときは、記事に書かれている運営会社名と仕組みが一致しているかを確認してください。
         </div>
 
         <h2>どんなタイプの担当者を紹介してもらえるか（公式LPの例）</h2>
         <p className="text-sm text-text-secondary mb-4">
-          公式LPには、紹介できるエージェントの例と、転職が実現した企業の例が掲載されています（2026年12月15日確認）。面談で希望を伝えるときの参考になります。
+          公式LPには、紹介できるエージェントの例と、転職が実現した企業の例が掲載されています（2026年12月29日確認）。面談で希望を伝えるときの参考になります。
         </p>
         <div className="overflow-x-auto mb-4">
           <table className="w-full text-sm border-collapse">
@@ -320,16 +375,17 @@ export default function AgentNaviReview() {
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">分類</th><th className="bg-gray-50 text-left px-3 py-2 border-b">公式LPの記載</th></tr>
             </thead>
             <tbody>
-              <tr><td className="px-3 py-2 border-b">経歴・専門で選ぶ</td><td className="px-3 py-2 border-b">体育会系出身／エンジニア出身／コンサル業界専門／営業職に特化</td></tr>
+              <tr><td className="px-3 py-2 border-b">経歴・専門で選ぶ</td><td className="px-3 py-2 border-b">体育会系出身／エンジニア出身／コンサル業界専門／営業職に特化／アニメが大好き（趣味が合う担当者の例）</td></tr>
               <tr><td className="px-3 py-2 border-b">支援の進め方で選ぶ</td><td className="px-3 py-2 border-b">キャリアコーチング式でやりたいことを見つける／キャリアプランから提案する</td></tr>
               <tr><td className="px-3 py-2 border-b">接し方で選ぶ</td><td className="px-3 py-2 border-b">とにかく優しく褒めてモチベーションを管理する／厳しくはっきり伝える</td></tr>
               <tr><td className="px-3 py-2 border-b">転職が実現した企業の例</td><td className="px-3 py-2 border-b">マネーフォワード・リクルート・ビズリーチ・SmartHR・識学・Schoo・エス・エム・エス・リブセンスなど10社のロゴ（件数・時期・職種の記載はありません）</td></tr>
+              <tr><td className="px-3 py-2 border-b">紹介されているアドバイザーの経歴の例</td><td className="px-3 py-2 border-b">3名を掲載。マイナビの元キャリアアドバイザーで国家資格キャリアコンサルタントを持つ方／大手証券会社の営業から起業し、人材紹介事業を立ち上げた方／施工管理と人事を経て、キャリアコーチング事業と人材紹介事業を始めた方</td></tr>
               <tr><td className="px-3 py-2 border-b">支援の規模（公称）</td><td className="px-3 py-2 border-b">紹介可能エージェント300名以上・年間転職支援数4,000名以上</td></tr>
             </tbody>
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          出典：転職AGENT Navi公式LP、2026年12月15日確認。例として挙げられたタイプの担当者を必ず紹介してもらえることを示すものではありません。
+          出典：転職AGENT Navi公式LP、2026年12月29日確認。例として挙げられたタイプの担当者を必ず紹介してもらえることを示すものではありません。
         </p>
         <h2>評判を踏まえた転職AGENT Naviの上手な使い方</h2>
         <ol className="list-decimal pl-6 space-y-2 text-sm text-text-secondary mb-3">
