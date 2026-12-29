@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 // 年収は各社ページ掲載の有価証券報告書で検証した数値（決算期付き）。各社ページと必ず一致させること。
 const ranking = [
   { rank: 1, slug: "yamato-hd", name: "ヤマトホールディングス", salary: "約1,248万円", term: "2026年3月期", note: "宅急便のヤマト運輸を中核とする持株会社です。8社で唯一の1,000万円台ですが、持株会社単体の値です（平均36.4歳・勤続10.3年）。", field: "持株会社(宅配)" },
-  { rank: 2, slug: "mitsubishi-logistics", name: "三菱倉庫", salary: "約943万円", term: "2026年3月期", note: "倉庫・港湾運送に加えて不動産事業を併営しています。倉庫系で最高水準です。", field: "倉庫・不動産" },
+  { rank: 2, slug: "mitsubishi-logistics", name: "三菱倉庫", salary: "約943万円", term: "2026年3月期", note: "倉庫・港湾運送に加えて不動産事業を併営しています。収録した倉庫会社2社（三菱倉庫・住友倉庫）では高いほうです。", field: "倉庫・不動産" },
   { rank: 3, slug: "sumitomo-soko", name: "住友倉庫", salary: "約844万円", term: "2026年3月期", note: "倉庫・港湾運送・国際輸送を手がけています。2025年3月期・2026年3月期と2期続けて上昇しています(790→814→844万円)。", field: "倉庫・国際輸送" },
   { rank: 4, slug: "nippon-express", name: "NIPPON EXPRESSホールディングス", salary: "約833万円", term: "2025年12月期", note: "日本通運を中核とする持株会社です。8社で唯一減少しており(937→891→833万円)、12月期決算のため他社と時点が異なります。", field: "持株会社(総合物流)" },
   { rank: 5, slug: "sg-holdings", name: "SGホールディングス", salary: "約786万円", term: "2026年3月期", note: "佐川急便を中核とする持株会社です。平均勤続9.9年と短めです。", field: "持株会社(宅配)" },

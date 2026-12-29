@@ -58,7 +58,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "恵比寿不動産の評判・口コミ｜やばい・ブラックは本当？社員口コミ132件・公式の年収例・お客様の声1,713件の集計【2026年11月】",
-  dateModified: "2026-11-28",
+  dateModified: "2026-12-29",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/company/ebisu-fudousan/" },
@@ -86,7 +86,7 @@ export default function EbisuFudousanCareer() {
         <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
             恵比寿不動産の評判・口コミ｜やばい・ブラックは本当？社員口コミ132件・公式の年収例・お客様の声1,713件の集計【2026年11月】
           </h1>
-        <p className="text-xs text-text-muted mb-4">最終更新: 2026年11月28日（エン カイシャの評判の口コミ件数・OpenWorkのスコア・公式採用ページの職種別年収例と応募条件を追加）</p>
+        <p className="text-xs text-text-muted mb-4">最終更新: 2026年12月29日（公式採用ページの社員数・売買部門の反響件数を更新）</p>
         <div className="bg-warm-gray rounded-2xl p-6 sm:p-8 mb-8">
           <p className="text-text-secondary leading-relaxed">
             恵比寿不動産（運営：株式会社ライフアドバンス）は、恵比寿を拠点に都心8区の賃貸・売買仲介を手がける不動産会社です。
@@ -115,7 +115,7 @@ export default function EbisuFudousanCareer() {
           <ul className="space-y-2 text-sm text-text-secondary">
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
-              <span><strong>完全反響営業で、飛び込み営業はありません</strong>。自社サイト（月120万PV・40万人と公式記載）等からの問い合わせ対応が中心で、賃貸は1人月60件以上・売買は月20件以上の反響と公式に記載されています。</span>
+              <span><strong>完全反響営業で、飛び込み営業はありません</strong>。自社サイト（月120万PV・40万人と公式記載）等からの問い合わせ対応が中心で、賃貸は1人月60件以上・売買は1人月10〜15件の反響と公式に記載されています（2026年12月29日確認）。</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
@@ -243,7 +243,7 @@ export default function EbisuFudousanCareer() {
           <h3 className="font-bold text-navy mb-2 text-sm">当サイトの見方</h3>
           <ul className="space-y-1 text-sm text-text-secondary list-disc pl-4">
             <li>公開口コミが少ない会社では、数件の極端な投稿が印象を左右しやすいため、<strong>公式の募集要項の数字</strong>（給与・残業・休日）を軸に判断することをおすすめします。</li>
-            <li>公式採用ページでは社員64名（20代36名・30代26名・40代2名）、未経験入社37名と公表されており、若手・未経験者中心の組織であることは事実ベースで読み取れます（エン転職の会社概要では54名・2026年3月時点。時点の違いとみられます）。口コミ回答者の平均年齢30歳とも整合します。</li>
+            <li>公式採用ページでは社員59名（20代35名・30代24名）、うち不動産の未経験者33名と公表されており（2026年12月29日確認）、若手・未経験者中心の組織であることは事実ベースで読み取れます（エン転職の会社概要では54名・2026年3月時点。時点の違いとみられます）。口コミ回答者の平均年齢30歳とも整合します。</li>
             <li>「評判が良い／悪い」よりも、自分が希望する職種（賃貸・売買・管理）の休日・歩合・残業の条件をカジュアル面談で具体的に確認することが重要です。</li>
           </ul>
         </div>
@@ -274,7 +274,7 @@ export default function EbisuFudousanCareer() {
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">代表者</th><td className="px-3 py-2 border-b">檜垣 知宏</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">設立</th><td className="px-3 py-2 border-b">2014年8月29日（資本金800万円）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">宅建業免許</th><td className="px-3 py-2 border-b">宅地建物取引業 東京都知事（3）第97301号（全日本不動産協会 加盟）／賃貸住宅管理業 国土交通大臣(01)第009212号（2026年11月28日 公式会社概要で確認）</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">社員数</th><td className="px-3 py-2 border-b">64名（男性44名・女性20名、うち未経験入社37名）と公式採用ページに記載</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">社員数</th><td className="px-3 py-2 border-b">59名（男性45名・女性14名、うち不動産の未経験者33名）と公式採用ページに記載（2026年12月29日確認）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">所在地</th><td className="px-3 py-2 border-b">東京都渋谷区東3-25-11 TOKYU REIT恵比寿ビル4階・7階</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">事業内容</th><td className="px-3 py-2 border-b">都心8区（千代田・中央・港・新宿・渋谷・世田谷・品川・目黒）中心の賃貸仲介・売買仲介・リフォーム・投資物件</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">営業スタイル</th><td className="px-3 py-2 border-b">完全反響営業（自社サイト・SNS集客／飛び込み営業なしと公式明記）</td></tr>

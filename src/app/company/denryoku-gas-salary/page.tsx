@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 // 年収は各社ページ掲載の有価証券報告書で検証した数値（決算期付き）。各社ページと必ず一致させること。
 const ranking = [
   { rank: 1, slug: "jpower", name: "電源開発(J-POWER)", salary: "約1,188万円", term: "2026年3月期", note: "収録9社でトップです。全国区の卸電力(水力・石炭火力)と海外発電を手がけています。", field: "卸電力" },
-  { rank: 2, slug: "chubu-electric", name: "中部電力", salary: "約945万円", term: "2026年3月期", note: "旧一般電気事業者で最高水準です。火力事業はJERAに統合されています。", field: "電力" },
+  { rank: 2, slug: "chubu-electric", name: "中部電力", salary: "約945万円", term: "2026年3月期", note: "収録した旧一般電気事業者5社で最も高い金額です。火力事業はJERAに統合されています。", field: "電力" },
   { rank: 3, slug: "kepco", name: "関西電力", salary: "約938万円", term: "2026年3月期", note: "原子力比率が高い会社です。前期973万円からは▼35万円となりました。", field: "電力" },
   { rank: 4, slug: "tepco", name: "東京電力HD", salary: "約882万円", term: "2026年3月期", note: "東京電力グループの持株会社です。HD単体は平均45.1歳・勤続22.1年と年齢構成が高い点にご留意ください。", hd: true, field: "電力" },
   { rank: 5, slug: "tohoku-electric", name: "東北電力", salary: "約872万円", term: "2026年3月期", note: "東北6県と新潟を基盤とする広域事業者です。2年で+93万円上昇しました。", field: "電力" },

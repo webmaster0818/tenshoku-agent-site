@@ -5,7 +5,7 @@ import AgentHero from "@/components/AgentHero";
 
 export const metadata: Metadata = {
   title: "LHH転職エージェントの評判は？アデコ運営のハイクラス転職エージェントを解説【2026年】",
-  description: "LHH転職エージェントは、世界的人材サービスAdeccoグループの日本法人アデコ株式会社が展開する転職エージェントです。年収以外の条件にもこだわるハイクラス転職を掲げ、IT・営業・エンジニアなど幅広い職種をカバーしています。公式情報ベースで解説します。",
+  description: "LHH転職エージェントは、人材サービスのAdeccoグループの日本法人アデコ株式会社が展開する転職エージェントです。年収以外の条件にもこだわるハイクラス転職を掲げ、IT・営業・エンジニアなど幅広い職種をカバーしています。公式情報ベースで解説します。",
   alternates: { canonical: "/review/lhh/" },
 };
 
@@ -52,7 +52,7 @@ export default function Page() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
             LHH転職エージェントの評判は？アデコ運営のハイクラス転職エージェントを解説【2026年】
           </h1>
-          <p className="text-text-secondary leading-relaxed">LHH転職エージェントは、世界的人材サービスAdeccoグループのブランド「LHH」として、アデコ株式会社が日本で展開する転職エージェントです。人材紹介から再就職支援・キャリアコンサルティングまでを担うグローバルブランドで、「年収以外にもこだわるハイクラス転職」を打ち出しています。公式サイトで確認できる情報をもとに整理します。</p>
+          <p className="text-text-secondary leading-relaxed">LHH転職エージェントは、人材サービスのAdeccoグループのブランド「LHH」として、アデコ株式会社が日本で展開する転職エージェントです。人材紹介から再就職支援・キャリアコンサルティングまでを担うグローバルブランドで、「年収以外にもこだわるハイクラス転職」を打ち出しています。公式サイトで確認できる情報をもとに整理します。</p>
         </div>
 
         <AgentHero slug="lhh" />
@@ -61,7 +61,7 @@ export default function Page() {
         <div className="bg-teal/5 rounded-2xl p-5 sm:p-6 mb-10 border border-teal/15">
           <p className="font-bold text-teal mb-2 text-lg">この記事の要点</p>
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li className="flex items-start gap-2"><span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span><span><strong>世界的人材サービスAdeccoグループの転職エージェントブランド</strong>です。日本ではアデコ株式会社が展開しています。</span></li>
+            <li className="flex items-start gap-2"><span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span><span><strong>人材サービスのAdeccoグループの転職エージェントブランド</strong>です。日本ではアデコ株式会社が展開しています。</span></li>
             <li className="flex items-start gap-2"><span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span><span><strong>IT・クリエイティブ・マーケティング・営業・エンジニア(電気/電子/機械)など幅広い職種</strong>をカバーする総合型に近い設計です。</span></li>
             <li className="flex items-start gap-2"><span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span><span><strong>年収以外の条件も重視するハイクラス転職</strong>を掲げており、利用は無料です。</span></li>
           </ul>
@@ -84,7 +84,7 @@ export default function Page() {
 
         <h2>LHH転職エージェントの特徴(公式公表ベース)</h2>
         <div className="space-y-4 mb-8">
-          <div className="card-hover p-5"><h3 className="font-bold text-navy mb-1 text-sm">グローバルブランドの基盤</h3><p className="text-sm text-text-secondary leading-relaxed">Adeccoグループの世界的ネットワークを背景に、外資系・グローバル企業を含む求人にアクセスしやすい体制です。</p></div>
+          <div className="card-hover p-5"><h3 className="font-bold text-navy mb-1 text-sm">グローバルブランドの基盤</h3><p className="text-sm text-text-secondary leading-relaxed">Adeccoグループのブランドとして、外資系・グローバル企業を含む求人にアクセスしやすい体制です。</p></div>
           <div className="card-hover p-5"><h3 className="font-bold text-navy mb-1 text-sm">職種別の専門コンサルタント体制</h3><p className="text-sm text-text-secondary leading-relaxed">IT・営業・エンジニアなど職種別の領域区分が公式サイトに明示されており、職種軸での専門的な支援を受けられる設計です。</p></div>
           <div className="card-hover p-5"><h3 className="font-bold text-navy mb-1 text-sm">年収以外の条件も重視する提案</h3><p className="text-sm text-text-secondary leading-relaxed">「年収以外にもこだわるハイクラス転職」を掲げ、働き方や役割まで含めた条件のすり合わせを打ち出しています。</p></div>
         </div>
