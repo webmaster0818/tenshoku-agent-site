@@ -239,6 +239,10 @@ export default function Page() {
           女性向けの転職支援は<Link href="/type/women/" className={link}>女性向けの転職エージェント比較</Link>、入社時から時短勤務ができる正社員求人を扱うサービスは<Link href="/review/realme-career/" className={link}>リアルミーキャリアの口コミ・評判</Link>に掲載しています。
         </p>
 
+        <p className="mb-10">
+          結婚の予定も重なる場合は、<Link href="/knowledge/kekkon-tenshoku-timing/" className={link}>結婚と転職のタイミング</Link>で、有給休暇や失業給付の条件を確認できます。
+        </p>
+
         <h2>よくある質問</h2>
         <div className="space-y-4 mb-10">
           {faq.map((x) => (

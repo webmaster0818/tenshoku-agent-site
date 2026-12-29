@@ -243,6 +243,7 @@ export default function Page() {
 
         <h2>関連ページ</h2>
         <ul className="mb-10">
+          <li><Link href="/knowledge/tedori-28man-seikatsu/" className={link}>手取り28万円の生活（世帯人数別の収支）</Link></li>
           <li><Link href="/knowledge/tedori-14man-hitorigurashi/" className={link}>手取り14万円の一人暮らし</Link></li>
           <li><Link href="/knowledge/tedori-16man-hitorigurashi/" className={link}>手取り16万円の一人暮らし</Link></li>
           <li><Link href="/knowledge/tedori-19man-yachin/" className={link}>手取り19万円の家賃の目安</Link></li>

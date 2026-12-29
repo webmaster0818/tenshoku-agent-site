@@ -97,6 +97,10 @@ const faq: { q: string; a: string }[] = [
 
 const related: [string, string][] = [
   [
+    "税理士の科目合格と転職（求人98件の応募資格）",
+    "/knowledge/zeirishi-kamoku-goukaku-tenshoku/"
+  ],
+  [
     "経理で年収1000万円は可能か",
     "/knowledge/keiri-nenshu-1000man/"
   ],

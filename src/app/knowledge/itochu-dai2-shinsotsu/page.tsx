@@ -177,7 +177,8 @@ export default function Page() {
         <h2>関連ページ</h2>
         <ul className="mb-10">
 <li><Link href="/company/itochu/" className={link}>伊藤忠商事への転職は難しい？平均年収・中途採用</Link></li>
-<li><Link href="/company/shosha-salary/" className={link}>総合商社の年収比較</Link></li>
+<li><Link href="/knowledge/sogo-shosha-tenshoku-muzukashii/" className={link}>総合商社への転職は難しいか（6社のキャリア採用人数）</Link></li>
+          <li><Link href="/company/shosha-salary/" className={link}>総合商社の年収比較</Link></li>
 <li><Link href="/knowledge/mitsubishi-corp-dai2-shinsotsu/" className={link}>三菱商事に第二新卒で入れるか</Link></li>
 <li><Link href="/knowledge/marubeni-dai2-shinsotsu/" className={link}>丸紅に第二新卒で入れるか</Link></li>
 <li><Link href="/knowledge/mitsui-bussan-dai2-shinsotsu/" className={link}>三井物産に第二新卒で入れるか</Link></li>

@@ -277,6 +277,7 @@ export default function Page() {
 
         <h2>関連ページ</h2>
         <ul className="mb-10">
+          <li><Link href="/knowledge/12jikan-roudou/" className={link}>12時間労働は当たり前か（残業時間と残業代の計算）</Link></li>
           <li><Link href="/knowledge/zangyo-average/" className={link}>残業時間の平均</Link></li>
           <li><Link href="/knowledge/teiji-kaereru-shigoto/" className={link}>定時で帰れる仕事</Link></li>
           <li><Link href="/knowledge/7renkin-ihou/" className={link}>7連勤は違法か</Link></li>
