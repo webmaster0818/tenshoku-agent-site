@@ -125,6 +125,25 @@ const faqJsonLd = {
   })),
 };
 
+// 口コミ・評判ページのうち、上のカードに載せていない提携サービス（2026-12-30・内部リンク）
+const TOP_REVIEW_LINKS = [
+  { href: "/review/daini-agent-neo/", label: "第二新卒エージェントneo（20代・第二新卒）" },
+  { href: "/review/caricon/", label: "キャリコン（20代・エージェント紹介）" },
+  { href: "/review/techclips/", label: "TechClipsエージェント（ITエンジニア）" },
+  { href: "/review/tsuginoshigoto/", label: "ツギノシゴト（未経験エンジニア）" },
+  { href: "/review/security-work/", label: "セキュリティーワーク（警備）" },
+  { href: "/review/oshigoto-lab/", label: "お仕事ラボ（薬剤師）" },
+  { href: "/review/nishima-pharma/", label: "にしまファーマ（医療業界）" },
+  { href: "/review/rex-advisors/", label: "レックスアドバイザーズ（会計士・税理士）" },
+  { href: "/review/yamato-hc/", label: "ヤマトヒューマンキャピタル（M&A・コンサル）" },
+  { href: "/review/remedy/", label: "リメディ（コンサル・M&A）" },
+  { href: "/review/carinar/", label: "CARINAR（エージェント指名型）" },
+  { href: "/review/axis-consulting/", label: "AXIS Agent（コンサル）" },
+  { href: "/review/ties/", label: "タイズ（関西のメーカー）" },
+  { href: "/review/saasfield/", label: "SaaSfield（SaaS業界）" },
+  { href: "/review/recruit-direct-scout/", label: "リクルートダイレクトスカウト（スカウト型）" },
+];
+
 export default function HomePage() {
   return (
     <>
@@ -465,6 +484,14 @@ export default function HomePage() {
             </div>
           ))}
         </div>
+        <h3 className="mt-10 mb-3 text-center font-bold text-navy text-sm">目的・職種別の口コミ・評判</h3>
+        <ul className="flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm">
+          {TOP_REVIEW_LINKS.map((l) => (
+            <li key={l.href}>
+              <Link href={l.href} className="text-teal underline">{l.label}</Link>
+            </li>
+          ))}
+        </ul>
       </section>
 
       {/* 5 Steps */}

@@ -29,12 +29,12 @@ export default function ReviewIndex() {
         {GROUPS.map((g) => (
           <section key={g.title} className="mb-10">
             <h2>{g.title}</h2>
-            <div className="grid sm:grid-cols-2 gap-3">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               {g.items.map((item) => (
                 <Link key={item.href} href={item.href} className="card-hover p-4 block no-underline">
-                  <div className="flex items-center justify-between gap-2">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
                     <h3 className="font-bold text-navy text-base">{item.name}</h3>
-                    <span className="text-xs text-teal bg-teal/10 rounded-full px-2 py-0.5 whitespace-nowrap">{item.tag}</span>
+                    <span className="text-xs text-teal bg-teal/10 rounded-full px-2 py-0.5">{item.tag}</span>
                   </div>
                 </Link>
               ))}
