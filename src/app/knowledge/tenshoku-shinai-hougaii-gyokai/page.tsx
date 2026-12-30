@@ -192,6 +192,7 @@ export default function Page() {
 
         <h2>関連ページ</h2>
         <ul className="mb-10">
+          <li><Link href="/knowledge/taxi-mensetsu-ochiru/" className={link}>タクシーの面接に落ちる理由</Link></li>
           <li><Link href="/knowledge/tenshoku-nenshu-agaru/" className={link}>転職で年収は上がるのか</Link></li>
           <li><Link href="/knowledge/gyokai-nenshu-ranking/" className={link}>年収が高い業界ランキング</Link></li>
           <li><Link href="/knowledge/tenshoku-kaisu-gyokai/" className={link}>転職回数を気にしない業界</Link></li>

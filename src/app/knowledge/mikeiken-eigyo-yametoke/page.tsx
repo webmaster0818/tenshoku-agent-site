@@ -227,6 +227,7 @@ export default function Page() {
 
         <h2>関連ページ</h2>
         <ul className="mb-10">
+          <li><Link href="/knowledge/keiri-kara-eigyo-tenshoku/" className={link}>経理から営業への転職</Link></li>
           <li><Link href="/knowledge/it-eigyo-agent/" className={link}>IT営業の転職エージェント</Link></li>
           <li><Link href="/type/inexperienced/" className={link}>未経験向け転職エージェントおすすめ</Link></li>
           <li><Link href="/knowledge/houmon-eigyo-kotsu/" className={link}>訪問営業のコツ</Link></li>

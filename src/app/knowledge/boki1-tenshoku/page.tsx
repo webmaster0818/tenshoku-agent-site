@@ -216,6 +216,7 @@ export default function Page() {
 
         <h2>関連ページ</h2>
         <ul className="mb-10">
+          <li><Link href="/knowledge/keiri-keiken-asai-tenshoku/" className={link}>経理の経験が浅い人の転職</Link></li>
           <li><Link href="/knowledge/tenshoku-tekisei-kensa/" className={link}>転職の適性検査の種類と対策</Link></li>
           <li><Link href="/knowledge/keiri-nenshu-1000man/" className={link}>経理で年収1000万円は可能か</Link></li>
           <li><Link href="/knowledge/zeirishi-tenshoku-nansai/" className={link}>税理士の転職は何歳までか</Link></li>

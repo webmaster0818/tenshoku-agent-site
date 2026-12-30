@@ -289,6 +289,7 @@ export default function Page() {
 
         <h2>関連ページ</h2>
         <ul className="mb-10">
+          <li><Link href="/knowledge/highclass-tenshoku-muzukashii/" className={link}>ハイクラス転職は難しい？</Link></li>
           <li><Link href="/knowledge/tedori-800man/" className={link}>年収800万円の手取り</Link></li>
           <li><Link href="/knowledge/nenshu-700man-shokugyo/" className={link}>年収700万円の職業</Link></li>
           <li><Link href="/knowledge/nenshu-1000man-shokugyo/" className={link}>平均年収1000万円を超える職業</Link></li>

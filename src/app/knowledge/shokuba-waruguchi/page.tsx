@@ -266,6 +266,7 @@ export default function Page() {
 
         <h2>関連ページ</h2>
         <ul className="mb-10">
+          <li><Link href="/knowledge/joushi-atari-ga-tsuyoi/" className={link}>上司の当たりが強いと感じるとき</Link></li>
           <li><Link href="/knowledge/shigoto-hosareru/" className={link}>仕事を干されたときに確認すること</Link></li>
           <li><Link href="/knowledge/yasumi-ooi-kyuryo-ii-shigoto/" className={link}>休みが多くて給料がいい仕事</Link></li>
           <li><Link href="/knowledge/stress-nai-shigoto/" className={link}>ストレスの少ない仕事</Link></li>
