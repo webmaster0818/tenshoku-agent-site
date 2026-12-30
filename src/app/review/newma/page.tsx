@@ -6,12 +6,12 @@ import AgentHero from "@/components/AgentHero";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/review/newma/" },
-  title: "NewMA(ニューマ)の口コミ・評判は？コンサル・M&A特化の転職エージェントを解説【2026年11月】",
+  title: "NewMA(ニューマ)の口コミ・評判は？コンサル・M&A特化の転職エージェントを解説【2026年12月】",
   description:
     "NewMA(ニューマ)の口コミ・評判を出典と件数を明記して整理しています。コンサル・M&A特化の転職エージェントの特徴、厚生労働省の人材サービス総合サイトに登録された就職者数、許可番号、利用の流れ、注意点を公式情報にもとづいて解説します。",
   openGraph: {
     images: ["/opengraph-image.jpg"],
-    title: "NewMA(ニューマ)の口コミ・評判は？コンサル・M&A特化の転職エージェントを解説【2026年11月】",
+    title: "NewMA(ニューマ)の口コミ・評判は？コンサル・M&A特化の転職エージェントを解説【2026年12月】",
     description:
       "NewMA(ニューマ)の口コミ・評判を出典とともに整理しています。コンサル・M&A特化の転職エージェントの特徴・運営会社・注意点を公式情報にもとづいて解説します。",
   },
@@ -20,8 +20,8 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "NewMA(ニューマ)の口コミ・評判は？コンサル・M&A特化の転職エージェントを解説【2026年11月】",
-  dateModified: "2026-12-28",
+  headline: "NewMA(ニューマ)の口コミ・評判は？コンサル・M&A特化の転職エージェントを解説【2026年12月】",
+  dateModified: "2026-12-30",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/newma/" },
@@ -55,7 +55,7 @@ const faqData = [
   },
   {
     q: "NewMAの利用の流れは？",
-    a: "公式サイトでは①フォームから無料相談に申し込む②専任アドバイザーとのキャリア相談・企業に合わせた面接対策③求人の紹介、の3ステップと案内されています(2026年10月26日確認)。",
+    a: "公式サイトでは①フォームから無料相談に申し込む②専任アドバイザーとのキャリア相談・企業に合わせた面接対策③求人の紹介、の3ステップと案内されています(2026年12月30日確認)。",
   },
   {
     q: "NewMAの求人の勤務地や年収帯は？",
@@ -75,11 +75,11 @@ const faqData = [
   },
   {
     q: "NewMAの面談はオンラインですか？対面ですか？",
-    a: "公式サイトには、面談の方法（オンライン・電話・対面）や面談の受付時間は記載されていません（2026年12月1日確認）。公式サイトで確認できるのは、無料相談の申込フォームを送信すると後日連絡があること、登録後に電話で連絡する場合があること（申込フォームで電話連絡の可否を選択）、電話での問い合わせ先が06-6444-4150（月〜金 10:00〜19:00）であることです。対面での面談を希望する場合や、平日夜・土日に相談したい場合は、申込時に対応できるかを確認することをおすすめします。",
+    a: "公式サイトには、面談の方法（オンライン・電話・対面）や面談の受付時間は記載されていません（2026年12月30日確認）。公式サイトで確認できるのは、無料相談の申込フォームを送信すると後日連絡があること、登録後に電話で連絡する場合があること（申込フォームで電話連絡の可否を選択）、電話での問い合わせ先が06-6444-4150（月〜金 10:00〜19:00）であることです。対面での面談を希望する場合や、平日夜・土日に相談したい場合は、申込時に対応できるかを確認することをおすすめします。",
   },
   {
     q: "退会したい場合や苦情がある場合はどこに連絡しますか？",
-    a: "退会(利用停止)の手続きは公式サイトに明記されていません。公式の「業務の運営に関する規程」では、苦情の窓口を職業紹介責任者(林 健太郎氏・電話06-6444-4150)としており、個人情報は本人の求めに応じて開示・訂正に対応すると記載されています。利用をやめる場合は担当者またはこの窓口に連絡することをおすすめします(2026年10月26日確認)。",
+    a: "退会(利用停止)の手続きは公式サイトに明記されていません。公式の「業務の運営に関する規程」では、苦情の窓口を職業紹介責任者(林 健太郎氏・電話06-6444-4150)としており、個人情報は本人の求めに応じて開示・訂正に対応すると記載されています。利用をやめる場合は担当者またはこの窓口に連絡することをおすすめします(2026年12月30日確認)。",
   },
 ];
 
@@ -114,9 +114,9 @@ export default function NewmaReview() {
       <article className="prose-custom max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <div className="bg-warm-gray rounded-2xl p-6 sm:p-8 mb-8">
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
-            NewMA(ニューマ)の口コミ・評判は？コンサル・M&amp;A特化の転職エージェントを解説【2026年11月】
+            NewMA(ニューマ)の口コミ・評判は？コンサル・M&amp;A特化の転職エージェントを解説【2026年12月】
           </h1>
-          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月15日（コンサル・M&amp;A特化の転職エージェント5社の比較表を追加し、各社公式サイトを同日に確認。公式サイトの申込の流れ・問い合わせ先は2026年12月1日に確認。公式サイトの最新求人・公開口コミ・ワンキャリア転職の掲載値は2026年11月12日に再確認。厚生労働省「人材サービス総合サイト」は2026年10月26日確認）</p>
+          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月30日（NewMA公式サイトの会社概要・求人例・申込の流れ・問い合わせ先と「業務の運営に関する規程」を同日に確認。コンサル・M&amp;A特化の転職エージェント5社の比較表は2026年12月15日に各社公式サイトを確認。公式サイトの最新求人・公開口コミ・ワンキャリア転職の掲載値は2026年11月12日に再確認。厚生労働省「人材サービス総合サイト」は2026年10月26日確認）</p>
           <p className="text-text-secondary leading-relaxed">
             NewMAは、NewMA株式会社が運営するコンサルティング・M&amp;A領域特化型の転職エージェントです。
             DX・戦略・AIコンサルタントに加え、M&amp;A仲介・FAS・経営企画・PEファンドといったハイエンド領域の求人を対象に、
@@ -203,7 +203,7 @@ export default function NewmaReview() {
           出典: <a href="https://coeteco.jp/career/services/newma" rel="nofollow noopener" target="_blank" className="underline">コエテコキャリアのNewMA口コミページ</a>（2件）・<a href="https://plus.onecareer.jp/agents/19" rel="nofollow noopener" target="_blank" className="underline">ワンキャリア転職のNewMAページ</a>の公開情報（2026年10月26日確認、11月12日に件数・評価に変化がないことを再確認）の傾向を当サイトが要約しました。コエテコキャリアの口コミ2件はいずれも投稿者が30代・IT／メディア業界と表示され、投稿日は表示されていません。口コミ本文の転載や、当サイト独自の点数付けは行っていません。Web検索の範囲では、Googleマップ等の他の口コミは見つかりませんでした。
         </p>
 
-        <h2>NewMAの基本データ【2026年10月26日確認】</h2>
+        <h2>NewMAの基本データ【2026年12月30日確認】</h2>
         <div className="overflow-x-auto mb-6">
           <table className="w-full text-sm border-collapse">
             <tbody>
@@ -221,7 +221,7 @@ export default function NewmaReview() {
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-text-muted mb-8">出典：<a href="https://newma.co.jp/" rel="nofollow noopener" target="_blank" className="underline">NewMA公式サイト(newma.co.jp)</a>、2026年10月26日確認。支援実績数・決定率などの数値は公式サイトに記載がないため、公的な登録情報と第三者サイトの掲載値を次の章で出典つきで紹介しています。当サイトでは口コミ・数値の創作は行っていません。</p>
+        <p className="text-xs text-text-muted mb-8">出典：<a href="https://newma.co.jp/" rel="nofollow noopener" target="_blank" className="underline">NewMA公式サイト(newma.co.jp)</a>、2026年12月30日確認。支援実績数・決定率などの数値は公式サイトに記載がないため、公的な登録情報と第三者サイトの掲載値を次の章で出典つきで紹介しています。当サイトでは口コミ・数値の創作は行っていません。</p>
 
         <h2>厚生労働省の登録情報で見るNewMAの就職実績</h2>
         <p className="text-sm text-text-secondary mb-4">
@@ -329,7 +329,7 @@ export default function NewmaReview() {
           <li><strong>苦情の窓口：</strong>職業紹介責任者の林 健太郎氏（電話06-6444-4150）が対応すると定められています。</li>
           <li><strong>個人情報：</strong>職業紹介に携わる担当者のみが取り扱い、本人の求めに応じて資格・職歴などの事実情報の開示・訂正に対応すると記載されています。</li>
         </ul>
-        <p className="text-xs text-text-muted mb-8">出典：<a href="https://newma.co.jp/column/1319" rel="nofollow noopener" target="_blank" className="underline">NewMA「業務の運営に関する規程」</a>（2026年6月1日掲載、2026年10月26日確認）。</p>
+        <p className="text-xs text-text-muted mb-8">出典：<a href="https://newma.co.jp/column/1319" rel="nofollow noopener" target="_blank" className="underline">NewMA「業務の運営に関する規程」</a>（2026年6月1日掲載、2026年12月30日確認）。</p>
 
         <h2>NewMAの特徴（公式の公表情報より）</h2>
         <div className="space-y-4 mb-8">
