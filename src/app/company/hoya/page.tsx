@@ -27,7 +27,7 @@ const faqData = [
   },
   {
     q: "HOYAの転職難易度は高いですか？",
-    a: "本記事では応募倍率の公表値を確認できていないため、難易度を数値で示すことはできません。専門性の高いポジションでは相応の経験・スキルが求められます。ただし事業領域が非常に幅広いため、光学・半導体・医療機器・化学など各分野の経験を活かせる余地は大きく、募集職種は多岐にわたります。",
+    a: "本記事では応募倍率の公表値を確認できていないため、難易度を数値で示すことはできません。公式の採用サイトでは、一般的な選考の流れを「書類選考→適性検査→面接（2〜3回）→内定」、応募から内定までの期間を平均6〜8週間程度と案内しています（2026年12月30日確認）。必要な経験は募集ポジションごとに異なるため、各求人の募集要項をご確認ください。",
   },
   {
     q: "HOYAの事業内容は何ですか？",
@@ -35,11 +35,11 @@ const faqData = [
   },
   {
     q: "HOYAの選考ではどのような点が見られますか？",
-    a: "職種にもよりますが、応募領域における専門知識・実務経験に加え、グローバルに展開する事業への適応力、論理的思考力、成果志向などが評価される傾向にあります。事業ポートフォリオが幅広いため、自分の経験がどの事業でどう活きるかを整理しておくことをおすすめします。",
+    a: "公式の採用情報ページでは、求める人物像として「お客様の問題を解決する能力」「自ら変化を起こす原動力」「プロフェッショナリズム」の3つを挙げています。求められるスキルや経験は職種や事業により異なると説明しています（2026年12月30日確認）。",
   },
   {
     q: "HOYAの勤務地はどこですか？",
-    a: "本社は東京都新宿区にあります。事業ごとに国内外の拠点があり、職種によって勤務地や転勤の可能性が異なります。応募時にご確認ください。",
+    a: "本社は東京都新宿区西新宿6-10-1（日土地西新宿ビル20F）です。公式の採用サイトのQ&Aでは、転勤の可能性は事業部・職種などにより異なり、詳細は選考過程で案内するとしています（2026年12月30日確認）。",
   },
 ];
 
@@ -90,7 +90,7 @@ export default function HoyaCareer() {
             <li><a href="#s2" className="text-teal hover:underline">HOYAの基本データ（有価証券報告書）</a></li>
             <li><a href="#s3" className="text-teal hover:underline">HOYAの中途採用の状況</a></li>
             <li><a href="#s4" className="text-teal hover:underline">HOYAで求められる人材</a></li>
-            <li><a href="#s5" className="text-teal hover:underline">HOYAの選考フロー（一般的な流れ）</a></li>
+            <li><a href="#s5" className="text-teal hover:underline">HOYAの選考フロー（公式採用サイト）</a></li>
             <li><a href="#s6" className="text-teal hover:underline">HOYAの年収の考え方</a></li>
             <li><a href="#s7" className="text-teal hover:underline">HOYA転職で活用したい転職エージェント</a></li>
             <li><a href="#s8" className="text-teal hover:underline">HOYA転職 よくある質問</a></li>
@@ -102,8 +102,8 @@ export default function HoyaCareer() {
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>提出会社（単体）の平均年間給与は<strong className="text-navy">約970万円（2026年3月期・有価証券報告書）</strong>です。対前事業年度増減率は+5.1%です。</li>
-            <li>2026年3月期の連結の売上収益は9,477億円、税引前当期利益率は34.6%（前期30.0%）、日本以外への売上収益は約79.6%です（<a href="https://www.hoya.com/ir/2026/ja/common/files/securities-report2026.pdf" target="_blank" rel="noopener noreferrer" className="text-teal underline">有価証券報告書</a>、海外の割合は当サイト算出、2026年12月29日確認）。専門職では相応の経験・スキルが求められます。</li>
-            <li>事業領域が光学・半導体・医療機器・化学など幅広く、各分野の経験を活かせる募集が多くあります。</li>
+            <li>2026年3月期の連結の売上収益は9,477億円、税引前当期利益率は34.6%（前期30.0%）、日本以外への売上収益は約79.6%です（<a href="https://www.hoya.com/ir/2026/ja/common/files/securities-report2026.pdf" target="_blank" rel="noopener noreferrer" className="text-teal underline">有価証券報告書</a>、海外の割合は当サイト算出、2026年12月29日確認）。</li>
+            <li>選考の流れは「書類選考→適性検査→面接（2〜3回）→内定」が一般的で、応募から内定までは平均6〜8週間程度です（<a href="https://recruit.hoya.com/recruit/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">公式採用サイト</a>、2026年12月30日確認）。</li>
             <li>年収は全社平均であり、事業・職種・年代・役職によって実際の水準は大きく異なる点にご留意ください。</li>
           </ul>
         </div>
@@ -116,12 +116,12 @@ export default function HoyaCareer() {
               {[
                 { label: "社名", value: "HOYA株式会社（HOYA CORPORATION）" },
                 { label: "証券コード", value: "7741（東証プライム）" },
-                { label: "本社", value: "東京都新宿区中落合2-7-5" },
+                { label: "本社", value: "東京都新宿区西新宿6-10-1 日土地西新宿ビル20F（会社概要・2026年12月30日確認）" },
                 { label: "事業内容", value: "ライフケア（メガネ・コンタクトレンズ・内視鏡等）／情報通信（半導体マスク・HDD用ガラス基板・光学ガラス等）" },
                 { label: "平均年間給与", value: "約970万円（2026年3月期・有価証券報告書／提出会社）" },
                 { label: "平均年齢", value: "約47.6歳（同・提出会社）" },
                 { label: "平均勤続年数", value: "約18.7年（同・提出会社）" },
-                { label: "従業員数", value: "約3,313名（同・提出会社単体）／連結の人数は公式サイトをご確認ください" },
+                { label: "従業員数", value: "約3,313名（同・提出会社単体）／連結37,752名（2026年3月31日現在）" },
               ].map((row) => (
                 <tr key={row.label} className="border-b border-border">
                   <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy w-1/3">
@@ -141,39 +141,43 @@ export default function HoyaCareer() {
         <h2 id="s3">HOYAの中途採用の状況</h2>
         <div className="glass-card p-6 mb-8">
           <p className="text-sm text-text-secondary mb-4">
-            HOYAの中途採用比率は<strong className="text-navy">2025年度で84%</strong>（出典：公式採用サイト）と、中途採用が採用の中心です。公式採用情報ページには「それぞれの事業部や拠点ごとに、各ポジションで力を十分に発揮していただける人材を採用」と記載されており、<strong className="text-navy">事業部単位の採用</strong>が基本構造となっています（本社／HSO事業部／LSI事業部／MD事業部／ビジョンケア事業部／コンタクトレンズ事業部／PENTAX事業部／オプティクス事業部／FPD事業部）。
+            HOYAの中途採用比率は<strong className="text-navy">2025年度で84%</strong>（出典：公式採用情報ページ、公表日2026年4月27日）と、中途採用が採用の中心です。2020年度は52%、2021〜2024年度は87〜96%で推移しています。公式採用情報ページには「それぞれの事業部や拠点ごとに、各ポジションで力を十分に発揮していただける人材を採用」と記載されており、<strong className="text-navy">事業部単位の採用</strong>が基本構造となっています（本社／HSO事業部／LSI事業部／MD事業部／ビジョンケア事業部／コンタクトレンズ事業部／PENTAX事業部／オプティクス事業部／FPD事業部）。
           </p>
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>公式採用サイト（HRMOS）掲載の職種カテゴリは「営業系職種」「管理系職種」「技術系職種」「製造系職種」です。</li>
             <li>応募は各事業部の専用採用ページから行い、募集内容の問い合わせは「各事業部・事業所の採用担当者が直接受付」（公式記載）とされています。タレントプール採用制度もあります。</li>
             <li>元社員向けの<a href="https://www.hoya.com/recruit/alumni/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">アルムナイ採用</a>を公式に実施しています。</li>
-            <li>公式ページ：<a href="https://www.hoya.com/recruit/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">採用情報（hoya.com）</a>／<a href="https://hrmos.co/pages/hoya" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">採用サイト（HRMOS）</a></li>
+            <li>働き方は、職種によりコアタイムあり・なしのフレックス制度やハイブリッドワークが適用されます。製造・実験・客先対応などの業務では出社が必要な場合があります（公式採用サイトのQ&A）。</li>
+            <li>公式ページ：<a href="https://recruit.hoya.com/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">採用サイト（recruit.hoya.com）</a>／<a href="https://www.hoya.com/recruit/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">採用情報（hoya.com）</a>／<a href="https://hrmos.co/pages/hoya" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">採用サイト（HRMOS）</a></li>
           </ul>
           <p className="text-xs text-text-muted mt-4">
-            ※2026年7月31日に公式採用サイトで確認した情報です。募集状況は変動するため、最新の情報は公式サイトでご確認ください。
+            ※中途採用比率・働き方・選考の流れは2026年12月30日、HRMOSの職種カテゴリと応募方法は2026年7月31日に公式サイトで確認した情報です。募集状況は変動するため、最新の情報は公式サイトでご確認ください。
           </p>
           <p className="text-sm text-text-secondary mt-4">20代・第二新卒でHOYAのような大手企業を目指す場合は、<FelmatTextLink slug="agent-navi" text="転職AGENT Navi(PR)" />などの若手特化エージェントで、求人の紹介と応募書類の添削を受ける方法があります。</p>
         </div>
 
         {/* 求められる人材 */}
         <h2 id="s4">HOYAで求められる人材</h2>
+        <p className="text-sm text-text-secondary mb-4">
+          公式の<a href="https://www.hoya.com/recruit/" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">採用情報ページ</a>は、求める人物像を次の3つに分けて示しています。あわせて、<a href="https://www.hoya.com/ir/2026/ja/common/files/securities-report2026.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>に記載された人材戦略を整理しました（いずれも2026年12月30日確認）。
+        </p>
         <div className="grid sm:grid-cols-2 gap-4 mb-8">
           {[
             {
-              title: "応募事業に直結する専門性",
-              desc: "光学・半導体・材料・医療機器など、応募する事業領域での研究・開発・技術・薬事などの専門経験が評価されます。",
+              title: "お客様の問題を解決する能力",
+              desc: "公式ページでは、顧客が抱える課題を的確に判断し、解決できる人材を求めると説明しています。",
             },
             {
-              title: "グローバル環境への適応力",
-              desc: "海外売上比率が高く、海外拠点・海外顧客と関わる機会が多いため、語学力や異文化環境での協働経験が歓迎されます。",
+              title: "自ら変化を起こす原動力",
+              desc: "失敗を恐れず、常に挑戦を続ける強い意志を持った人材を求めるとしています。",
             },
             {
-              title: "成果志向と自律性",
-              desc: "収益性を重視するカルチャーが知られており、自ら課題を設定して成果を出す自律的な働き方ができる人材が求められます。",
+              title: "プロフェッショナリズム",
+              desc: "専門性を磨いて最大限に活かし、自立した個人として判断・行動し、責任を負える人材を求めるとしています。",
             },
             {
-              title: "事業横断で価値を出す視点",
-              desc: "多角的な事業ポートフォリオを持つため、自分の専門を軸にしつつ事業横断で価値を生み出す視点があると強みになります。",
+              title: "事業ごとに異なる重点（有価証券報告書）",
+              desc: "先端技術や製造技術を強みとする事業ではエンジニアの採用・育成、グローバルに顧客を持つ事業では国際的な視野でマーケティングや戦略を担う人材の確保・育成を重視すると記載しています。社員の約90%は日本以外の拠点に所属しています。",
             },
           ].map((point) => (
             <div key={point.title} className="card-hover p-5">
@@ -186,16 +190,16 @@ export default function HoyaCareer() {
         {/* 選考フロー */}
         <FelmatCta slug="agent-navi" heading="20代・第二新卒の転職サポート(無料)" />
 
-        <h2 id="s5">HOYAの選考フロー（一般的な流れ）</h2>
+        <h2 id="s5">HOYAの選考フロー（公式採用サイト）</h2>
         <p className="text-sm text-text-muted mb-4">
-          ※以下は中途採用における一般的な選考の流れの一例です。事業・職種・時期により異なります。
+          公式採用サイトのQ&Aに掲載されている一般的な流れです（2026年12月30日確認）。応募から内定までの期間は、平均して6〜8週間程度と案内されています。募集する事業部や職種により異なる場合があります。
         </p>
         <div className="space-y-5 mb-8">
           {[
-            { step: 1, title: "書類選考", desc: "履歴書・職務経歴書を提出します。応募事業・職種で求められる専門経験との適合性が確認されます。公式採用サイトまたは転職エージェント経由で応募します。" },
-            { step: 2, title: "一次面接", desc: "現場の技術者・マネージャーとの面接が行われます。専門スキル・実務経験と応募動機が問われます。" },
-            { step: 3, title: "二次面接・最終面接", desc: "事業責任者・役員クラスとの面接が行われます。カルチャーフィットや長期的なキャリアビジョン、グローバル事業への適応が確認されます。" },
-            { step: 4, title: "内定・条件提示", desc: "選考を通過すると内定となります。入社時期や条件面の確認を経て入社となります。" },
+            { step: 1, title: "書類選考", desc: "応募は事業部・事業所ごとの採用ページから行います。提出書類は各求人の募集要項でご確認ください。" },
+            { step: 2, title: "適性検査", desc: "書類選考の後に適性検査があります。検査の種類は公式のQ&Aには記載がありません。" },
+            { step: 3, title: "面接（2〜3回）", desc: "面接の形式（オンライン・対面）や詳細は、募集要項に記載するとしています。" },
+            { step: 4, title: "内定", desc: "複数部門での確認や慎重な検討が必要なポジションでは、内定までの期間が長くなる場合があります。" },
           ].map((s) => (
             <div key={s.step} className="flex gap-4 items-start">
               <span className="step-number text-base w-10 h-10">{s.step}</span>
@@ -214,24 +218,25 @@ export default function HoyaCareer() {
             有価証券報告書における提出会社の平均年間給与は約970万円（2026年3月期）です。ただしこれは<strong className="text-navy">全社員を含む平均</strong>であり、次の点に注意が必要です。
           </p>
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li>事業（ライフケア／情報通信）や職種、役職によって年収レンジは大きく異なります。</li>
-            <li>平均年齢が約47.6歳・平均勤続年数が約18.7年と長めで、これが平均を押し上げている面があります。</li>
-            <li>中途入社時の提示額は、これまでの経験・スキル・応募ポジションによって決まります。</li>
-            <li>賞与は業績に連動するため変動します。</li>
+            <li>平均年齢は約47.6歳、平均勤続年数は約18.7年です。年代別・職種別の金額は有価証券報告書に記載がありません。</li>
+            <li>対象は提出会社の3,313名で、連結37,752名の平均ではありません。</li>
+            <li>報酬の考え方として、成果志向（Pay for Performance）を重視し、年齢や性別にかかわらず同一の職務には同一の報酬レンジを適用すると記載しています。</li>
+            <li>日本では定年制を廃止し、退職金制度に代えて確定拠出年金制度を採用していると記載しています。</li>
           </ul>
+          <p className="text-xs text-text-muted mt-3">※2026年3月期の有価証券報告書「従業員の状況等」（2026年12月30日確認）。</p>
           <p className="text-sm text-text-secondary mt-3">
-            正確な想定年収は、転職エージェントを通じてポジションごとのレンジを確認することをおすすめします。
+            応募するポジションの想定年収は求人の募集要項で確認し、記載がない場合は、転職エージェントを通じて確認する方法があります。
           </p>
         </div>
 
         {/* おすすめ転職エージェント */}
         <h2 id="s7">HOYA転職で活用したい転職エージェント</h2>
         <p className="text-sm text-text-muted mb-4">
-          HOYAのような専門職・グローバル求人は非公開で扱われることが多いため、複数の転職エージェントに登録して情報を広く集める方法が有効です。
+          応募は公式の採用サイトから直接できます。同業他社の求人もあわせて比べたい場合は、転職エージェントを利用する方法があります。
         </p>
         <div className="space-y-4 mb-8">
           {[
-            { name: "JACリクルートメント", href: "/review/jac/", desc: "外資系・グローバル企業や技術系専門職に強みがあります。HOYAのように海外売上の多いメーカーの専門ポジションの紹介に適しています。" },
+            { name: "JACリクルートメント", href: "/review/jac/", desc: "外資系・グローバル企業や技術系専門職に強みがあります。海外売上の多いメーカーの求人を比べたい場合の選択肢です。" },
             { name: "リクルートエージェント", href: "/review/recruit-agent/", desc: "公開求人と非公開求人の両方を扱う総合型の転職エージェントです。メーカー・研究開発・医療機器など幅広い求人を扱い、非公開求人の紹介も期待できます。" },
             { name: "ビズリーチ", href: "/review/bizreach/", desc: "ハイクラス向けのスカウト型サービスです。管理職や専門性の高いポジションの情報収集に向いています。" },
             { name: "doda", href: "/review/doda/", desc: "エージェントと求人サイトの両方を利用でき、メーカー・技術系求人が充実しています。同業他社も含めて比較できます。" },
@@ -265,7 +270,7 @@ export default function HoyaCareer() {
             HOYA転職を成功させるために
           </h2>
           <p className="text-white/70 text-sm mb-6">
-            専門職・グローバル求人は非公開で扱われることが多いため、転職エージェントを活用した情報収集をおすすめします。
+            公式の募集要項を確認したうえで、同業他社の求人も比べて検討する方法があります。
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/" className="btn-accent px-8 py-3">

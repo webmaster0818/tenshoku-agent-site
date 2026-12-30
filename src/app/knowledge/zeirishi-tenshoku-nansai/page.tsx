@@ -16,6 +16,7 @@ export const metadata: Metadata = {
 };
 
 const CHECKED = "2026年12月21日";
+const EXAM_CHECKED = "2026年12月30日"; // 税理士試験の結果表だけ第76回に更新
 const link = "text-teal font-bold hover:underline";
 
 // align：列ごとの寄せ（l＝左・r＝右）
@@ -62,14 +63,14 @@ const AGE: [string, number, number, number, number][] = [
 ];
 const ALL = 2664; // 計（十人）
 const nen = (m: number, b: number) => ((m * 12 + b) / 10).toFixed(1);
-// 国税庁 令和7年度（第75回）税理士試験結果表（年齢別）[年齢, 受験者, 5科目到達, 一部科目合格, 合格率, 前年度の合格率]
+// 国税庁 令和8年度（第76回）税理士試験結果表（学歴別・年齢別）[年齢, 受験者, 5科目到達, 一部科目合格, 合格率, 前年度（第75回）の合格率]
 const EXAM: [string, number, number, number, number, number][] = [
-  ["20歳以下", 1742, 2, 615, 35.4, 38.8],
-  ["21〜25歳", 6752, 66, 1921, 29.4, 24.2],
-  ["26〜30歳", 6420, 101, 1537, 25.5, 19.6],
-  ["31〜35歳", 5100, 82, 1184, 24.8, 17.8],
-  ["36〜40歳", 4674, 96, 904, 21.4, 14.3],
-  ["41歳以上", 11632, 180, 1159, 11.5, 8.4],
+  ["20歳以下", 1715, 0, 579, 33.8, 35.4],
+  ["21〜25歳", 6861, 64, 1473, 22.4, 29.4],
+  ["26〜30歳", 6715, 79, 1219, 19.3, 25.5],
+  ["31〜35歳", 5046, 91, 955, 20.7, 24.8],
+  ["36〜40歳", 4466, 95, 671, 17.2, 21.4],
+  ["41歳以上", 11741, 201, 908, 9.4, 11.5],
 ];
 
 const faq: { q: string; a: string }[] = [
@@ -136,16 +137,12 @@ const sources: [string, string][] = [
     "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040421125"
   ],
   [
-    "国税庁 令和7年度（第75回）税理士試験結果",
+    "国税庁 令和8年度（第76回）税理士試験結果表",
+    "https://www.nta.go.jp/taxes/zeirishi/zeirishishiken/pdf/0026012-134.pdf"
+  ],
+  [
+    "国税庁 令和7年度（第75回）税理士試験結果表",
     "https://www.nta.go.jp/taxes/zeirishi/zeirishishiken/shikenkekka/75/pdf/0025011-071-15.pdf"
-  ],
-  [
-    "国税庁 令和6年度（第74回）税理士試験結果",
-    "https://www.nta.go.jp/taxes/zeirishi/zeirishishiken/shikenkekka/74/kekka/pdf/kekka.pdf"
-  ],
-  [
-    "国税庁 令和8年度（第76回）税理士試験合格者一覧等",
-    "https://www.nta.go.jp/taxes/zeirishi/zeirishishiken/goukaku/index.htm"
   ],
   [
     "e-Gov法令検索 労働施策総合推進法 第9条",
@@ -195,7 +192,7 @@ export default function Page() {
           <p className="text-text-secondary leading-relaxed mt-2">
             ただし、年齢が上がるほど、即戦力になる経験を求められやすくなります。資格を取ってから間もない方は、40代でも応募先を会計事務所中心に広げること、50代以降は相続・法人税務や顧客対応など、任せられる業務を具体的に示すことが大切です。
           </p>
-          <p className="text-xs text-text-muted mt-3">{CHECKED}に、厚生労働省「令和7年 賃金構造基本統計調査」、国税庁「税理士試験結果」、e-Gov法令検索などで確認した内容です。割合と年収の換算は当サイトの計算です。</p>
+          <p className="text-xs text-text-muted mt-3">{CHECKED}に、厚生労働省「令和7年 賃金構造基本統計調査」、国税庁「税理士試験結果」、e-Gov法令検索などで確認した内容です（税理士試験の結果は{EXAM_CHECKED}に令和8年度の値へ更新）。割合と年収の換算は当サイトの計算です。</p>
         </div>
 
         <h2>何歳の税理士・会計士が雇われて働いているか</h2>
@@ -229,16 +226,16 @@ export default function Page() {
           税理士の資格や実務経験を条件にしながら「35歳以下」とする募集は、2つめの例外には当てはまりません。年齢の上限が書かれている場合は、理由と定年後の再雇用の有無を確認してください。求人に年齢が書かれていなくても、選考で経験の内容が重視される点は変わりません。
         </p>
 
-        <h2>試験に合格する年齢も高め：5科目到達者の3人に1人が41歳以上</h2>
+        <h2>試験に合格する年齢も高め：5科目到達者の約38%が41歳以上</h2>
         <Table
           head={["年齢", "受験者", "5科目到達", "一部科目合格", "合格率", "前年度"]}
           align="lrrrrr"
           rows={EXAM.map(([k, n, f, p, r, q]) => [k, `${n.toLocaleString("ja-JP")}人`, `${f}人`, `${p.toLocaleString("ja-JP")}人`, `${r.toFixed(1)}%`, `${q.toFixed(1)}%`])}
         />
-        <p className="text-xs text-text-muted mb-4">※国税庁「令和7年度（第75回）税理士試験結果表」「令和6年度（第74回）税理士試験結果表」。令和8年度（第76回）は合格者の一覧が公表されていますが、年齢別の集計は{CHECKED}時点で国税庁の試験ページに見当たらなかったため、前年度の結果を使用しています。</p>
+        <p className="text-xs text-text-muted mb-4">※国税庁「令和8年度（第76回）税理士試験結果表（学歴別・年齢別）」、前年度は「令和7年度（第75回）税理士試験結果表」（{EXAM_CHECKED}確認）。合格率は、5科目到達者と一部科目合格者の合計を受験者数で割った値です。</p>
         <p className="mb-10">
-          令和7年度に5科目に到達した527人のうち、41歳以上は180人（34.2%）で、年齢層の中で最も多くなっています。受験者全体でも32.0%が41歳以上です。
-          40代で資格がそろうことは珍しくなく、合格した年齢だけで不利と考える必要はありません。
+          令和8年度に5科目に到達した530人のうち、41歳以上は201人（37.9%）で、年齢層の中で最も多くなっています。前年度の180人（527人の34.2%）から増えました。受験者全体でも32.1%が41歳以上です。
+          40代で資格がそろうことは珍しくなく、合格した年齢だけで不利と考える必要はありません。一方で、全体の合格率は21.6%から17.3%に下がり、41歳以上も11.5%から9.4%に下がっています。
         </p>
 
         <h2>年代別に見た転職の進め方</h2>
@@ -273,7 +270,7 @@ export default function Page() {
         </ul>
 
         <h2>出典</h2>
-        <p className="text-sm text-text-secondary">いずれも{CHECKED}に当サイトで内容を確認しています。</p>
+        <p className="text-sm text-text-secondary">税理士試験の結果表は{EXAM_CHECKED}、そのほかは{CHECKED}に当サイトで内容を確認しています。</p>
         <ul className="text-xs text-text-muted space-y-1">
           {sources.map(([t, u]) => (
             <li key={t}><a href={u} target="_blank" rel="nofollow noopener noreferrer" className="hover:underline">{t}</a></li>
