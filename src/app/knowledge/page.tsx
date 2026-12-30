@@ -355,6 +355,8 @@ const dataGuides = [
   { href: "/knowledge/kekkon-tenshoku-timing/", title: "結婚と転職のタイミング", desc: "有給休暇は入社6か月、育児休業は1年未満の除外、失業給付は転居による特例の有無で比較。結婚前後の就業継続は79.8%" },
   { href: "/knowledge/12jikan-roudou/", title: "12時間労働は当たり前か", desc: "実働12時間は1日4時間の残業で、月20日なら80時間。違法になる場合と残業代の計算例を労働基準法で確認" },
   { href: "/knowledge/tedori-28man-seikatsu/", title: "手取り28万円の生活", desc: "単身は平均の支出で月約10万円が残り、2人世帯は約3.7万円の不足。世帯人数別の費目と家賃、必要な額面を試算" },
+  { href: "/knowledge/bengoshi-tenshokusaki/", title: "弁護士の転職先", desc: "企業内弁護士は2026年6月に3,756人で登録弁護士の7.8%。採用の多い企業20社・業種・任期付公務員276人の省庁別内訳" },
+  { href: "/knowledge/tenshoku-shinai-hougaii-gyokai/", title: "転職しないほうがいい業界", desc: "転職先の15業界で前職より賃金が増えた人・減った人の割合を集計。教育・学習支援業など3業界で減少が増加を上回る" },
   { href: "/knowledge/tenshoku-nenshu-agaru/", title: "転職で年収は上がるのか", desc: "雇用動向調査 令和7年で賃金が増加した転職者は40.8%・減少31.0%。年齢別・令和2年からの推移・正社員/正社員以外の違い" },
   { href: "/knowledge/nenshu-ageru-houhou/", title: "年収を上げる方法", desc: "昇給・資格手当・昇進・転職・副業の5つを公的統計で比較。令和8年の昇給は平均月13,926円" },
   { href: "/knowledge/josei-hatarakiyasui-ranking/", title: "女性が働きやすい会社ランキング", desc: "厚労省データベースから5条件を満たす19社を集計。女性管理職比率トップ20と業種別の中央値" },

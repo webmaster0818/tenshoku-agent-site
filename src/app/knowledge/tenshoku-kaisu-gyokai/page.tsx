@@ -249,6 +249,7 @@ export default function Page() {
           <li><Link href="/knowledge/tenshoku-umakuikanai/" className="text-teal font-bold hover:underline">転職がうまくいかないときに見直すこと</Link></li>
           <li><Link href="/knowledge/30dai-josei-tenshoku/" className="text-teal font-bold hover:underline">30代女性の転職</Link></li>
           <li><Link href="/knowledge/shokugyo-nenshu-ranking/" className="text-teal font-bold hover:underline">職業別の年収ランキング</Link></li>
+          <li><Link href="/knowledge/tenshoku-shinai-hougaii-gyokai/" className="text-teal font-bold hover:underline">転職しないほうがいい業界（転職後の賃金の増減）</Link></li>
         </ul>
 
         <h2>出典</h2>

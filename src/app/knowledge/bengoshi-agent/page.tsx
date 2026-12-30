@@ -314,6 +314,7 @@ export default function Page() {
           <li><Link href="/knowledge/shokugyo-nenshu-ranking/" className={link}>職業別の年収ランキング</Link></li>
           <li><Link href="/knowledge/nenshu-1000man-shokugyo/" className={link}>年収1000万円の職業</Link></li>
           <li><Link href="/knowledge/houmu-agent/" className={link}>法務の転職エージェント（企業の法務担当者向け）</Link></li>
+          <li><Link href="/knowledge/bengoshi-tenshokusaki/" className={link}>弁護士の転職先（企業内弁護士・任期付公務員の人数）</Link></li>
           <li><Link href="/review/agaroot-career/" className={link}>アガルートキャリア（公開求人の職種別集計）</Link></li>
           <li><Link href="/type/high-class/" className={link}>ハイクラス向けの転職エージェント</Link></li>
           <li><Link href="/knowledge/marubeni-dai2-shinsotsu/" className={link}>丸紅に第二新卒で入れるか</Link></li>
