@@ -356,6 +356,7 @@ const dataGuides = [
   { href: "/knowledge/12jikan-roudou/", title: "12時間労働は当たり前か", desc: "実働12時間は1日4時間の残業で、月20日なら80時間。違法になる場合と残業代の計算例を労働基準法で確認" },
   { href: "/knowledge/tedori-28man-seikatsu/", title: "手取り28万円の生活", desc: "単身は平均の支出で月約10万円が残り、2人世帯は約3.7万円の不足。世帯人数別の費目と家賃、必要な額面を試算" },
   { href: "/knowledge/bengoshi-tenshokusaki/", title: "弁護士の転職先", desc: "企業内弁護士は2026年6月に3,756人で登録弁護士の7.8%。採用の多い企業20社・業種・任期付公務員276人の省庁別内訳" },
+  { href: "/knowledge/shagai-torishimariyaku-matching/", title: "社外取締役のマッチング", desc: "上場会社の独立社外取締役は1社平均3.3人で約1.2万席。1名以下の会社364社の市場別内訳と、会社法の要件・選ばれる流れ" },
   { href: "/knowledge/tenshoku-shinai-hougaii-gyokai/", title: "転職しないほうがいい業界", desc: "転職先の15業界で前職より賃金が増えた人・減った人の割合を集計。教育・学習支援業など3業界で減少が増加を上回る" },
   { href: "/knowledge/tenshoku-nenshu-agaru/", title: "転職で年収は上がるのか", desc: "雇用動向調査 令和7年で賃金が増加した転職者は40.8%・減少31.0%。年齢別・令和2年からの推移・正社員/正社員以外の違い" },
   { href: "/knowledge/nenshu-ageru-houhou/", title: "年収を上げる方法", desc: "昇給・資格手当・昇進・転職・副業の5つを公的統計で比較。令和8年の昇給は平均月13,926円" },

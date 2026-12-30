@@ -89,6 +89,7 @@ const faq = [
 const related: [string, string][] = [
   ["プロフェッショナルバンクの評判", "/review/professional-bank/"],
   ["転機はどんなサービス？", "/review/ten-ki/"],
+  ["社外取締役のマッチングとは（上場会社の席数と要件）", "/knowledge/shagai-torishimariyaku-matching/"],
   ["50代の転職エージェント", "/age/50s/"],
   ["Midworks（ITフリーランス）はどんなサービス？", "/review/midworks/"],
   ["転職サービス解説一覧", "/review/"],
