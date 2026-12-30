@@ -4,13 +4,13 @@ import Breadcrumb from "@/components/Breadcrumb";
 import FelmatCta from "@/components/FelmatCta";
 
 export const metadata: Metadata = {
-  title: "恵比寿不動産の評判・口コミ｜やばい・ブラックは本当？社員口コミ132件・公式の年収例・お客様の声1,713件の集計【2026年11月】",
+  title: "恵比寿不動産の評判・口コミ｜やばい・ブラックは本当？社員口コミ132件・公式の年収例・お客様の声1,713件の集計【2026年12月】",
   description:
     "恵比寿不動産（株式会社ライフアドバンス）の評判・口コミを整理しています。公式サイトの「お客様の声」賃貸1,543件・売買55件・オーナー115件の満足度を当サイトで集計し、社員口コミ（エン カイシャの評判 17人・スコア3.7・平均残業32時間）と公式採用情報から注意点を解説します。",
   alternates: { canonical: "/company/ebisu-fudousan/" },
   openGraph: {
     images: ["/opengraph-image.jpg"],
-    title: "恵比寿不動産の評判・口コミ｜やばい・ブラックは本当？社員口コミ132件・公式の年収例・お客様の声1,713件の集計【2026年11月】",
+    title: "恵比寿不動産の評判・口コミ｜やばい・ブラックは本当？社員口コミ132件・公式の年収例・お客様の声1,713件の集計【2026年12月】",
     description: "恵比寿不動産の評判・口コミを、公式「お客様の声」の集計と採用・働き方の公式情報をもとに整理しています。",
   },
 };
@@ -57,7 +57,7 @@ const faqData = [
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "恵比寿不動産の評判・口コミ｜やばい・ブラックは本当？社員口コミ132件・公式の年収例・お客様の声1,713件の集計【2026年11月】",
+  headline: "恵比寿不動産の評判・口コミ｜やばい・ブラックは本当？社員口コミ132件・公式の年収例・お客様の声1,713件の集計【2026年12月】",
   dateModified: "2026-12-29",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
@@ -84,7 +84,7 @@ export default function EbisuFudousanCareer() {
 
       <article className="prose-custom max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
-            恵比寿不動産の評判・口コミ｜やばい・ブラックは本当？社員口コミ132件・公式の年収例・お客様の声1,713件の集計【2026年11月】
+            恵比寿不動産の評判・口コミ｜やばい・ブラックは本当？社員口コミ132件・公式の年収例・お客様の声1,713件の集計【2026年12月】
           </h1>
         <p className="text-xs text-text-muted mb-4">最終更新: 2026年12月29日（公式採用ページの社員数・売買部門の反響件数を更新）</p>
         <div className="bg-warm-gray rounded-2xl p-6 sm:p-8 mb-8">
