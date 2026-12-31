@@ -237,6 +237,7 @@ export default function Page() {
 
         <h2>関連ページ</h2>
         <ul className="mb-10">
+          <li><Link href="/knowledge/keiei-kikaku-agent/" className={link}>経営企画の転職エージェント（公開求人1,262件の集計）</Link></li>
           <li><Link href="/knowledge/bengoshi-agent/" className={link}>弁護士の転職エージェント</Link></li>
           <li><Link href="/knowledge/soumu-agent/" className={link}>総務の転職エージェント（3社の総務の公開求人数）</Link></li>
           <li><Link href="/knowledge/bizhou-kentei-tenshoku/" className={link}>ビジネス実務法務検定と転職（受験者の職種・合格率）</Link></li>

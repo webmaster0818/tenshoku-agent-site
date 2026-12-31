@@ -205,6 +205,7 @@ export default function Page() {
 
         <h2>関連ページ</h2>
         <ul className="mb-10">
+          <li><Link href="/knowledge/unsou-gaisha-miwakekata/" className={link}>入ってはいけない運送会社の見分け方（行政処分・Gマークの確認方法）</Link></li>
           <li><Link href="/knowledge/mikeiken-eigyo-yametoke/" className={link}>未経験で営業はやめとけと言われる理由</Link></li>
           <li><Link href="/knowledge/teiji-kaereru-shigoto/" className={link}>定時で帰れる仕事</Link></li>
           <li><Link href="/knowledge/tenshoku-shinai-hougaii-gyokai/" className={link}>転職後に賃金が増えた人・減った人の割合（業界別）</Link></li>

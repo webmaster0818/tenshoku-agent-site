@@ -213,6 +213,7 @@ export default function Page() {
 
         <h2>関連ページ</h2>
         <ul className="mb-10">
+          <li><Link href="/knowledge/kouhou-agent/" className={link}>広報の転職エージェント（公開求人382件の集計）</Link></li>
           <li><Link href="/knowledge/houmu-agent/" className={link}>法務の転職エージェント</Link></li>
           <li><Link href="/knowledge/keiri-keiken-asai-tenshoku/" className={link}>経理の経験が浅い人の転職</Link></li>
           <li><Link href="/review/mynavi/" className={link}>マイナビ転職エージェントはどんな転職エージェント？</Link></li>
