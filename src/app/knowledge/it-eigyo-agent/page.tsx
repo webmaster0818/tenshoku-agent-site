@@ -305,6 +305,7 @@ export default function Page() {
 
         <h2>関連ページ</h2>
         <ul className="mb-10">
+          <li><Link href="/knowledge/eigyo-agent/" className="text-teal font-bold hover:underline">営業職の転職エージェント（分野別の求人数）</Link></li>
           <li><Link href="/knowledge/jutaku-teate-ranking/" className="text-teal font-bold hover:underline">住宅手当の産業別ランキング</Link></li>
           <li><Link href="/knowledge/hoikushi-igyoshu-tenshoku/" className="text-teal font-bold hover:underline">保育士から異業種への転職</Link></li>
           <li><Link href="/review/hape-agent/" className="text-teal font-bold hover:underline">hape Agent（営業職特化）の評判・特徴</Link></li>

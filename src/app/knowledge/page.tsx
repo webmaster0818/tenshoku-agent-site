@@ -362,6 +362,7 @@ const dataGuides = [
   { href: "/knowledge/highclass-tenshoku-muzukashii/", title: "ハイクラス転職は難しい？", desc: "管理職の就職は紹介9.7件につき1件、欠員率は0.7%。年収800万円超の割合と年代別の賃金の増減" },
   { href: "/knowledge/keiri-kara-eigyo-tenshoku/", title: "経理から営業への転職", desc: "有効求人倍率は会計事務0.53倍・営業2.17倍。経理を続けた場合と営業を始めた場合の月給を年齢別に比較" },
   { href: "/knowledge/soumu-agent/", title: "総務の転職エージェント", desc: "総務の公開求人数をマイナビ転職エージェント・リクルートエージェント・MS Agentの公式サイトで確認。一般事務の有効求人倍率0.29倍、総合事務員の年収は約541万円" },
+  { href: "/knowledge/eigyo-agent/", title: "営業職の転職エージェント", desc: "マイナビ転職エージェントの営業職の公開求人39,690件を工業製品・不動産・IT営業など11分野で集計。営業職の有効求人倍率2.17倍、分野別の年収も掲載" },
   { href: "/knowledge/shagai-torishimariyaku-matching/", title: "社外取締役のマッチング", desc: "上場会社の独立社外取締役は1社平均3.3人で約1.2万席。1名以下の会社364社の市場別内訳と、会社法の要件・選ばれる流れ" },
   { href: "/knowledge/tenshoku-shinai-hougaii-gyokai/", title: "転職しないほうがいい業界", desc: "転職先の15業界で前職より賃金が増えた人・減った人の割合を集計。教育・学習支援業など3業界で減少が増加を上回る" },
   { href: "/knowledge/tenshoku-nenshu-agaru/", title: "転職で年収は上がるのか", desc: "雇用動向調査 令和7年で賃金が増加した転職者は40.8%・減少31.0%。年齢別・令和2年からの推移・正社員/正社員以外の違い" },
