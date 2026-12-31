@@ -3,13 +3,13 @@ import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import FelmatCta from "@/components/FelmatCta";
 
-const TITLE = "リメディの口コミ・評判は？Googleのクチコミ103件と厚労省データでM&A・コンサル特化の転職エージェントを解説【2026年11月】";
+const TITLE = "リメディの口コミ・評判は？Googleのクチコミ103件と厚労省データでM&A・コンサル特化の転職エージェントを解説【2026年12月】";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/review/remedy/" },
   title: TITLE,
   description:
-    "リメディ（リメディ株式会社）の口コミ・評判を、Googleのクチコミ（平均4.9・103件、2026年11月26日確認）の内容の傾向で整理しています。運営会社・許可番号・求人数・求職者の費用、厚生労働省に登録された就職者数と早期離職者数もあわせて掲載しています。",
+    "リメディ（リメディ株式会社）の口コミ・評判を、Googleのクチコミ（平均4.9・103件、2026年12月31日確認）の内容の傾向で整理しています。運営会社・許可番号・求人数・求職者の費用、厚生労働省に登録された就職者数と早期離職者数もあわせて掲載しています。",
   openGraph: {
     images: ["/opengraph-image.jpg"],
     title: TITLE,
@@ -22,7 +22,7 @@ const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: TITLE,
-  dateModified: "2026-12-28",
+  dateModified: "2026-12-31",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/remedy/" },
@@ -32,7 +32,7 @@ const articleJsonLd = {
 const faqData = [
   {
     q: "リメディの口コミ・評判はどうですか？",
-    a: "Googleマップの「リメディ株式会社」のクチコミは、2026年11月26日時点で平均4.9・103件です。当サイトが取得できた投稿5件はいずれも★5で、担当者の書類作成・面接対策・こまめな連絡を評価する内容でした。ただし低評価の投稿の内容は確認できておらず、クチコミは利用者全体の意見を代表するとは限りません。",
+    a: "Googleマップの「リメディ株式会社」のクチコミは、2026年12月31日時点で平均4.9・103件です。当サイトが取得できた投稿5件はいずれも★5で、担当者の書類作成・面接対策・こまめな連絡を評価する内容でした。ただし低評価の投稿の内容は確認できておらず、クチコミは利用者全体の意見を代表するとは限りません。",
   },
   {
     q: "リメディの利用に費用はかかりますか？",
@@ -52,7 +52,7 @@ const faqData = [
   },
   {
     q: "リメディの求人数はどのくらいですか？",
-    a: "公式トップページでは「2万件以上の最新ハイクラス・人気求人を保有」と案内しています。一方、公式の求人検索ページ（条件指定なし）の表示件数は8,790件で、無料登録をすると非公開求人を含む14,181件を閲覧できると表示されています（いずれも2026年12月28日確認）。保有数と検索ページの件数が一致しない理由は、公式サイトに説明がありません。",
+    a: "公式トップページでは「2万件以上の最新ハイクラス・人気求人を保有」と案内しています。一方、公式の求人検索ページ（条件指定なし）の表示件数は8,787件です（2026年12月31日確認）。無料登録をすると非公開求人を含む14,181件を閲覧できると表示されています（2026年12月28日確認）。保有数と検索ページの件数が一致しない理由は、公式サイトに説明がありません。",
   },
   {
     q: "「No.1」の表記にはどのような根拠がありますか？",
@@ -115,9 +115,9 @@ export default function RemedyReview() {
       <article className="prose-custom max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <div className="bg-warm-gray rounded-2xl p-6 sm:p-8 mb-8">
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
-            リメディの口コミ・評判は？Googleのクチコミ103件と厚労省データでM&amp;A・コンサル特化の転職エージェントを解説【2026年11月】
+            リメディの口コミ・評判は？Googleのクチコミ103件と厚労省データでM&amp;A・コンサル特化の転職エージェントを解説【2026年12月】
           </h1>
-          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月28日（公式サイトと厚生労働省「人材サービス総合サイト」を12月28日、Googleのクチコミを11月26日に確認）</p>
+          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月31日（Googleのクチコミと公式の求人検索ページの件数を12月31日、そのほかの公式サイトの記載と厚生労働省「人材サービス総合サイト」を12月28日に確認）</p>
           <p className="text-text-secondary leading-relaxed">
             リメディは、東京都千代田区のリメディ株式会社が運営するハイクラス向けの転職エージェントです。
             コンサルティングファーム、M&amp;A仲介会社、FAS、PEファンド・不動産ファンドなどへの転職支援を中心としています。
@@ -142,7 +142,7 @@ export default function RemedyReview() {
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
-              <span><strong>Googleのクチコミは平均4.9・103件です</strong>（2026年11月26日確認）。表示される投稿は、担当者の面接対策や書類添削への評価が中心です。詳しくは<a href="#reviews" className="underline">口コミ・評判の項目</a>をご覧ください。</span>
+              <span><strong>Googleのクチコミは平均4.9・103件です</strong>（2026年12月31日確認）。表示される投稿は、担当者の面接対策や書類添削への評価が中心です。詳しくは<a href="#reviews" className="underline">口コミ・評判の項目</a>をご覧ください。</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
@@ -167,10 +167,10 @@ export default function RemedyReview() {
 
         <FelmatCta slug="remedy" heading="リメディの公式サイトでキャリア相談を申し込む" note="求職者の手数料はかかりません（公式の「取扱職種の範囲等の明示」より）。" />
 
-        <h2 id="reviews">リメディの口コミ・評判（Googleのクチコミ）【2026年11月26日確認】</h2>
+        <h2 id="reviews">リメディの口コミ・評判（Googleのクチコミ）【2026年12月31日確認】</h2>
         <p>
           Googleマップに登録されている「リメディ株式会社」（所在地は公式サイトの会社概要と同じ千代田区神田神保町三丁目27番7号）のクチコミは、
-          2026年11月26日時点で<strong>平均4.9（5段階）・103件</strong>です。当サイトがGoogleの公式API（Places API）で取得できた投稿5件の内容を、次のとおり整理しました。
+          2026年12月31日時点で<strong>平均4.9（5段階）・103件</strong>です。当サイトがGoogleの公式API（Places API）で取得できた投稿5件の内容を、次のとおり整理しました。
         </p>
         <div className="overflow-x-auto mb-4">
           <table className="w-full text-sm border border-gray-200">
@@ -197,7 +197,7 @@ export default function RemedyReview() {
         </ul>
         <p className="text-sm mb-8">
           クチコミとは別の客観的な指標として、厚生労働省に登録された就職者数と6か月以内の離職者数を<a href="#placements" className="underline">下の項目</a>に掲載しています。
-          出典：Googleマップ「リメディ株式会社」のクチコミ（Places API で2026年11月26日に取得）。
+          出典：Googleマップ「リメディ株式会社」のクチコミ（Places API で2026年11月26日と12月31日に取得。12月31日の件数・平均と表示される投稿5件は11月26日と同じでした）。
         </p>
 
         <h2>リメディの基本データ【2026年12月28日確認】</h2>
@@ -212,7 +212,7 @@ export default function RemedyReview() {
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">取扱職種・地域</th><td className="px-3 py-2 border-b">全職種／国内・英国（法令上の取扱範囲）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">公式が案内する支援領域</th><td className="px-3 py-2 border-b">戦略・総合コンサルティングファーム／M&amp;A仲介会社／FAS／PEファンド・不動産ファンド／ベンチャー企業（CXO案件を含む）／日系大企業・メガベンチャー</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">対象年代</th><td className="px-3 py-2 border-b">公式サイトに明記なし</td></tr>
-              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">求人数（公式表記）</th><td className="px-3 py-2 border-b">保有求人「2万件以上」（トップページ）／求人検索ページの表示件数 8,790件（条件指定なし）／無料登録後に閲覧できる件数 14,181件（非公開求人を含む）</td></tr>
+              <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">求人数（公式表記）</th><td className="px-3 py-2 border-b">保有求人「2万件以上」（トップページ）／求人検索ページの表示件数 8,787件（条件指定なし・2026年12月31日確認）／無料登録後に閲覧できる件数 14,181件（非公開求人を含む）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">求職者の費用</th><td className="px-3 py-2 border-b">無料（求職者から徴収する手数料はなし）</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">面談の方法</th><td className="px-3 py-2 border-b">オンライン面談に対応（30分から）。M&amp;A仲介の相談では休日・夜間の面談も可。LINEでの相談窓口あり</td></tr>
               <tr><th className="bg-gray-50 text-left px-3 py-2 border-b">返戻金制度</th><td className="px-3 py-2 border-b">なし（求人企業向けの制度）</td></tr>
@@ -234,7 +234,7 @@ export default function RemedyReview() {
 
         <h2>求人数の表記について</h2>
         <p className="text-sm text-text-secondary mb-3">
-          リメディの求人数は、公式サイト内でも掲載箇所によって数値が異なります。当サイトが2026年12月28日に確認した表記は次のとおりです。
+          リメディの求人数は、公式サイト内でも掲載箇所によって数値が異なります。当サイトが確認した表記は次のとおりです（求人検索ページの件数とトップページの表記は2026年12月31日、会員登録の案内は12月28日に確認）。
         </p>
         <div className="overflow-x-auto mb-3">
           <table className="w-full text-sm border-collapse">
@@ -246,13 +246,13 @@ export default function RemedyReview() {
             </thead>
             <tbody>
               <tr><td className="px-3 py-2 border-b">公式トップページ「リメディが選ばれる３つの理由」</td><td className="px-3 py-2 border-b">2万件以上の最新ハイクラス・人気求人を保有</td></tr>
-              <tr><td className="px-3 py-2 border-b">公式求人検索ページ（条件指定なし）</td><td className="px-3 py-2 border-b">8,790件を表示（12月17日は8,666件、11月25日は8,570件）</td></tr>
+              <tr><td className="px-3 py-2 border-b">公式求人検索ページ（条件指定なし）</td><td className="px-3 py-2 border-b">8,787件を表示（12月28日は8,790件、12月17日は8,666件、11月25日は8,570件）</td></tr>
               <tr><td className="px-3 py-2 border-b">公式求人検索ページの会員登録の案内</td><td className="px-3 py-2 border-b">無料登録で、非公開求人を含む14,181件を閲覧可能</td></tr>
             </tbody>
           </table>
         </div>
         <p className="text-sm text-text-secondary mb-8">
-          求人検索ページの案内から、登録前に検索できる8,790件と登録後の14,181件の差（約5,400件）は、主に非公開求人によるものと考えられます。
+          求人検索ページの案内から、12月28日時点で登録前に検索できた8,790件と登録後の14,181件の差（約5,400件）は、主に非公開求人によるものと考えられます。
           「2万件以上」という保有求人数との差については公式サイトに説明がないため、当サイトではトップページの「2万件以上」を公式表記として扱い、検索ページの件数を併記しています。
         </p>
 
@@ -314,7 +314,7 @@ export default function RemedyReview() {
               <tr><td className="px-3 py-2 border-b">所在地</td><td className="px-3 py-2 border-b">東京都千代田区</td><td className="px-3 py-2 border-b">大阪市中央区</td></tr>
               <tr><td className="px-3 py-2 border-b">令和7年度の就職者数</td><td className="px-3 py-2 border-b">285人</td><td className="px-3 py-2 border-b">14人</td></tr>
               <tr><td className="px-3 py-2 border-b">令和7年度の6か月以内離職者</td><td className="px-3 py-2 border-b">20人</td><td className="px-3 py-2 border-b">0人</td></tr>
-              <tr><td className="px-3 py-2 border-b">求人数の公式表記</td><td className="px-3 py-2 border-b">保有2万件以上（検索表示8,790件）</td><td className="px-3 py-2 border-b">公式サイトでは非公開</td></tr>
+              <tr><td className="px-3 py-2 border-b">求人数の公式表記</td><td className="px-3 py-2 border-b">保有2万件以上（検索表示8,787件・12月31日確認）</td><td className="px-3 py-2 border-b">公式サイトでは非公開</td></tr>
             </tbody>
           </table>
         </div>
