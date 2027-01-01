@@ -61,7 +61,7 @@ export default function Page() {
               { v: "あり", l: "第二新卒・ポテンシャル採用（2027年5月入行）" },
               { v: "業界不問", l: "第二新卒・ポテンシャル採用の必須要件" },
               { v: "1月25日", l: "最終応募締切（2027年）" },
-              { v: "216件", l: "キャリア採用の公開求人（12月23日時点）" },
+              { v: "216件", l: "キャリア採用の公開求人（2026年12月23日時点）" },
             ].map((x) => (
               <div key={x.l} className="glass-card p-4 text-center">
                 <p className="text-lg font-extrabold text-teal">{x.v}</p>

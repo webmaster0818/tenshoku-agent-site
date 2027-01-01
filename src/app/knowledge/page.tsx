@@ -327,7 +327,7 @@ const dataGuides = [
   { href: "/knowledge/ibm-dai2-shinsotsu/", title: "日本IBMに第二新卒で入れるか", desc: "2028年度新卒採用は11職種中10職種で就業経験があっても応募可。職種別の給与490.2万〜700万円と公開求人18件の必須経験年数" },
   { href: "/knowledge/softbank-dai2-shinsotsu/", title: "ソフトバンクに第二新卒で入れるか", desc: "新卒採用は入社時30歳未満なら就業者も対象（2027年度は受付終了）。キャリア採用251件の必須経験年数" },
   { href: "/knowledge/kodansha-dai2-shinsotsu/", title: "講談社に第二新卒で入れるか", desc: "2028年度定期採用は1998年4月2日以降生まれなら就業中でも応募可。選考の段階別の通過率と日程" },
-  { href: "/knowledge/kao-dai2-shinsotsu/", title: "花王に第二新卒で入れるか", desc: "2027年度の新卒採用は既卒3年までなら就労の有無を問わず応募可能。2028年度の要項は公開前（2026年12月時点）。キャリア採用の比率と入社時の年齢の推移" },
+  { href: "/knowledge/kao-dai2-shinsotsu/", title: "花王に第二新卒で入れるか", desc: "2028年度の新卒採用は既卒3年までなら就労の有無を問わず応募可能。職種別のエントリー期間。キャリア採用の比率と入社時の年齢の推移" },
   { href: "/knowledge/fujifilm-dai2-shinsotsu/", title: "富士フイルムに第二新卒で入れるか", desc: "就労経験があると新卒採用は対象外。キャリア採用82件の必須経験年数と、年数の記載がない研究・生産職の求人" },
   { href: "/knowledge/jtb-dai2-shinsotsu/", title: "JTBに第二新卒で入れるか", desc: "「第二新卒求人」は年度終了時に26歳までが対象で営業職2件。キャリア枠との想定年収の違いと中途採用比率" },
   { href: "/knowledge/tedori-280man/", title: "年収280万円の手取り", desc: "令和8年の税制で約225.0万円。年収276万円で手取りが減る境目と、令和8年8月改定の基本手当日額による失業手当の目安" },

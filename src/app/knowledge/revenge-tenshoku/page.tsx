@@ -54,7 +54,7 @@ const OK: [string, string, string, string][] = [
   ["任天堂", "nintendo", "新卒採用。2025年4月以降の卒業なら就労経験は不問", "12月7日"],
   ["ソニー", "sony", "新卒採用。卒業後3年未満なら職歴があっても可", "12月6日"],
   ["オリエンタルランド", "olc", "新卒採用。2024年4月以降の卒業なら就業経験があっても可", "12月14日"],
-  ["花王", "kao", "新卒採用（2027年度）。既卒3年まで・就労の有無は不問", "12月17日"],
+  ["花王", "kao", "新卒採用（2028年度）。既卒3年まで・就労の有無は不問", "2027年1月1日"],
   ["楽天グループ", "rakuten", "新卒採用（ビジネス総合職）。就業経験3年未満も対象", "12月9日"],
   ["ソフトバンク", "softbank", "新卒採用。入社時30歳未満の就業者も対象（2027年度は受付終了）", "12月16日"],
   ["講談社", "kodansha", "定期採用（2028年度）。1998年4月2日以降生まれなら就業中でも可", "12月16日"],
@@ -146,8 +146,8 @@ export default function Page() {
         <p className="mb-4">新卒と同じ枠なら、実務経験が少なくても応募できます。会社名から、応募資格や初任給をまとめたページに進めます。</p>
         <Table
           right={false}
-          head={["会社", "応募できる枠と条件", "確認日（2026年）"]}
-          rows={OK.map((x) => [<Link key={x[1]} href={`/knowledge/${x[1]}-dai2-shinsotsu/`} className={link}>{x[0]}</Link>, x[2], x[3]])}
+          head={["会社", "応募できる枠と条件", "確認日"]}
+          rows={OK.map((x) => [<Link key={x[1]} href={`/knowledge/${x[1]}-dai2-shinsotsu/`} className={link}>{x[0]}</Link>, x[2], x[3].includes("年") ? x[3] : `2026年${x[3]}`])}
         />
         <p className="mb-10">
           卒業時期、年齢、就業経験の年数のどれで区切るかは会社によって違います。任天堂やオリエンタルランドのように卒業時期で決まる会社は、毎年4月に対象の範囲が動くため、応募できる最後の年度を先に確認してください。
@@ -156,8 +156,8 @@ export default function Page() {
         <h2>働いた経験があると新卒採用に応募できない8社</h2>
         <Table
           right={false}
-          head={["会社", "条件", "確認日（2026年）"]}
-          rows={NG.map((x) => [<Link key={x[1]} href={`/knowledge/${x[1]}-dai2-shinsotsu/`} className={link}>{x[0]}</Link>, x[2], x[3]])}
+          head={["会社", "条件", "確認日"]}
+          rows={NG.map((x) => [<Link key={x[1]} href={`/knowledge/${x[1]}-dai2-shinsotsu/`} className={link}>{x[0]}</Link>, x[2], x[3].includes("年") ? x[3] : `2026年${x[3]}`])}
         />
         <p className="mb-10">
           この8社を目指す場合は、中途採用の必須経験を満たしてから応募する進め方が基本になります。
@@ -169,7 +169,7 @@ export default function Page() {
         <Table
           right={false}
           head={["会社", "採用の区分", "再応募のルール"]}
-          rows={AGAIN.map((x) => [<Link key={x[1]} href={`/knowledge/${x[1]}-dai2-shinsotsu/`} className={link}>{x[0]}</Link>, x[2], x[3]])}
+          rows={AGAIN.map((x) => [<Link key={x[1]} href={`/knowledge/${x[1]}-dai2-shinsotsu/`} className={link}>{x[0]}</Link>, x[2], x[3].includes("年") ? x[3] : `2026年${x[3]}`])}
         />
         <p className="mb-10">
           中途採用では、同じ職種への再応募まで1年を空けるよう求める会社が目立ちます。新卒採用と中途採用は区分が別のため、新卒で落ちた方が中途採用に応募するときの扱いは、各社の採用窓口で確認するのが確実です。
