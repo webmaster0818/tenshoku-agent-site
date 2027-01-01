@@ -287,6 +287,7 @@ export default function Page() {
         <h2>関連ページ</h2>
         <ul className="mb-10">
           <li><Link href="/type/high-class/" className={link}>ハイクラス向け転職エージェント</Link></li>
+          <li><Link href="/knowledge/toushi-ginkou-agent/" className={link}>投資銀行の転職エージェント（公開求人447件の募集企業の内訳）</Link></li>
           <li><Link href="/knowledge/freelance-agent/" className={link}>ITフリーランスエージェントの比較</Link></li>
           <li><Link href="/knowledge/dai2-shinsotsu-consul/" className={link}>第二新卒でコンサルに転職できるか</Link></li>
           <li><Link href="/review/jac/" className={link}>JACリクルートメントの評判</Link></li>
