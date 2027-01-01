@@ -4,17 +4,19 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/knowledge/cyberagent-gekimu/" },
-  title: "サイバーエージェントは激務？採用ページの平均残業は月31時間・年間総労働時間1,940.9時間・離職率9.2%【公式データ・有価証券報告書で確認】",
+  title: "サイバーエージェントの残業時間は月31時間｜激務かを公式データで確認・年間総労働1,932.7時間・離職率8.0%【2026年9月期】",
   description:
-    "サイバーエージェントが激務かを、公式の採用ページ・ESGデータ・有価証券報告書で確認しました。新卒採用ページの平均残業時間は月31時間、単体の年間総労働時間は1,940.9時間（FY2025）、離職率は9.2%です。固定残業代の時間数や裁量労働制の扱いも整理しています。",
+    "サイバーエージェントが激務かを、公式の採用ページ・ESGデータ・有価証券報告書で確認しました。新卒採用ページの平均残業時間は月31時間、エンジニアコースは月32.7時間です。単体の年間総労働時間は1,932.7時間（FY2026）、離職率は8.0%です。固定残業代の時間数や裁量労働制の扱いも整理しています。",
   openGraph: {
     images: ["/opengraph-image.jpg"],
-    title: "サイバーエージェントは激務？平均残業月31時間・年間総労働時間を公式データで確認",
+    title: "サイバーエージェントの残業時間は月31時間｜激務かを公式データで確認",
     description: "採用ページ・ESGデータ・有価証券報告書から、残業時間・労働時間・離職率・勤務制度を確認しています。",
   },
 };
 
 const CHECKED = "2026年12月8日";
+// 採用ページ（平均残業時間・勤務時間・固定残業代）と ESGデータは 2027-01-01 に再確認し、FY2026 を追加
+const RECHECKED = "2027年1月1日";
 const link = "text-teal font-bold hover:underline";
 
 // サイバーエージェント ESGデータ（単体）
@@ -22,17 +24,20 @@ const ESG = [
   { y: "FY2023", hours: 1995.6, leave: 51.2, turnover: 7.9 },
   { y: "FY2024", hours: 1919.8, leave: 53.2, turnover: 9.8 },
   { y: "FY2025", hours: 1940.9, leave: 53.1, turnover: 9.2 },
+  { y: "FY2026", hours: 1932.7, leave: 52.2, turnover: 8.0 },
 ];
 // 有価証券報告書（提出会社・各期9月30日現在）
 const YUHO = [
-  { y: "第26期（2023年9月期）", emp: 2225, age: 33.3, tenure: 5.9, salary: 8064 },
-  { y: "第27期（2024年9月期）", emp: 2364, age: 33.7, tenure: 6.4, salary: 8822 },
-  { y: "第28期（2025年9月期）", emp: 2588, age: 33.8, tenure: 6.5, salary: 9138 },
+  { y: "第26期（2023年9月期）", age: 33.3, tenure: 5.9, salary: 8064 },
+  { y: "第27期（2024年9月期）", age: 33.7, tenure: 6.4, salary: 8822 },
+  { y: "第28期（2025年9月期）", age: 33.8, tenure: 6.5, salary: 9138 },
+  // 2026年9月期は ESGデータ（単体）の平均勤続年数・平均年間給与
+  { y: "2026年9月期", age: 34.2, tenure: 6.8, salary: 9164 },
 ];
 // 厚生労働省「毎月勤労統計調査 2025年分結果確報」第2表（事業所規模5人以上・一般労働者・月間）情報通信業
 const INFO = { total: 160.5, ot: 16.5 };
 const infoAnnual = Math.round(INFO.total * 12 * 10) / 10;
-const caMonthly = Math.round((1940.9 / 12) * 10) / 10;
+const caMonthly = Math.round((1932.7 / 12) * 10) / 10;
 const n = (v: number) => v.toLocaleString("ja-JP");
 
 const faq = [
@@ -42,7 +47,7 @@ const faq = [
   },
   {
     q: "月31時間の残業は多いですか？",
-    a: `厚生労働省「毎月勤労統計調査 2025年分」の一般労働者の所定外労働時間は、調査産業計で月13.2時間、情報通信業で月${INFO.ot}時間です。採用ページの月31時間はこの約2倍ですが、集計方法が異なるため単純には比べられません。一方、ESGデータの年間総労働時間（単体・FY2025）1,940.9時間は月平均で約${caMonthly}時間で、情報通信業の一般労働者の総実労働時間（月${INFO.total}時間）とほぼ同じ水準です。`,
+    a: `厚生労働省「毎月勤労統計調査 2025年分」の一般労働者の所定外労働時間は、調査産業計で月13.2時間、情報通信業で月${INFO.ot}時間です。採用ページの月31時間はこの約2倍ですが、集計方法が異なるため単純には比べられません。一方、ESGデータの年間総労働時間（単体・FY2026）1,932.7時間は月平均で約${caMonthly}時間で、情報通信業の一般労働者の総実労働時間（月${INFO.total}時間）とほぼ同じ水準です。`,
   },
   {
     q: "サイバーエージェントは裁量労働制ですか？",
@@ -50,7 +55,7 @@ const faq = [
   },
   {
     q: "サイバーエージェントの離職率はどのくらいですか？",
-    a: "ESGデータの離職率（単体）はFY2023 7.9%、FY2024 9.8%、FY2025 9.2%です。有価証券報告書の定義は「前年度末の人員数を基準にした当年度末１営業日前までの離職率の割合（当年度内での入退社を除く）」で、会社は数値目標を設定していないと記載しています。",
+    a: "ESGデータの離職率（単体）はFY2023 7.9%、FY2024 9.8%、FY2025 9.2%、FY2026 8.0%です。有価証券報告書（第28期）の定義は「前年度末の人員数を基準にした当年度末１営業日前までの離職率の割合（当年度内での入退社を除く）」で、会社は数値目標を設定していないと記載しています。",
   },
   {
     q: "長時間労働への対策はありますか？",
@@ -84,14 +89,14 @@ export default function Page() {
       <article className="prose-custom max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <div className="bg-warm-gray rounded-2xl p-6 sm:p-8 mb-10">
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
-            サイバーエージェントは激務？採用ページの平均残業は月31時間・年間総労働時間1,940.9時間・離職率9.2%【公式データ・有価証券報告書で確認】
+            サイバーエージェントの残業時間は月31時間｜激務かを公式データで確認（年間総労働1,932.7時間・離職率8.0%）
           </h1>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 my-6">
             {[
               { v: "月31時間", l: "平均残業時間（新卒採用ページ・期間の記載なし）" },
-              { v: "1,940.9時間", l: "年間総労働時間（一人当たり平均・単体・FY2025）" },
-              { v: "9.2%", l: "離職率（単体・FY2025）" },
-              { v: "53.1%", l: "有給休暇取得率（単体・FY2025）" },
+              { v: "1,932.7時間", l: "年間総労働時間（一人当たり平均・単体・FY2026）" },
+              { v: "8.0%", l: "離職率（単体・FY2026）" },
+              { v: "52.2%", l: "有給休暇取得率（単体・FY2026）" },
             ].map((x) => (
               <div key={x.l} className="glass-card p-4 text-center">
                 <p className="text-lg font-extrabold text-teal">{x.v}</p>
@@ -100,12 +105,12 @@ export default function Page() {
             ))}
           </div>
           <p className="text-text-secondary leading-relaxed">
-            サイバーエージェントの新卒採用ページには<strong>「平均残業時間：31時間/月」</strong>と書かれており、統計上の情報通信業の一般労働者の残業時間（月{INFO.ot}時間）の約2倍です。
-            一方、ESGデータの<strong>年間総労働時間（単体・FY2025）は1,940.9時間</strong>で、月平均にすると約{caMonthly}時間と、情報通信業の一般労働者（月{INFO.total}時間）とほぼ同じ水準です。
+            サイバーエージェントの新卒採用ページには<strong>「平均残業時間：31時間/月」</strong>（エンジニアコースは32.7時間/月）と書かれており、統計上の情報通信業の一般労働者の残業時間（月{INFO.ot}時間）の約2倍です。
+            一方、ESGデータの<strong>年間総労働時間（単体・FY2026）は1,932.7時間</strong>で、月平均にすると約{caMonthly}時間と、情報通信業の一般労働者（月{INFO.total}時間）とほぼ同じ水準です。
             2年目以降は職種によって裁量労働制が適用され、固定残業代は時間外46.0時間/月分（裁量労働制の場合）です。数字の集計方法がそれぞれ異なるため、「激務かどうか」は部署や職種による差も含めて判断する必要があります。
           </p>
           <p className="text-xs text-text-muted mt-3">
-            採用ページ・ESGデータ・有価証券報告書は、いずれも{CHECKED}に確認しました。口コミサイトの情報は使っていません。
+            採用ページとESGデータは{RECHECKED}、有価証券報告書（第28期まで）は{CHECKED}に確認しました。口コミサイトの情報は使っていません。
           </p>
         </div>
 
@@ -146,10 +151,10 @@ export default function Page() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-4">
-          ※ESGデータの「1940.9」は公式ページの表記（桁区切りなし）を当サイトで1,940.9と表記しています。{CHECKED}確認。
+          ※採用ページとESGデータ（FY2024〜FY2026）は{RECHECKED}、FY2023と厚生労働省のデータベースは{CHECKED}に確認しました。
         </p>
         <p className="mb-10">
-          年間総労働時間はFY2023の1,995.6時間からFY2024に1,919.8時間へ減り、FY2025は1,940.9時間でした。
+          年間総労働時間はFY2023の1,995.6時間からFY2024に1,919.8時間へ減り、FY2025は1,940.9時間、FY2026は1,932.7時間でした。
           採用ページの平均残業時間は、年間総労働時間と同じ範囲の数字かどうかが示されていないため、2つの数字を組み合わせて計算することはしていません。
         </p>
 
@@ -171,12 +176,12 @@ export default function Page() {
               </tr>
               <tr className="border-b border-gray-100">
                 <td className="p-3">総労働時間（月）</td>
-                <td className="p-3 text-right whitespace-nowrap">約{caMonthly}時間（年1,940.9時間÷12）</td>
+                <td className="p-3 text-right whitespace-nowrap">約{caMonthly}時間（年1,932.7時間÷12）</td>
                 <td className="p-3 text-right whitespace-nowrap">{INFO.total}時間</td>
               </tr>
               <tr className="border-b border-gray-100">
                 <td className="p-3">総労働時間（年換算）</td>
-                <td className="p-3 text-right whitespace-nowrap">1,940.9時間</td>
+                <td className="p-3 text-right whitespace-nowrap">1,932.7時間</td>
                 <td className="p-3 text-right whitespace-nowrap">約{n(infoAnnual)}時間（月×12）</td>
               </tr>
             </tbody>
@@ -226,7 +231,7 @@ export default function Page() {
               {ESG.map((x, i) => (
                 <tr key={x.y} className="border-b border-gray-100">
                   <td className="p-3">{x.y}（{YUHO[i].y}）</td>
-                  <td className="p-3 text-right whitespace-nowrap">{x.turnover}%</td>
+                  <td className="p-3 text-right whitespace-nowrap">{x.turnover.toFixed(1)}%</td>
                   <td className="p-3 text-right whitespace-nowrap">{x.leave}%</td>
                   <td className="p-3 text-right whitespace-nowrap">{YUHO[i].tenure}年</td>
                   <td className="p-3 text-right whitespace-nowrap">{n(YUHO[i].salary)}千円</td>
@@ -236,10 +241,10 @@ export default function Page() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-4">
-          ※離職率・有給休暇取得率：ESGデータ（単体）。平均勤続年数・平均年間給与：有価証券報告書（提出会社・各期9月30日現在）。{CHECKED}確認。2026年9月期の有価証券報告書は、決算短信で2026年12月18日提出予定とされており、確認時点では未提出です。
+          ※離職率・有給休暇取得率：ESGデータ（単体）。平均勤続年数・平均年間給与：FY2025までは有価証券報告書（提出会社・各期9月30日現在・{CHECKED}確認）、FY2026はESGデータ（単体・{RECHECKED}確認）。2026年9月期の有価証券報告書は、当サイトではまだ内容を確認していません。
         </p>
         <p className="mb-10">
-          第28期の提出会社の従業員数は{n(YUHO[2].emp)}人、平均年齢{YUHO[2].age}歳、平均勤続年数{YUHO[2].tenure}年です。離職率は9%前後で推移し、有給休暇取得率は5割強です。
+          第28期の提出会社の従業員数は2,588人、平均年齢{YUHO[2].age}歳、平均勤続年数{YUHO[2].tenure}年です。離職率は8%〜10%の範囲で推移し、FY2026は8.0%でした。有給休暇取得率は5割強です。
           有価証券報告書では、離職率について「適切な従業員の入社・退職は必要と考えており、数値目標は設定しておりません」と記載されています。
           年収や選考の詳細は<Link href="/company/cyberagent/" className={link}>サイバーエージェントへの転職ガイド</Link>、社会人経験の浅い方の応募区分は<Link href="/knowledge/cyberagent-dai2-shinsotsu/" className={link}>サイバーエージェントに第二新卒で入れるか</Link>にまとめています。
         </p>
@@ -264,7 +269,7 @@ export default function Page() {
         </ul>
 
         <h2>出典</h2>
-        <p className="text-sm text-text-secondary">統計を除き、いずれも{CHECKED}に当サイトで内容を確認しています。</p>
+        <p className="text-sm text-text-secondary">採用ページとESGデータは{RECHECKED}、統計を除くその他の資料は{CHECKED}に当サイトで内容を確認しています。</p>
         <ul className="text-xs text-text-muted space-y-1">
           {sources.map((s) => (
             <li key={s.url}><a href={s.url} target="_blank" rel="noopener noreferrer" className="hover:underline">{s.label}</a></li>
