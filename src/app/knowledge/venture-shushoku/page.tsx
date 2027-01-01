@@ -246,7 +246,7 @@ export default function Page() {
           <li>社会保険の加入状況（<Link href="/knowledge/shakai-hoken-nashi-seishain/" className="text-teal underline">社会保険なしの正社員</Link>のページも参考になります）</li>
         </ul>
         <p className="mb-10">
-          求人票だけで分からない点は、面接で質問するほか、<Link href="/review/" className="text-teal font-bold hover:underline">転職エージェント</Link>を通じて確認する方法もあります。スタートアップ専門の転職サイトの求人の傾向は<Link href="/review/startupclass/" className="text-teal font-bold hover:underline">スタクラ（旧アマテラス）の求人2,326件の集計</Link>で確認できます。転職で年収がどう変わるかの統計は<Link href="/knowledge/tenshoku-nenshu-agaru/" className="text-teal font-bold hover:underline">転職で年収は上がるのか</Link>にまとめています。
+          求人票だけで分からない点は、面接で質問するほか、<Link href="/review/" className="text-teal font-bold hover:underline">転職エージェント</Link>を通じて確認する方法もあります。ベンチャー企業の求人を扱う転職エージェントの求人数は<Link href="/knowledge/venture-agent/" className="text-teal font-bold hover:underline">ベンチャー企業の転職エージェント</Link>、スタートアップ専門の転職サイトの求人の傾向は<Link href="/review/startupclass/" className="text-teal font-bold hover:underline">スタクラ（旧アマテラス）の求人2,326件の集計</Link>で確認できます。転職で年収がどう変わるかの統計は<Link href="/knowledge/tenshoku-nenshu-agaru/" className="text-teal font-bold hover:underline">転職で年収は上がるのか</Link>にまとめています。
         </p>
 
         <h2>ベンチャー企業への就職 よくある質問</h2>
