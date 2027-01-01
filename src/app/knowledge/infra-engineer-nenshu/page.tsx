@@ -268,6 +268,7 @@ export default function Page() {
           <li><Link href="/knowledge/zangyo-average/" className="text-teal font-bold hover:underline">残業時間の平均</Link></li>
           <li><Link href="/company/it-consultant-salary/" className="text-teal font-bold hover:underline">ITコンサル・SIerの年収ランキング</Link></li>
           <li><Link href="/industry/it-engineer/" className="text-teal font-bold hover:underline">ITエンジニアの転職エージェント</Link></li>
+          <li><Link href="/knowledge/infra-engineer-agent/" className="text-teal font-bold hover:underline">インフラエンジニアの転職エージェント（公開求人8,352件の集計）</Link></li>
         </ul>
 
         <h2>出典</h2>
