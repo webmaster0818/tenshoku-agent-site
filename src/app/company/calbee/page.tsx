@@ -34,10 +34,10 @@ const faqData = [
   },
   {
     "q": "勤務地はどこですか？",
-    "a": "本社は東京都千代田区丸の内です。全国に工場・拠点があり、応募ポジションにより勤務地は異なります。"
+    "a": "本社は東京都千代田区丸の内です。工場は北海道・栃木・茨城・岐阜・滋賀・京都・広島・鹿児島の12か所にあり、単体の従業員3,711名のうち2,420名が工場に所属しています（2026年3月31日時点・有価証券報告書をもとに当サイト集計）。応募ポジションにより勤務地は異なります。"
   },
   {
-    "q": "定着率は高いですか？",
+    "q": "平均勤続年数はどのくらいですか？",
     "a": "有価証券報告書の平均勤続年数は約12.6年（2026年3月期・提出会社）です。無期転換社員を従業員数に含めた後の数値で、前期は13.9年でした。"
   }
 ];
@@ -78,9 +78,9 @@ export default function CompanyCareer() {
             <li><a href="#s1" className="text-teal hover:underline">カルビー転職の要点</a></li>
             <li><a href="#s2" className="text-teal hover:underline">カルビーの基本データ（有価証券報告書）</a></li>
             <li><a href="#s3" className="text-teal hover:underline">カルビーの中途採用の状況</a></li>
-            <li><a href="#s4" className="text-teal hover:underline">カルビーで求められる人材</a></li>
-            <li><a href="#s5" className="text-teal hover:underline">カルビーの選考フロー（一般的な流れ）</a></li>
-            <li><a href="#s6" className="text-teal hover:underline">カルビーの年収の考え方</a></li>
+            <li><a href="#s4" className="text-teal hover:underline">カルビーが確保・育成を進める人材</a></li>
+            <li><a href="#s5" className="text-teal hover:underline">カルビーの工場・事業所別の従業員数</a></li>
+            <li><a href="#s6" className="text-teal hover:underline">カルビーの年収と人事制度</a></li>
             <li><a href="#s7" className="text-teal hover:underline">カルビー転職で活用したい転職エージェント</a></li>
             <li><a href="#s8" className="text-teal hover:underline">カルビー転職 よくある質問</a></li>
           </ol>
@@ -92,6 +92,7 @@ export default function CompanyCareer() {
             <li>平均年間給与は約685万円（2026年3月期・有価証券報告書・提出会社）。2026年3月期から、従来は従業員に含めていなかった無期転換社員1,338名を従業員数に含めています（有価証券報告書の注記）。前期の約819万円（単体2,290名）とは集計対象が異なり、有価証券報告書に記載された対前事業年度増減率は0.6%です。</li>
             <li>平均勤続年数は約12.6年です（前期は13.9年。従業員数の算入範囲が変わった後の数値です）。</li>
             <li>ポテトチップス・じゃがりこ・フルグラなど高い知名度のブランドを多数保有しています。</li>
+            <li>2026年4月に新しい人事制度を導入し、役割の大きさと貢献で処遇を決める方針に変えています。</li>
             <li>本体の公式サイトには中途向けの募集職種は掲載されていません（2026年12月21日確認）。</li>
           </ul>
         </div>
@@ -109,6 +110,10 @@ export default function CompanyCareer() {
                 { label: "平均年齢", value: "約42.2歳（同・提出会社）" },
                 { label: "平均勤続年数", value: "約12.6年（同・提出会社）" },
                 { label: "従業員数", value: "3,711名（同・提出会社単体）／連結6,974名" },
+                { label: "所定外労働時間", value: "月11.9時間（同・提出会社。年俸者を除き、無期転換社員を含む）" },
+                { label: "有給休暇の平均取得率", value: "84.5%（同・提出会社）" },
+                { label: "男女の賃金の差異", value: "全労働者78.7%、正規雇用労働者81.9%（同・提出会社。男性を100とした女性の賃金の割合）" },
+                { label: "管理的地位の女性割合", value: "26.4%（同・提出会社。2031年3月期に30%超が目標）" },
               ].map((row) => (
                 <tr key={row.label} className="border-b border-border">
                   <th className="text-left py-3 px-4 bg-warm-gray font-bold text-navy w-1/3">{row.label}</th>
@@ -119,7 +124,7 @@ export default function CompanyCareer() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">
-          ※2026年3月期の数値は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YEHI.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月19日提出）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VYXR.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同</a>（8,199千円、いずれもEDINETで2026年12月17日確認）に基づく提出会社単体の平均です。2026年3月期の平均年間給与は6,856千円（対前事業年度増減率0.6%）です。有価証券報告書には、従来は従業員に含めていなかった無期転換社員1,338名を2026年3月期から従業員数に含めた旨が注記されています。単体従業員は2,290名から3,711名（+1,421名）となっており、前期の約819万円と約685万円は集計対象が異なる数値です。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
+          ※2026年3月期の数値は<a href="https://www.calbee.co.jp/ir/pdf/2026/yukasyokenhokokusyo_20260619.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書</a>（2026年6月19日提出・2027年1月2日確認）、2025年3月期は<a href="https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100VYXR.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">同</a>（8,199千円、2026年12月17日にEDINETで確認）に基づく提出会社単体の平均です。2026年3月期の平均年間給与は6,856千円（対前事業年度増減率0.6%）です。有価証券報告書には、従来は従業員に含めていなかった無期転換社員1,338名を2026年3月期から従業員数に含めた旨が注記されています。単体従業員は2,290名から3,711名（+1,421名）となっており、前期の約819万円と約685万円は集計対象が異なる数値です。職種・年代・役職により実際の年収は異なります。最新情報は公式IR・有価証券報告書でご確認ください。
         </p>
 
         <h2 id="s3">カルビーの中途採用の状況</h2>
@@ -137,14 +142,14 @@ export default function CompanyCareer() {
           <p className="text-sm text-text-secondary mt-4">20代・第二新卒でカルビーのような大手企業を目指す場合は、<FelmatTextLink slug="agent-navi" text="転職AGENT Navi(PR)" />などの若手特化型の転職エージェントで、求人の紹介と応募書類の添削を受ける方法があります。</p>
         </div>
 
-        <h2 id="s4">カルビーで求められる人材</h2>
-        <p className="text-sm text-text-muted mb-4">※カルビー本体の公式サイトには中途向けの求める人物像は掲載されていません（2026年12月21日確認）。以下は食品メーカーの職種一般にもとづく当サイトの整理です。</p>
-        <div className="grid sm:grid-cols-2 gap-4 mb-8">
+        <h2 id="s4">カルビーが確保・育成を進める人材</h2>
+        <p className="text-sm text-text-secondary mb-4">中途採用向けの求める人物像は、カルビー本体の公式サイトに掲載されていません（2026年12月21日確認）。有価証券報告書では、成長戦略を支える人材として次の4つを挙げています。採用の条件ではありませんが、職務経歴書でどの経験を示すかを考える材料になります。</p>
+        <div className="grid sm:grid-cols-2 gap-4 mb-4">
           {[
-            { title: "食品・製造業での実務経験", desc: "研究開発・生産技術・品質保証など、食品または近接する製造業での経験を活かしやすい分野です。" },
-            { title: "食の品質・安全への意識", desc: "毎日口にする菓子・食品を扱うため、品質・安全に対する誠実な姿勢が全職種で重視されます。" },
-            { title: "現場と連携する調整力", desc: "全国の工場・営業・開発が連携する事業のため、部門を跨ぐコミュニケーション力が求められます。" },
-            { title: "ブランドを育てる視点", desc: "じゃがりこ・フルグラなど長寿ブランドを多数持つ企業のため、ブランドを長期で育てる視点との相性が問われます。" }
+            { title: "DX人財", desc: "工場のDXや、販売・生産計画の最適化を進め、生産性と品質の向上を担う人材です。" },
+            { title: "アグリ領域専門人財", desc: "品種開発、栽培の省力化、貯蔵・輸送技術など、馬鈴薯をはじめとする原料の安定確保を支える人材です。" },
+            { title: "グローバル人財", desc: "カルビーの独自性や強みを海外に伝え、現地とともに戦略を進める人材です。" },
+            { title: "枠を超える人財（β人財）", desc: "従来の枠組みにとらわれず、新規事業・市場開拓・新しい技術の開発などを担う人材です。" }
           ].map((point) => (
             <div key={point.title} className="card-hover p-5">
               <h3 className="font-bold text-navy mb-2">{point.title}</h3>
@@ -152,36 +157,59 @@ export default function CompanyCareer() {
             </div>
           ))}
         </div>
+        <p className="text-xs text-text-muted mb-8">※<a href="https://www.calbee.co.jp/ir/pdf/2026/yukasyokenhokokusyo_20260619.pdf" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">有価証券報告書 第77期（2026年3月期）</a>「従業員の状況等」をもとに要約しています（2027年1月2日確認）。</p>
 
         <FelmatCta slug="agent-navi" heading="20代・第二新卒の転職サポート(無料)" />
 
-        <h2 id="s5">カルビーの選考フロー（一般的な流れ）</h2>
-        <p className="text-sm text-text-muted mb-4">※以下は中途採用における一般的な選考の流れの一例です。職種・時期により異なります。</p>
-        <div className="space-y-5 mb-8">
-          {[
-            { step: 1, title: "書類選考", desc: "履歴書・職務経歴書を提出します。応募職種で求められる経験・スキルとの適合性が確認されます。" },
-            { step: 2, title: "一次面接", desc: "現場のマネージャー等による面接が行われます。主に実務経験・専門スキル・応募動機が確認されます。" },
-            { step: 3, title: "二次面接・最終面接", desc: "部門責任者・役員クラスによる面接が行われます。カルチャーフィットや中長期のキャリアビジョンが確認されます。" },
-            { step: 4, title: "内定・条件提示", desc: "選考を通過すると内定となります。入社時期や条件面の確認を経て入社となります。" },
-          ].map((s) => (
-            <div key={s.step} className="flex gap-4 items-start">
-              <span className="step-number text-base w-10 h-10">{s.step}</span>
-              <div>
-                <h3 className="font-bold text-navy">{s.title}</h3>
-                <p className="text-sm text-text-secondary mt-1">{s.desc}</p>
-              </div>
-            </div>
-          ))}
+        <h2 id="s5">カルビーの工場・事業所別の従業員数</h2>
+        <p className="text-sm text-text-secondary mb-3">単体の従業員3,711名のうち、約65%にあたる2,420名が全国12か所の工場に所属しています（当サイト集計）。生産や品質管理の職種では、勤務地が工場の所在地になる可能性があります。</p>
+        <div className="overflow-x-auto mb-3">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr className="bg-navy text-white">
+                <th className="text-left py-3 px-3 font-bold min-w-[7rem]">事業所</th>
+                <th className="text-left py-3 px-3 font-bold min-w-[7rem]">所在地</th>
+                <th className="text-left py-3 px-3 font-bold min-w-[7rem]">従業員数</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                ["北海道工場", "北海道千歳市", "224名"],
+                ["帯広工場", "北海道帯広市", "215名"],
+                ["清原工場", "栃木県宇都宮市", "210名"],
+                ["新宇都宮工場", "栃木県宇都宮市", "440名"],
+                ["下妻工場", "茨城県下妻市", "100名"],
+                ["岐阜かかみがはら工場", "岐阜県各務原市", "249名"],
+                ["関西びわこ工場", "滋賀県湖南市", "242名"],
+                ["京都工場", "京都府綾部市", "155名"],
+                ["広島みやじま工場", "広島県廿日市市", "174名"],
+                ["広島はつかいち工場", "広島県廿日市市", "27名"],
+                ["せとうち広島工場", "広島県広島市", "225名"],
+                ["鹿児島工場", "鹿児島県鹿児島市", "159名"],
+                ["研究開発本部", "栃木県宇都宮市", "215名"],
+                ["本社、営業所、その他", "東京都千代田区ほか", "1,076名"],
+              ].map((r) => (
+                <tr key={r[0]} className="border-b border-border">
+                  {r.map((c, i) => (
+                    <td key={i} className={i === 0 ? "py-3 px-3 font-bold text-navy" : "py-3 px-3 text-text-secondary"}>{c}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
+        <p className="text-xs text-text-muted mb-8">※同報告書「主要な設備の状況」（2026年3月31日時点）をもとに作成しています。無期転換社員を含みます。</p>
+        <p className="text-sm text-text-secondary mb-8">中途採用の選考の流れは、公式サイトに掲載されていません。面接の回数や適性検査の有無は、求人の掲載元または転職エージェントにご確認ください。</p>
 
-        <h2 id="s6">カルビーの年収の考え方</h2>
+        <h2 id="s6">カルビーの年収と人事制度</h2>
         <div className="glass-card p-6 mb-8">
           <ul className="space-y-2 text-sm text-text-secondary">
             <li>約685万円（2026年3月期）は単体3,711名の平均です。前期（約819万円・単体2,290名）とは集計対象が異なります。2026年3月期から、従来は従業員に含めていなかった無期転換社員1,338名を従業員数に含めています（有価証券報告書の注記）。同報告書に記載された対前事業年度増減率は0.6%です。</li>
-            <li>平均値は全職種の平均であり、職種・役職により水準は異なります。</li>
-            <li>中途入社時の提示額はポジション・経験により異なるため、転職エージェントを通じた確認をおすすめします。</li>
+            <li>2026年4月に新人事制度を導入し、正社員と無期転換社員の人事制度を統合しました。年功的な処遇を見直し、役割の大きさと貢献で処遇を決める方針です。</li>
+            <li>基本給は役割の大きさ、賞与は会社業績と個人の貢献で決まります。基本給の比率を高めた構成とし、役割の影響範囲が大きい等級ほど会社業績との連動が強くなります。</li>
+            <li>平均年間給与は2026年3月期の実績のため、新人事制度が始まる前の数値です。中途入社時の提示額は、等級と基本給・賞与の内訳をあわせて確認することをおすすめします。</li>
           </ul>
-          <p className="text-sm text-text-secondary mt-3">正確な想定年収は、転職エージェントを通じてポジションごとのレンジを確認することをおすすめします。</p>
+          <p className="text-xs text-text-muted mt-4">※人事制度は有価証券報告書 第77期の「従業員給与等の決定方針」によります（2027年1月2日確認）。</p>
         </div>
 
         <h2 id="s7">カルビー転職で活用したい転職エージェント</h2>
