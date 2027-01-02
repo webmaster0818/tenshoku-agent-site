@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
+import WageMedianSection from "@/components/WageMedianSection";
+import { WAGE_MEDIAN_CHECKED, WAGE_MEDIAN_SOURCE } from "@/data/wage-median";
 import { calcTakeHome, man } from "@/data/take-home";
 
 export const metadata: Metadata = {
@@ -41,7 +43,7 @@ const faq = [
   },
   {
     q: "30歳の平均年収の中央値はいくらですか？",
-    a: "国税庁・厚生労働省の公表資料（結果の概要）では、年齢階層別の年収の中央値は公表されていません。平均値は一部の高収入の人に引き上げられるため、中央値は平均より低くなるのが一般的ですが、具体的な値は当サイトでは確認できていません。",
+    a: "賞与を含む年収の年齢別の中央値は、当サイトが確認した国税庁・厚生労働省の公表表には載っていません。月給（残業代・賞与を除く所定内給与額）の中央値は、厚生労働省「令和7年 賃金構造基本統計調査」第3表で、30〜34歳が29.14万円（男性30.53万円・女性26.85万円）です。平均の31.23万円より2.09万円低くなっています。",
   },
   {
     q: "30歳で年収462万円の手取りはいくらですか？",
@@ -60,6 +62,7 @@ const faqJsonLd = {
 };
 
 const sources = [
+  WAGE_MEDIAN_SOURCE,
   { label: "国税庁「令和7年分 民間給与実態統計調査」第14図 年齢階層別の平均給与", url: "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2025/pdf/2025_001.pdf" },
   { label: "厚生労働省「令和7年 賃金構造基本統計調査 結果の概況」(2) 性別にみた賃金 第2表", url: "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/dl/02.pdf" },
   { label: "厚生労働省「令和7年 賃金構造基本統計調査 調査の概要」（調査の時期：令和7年6月分の賃金）", url: "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/gaiyo.html" },
@@ -126,6 +129,8 @@ export default function Page() {
           男女計では、25〜29歳の425万円から30〜34歳で37万円、35〜39歳でさらに41万円増えます。男性は年齢とともに上がり続ける一方、女性は25〜29歳の383万円が30代前半で376万円、
           30代後半で362万円と緩やかに下がっています。同調査は正社員以外も含む平均のため、働き方の違いが男女差に影響していると考えられます。
         </p>
+
+        <WageMedianSection age="30〜34歳" note="" />
 
         <h2>月額の賃金で見た30代前半（厚生労働省）</h2>
         <div className="overflow-x-auto mb-4">
@@ -194,7 +199,7 @@ export default function Page() {
         </ul>
 
         <h2>出典</h2>
-        <p className="text-sm text-text-secondary">いずれも{CHECKED}に当サイトで内容を確認しています。</p>
+        <p className="text-sm text-text-secondary">月給の中央値は{WAGE_MEDIAN_CHECKED}、ほかは{CHECKED}に当サイトで内容を確認しています。</p>
         <ul className="text-xs text-text-muted space-y-1">
           {sources.map((s) => (
             <li key={s.url}><a href={s.url} target="_blank" rel="noopener noreferrer" className="hover:underline">{s.label}</a></li>

@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
+import WageMedianSection from "@/components/WageMedianSection";
+import { WAGE_MEDIAN_CHECKED, WAGE_MEDIAN_SOURCE } from "@/data/wage-median";
 import { calcTakeHome, man } from "@/data/take-home";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/knowledge/salary-25sai/" },
-  title: "25歳の平均年収は425万円（25〜29歳）・20〜24歳は280万円【国税庁 令和7年分】",
+  title: "25歳の平均年収は425万円・月給の中央値は26.79万円（25〜29歳）｜20〜24歳は280万円【国税庁・厚労省 令和7年】",
   description:
-    "25歳前後の平均年収を国税庁「令和7年分 民間給与実態統計調査」と厚生労働省「令和7年 賃金構造基本統計調査」で確認しました。25〜29歳の平均給与は425万円（男性460万円・女性383万円）、20〜24歳は280万円です。大学卒の初任給との比較、手取りの試算も掲載しています。",
+    "25歳前後の平均年収を国税庁「令和7年分 民間給与実態統計調査」と厚生労働省「令和7年 賃金構造基本統計調査」で確認しました。25〜29歳の平均給与は425万円（男性460万円・女性383万円）、20〜24歳は280万円です。月給の中央値26.79万円、大学卒の初任給との比較、手取りの試算も掲載しています。",
   openGraph: {
     images: ["/opengraph-image.jpg"],
     title: "25歳の平均年収は425万円（25〜29歳）【国税庁 令和7年分】",
@@ -42,6 +44,10 @@ const faq = [
     a: "国税庁「令和7年分 民間給与実態統計調査」では、25〜29歳の1年を通じて勤務した給与所得者の平均給与は425万円（男性460万円・女性383万円）です。同調査は5歳刻みの公表のため、25歳ちょうどの平均は公表されていません。",
   },
   {
+    q: "25歳の年収の中央値はいくらですか？",
+    a: "厚生労働省「令和7年 賃金構造基本統計調査」の第3表では、25〜29歳の月給（所定内給与額）の中央値は26.79万円（男性27.43万円・女性25.93万円）、20〜24歳は23.84万円です。賞与を含む年収の中央値は、この表には載っていません。",
+  },
+  {
     q: "20〜24歳の平均年収が低いのはなぜですか？",
     a: "国税庁の同調査の20〜24歳の平均給与は280万円です。この年齢層は勤続年数が短い人が中心で、在学中に働く人なども含まれます。また、同調査は1年を通じて勤務した人が対象のため、その年の4月に入社した新卒者は含まれません。",
   },
@@ -62,6 +68,7 @@ const faqJsonLd = {
 };
 
 const sources = [
+  WAGE_MEDIAN_SOURCE,
   { label: "国税庁「令和7年分 民間給与実態統計調査」第14図 年齢階層別の平均給与", url: "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2025/pdf/2025_001.pdf" },
   { label: "厚生労働省「令和7年 賃金構造基本統計調査 結果の概況」(2) 性別にみた賃金 第2表", url: "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/dl/02.pdf" },
   { label: "厚生労働省「令和7年 賃金構造基本統計調査 結果の概況」(10) 新規学卒者の学歴別にみた賃金 第10表", url: "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/dl/10.pdf" },
@@ -76,7 +83,7 @@ export default function Page() {
       <article className="prose-custom max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <div className="bg-warm-gray rounded-2xl p-6 sm:p-8 mb-10">
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
-            25歳の平均年収は425万円（25〜29歳）・20〜24歳は280万円【国税庁 令和7年分】
+            25歳の平均年収は425万円・月給の中央値は26.79万円（25〜29歳）【国税庁・厚労省 令和7年】
           </h1>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 my-6">
             {[
@@ -93,7 +100,10 @@ export default function Page() {
           </div>
           <p className="text-text-secondary leading-relaxed">
             25歳前後の平均年収は、国税庁「令和7年分 民間給与実態統計調査」によると<strong>25〜29歳で425万円</strong>です。男性は460万円、女性は383万円です。
-            1つ下の20〜24歳は280万円で、25〜29歳とは145万円の差があります。統計は5歳刻みのため、25歳ちょうどの値は公表されていません。
+            1つ下の20〜24歳は280万円で、25〜29歳とは145万円の差があります。統計は5歳刻みのため、25歳ちょうどの値は公表されておらず、26歳・27歳・28歳・29歳も同じ「25〜29歳」の値が目安になります。
+          </p>
+          <p className="text-text-secondary leading-relaxed mt-2">
+            月給（残業代・賞与を除く所定内給与額）の中央値は、25〜29歳で<strong>26.79万円</strong>（男性27.43万円・女性25.93万円）です。
           </p>
           <p className="text-xs text-text-muted mt-3">出典：国税庁・厚生労働省の公表資料（{CHECKED}に当サイトで確認）。差額・手取りは当サイトで計算しています。</p>
         </div>
@@ -128,6 +138,8 @@ export default function Page() {
           男女の差は、20〜24歳では29万円ですが、25〜29歳では77万円に広がります（当サイト計算）。25〜29歳の平均給与は全年齢の平均（487万円）より62万円低い水準です。
           30歳前後の詳しい比較は<Link href="/knowledge/salary-30sai/" className="text-teal font-bold hover:underline">30歳の平均年収</Link>に掲載しています。
         </p>
+
+        <WageMedianSection age="25〜29歳" note="25〜29歳では月給28万円未満の人が58.9%を占めます（同じ表の階級別の人数から当サイトで計算）。" />
 
         <h2>初任給から25〜29歳までの月額賃金の伸び（厚労省）</h2>
         <p>
@@ -221,7 +233,7 @@ export default function Page() {
         </ul>
 
         <h2>出典</h2>
-        <p className="text-sm text-text-secondary">いずれも{CHECKED}に当サイトで内容を確認しています。</p>
+        <p className="text-sm text-text-secondary">月給の中央値は{WAGE_MEDIAN_CHECKED}、ほかは{CHECKED}に当サイトで内容を確認しています。</p>
         <ul className="text-xs text-text-muted space-y-1">
           {sources.map((s) => (
             <li key={s.url}><a href={s.url} target="_blank" rel="noopener noreferrer" className="hover:underline">{s.label}</a></li>

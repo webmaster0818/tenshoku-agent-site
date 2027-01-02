@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
+import WageMedianSection from "@/components/WageMedianSection";
+import { WAGE_MEDIAN_CHECKED, WAGE_MEDIAN_SOURCE } from "@/data/wage-median";
 import { calcTakeHome, man } from "@/data/take-home";
 import { SHOKUSHU, SHOKUSHU_SOURCES } from "@/data/shokushu-r7";
 
@@ -80,6 +82,10 @@ const faq = [
     a: `賃金構造基本統計調査から計算すると、45〜49歳の男性は${f1(M)}、女性は${f1(F)}です（当サイト計算・残業代を含まない）。国税庁の調査では男性${NTA.m}万円、女性${NTA.f}万円です。`,
   },
   {
+    q: "45歳の月給の中央値はいくらですか？",
+    a: "賃金構造基本統計調査では、45〜49歳の月給（所定内給与額）の中央値は33.48万円（男性37.52万円・女性27.61万円）です。平均の37.79万円より4.31万円低くなっています。賞与を含む年収の中央値は、この表には載っていません。",
+  },
+  {
     q: "大企業に勤める45歳の平均年収はいくらですか？",
     a: `同調査で企業規模1,000人以上の45〜49歳は${f1(annual(439.3, 1723.7))}（男性${f1(annual(495.1, 2111.5))}・女性${f1(annual(340.1, 1034.7))}）です。企業規模10〜99人の${f1(annual(330.0, 791.5))}と比べると約${Math.round(annual(439.3, 1723.7) - annual(330.0, 791.5))}万円高く、差の約4割は年間賞与の違いによるものです（当サイト計算）。`,
   },
@@ -96,6 +102,7 @@ const faqJsonLd = {
 };
 
 const sources = [
+  WAGE_MEDIAN_SOURCE,
   { label: "e-Stat 令和7年 賃金構造基本統計調査 一般労働者 産業大分類 第2表「年齢階級、勤続年数階級別所定内給与額及び年間賞与その他特別給与額」（産業計・企業規模計／1,000人以上／100〜999人／10〜99人）", url: "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040420844" },
   SHOKUSHU_SOURCES[1],
   { label: "国税庁「令和7年分 民間給与実態統計調査」第14図 年齢階層別の平均給与", url: "https://www.nta.go.jp/publication/statistics/kokuzeicho/minkan2025/pdf/2025_001.pdf" },
@@ -140,6 +147,8 @@ export default function Page() {
             統計値は{CHECKED}にe-Stat・国税庁の公表資料で確認し、年収は当サイトで計算しています。
           </p>
         </div>
+
+        <WageMedianSection age="45〜49歳" note="45〜49歳では月給38万円未満の人が62.7%を占めます（同じ表の階級別の人数から当サイトで計算）。" />
 
         <h2>45〜49歳の企業規模別の平均年収</h2>
         <div className="overflow-x-auto mb-4">
@@ -288,7 +297,7 @@ export default function Page() {
         </ul>
 
         <h2>出典</h2>
-        <p className="text-sm text-text-secondary">いずれも{CHECKED}に当サイトで内容を確認しています。</p>
+        <p className="text-sm text-text-secondary">月給の中央値は{WAGE_MEDIAN_CHECKED}、ほかは{CHECKED}に当サイトで内容を確認しています。</p>
         <ul className="text-xs text-text-muted space-y-1">
           {sources.map((s) => (
             <li key={s.url}><a href={s.url} target="_blank" rel="noopener noreferrer" className="hover:underline">{s.label}</a></li>

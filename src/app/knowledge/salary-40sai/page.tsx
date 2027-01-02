@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
+import WageMedianSection from "@/components/WageMedianSection";
+import { WAGE_MEDIAN_CHECKED, WAGE_MEDIAN_SOURCE } from "@/data/wage-median";
 import { calcTakeHome, man, yen as yenFmt } from "@/data/take-home";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/knowledge/salary-40sai/" },
-  title: "40歳の平均年収は約554万円（40〜44歳）・男性約614万円・女性約447万円【令和7年 賃金構造基本統計調査】",
+  title: "40歳の平均年収は約554万円・月給の中央値は32.55万円（40〜44歳）｜男女別・40代前半と後半の比較【令和7年 厚労省調査】",
   description:
-    "40歳前後の平均年収を、厚生労働省「令和7年 賃金構造基本統計調査」の所定内給与額と年間賞与から当サイトで算出しました。40〜44歳は約554万円（男性約614万円・女性約447万円）です。学歴別・勤続年数別の比較と、40歳から加わる介護保険料を反映した手取りの試算も掲載しています。",
+    "40歳前後の平均年収を、厚生労働省「令和7年 賃金構造基本統計調査」の所定内給与額と年間賞与から当サイトで算出しました。40〜44歳は約554万円（男性約614万円・女性約447万円）、月給の中央値は32.55万円です。学歴別・勤続年数別の比較と、40歳から加わる介護保険料を反映した手取りの試算も掲載しています。",
   openGraph: {
     images: ["/opengraph-image.jpg"],
     title: "40歳の平均年収は約554万円（40〜44歳）【令和7年 賃金構造基本統計調査】",
@@ -64,6 +66,10 @@ const faq = [
     a: `厚生労働省「令和7年 賃金構造基本統計調査」の40〜44歳（一般労働者・男女計）は、所定内給与額が月36.43万円、年間賞与その他特別給与額が116.72万円です。所定内給与額の12か月分と賞与を合計すると${f1(T)}です（当サイト計算）。同調査は5歳刻みのため、40歳ちょうどの値は公表されていません。`,
   },
   {
+    q: "40代の年収の中央値はいくらですか？",
+    a: "賃金構造基本統計調査の公表表にあるのは月給（所定内給与額）の中央値で、賞与を含む年収の中央値は載っていません。月給の中央値は、40〜44歳が32.55万円（男性35.67万円・女性27.52万円）、45〜49歳が33.48万円（男性37.52万円・女性27.61万円）です。平均の36.43万円・37.79万円より、それぞれ3.88万円・4.31万円低くなっています（差は当サイト計算）。",
+  },
+  {
     q: "40歳の男性・女性の平均年収はいくらですか？",
     a: `同じ方法で計算すると、40〜44歳の男性は${f1(M)}、女性は${f1(F)}で、差は${f1(M - F)}です（当サイト計算）。35〜39歳の男女差（${f1(annual(366.2, 1200.8) - annual(292.4, 756.9))}）より広がっています。`,
   },
@@ -88,6 +94,7 @@ const faqJsonLd = {
 };
 
 const sources = [
+  WAGE_MEDIAN_SOURCE,
   { label: "e-Stat 令和7年 賃金構造基本統計調査 一般労働者 産業大分類 第2表「学歴、年齢階級、勤続年数階級別所定内給与額及び年間賞与その他特別給与額」（産業計）", url: "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040420844" },
   { label: "厚生労働省「令和7年 賃金構造基本統計調査 調査の概要」（調査の時期：令和7年6月分の賃金、賞与は令和6年1年間）", url: "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/gaiyo.html" },
   { label: "協会けんぽ 令和8年度保険料率のお知らせ（介護保険料率 1.62%）", url: "https://www.kyoukaikenpo.or.jp/g7/cat330/sb3130/r08/" },
@@ -105,7 +112,7 @@ export default function Page() {
       <article className="prose-custom max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <div className="bg-warm-gray rounded-2xl p-6 sm:p-8 mb-10">
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
-            40歳の平均年収は約554万円（40〜44歳）・男性約614万円・女性約447万円【令和7年 賃金構造基本統計調査】
+            40歳の平均年収は約554万円・月給の中央値は32.55万円（40〜44歳）【令和7年 賃金構造基本統計調査】
           </h1>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 my-6">
             {[
@@ -123,6 +130,9 @@ export default function Page() {
           <p className="text-text-secondary leading-relaxed">
             厚生労働省「令和7年 賃金構造基本統計調査」から算出すると、40歳前後（40〜44歳）の平均年収は<strong>{f1(T)}</strong>です。
             男性は{f1(M)}、女性は{f1(F)}です。35〜39歳（{f1(T35)}）より約{Math.round(T - T35)}万円高く、45〜49歳（{f1(T45)}）より約{Math.round(T45 - T)}万円低い水準です。
+          </p>
+          <p className="text-text-secondary leading-relaxed mt-2">
+            月給（所定内給与額）の中央値は、40〜44歳が<strong>32.55万円</strong>、45〜49歳が<strong>33.48万円</strong>で、どちらも平均より低い値です。45歳の詳しい内訳は<Link href="/knowledge/salary-45sai/" className="text-teal font-bold hover:underline">45歳の平均年収</Link>に掲載しています。
           </p>
           <p className="text-xs text-text-muted mt-3">
             算出方法：所定内給与額（令和7年6月分）×12か月＋年間賞与その他特別給与額（令和6年の1年間）。残業代・休日出勤手当などの所定外給与は含みません。
@@ -160,6 +170,8 @@ export default function Page() {
           35〜39歳から40〜44歳にかけて、男性は約54万円増える一方、女性の増加は約20万円です。女性は40代以降の年収の伸びが小さく、50〜54歳でも{f1(annual(305.4, 863.5))}にとどまります。
           同調査は同じ人を追跡したものではなく、各年齢階級に在職している人の平均であるため、役職・職種・雇用形態の構成の違いも差に表れていると考えられます。
         </p>
+
+        <WageMedianSection age="40〜44歳" note="40〜44歳では月給36万円未満の人が61.3%を占めます（同じ表の階級別の人数から当サイトで計算）。" />
 
         <h2>40〜44歳の学歴別の平均年収</h2>
         <div className="overflow-x-auto mb-4">
@@ -299,7 +311,7 @@ export default function Page() {
         </ul>
 
         <h2>出典</h2>
-        <p className="text-sm text-text-secondary">いずれも{CHECKED}に当サイトで内容を確認しています。</p>
+        <p className="text-sm text-text-secondary">月給の中央値は{WAGE_MEDIAN_CHECKED}、ほかは{CHECKED}に当サイトで内容を確認しています。</p>
         <ul className="text-xs text-text-muted space-y-1">
           {sources.map((s) => (
             <li key={s.url}><a href={s.url} target="_blank" rel="noopener noreferrer" className="hover:underline">{s.label}</a></li>
