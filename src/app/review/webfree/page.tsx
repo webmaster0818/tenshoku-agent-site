@@ -342,9 +342,6 @@ export default function WebfreeReview() {
           <li><strong>良かった点</strong>：座学中心だった以前のスクールと比べて実践型のカリキュラムだったこと、マンツーマンのコーチングやChatWorkでの質問・フィードバック、進捗シートで学習ペースが見えたこと、受講中にクラウドソーシングなどで実務経験を積めたこと。</li>
           <li><strong>物足りなかった点</strong>：他の受講生と交流できる勉強会の回数がもう少し多いとよかったこと。</li>
         </ul>
-        <p className="text-sm text-text-secondary mb-6">
-          口コミサイト「みん評」のウェブフリのページ（検索結果の表示では2件）は、2026年11月30日に閲覧を試みましたがアクセスが拒否されたため、内容を確認できていません。
-        </p>
 
         <div className="bg-teal/5 rounded-2xl p-5 mb-3 border border-teal/15">
           <p className="font-bold text-teal mb-1">当サイトの見方</p>

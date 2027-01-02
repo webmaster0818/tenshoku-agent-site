@@ -93,7 +93,7 @@ export default function BizreachReview() {
           <p className="text-text-secondary leading-relaxed">
             ビズリーチは、株式会社ビズリーチが運営する、ハイクラス・エグゼクティブ層に特化したスカウト型の転職サービスです。
             年収600万円以上の求人を中心に取り扱い、企業やヘッドハンターから直接スカウトが届く仕組みが最大の特徴です。
-            この記事では、ビズリーチの評判・口コミの傾向、「やばい」と言われる理由の実態、無料・有料プランの違い、
+            この記事では、ビズリーチの「やばい」と言われる理由の実態、無料・有料プランの違い、
             メリット・デメリット、向いている人を整理します。
           </p>
         </div>
@@ -154,34 +154,6 @@ export default function BizreachReview() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">出典：ビズリーチ公式（bizreach.jp、同FAQ・プレミアム案内ページ）、株式会社ビズリーチ コーポレートサイト（bizreach.co.jp）、2026年11月20日確認。求人数・料金は時期により変動するため、最新値は公式サイトの表示をご確認ください。当サイトでは口コミ・数値の創作は行っていません。</p>
-
-        {/* 評判・口コミの傾向（メイン検索意図） */}
-        <h2>ビズリーチの評判・口コミの傾向</h2>
-        <p>
-          「ビズリーチ 評判」「ビズリーチ 口コミ」で多く語られる内容を、良い評判・気になる評判に分けて整理しました。
-          ビズリーチの評判は、<strong>自分の年収帯・経歴とサービスのターゲットが合っているか</strong>で印象が大きく変わる点が、多くの評判に共通しています。
-        </p>
-        <div className="grid sm:grid-cols-2 gap-4 mb-4">
-          <div className="glass-card p-5">
-            <p className="font-bold text-teal mb-2">良い評判の傾向</p>
-            <ul className="text-sm space-y-1 list-disc pl-4 text-text-muted">
-              <li>企業・ヘッドハンターからの直接スカウト</li>
-              <li>年収600万円以上の優良・非公開求人との出会い</li>
-              <li>市場価値の客観的な把握</li>
-              <li>在職中でも自分のペースで活動可能</li>
-            </ul>
-          </div>
-          <div className="glass-card p-5">
-            <p className="font-bold text-teal-dark mb-2">気になる評判の傾向</p>
-            <ul className="text-sm space-y-1 list-disc pl-4 text-text-muted">
-              <li>スカウトメールの量の多さ</li>
-              <li>年収600万円未満ではスカウトが少なめ</li>
-              <li>全機能を使うには有料プランが必要</li>
-              <li>ヘッドハンターの質・対応の差</li>
-            </ul>
-          </div>
-        </div>
-        <p className="text-xs text-text-muted mb-8">出典：上の傾向は、2026年6月に当サイトがみん評・イーデス等の口コミを要約したものです。イーデスについては、ビズリーチの口コミページを当サイトの検索では確認できず、内容を再確認できていません。印象はターゲット年収帯との適合度に左右されやすい傾向があります。</p>
 
         <h2>第三者の口コミサイトでのビズリーチの件数と評価</h2>
         <div className="glass-card p-6 mb-4">

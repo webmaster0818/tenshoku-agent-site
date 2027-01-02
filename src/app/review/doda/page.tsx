@@ -22,11 +22,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: "dodaの評判は実際どうですか？「やばい」という評判は本当ですか？",
-    a: "「やばい」と検索されるのは、登録直後にメール・電話が多い、希望と違う求人が届くことがある、といった不満の声が一因です。これはdoda特有ではなく大手総合型エージェント共通の傾向で、面談時に連絡手段・頻度・希望条件を細かく伝えることで大きく改善します。一方で「求人数が多い」「サポートが手厚い」という肯定的な評判も多く、致命的なトラブルが多いサービスではありません。",
-  },
-  {
-    q: "dodaエージェントの評判・口コミの傾向は？",
-    a: "dodaエージェント（エージェントサービス）は、書類添削・面接対策・年収交渉まで対応している点が好評です。一方でアドバイザーの質や返信スピードには当たり外れがあるという声もあります。相性が合わないと感じた場合は担当者の変更を申し出ることができます。",
+    a: "「やばい」と検索されるのは、登録直後にメール・電話が多い、希望と違う求人が届くことがある、といった不満の声が一因です。これはdoda特有ではなく大手総合型エージェント共通の傾向で、面談時に連絡手段・頻度・希望条件を細かく伝えることで大きく改善します。",
   },
   {
     q: "dodaの登録は無料ですか？",
@@ -93,7 +89,7 @@ export default function DodaReview() {
           <p className="text-text-secondary leading-relaxed">
             doda（デューダ）は、パーソルキャリア株式会社が運営する転職サービスです。
             転職サイト・エージェント・スカウトの3機能を1つのサービスで併用できる「一体型」が最大の特徴で、
-            20代〜40代の幅広い年代に対応しています。この記事では、dodaの評判・口コミの傾向、
+            20代〜40代の幅広い年代に対応しています。この記事では、dodaの
             「やばい」と言われる理由の実態、メリット・デメリット、向いている人を実データに基づき整理します。
           </p>
         </div>
@@ -176,34 +172,6 @@ export default function DodaReview() {
           </table>
         </div>
         <p className="text-xs text-text-muted mb-8">出典：doda公式（doda.jp）、パーソルキャリア会社概要。求人数は{DODA_JOBS.checkedAt}に公式トップで確認しました。運営会社は2026年11月21日に<a href="https://www.persol-career.co.jp/corporate/overview/" target="_blank" rel="noopener noreferrer" className="underline">パーソルキャリア株式会社の会社概要</a>（同社のサービス一覧にdodaを掲載）で確認しています。その他の項目は2026年6月に確認しています。求人数は時期により変動するため、最新値は公式トップ表示をご確認ください。当サイトでは口コミ・数値の創作は行っていません。</p>
-
-        {/* dodaの評判・口コミ（メイン検索意図） */}
-        <h2>dodaの評判・口コミの傾向</h2>
-        <p>
-          「doda 評判」「doda 口コミ」で多く語られる内容を、良い評判・気になる評判に分けて整理しました。
-          dodaの評判は、<strong>担当アドバイザーとの相性</strong>に左右されやすいのが共通見解です。
-        </p>
-        <div className="grid sm:grid-cols-2 gap-4 mb-4">
-          <div className="glass-card p-5">
-            <p className="font-bold text-teal mb-2">良い評判の傾向</p>
-            <ul className="text-sm space-y-1 list-disc pl-4 text-text-muted">
-              <li>求人数が多く、優良企業の求人も見つかります</li>
-              <li>書類添削・面接対策・日程調整・選考後フォローまで支援しています</li>
-              <li>スカウト経由で思わぬ企業と出会えたという声があります</li>
-              <li>年収査定・キャリアタイプ診断など無料の自己分析ツールが便利です</li>
-            </ul>
-          </div>
-          <div className="glass-card p-5">
-            <p className="font-bold text-teal-dark mb-2">気になる評判の傾向</p>
-            <ul className="text-sm space-y-1 list-disc pl-4 text-text-muted">
-              <li>メール・電話が多すぎると感じる場合があります</li>
-              <li>希望と合わない求人・重複求人が紹介されることがあります</li>
-              <li>アドバイザーの質・返信速度に当たり外れがあります</li>
-              <li>スカウトメールの量が多いと感じることがあります</li>
-            </ul>
-          </div>
-        </div>
-        <p className="text-xs text-text-muted mb-8">出典：上の傾向は、2026年6月に当サイトがみん評・イーデス等の口コミを要約したものです。イーデスについては、dodaの口コミページを当サイトの検索では確認できず、内容を再確認できていません。良し悪しは担当アドバイザーの相性に左右されやすいのが共通見解です。</p>
 
         <h2>第三者の口コミサイトでのdodaの件数と評価</h2>
         <div className="glass-card p-6 mb-4">

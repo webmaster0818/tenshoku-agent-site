@@ -6,6 +6,7 @@ import AgentHero from "@/components/AgentHero";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/review/unison-career/" },
+  robots: { index: false, follow: true },
   title: "ユニゾンキャリアの評判・口コミは？「やばい」「SESばかり」は本当か、IT特化エージェントを経験者/未経験別に解説【2026年11月】",
   description:
     "ユニゾンキャリアの評判・口コミを、コエテコキャリアの公開口コミ17件の傾向と公式情報(Google口コミ4.8・470件公称、許可番号13-ユ-313348)から整理しています。SESを紹介されるのかという疑問、WebCMなど広告で見かけるようになった経緯、デメリット、経験者/未経験の窓口を解説します。",
