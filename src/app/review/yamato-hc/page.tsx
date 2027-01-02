@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/review/yamato-hc/" },
   title: TITLE,
   description:
-    "ヤマトヒューマンキャピタルの評判を、Googleマップ（4.6・145件）とみん評（5件）、厚生労働省に登録された就職者数で確認しています。支援領域、コンサルタントの指名、費用、相談の流れも公式情報で整理しています（2026年12月28日更新）。",
+    "ヤマトヒューマンキャピタルの評判を、Googleマップ（4.6・145件）と厚生労働省に登録された就職者数で確認しています。支援領域、コンサルタントの指名、費用、相談の流れも公式情報で整理しています（2026年12月28日更新）。",
   openGraph: {
     images: ["/opengraph-image.jpg"],
     title: TITLE,
@@ -23,7 +23,7 @@ const articleJsonLd = {
   "@type": "Article",
   headline: TITLE,
   datePublished: "2026-12-03",
-  dateModified: "2026-12-28",
+  dateModified: "2027-01-02",
   author: { "@type": "Organization", name: "転職エージェント比較ラボ編集部", url: "https://tenshoku-agent-lab.com" },
   publisher: { "@type": "Organization", name: "転職エージェント比較ラボ", url: "https://tenshoku-agent-lab.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://tenshoku-agent-lab.com/review/yamato-hc/" },
@@ -41,7 +41,7 @@ const faqData = [
   },
   {
     q: "ヤマトヒューマンキャピタルの口コミ・評判はどうですか？",
-    a: "Googleマップの「ヤマトヒューマンキャピタル㈱」の評価は4.6・145件です（2026年12月3日取得）。APIで本文を取得できた5件はすべて★5で、書類添削・面接対策・年収交渉まで一貫して支援を受けた、志望企業に詳しい別の担当者との面談を設けてもらったという内容でした。ただし、取得できたのは5件のみで低い評価の内容は確認できておらず、うち1件には文章作成ツールの下書きと思われる文言が残っていました。口コミサイト「みん評」には5件が掲載されており、満足度は5が3件・4が2件です（2026年12月17日確認）。みん評が表示する総合点は2.74で、投稿の単純平均（4.6）とは一致しません。",
+    a: "Googleマップの「ヤマトヒューマンキャピタル㈱」の評価は4.6・145件です（2026年12月3日取得）。APIで本文を取得できた5件はすべて★5で、書類添削・面接対策・年収交渉まで一貫して支援を受けた、志望企業に詳しい別の担当者との面談を設けてもらったという内容でした。ただし、取得できたのは5件のみで低い評価の内容は確認できておらず、うち1件には文章作成ツールの下書きと思われる文言が残っていました。",
   },
   {
     q: "未経験からM&AやPEファンドに転職できますか？",
@@ -65,7 +65,7 @@ const faqData = [
   },
   {
     q: "「やばい」「激務」という評判は本当ですか？",
-    a: "「やばい」「激務」という検索語には、転職支援を利用した人の評価と、同社で働く社員の評価が混ざっています。OpenWorkやエン カイシャの評判などに掲載されているのは社員の口コミで、転職支援サービスの評価ではありません。利用者の投稿として当サイトが確認できたGoogleマップの5件とみん評の5件は、いずれも★4以上でした。一方、厚生労働省の登録情報では、紹介後6か月以内の離職者の割合が令和7年度に8.8%へ上がっています。入社後のミスマッチを避けるため、求人票と実際の条件の違いを面談で確認しておくことをおすすめします。",
+    a: "「やばい」「激務」という検索語には、転職支援を利用した人の評価と、同社で働く社員の評価が混ざっています。OpenWorkやエン カイシャの評判などに掲載されているのは社員の口コミで、転職支援サービスの評価ではありません。利用者の投稿として当サイトが本文を確認できたGoogleマップの5件は、いずれも★5でした。一方、厚生労働省の登録情報では、紹介後6か月以内の離職者の割合が令和7年度に8.8%へ上がっています。入社後のミスマッチを避けるため、求人票と実際の条件の違いを面談で確認しておくことをおすすめします。",
   },
   {
     q: "退会や個人情報の削除はできますか？",
@@ -114,7 +114,7 @@ export default function YamatoHcReview() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
             ヤマトヒューマンキャピタルの評判・口コミは？M&amp;A・ファンド・コンサル転職の支援内容と就職実績を確認
           </h1>
-          <p className="text-xs text-text-muted mb-3">最終更新: 2026年12月28日（公式サイト・会社概要・コンサルタント紹介・「求職者のみなさまへ」と厚生労働省「人材サービス総合サイト」を12月28日、みん評を12月17日、Googleマップを12月3日に確認）</p>
+          <p className="text-xs text-text-muted mb-3">最終更新: 2027年1月2日（公式サイト・会社概要・コンサルタント紹介・「求職者のみなさまへ」と厚生労働省「人材サービス総合サイト」を2026年12月28日、Googleマップを2026年12月3日に確認）</p>
           <p className="text-text-secondary leading-relaxed">
             ヤマトヒューマンキャピタル（YHC）は、M&amp;A・PEファンド・VC・投資銀行・コンサルティングファーム・スタートアップの経営幹部などへの転職を支援する転職エージェントです。
             本ページでは、支援領域・許可番号・求職者の費用・転職支援の流れを公式サイトで確認し、厚生労働省に登録された就職者数とGoogleマップの評価の傾向をあわせて整理しています。
@@ -134,7 +134,7 @@ export default function YamatoHcReview() {
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
-              <span><strong>Googleマップの評価は4.6・145件です</strong>。本文を確認できた投稿は、書類添削から年収交渉までの支援を挙げる内容でした。口コミサイト「みん評」には5件の投稿があります。</span>
+              <span><strong>Googleマップの評価は4.6・145件です</strong>。本文を確認できた投稿は、書類添削から年収交渉までの支援を挙げる内容でした。</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span>
@@ -335,9 +335,9 @@ export default function YamatoHcReview() {
           出典：<a href={OFFICIAL_URL} className="underline">ヤマトヒューマンキャピタル公式サイト「転職支援の流れ」</a>（2026年12月28日確認）。上記は公式の案内であり、当サイトがサービスを利用して確かめた内容ではありません。
         </p>
 
-        <h2 id="reviews">ヤマトヒューマンキャピタルの口コミ・評判（Googleマップ・みん評）</h2>
+        <h2 id="reviews">ヤマトヒューマンキャピタルの口コミ・評判（Googleマップ）</h2>
         <p className="text-sm text-text-secondary mb-3">
-          当サイトでは、提供元や評価の件数を確認できる投稿のみを対象にしています。件数と本文を確認できたのは、Googleマップ（2026年12月3日取得）とみん評（2026年12月17日確認）です。
+          当サイトでは、提供元や評価の件数を確認できる投稿のみを対象にしています。件数と本文を確認できたのは、Googleマップ（2026年12月3日取得）です。
         </p>
         <div className="overflow-x-auto mb-3">
           <table className="w-full text-sm border border-gray-200">
@@ -355,11 +355,6 @@ export default function YamatoHcReview() {
                 <td className="px-3 py-2 border-b">担当者の名前を挙げて、書類添削・面接対策・最終面接前の対面面談・年収交渉まで一貫して支援を受けた（複数件）、志望企業に詳しい別の担当者との面談を設けてもらった、個人で応募していた求人についても良い面・悪い面を助言してもらった、という内容です。</td>
               </tr>
               <tr>
-                <td className="px-3 py-2 border-b"><a href="https://minhyo.jp/yamatohc" rel="nofollow noopener" target="_blank" className="underline">みん評「ヤマトヒューマンキャピタル」</a></td>
-                <td className="px-3 py-2 border-b">5件（満足度5が3件・4が2件、2026年3月〜6月の投稿）。サイトが表示する総合点は2.74</td>
-                <td className="px-3 py-2 border-b">経歴や価値観まで掘り下げて聞いてもらえた、企業ごとの選考の特徴を具体的に教えてもらえた、夜間でも連絡が取れた、という内容です。最終的に別の会社へ進んだ人や、転職を決めていない段階での相談を勧める人の投稿も含まれています。</td>
-              </tr>
-              <tr>
                 <td className="px-3 py-2 border-b">コエテコキャリア（口コミサイト）</td>
                 <td className="px-3 py-2 border-b">確認できず</td>
                 <td className="px-3 py-2 border-b">アクセス制限により内容を確認できませんでした。</td>
@@ -369,13 +364,12 @@ export default function YamatoHcReview() {
         </div>
         <ul className="space-y-2 text-sm text-text-secondary list-disc pl-5 mb-3">
           <li><strong>投稿を読むときの注意：</strong>本文を取得できた5件のうち1件は、冒頭に「以下は、そのままGoogle口コミに投稿できる、詳細で自然な文章です。事実と異なる箇所だけ調整してください。」という文言が残っていました。文章作成ツールで作った下書きをそのまま投稿した可能性があり、当サイトでは内容の真偽を判断できません。</li>
-          <li><strong>みん評の総合点：</strong>投稿5件はいずれも4以上ですが、総合点は2.74と表示されています。総合点は投稿の単純平均（4.6）と一致しないため、点数だけでなく投稿の内容をご確認ください。</li>
           <li><strong>社員の口コミとの区別：</strong>OpenWorkやエン カイシャの評判に掲載されているのは同社で働く社員の評価です。転職支援の利用者の評価ではないため、本ページでは扱っていません。</li>
           <li><strong>低い評価の内容：</strong>APIで取得できる本文は5件までで、145件のうち低い評価の件数や内容は確認できていません。</li>
           <li><strong>評価の範囲：</strong>投稿は運営会社の転職支援全体に対するもので、CARINAR経由の相談かどうかは区別されていません。</li>
         </ul>
         <p className="text-xs text-text-muted mb-8">
-          出典：Googleマップ「ヤマトヒューマンキャピタル㈱」（Google Places APIで2026年12月3日に取得。住所は公式サイトの会社概要と一致）、みん評（2026年12月17日確認）。要約は当サイトによるもので、個人が特定される担当者名は掲載していません。
+          出典：Googleマップ「ヤマトヒューマンキャピタル㈱」（Google Places APIで2026年12月3日に取得。住所は公式サイトの会社概要と一致）。要約は当サイトによるもので、個人が特定される担当者名は掲載していません。
         </p>
 
         <h2>ヤマトヒューマンキャピタルが向いている人・他サービスと併用したい人</h2>

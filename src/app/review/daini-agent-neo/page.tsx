@@ -5,8 +5,8 @@ import FelmatCta from "@/components/FelmatCta";
 import AgentHero from "@/components/AgentHero";
 
 export const metadata: Metadata = {
-  title: "第二新卒エージェントneoの口コミ・評判は？公式の声204件とみん評5件を集計【2026年】",
-  description: "第二新卒エージェントneoの口コミ・評判を、公式サイトの利用者の声204件、みん評5件(2.71)、コエテコキャリア2件(3.8)から当サイトが集計しました。評価された点、不満の内容、面談場所、規約上の注意点を2026年12月16日の確認値でご説明します。",
+  title: "第二新卒エージェントneoの口コミ・評判は？公式の声204件の集計と面談場所・規約上の注意点【2026年】",
+  description: "第二新卒エージェントneoの口コミ・評判を、公式サイトの利用者の声204件、コエテコキャリア2件(3.8)から当サイトが集計しました。評価された点、不満の内容、面談場所、規約上の注意点を2026年12月16日の確認値でご説明します。",
   alternates: { canonical: "/review/daini-agent-neo/" },
 };
 
@@ -21,7 +21,7 @@ const faqData = [
   },
   {
     "q": "第二新卒エージェントneoの口コミで多い不満は何ですか？",
-    "a": "みん評(5件)では、担当者の話し方が合わないこと、希望職種の求人が少なく全件への応募を促されたことが挙げられています。コエテコキャリア(2件)では、求人の質や面接対策は完璧とまでは言えないという内容があります。件数が少ないため、全体の傾向とは限りません(2026年12月16日確認)。"
+    "a": "口コミサイト「コエテコキャリア」(2件)では、求人の質や面接対策は完璧とまでは言えないという内容があります。件数が少ないため、全体の傾向とは限りません(2026年12月16日確認)。"
   },
   {
     "q": "相談だけの利用や、途中での利用停止はできますか？",
@@ -67,9 +67,9 @@ export default function Page() {
       <article className="prose-custom max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <div className="bg-warm-gray rounded-2xl p-6 sm:p-8 mb-8">
           <h1 className="text-2xl sm:text-3xl font-extrabold text-navy leading-tight mb-3">
-            第二新卒エージェントneoの口コミ・評判は？公式の声204件とみん評5件を集計【2026年】
+            第二新卒エージェントneoの口コミ・評判は？公式の声204件の集計と面談場所・規約上の注意点【2026年】
           </h1>
-          <p className="text-text-secondary leading-relaxed">第二新卒エージェントneoは、株式会社ネオキャリアが運営する20代向けの就活・転職支援サービスです。第二新卒だけでなく、既卒・フリーター・高卒・中退など、学歴や就業状況を問わない幅広い受け入れを明確に打ち出しているのが特徴です。当サイトでは、公式サイトに掲載されている利用者の声204件と、第三者の口コミサイト2つの内容を集計し、評価されている点と不満の内容を整理しました。</p>
+          <p className="text-text-secondary leading-relaxed">第二新卒エージェントneoは、株式会社ネオキャリアが運営する20代向けの就活・転職支援サービスです。第二新卒だけでなく、既卒・フリーター・高卒・中退など、学歴や就業状況を問わない幅広い受け入れを明確に打ち出しているのが特徴です。当サイトでは、公式サイトに掲載されている利用者の声204件と、第三者の口コミサイトの内容を集計し、評価されている点と不満の内容を整理しました。</p>
         </div>
 
         <AgentHero slug="daini-agent-neo" />
@@ -78,7 +78,7 @@ export default function Page() {
         <div className="bg-teal/5 rounded-2xl p-5 sm:p-6 mb-10 border border-teal/15">
           <p className="font-bold text-teal mb-2 text-lg">この記事の要点</p>
           <ul className="space-y-2 text-sm text-text-secondary">
-            <li className="flex items-start gap-2"><span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span><span><strong>口コミの傾向</strong>：第三者サイトの評価はみん評2.71(5件)、コエテコキャリア3.8(2件)です。書類添削や面接対策の丁寧さが評価される一方、担当者の話し方や求人の少なさへの不満があります。件数は合計7件と少数です。</span></li>
+            <li className="flex items-start gap-2"><span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span><span><strong>口コミの傾向</strong>：第三者サイトの評価はコエテコキャリア3.8(2件)です。社会人経験の少ない人に合う求人が多い、入社後も相談に応じてもらえたという評価がある一方、求人の質や面接対策は完璧とまでは言えないという声もあります。件数は2件と少数です。</span></li>
             <li className="flex items-start gap-2"><span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span><span><strong>第二新卒・既卒・フリーター・高卒など20代を幅広く支援しています</strong>。学歴選択肢に「大学中退・高卒・高校中退・中卒」まで用意されています。</span></li>
             <li className="flex items-start gap-2"><span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span><span><strong>就業状況を問わず登録可能</strong>です(正社員・未就業・就業経験なし・派遣・アルバイト・契約社員)。</span></li>
             <li className="flex items-start gap-2"><span className="text-teal mt-0.5 flex-shrink-0">&#10003;</span><span><strong>電話相談窓口(平日9:00-19:00)</strong>があり、利用は無料です。</span></li>
@@ -120,22 +120,6 @@ export default function Page() {
           </ul>
         </div>
         <p className="text-xs text-text-muted mb-8">出典：<a href="https://coeteco.jp/career/job_change/daini-agent-neo" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">コエテコキャリア「第二新卒エージェントneoの評判・口コミ」</a>(2026年12月16日取得)。同ページに運営会社が株式会社ネオキャリア、URLがdaini-agent.jpと記載されていることを確認しています。件数・評価は取得日時点の値で、口コミ本文は転載せず当サイトで傾向を要約しています。</p>
-
-        <h3 className="font-bold text-navy mt-6 mb-3">みん評の口コミ5件の内容</h3>
-        <p className="text-sm text-text-secondary leading-relaxed mb-3">「みん評」の総合評価は5点満点中2.71、口コミは5件です。投稿時期は2023年7月から2024年3月で、2024年4月以降の投稿はありません。</p>
-        <div className="overflow-x-auto mb-4">
-          <table className="w-full text-sm border-collapse">
-            <thead><tr><th className="bg-gray-50 text-left px-3 py-2 border-b">投稿時期</th><th className="bg-gray-50 text-left px-3 py-2 border-b">評価</th><th className="bg-gray-50 text-left px-3 py-2 border-b">内容の要約</th></tr></thead>
-            <tbody>
-              <tr><td className="px-3 py-2 border-b">2024年3月</td><td className="px-3 py-2 border-b">評価なし</td><td className="px-3 py-2 border-b">担当者の話し方が友人のようで合わないと感じ、希望職種の求人が少ないため全件に応募するよう促されたという不満です。</td></tr>
-              <tr><td className="px-3 py-2 border-b">2023年12月</td><td className="px-3 py-2 border-b">4.0</td><td className="px-3 py-2 border-b">経歴に自信がなくても丁寧に対応され、面談や書類添削が役立ったという内容です。希望に合わない求人もあったと述べています。</td></tr>
-              <tr><td className="px-3 py-2 border-b">2023年8月</td><td className="px-3 py-2 border-b">5.0</td><td className="px-3 py-2 border-b">電話・LINE・Web通話で相談でき、書類の添削を通じて転職の軸や強みを整理できたという内容です。</td></tr>
-              <tr><td className="px-3 py-2 border-b">2023年8月</td><td className="px-3 py-2 border-b">4.0</td><td className="px-3 py-2 border-b">短期間で退職した後に利用し、別の業界へ移りたい若手に向くと評価しています。</td></tr>
-              <tr><td className="px-3 py-2 border-b">2023年7月</td><td className="px-3 py-2 border-b">4.0</td><td className="px-3 py-2 border-b">第二新卒向けの求人が多く、企業の説明と面接前の対策が分かりやすかったという内容です。</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p className="text-xs text-text-muted mb-8">出典：<a href="https://minhyo.jp/daini-agent" target="_blank" rel="noopener noreferrer" className="text-teal hover:underline">みん評「第二新卒エージェントneoの口コミ・評判」</a>(2026年12月16日取得・全5件を確認)。口コミ本文は転載せず、当サイトで要約しています。みん評は、サイトの性質上、厳しい声が多くなると案内しています。</p>
 
         <h2>公式サイトの利用者の声204件の集計</h2>
         <p className="text-sm text-text-secondary leading-relaxed mb-3">公式サイトには、内定を得た利用者へのアンケートが「利用者の声」として掲載されています。当サイトで全9ページ・204件を確認し、「サービスを使ってよかった点」の回答を語句で分類しました。1件が複数の項目に当てはまる場合があります。</p>
