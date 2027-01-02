@@ -459,7 +459,7 @@ export default function Page() {
         <h2>まとめ</h2>
         <p className="mb-10">
           千葉県の年収の目安は約534.9万円で、月給は全国並み、賞与は全国より少なめです。県内では企業規模による差が年齢とともに広がり、東京都内の事業所との差もあります。
-          転職で年収を上げたい場合は、企業規模・産業・勤務地の条件を分けて比べることが大切です。通勤圏の求人は<Link href="/area/tokyo/" className="text-teal underline">東京の転職エージェント</Link>、賃金が上がった人の割合は<Link href="/knowledge/tenshoku-nenshu-agaru/" className="text-teal underline">転職で年収は上がるのか</Link>で確認できます。
+          転職で年収を上げたい場合は、企業規模・産業・勤務地の条件を分けて比べることが大切です。県内の求人の件数と年収は<Link href="/knowledge/chiba-agent/" className="text-teal underline">千葉の転職エージェント</Link>、通勤圏の求人は<Link href="/area/tokyo/" className="text-teal underline">東京の転職エージェント</Link>、賃金が上がった人の割合は<Link href="/knowledge/tenshoku-nenshu-agaru/" className="text-teal underline">転職で年収は上がるのか</Link>で確認できます。
         </p>
 
         <h2>出典</h2>
